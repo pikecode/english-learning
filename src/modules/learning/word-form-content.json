@@ -1,0 +1,627 @@
+{
+  "version": 1,
+  "origin": "original foundation practice; not an annual examination paper",
+  "reviewStatus": "teaching-review-pending",
+  "tasks": [
+    {
+      "id": "word-form-box",
+      "category": "number",
+      "baseWord": "box",
+      "baseMeaning": "盒子",
+      "template": "The two ____ are full of books.",
+      "modelAnswer": "boxes",
+      "answers": [
+        "boxes"
+      ],
+      "translation": "这两个盒子装满了书。",
+      "explanation": "two表示两个，box以x结尾，复数加es。",
+      "sourceEntryId": "ce2022-p109-c1-r7",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-child",
+      "category": "number",
+      "baseWord": "child",
+      "baseMeaning": "孩子",
+      "template": "There are three ____ in the picture.",
+      "modelAnswer": "children",
+      "answers": [
+        "children"
+      ],
+      "translation": "图片中有三个孩子。",
+      "explanation": "three后需要复数，child的复数是children。",
+      "sourceEntryId": "ce2022-p110-c2-r3",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-leaf",
+      "category": "number",
+      "baseWord": "leaf",
+      "baseMeaning": "树叶",
+      "template": "These ____ are green.",
+      "modelAnswer": "leaves",
+      "answers": [
+        "leaves"
+      ],
+      "translation": "这些树叶是绿色的。",
+      "explanation": "these后需要复数，leaf的复数是leaves。",
+      "sourceEntryId": "ce2022-p120-c1-r1",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-library",
+      "category": "number",
+      "baseWord": "library",
+      "baseMeaning": "图书馆",
+      "template": "There are two ____ near my home.",
+      "modelAnswer": "libraries",
+      "answers": [
+        "libraries"
+      ],
+      "translation": "我家附近有两座图书馆。",
+      "explanation": "辅音字母加y结尾的library，复数把y改成ies。",
+      "sourceEntryId": "ce2022-p120-c1-r14",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-they",
+      "category": "pronoun",
+      "baseWord": "they",
+      "baseMeaning": "他们",
+      "template": "Tom and Amy are my friends. I often play with ____.",
+      "modelAnswer": "them",
+      "answers": [
+        "them"
+      ],
+      "translation": "汤姆和埃米是我的朋友。我常和他们一起玩。",
+      "explanation": "介词with后使用宾格them。",
+      "sourceEntryId": "ce2022-p131-c2-r13",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-she",
+      "category": "pronoun",
+      "baseWord": "she",
+      "baseMeaning": "她",
+      "template": "Anna is my sister. I sit next to ____ at dinner.",
+      "modelAnswer": "her",
+      "answers": [
+        "her"
+      ],
+      "translation": "安娜是我的姐姐。吃晚饭时我坐在她旁边。",
+      "explanation": "next to后用宾格her。",
+      "sourceEntryId": "ce2022-p128-c1-r23",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-we",
+      "category": "pronoun",
+      "baseWord": "we",
+      "baseMeaning": "我们",
+      "template": "This is our classroom. It is ____.",
+      "modelAnswer": "ours",
+      "answers": [
+        "ours"
+      ],
+      "translation": "这是我们的教室。它是我们的。",
+      "explanation": "空后没有名词，用名词性物主代词ours。",
+      "sourceEntryId": "ce2022-p133-c2-r17",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-I",
+      "category": "pronoun",
+      "baseWord": "I",
+      "baseMeaning": "我",
+      "template": "I made the card by ____.",
+      "modelAnswer": "myself",
+      "answers": [
+        "myself"
+      ],
+      "translation": "我独自制作了这张卡片。",
+      "explanation": "by myself表示独自，用反身代词。",
+      "sourceEntryId": "ce2022-p118-c1-r20",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-friend",
+      "category": "building",
+      "baseWord": "friend",
+      "baseMeaning": "朋友",
+      "template": "Our new classmate is very ____ and always helps others.",
+      "modelAnswer": "friendly",
+      "answers": [
+        "friendly"
+      ],
+      "translation": "我们的新同学很友好，总是帮助别人。",
+      "explanation": "very修饰形容词，friend变为friendly，表示友好的。",
+      "sourceEntryId": "ce2022-p115-c2-r27",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-care",
+      "category": "building",
+      "baseWord": "care",
+      "baseMeaning": "小心；关心",
+      "template": "Please check your answers ____ so you do not miss a mistake.",
+      "modelAnswer": "carefully",
+      "answers": [
+        "carefully"
+      ],
+      "translation": "请仔细检查答案，以免漏掉错误。",
+      "explanation": "修饰check这一动作，用副词carefully。",
+      "sourceEntryId": "ce2022-p109-c2-r22",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-succeed",
+      "category": "building",
+      "baseWord": "succeed",
+      "baseMeaning": "成功",
+      "template": "The show was a great ____.",
+      "modelAnswer": "success",
+      "answers": [
+        "success"
+      ],
+      "translation": "演出非常成功。",
+      "explanation": "a great后需要名词，succeed对应的名词是success。",
+      "sourceEntryId": "ce2022-p130-c2-r3",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-decide",
+      "category": "building",
+      "baseWord": "decide",
+      "baseMeaning": "决定",
+      "template": "The class made a ____ to start a book club.",
+      "modelAnswer": "decision",
+      "answers": [
+        "decision"
+      ],
+      "translation": "全班决定成立一个读书俱乐部。",
+      "explanation": "make a decision表示作出决定，用名词decision。",
+      "sourceEntryId": "ce2022-p112-c1-r25",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-big",
+      "category": "comparison",
+      "baseWord": "big",
+      "baseMeaning": "大的",
+      "template": "This bag is ____ than that one.",
+      "modelAnswer": "bigger",
+      "answers": [
+        "bigger"
+      ],
+      "translation": "这个包比那个包大。",
+      "explanation": "than提示比较级，big双写g再加er。",
+      "sourceEntryId": "ce2022-p108-c2-r3",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-good",
+      "category": "comparison",
+      "baseWord": "good",
+      "baseMeaning": "好的",
+      "template": "The library is the ____ place to read in our town.",
+      "modelAnswer": "best",
+      "answers": [
+        "best"
+      ],
+      "translation": "图书馆是我们镇上最好的阅读场所。",
+      "explanation": "the和范围in our town提示最高级，good的最高级是best。",
+      "sourceEntryId": "ce2022-p116-c2-r3",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-early",
+      "category": "comparison",
+      "baseWord": "early",
+      "baseMeaning": "早的；早地",
+      "template": "Our bus arrives ____ than your bus.",
+      "modelAnswer": "earlier",
+      "answers": [
+        "earlier"
+      ],
+      "translation": "我们的公交车比你们的早到。",
+      "explanation": "than提示比较级，early变为earlier。",
+      "sourceEntryId": "ce2022-p113-c2-r4",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-bad",
+      "category": "comparison",
+      "baseWord": "bad",
+      "baseMeaning": "坏的",
+      "template": "The weather is ____ today than yesterday.",
+      "modelAnswer": "worse",
+      "answers": [
+        "worse"
+      ],
+      "translation": "今天天气比昨天更差。",
+      "explanation": "than提示比较级，bad的比较级是worse。",
+      "sourceEntryId": "ce2022-p107-c2-r14",
+      "stage": "foundation"
+    },
+    {
+      "category": "number",
+      "baseWord": "box",
+      "baseMeaning": "盒子",
+      "sourceEntryId": "ce2022-p109-c1-r7",
+      "id": "word-form-context-box",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-box",
+      "template": "There is only one ____ on the desk.",
+      "modelAnswer": "box",
+      "answers": [
+        "box"
+      ],
+      "translation": "桌上只有一个盒子。",
+      "explanation": "one表示一个，使用单数box，给定词保持原形。"
+    },
+    {
+      "category": "number",
+      "baseWord": "child",
+      "baseMeaning": "孩子",
+      "sourceEntryId": "ce2022-p110-c2-r3",
+      "id": "word-form-context-child",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-child",
+      "template": "Each ____ can take one book home.",
+      "modelAnswer": "child",
+      "answers": [
+        "child"
+      ],
+      "translation": "每个孩子都可以带一本书回家。",
+      "explanation": "each后接单数名词，child保持原形。"
+    },
+    {
+      "category": "number",
+      "baseWord": "leaf",
+      "baseMeaning": "树叶",
+      "sourceEntryId": "ce2022-p120-c1-r1",
+      "id": "word-form-context-leaf",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-leaf",
+      "template": "I found a dry ____ inside the old book.",
+      "modelAnswer": "leaf",
+      "answers": [
+        "leaf"
+      ],
+      "translation": "我在旧书里发现了一片干树叶。",
+      "explanation": "a表示一片，使用单数leaf。"
+    },
+    {
+      "category": "number",
+      "baseWord": "library",
+      "baseMeaning": "图书馆",
+      "sourceEntryId": "ce2022-p120-c1-r14",
+      "id": "word-form-context-library",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-library",
+      "template": "A new ____ opened near our school.",
+      "modelAnswer": "library",
+      "answers": [
+        "library"
+      ],
+      "translation": "我们学校附近开了一座新图书馆。",
+      "explanation": "a后使用单数library，不需要变成复数。"
+    },
+    {
+      "category": "pronoun",
+      "baseWord": "they",
+      "baseMeaning": "他们",
+      "sourceEntryId": "ce2022-p131-c2-r13",
+      "id": "word-form-context-they",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-they",
+      "template": "Tom and Amy left ____ books on the bus.",
+      "modelAnswer": "their",
+      "answers": [
+        "their"
+      ],
+      "translation": "汤姆和埃米把他们的书落在了公交车上。",
+      "explanation": "空后有名词books，用形容词性物主代词their。"
+    },
+    {
+      "category": "pronoun",
+      "baseWord": "she",
+      "baseMeaning": "她",
+      "sourceEntryId": "ce2022-p128-c1-r23",
+      "id": "word-form-context-she",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-she",
+      "template": "This red coat belongs to Anna. It is ____.",
+      "modelAnswer": "hers",
+      "answers": [
+        "hers"
+      ],
+      "translation": "这件红外套属于安娜。它是她的。",
+      "explanation": "空后没有名词，用名词性物主代词hers表示她的。"
+    },
+    {
+      "category": "pronoun",
+      "baseWord": "we",
+      "baseMeaning": "我们",
+      "sourceEntryId": "ce2022-p133-c2-r17",
+      "id": "word-form-context-we",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-we",
+      "template": "The teacher asked ____ to bring a notebook.",
+      "modelAnswer": "us",
+      "answers": [
+        "us"
+      ],
+      "translation": "老师让我们带一个笔记本。",
+      "explanation": "动词asked后用宾格us，ask somebody to do表示让某人做。"
+    },
+    {
+      "category": "pronoun",
+      "baseWord": "I",
+      "baseMeaning": "我",
+      "sourceEntryId": "ce2022-p118-c1-r20",
+      "id": "word-form-context-I",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-I",
+      "template": "Mum gave ____ a new notebook.",
+      "modelAnswer": "me",
+      "answers": [
+        "me"
+      ],
+      "translation": "妈妈给了我一个新笔记本。",
+      "explanation": "gave后用宾格me，表示给了我。"
+    },
+    {
+      "category": "building",
+      "baseWord": "friend",
+      "baseMeaning": "朋友",
+      "sourceEntryId": "ce2022-p115-c2-r27",
+      "id": "word-form-context-friend",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-friend",
+      "template": "Our ____ began when we joined the same reading club.",
+      "modelAnswer": "friendship",
+      "answers": [
+        "friendship"
+      ],
+      "translation": "我们加入同一个读书俱乐部时开始了友谊。",
+      "explanation": "our后用名词friendship表示友谊，整个主语表示友谊的开始。"
+    },
+    {
+      "category": "building",
+      "baseWord": "care",
+      "baseMeaning": "小心；关心",
+      "sourceEntryId": "ce2022-p109-c2-r22",
+      "id": "word-form-context-care",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-care",
+      "template": "Be ____ when you cross the road.",
+      "modelAnswer": "careful",
+      "answers": [
+        "careful"
+      ],
+      "translation": "过马路时要小心。",
+      "explanation": "be后使用形容词careful，表示小心的，不用修饰动作的副词carefully。"
+    },
+    {
+      "category": "building",
+      "baseWord": "succeed",
+      "baseMeaning": "成功",
+      "sourceEntryId": "ce2022-p130-c2-r3",
+      "id": "word-form-context-succeed",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-succeed",
+      "template": "The school concert was very ____.",
+      "modelAnswer": "successful",
+      "answers": [
+        "successful"
+      ],
+      "translation": "学校音乐会很成功。",
+      "explanation": "was very后需要形容词，successful表示成功的。"
+    },
+    {
+      "category": "building",
+      "baseWord": "decide",
+      "baseMeaning": "决定",
+      "sourceEntryId": "ce2022-p112-c1-r25",
+      "id": "word-form-context-decide",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-decide",
+      "template": "We discussed the plan before making our final ____.",
+      "modelAnswer": "decision",
+      "answers": [
+        "decision"
+      ],
+      "translation": "我们在作出最终决定前讨论了计划。",
+      "explanation": "our final后需要名词，make a decision表示作出决定。"
+    },
+    {
+      "category": "comparison",
+      "baseWord": "big",
+      "baseMeaning": "大的",
+      "sourceEntryId": "ce2022-p108-c2-r3",
+      "id": "word-form-context-big",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-big",
+      "template": "This is the ____ bag of the three.",
+      "modelAnswer": "biggest",
+      "answers": [
+        "biggest"
+      ],
+      "translation": "这是三个包中最大的一个。",
+      "explanation": "the和of the three提示最高级，big双写g再加est。"
+    },
+    {
+      "category": "comparison",
+      "baseWord": "good",
+      "baseMeaning": "好的",
+      "sourceEntryId": "ce2022-p116-c2-r3",
+      "id": "word-form-context-good",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-good",
+      "template": "This reading room is ____ than the old one.",
+      "modelAnswer": "better",
+      "answers": [
+        "better"
+      ],
+      "translation": "这间阅览室比旧的那间更好。",
+      "explanation": "than提示比较级，good的比较级是better。"
+    },
+    {
+      "category": "comparison",
+      "baseWord": "early",
+      "baseMeaning": "早的；早地",
+      "sourceEntryId": "ce2022-p113-c2-r4",
+      "id": "word-form-context-early",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-early",
+      "template": "Of all the students, Amy arrived the ____.",
+      "modelAnswer": "earliest",
+      "answers": [
+        "earliest"
+      ],
+      "translation": "在所有学生中，埃米到得最早。",
+      "explanation": "of all和the提示最高级，early变为earliest。"
+    },
+    {
+      "category": "comparison",
+      "baseWord": "bad",
+      "baseMeaning": "坏的",
+      "sourceEntryId": "ce2022-p107-c2-r14",
+      "id": "word-form-context-bad",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-bad",
+      "template": "Of the three days, Monday had the ____ weather.",
+      "modelAnswer": "worst",
+      "answers": [
+        "worst"
+      ],
+      "translation": "在这三天中，星期一的天气最差。",
+      "explanation": "三个对象比较并有the，用最高级worst。"
+    },
+    {
+      "id": "word-form-verb-play",
+      "baseWord": "play",
+      "baseMeaning": "玩；打（球等）",
+      "template": "My sister ____ tennis every Sunday.",
+      "modelAnswer": "plays",
+      "translation": "我的姐姐每周日打网球。",
+      "explanation": "every Sunday表示习惯。主语my sister是第三人称单数，play在这里加s，写成plays。",
+      "stage": "foundation",
+      "category": "verb",
+      "sourceEntryId": "ce2022-p124-c2-r23",
+      "answers": [
+        "plays"
+      ]
+    },
+    {
+      "id": "word-form-verb-make",
+      "baseWord": "make",
+      "baseMeaning": "制作；做",
+      "template": "Look! Amy is ____ a paper boat.",
+      "modelAnswer": "making",
+      "translation": "看！埃米正在制作一艘纸船。",
+      "explanation": "is后接动词ing形式表示正在做。make以不发音的e结尾，去掉e再加ing，写成making。",
+      "stage": "foundation",
+      "category": "verb",
+      "sourceEntryId": "ce2022-p120-c2-r24",
+      "answers": [
+        "making"
+      ]
+    },
+    {
+      "id": "word-form-verb-clean",
+      "baseWord": "clean",
+      "baseMeaning": "打扫；清理",
+      "template": "We ____ our classroom yesterday.",
+      "modelAnswer": "cleaned",
+      "translation": "我们昨天打扫了教室。",
+      "explanation": "yesterday表示已经结束的过去时间。clean是规则动词，这里加ed，写成cleaned。",
+      "stage": "foundation",
+      "category": "verb",
+      "sourceEntryId": "ce2022-p110-c2-r21",
+      "answers": [
+        "cleaned"
+      ]
+    },
+    {
+      "id": "word-form-verb-help",
+      "baseWord": "help",
+      "baseMeaning": "帮助",
+      "template": "Tom can ____ his little brother.",
+      "modelAnswer": "help",
+      "translation": "汤姆能帮助他的弟弟。",
+      "explanation": "情态动词can后使用动词原形，因此help不加s，也不加ing或ed。",
+      "stage": "foundation",
+      "category": "verb",
+      "sourceEntryId": "ce2022-p117-c1-r27",
+      "answers": [
+        "help"
+      ]
+    },
+    {
+      "id": "word-form-verb-play-context",
+      "baseWord": "play",
+      "baseMeaning": "玩；打（球等）",
+      "template": "My friends ____ football after school.",
+      "modelAnswer": "play",
+      "translation": "我的朋友们放学后踢足球。",
+      "explanation": "这里描述习惯。主语friends是复数，动词用原形play，不能因为上一题写过plays就机械加s。",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-verb-play",
+      "category": "verb",
+      "sourceEntryId": "ce2022-p124-c2-r23",
+      "answers": [
+        "play"
+      ]
+    },
+    {
+      "id": "word-form-verb-make-context",
+      "baseWord": "make",
+      "baseMeaning": "制作；做",
+      "template": "The children are ____ a card for their teacher now.",
+      "modelAnswer": "making",
+      "translation": "孩子们现在正在为老师制作一张卡片。",
+      "explanation": "are和now提示正在进行的动作。make去掉末尾不发音的e再加ing，写成making。",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-verb-make",
+      "category": "verb",
+      "sourceEntryId": "ce2022-p120-c2-r24",
+      "answers": [
+        "making"
+      ]
+    },
+    {
+      "id": "word-form-verb-clean-context",
+      "baseWord": "clean",
+      "baseMeaning": "打扫；清理",
+      "template": "Tom ____ his bike last Sunday.",
+      "modelAnswer": "cleaned",
+      "translation": "汤姆上周日清洗了他的自行车。",
+      "explanation": "last Sunday是已经结束的过去时间。clean的规则过去式加ed，写成cleaned；不因主语Tom而在过去式后再加s。",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-verb-clean",
+      "category": "verb",
+      "sourceEntryId": "ce2022-p110-c2-r21",
+      "answers": [
+        "cleaned"
+      ]
+    },
+    {
+      "id": "word-form-verb-help-context",
+      "baseWord": "help",
+      "baseMeaning": "帮助",
+      "template": "My brother doesn't ____ me with my homework.",
+      "modelAnswer": "help",
+      "translation": "我的哥哥不帮我做家庭作业。",
+      "explanation": "doesn't已经承担一般现在时第三人称单数的变化，后面的动词使用原形help。",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-verb-help",
+      "category": "verb",
+      "sourceEntryId": "ce2022-p117-c1-r27",
+      "answers": [
+        "help"
+      ]
+    }
+  ]
+}

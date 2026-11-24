@@ -1,0 +1,3256 @@
+{
+  "version": 1,
+  "origin": "原创学习资源",
+  "reviewStatus": "pending",
+  "audio": {
+    "generator": "voicebox",
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 1,
+    "modelRevision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+    "backendFingerprint": "63d25809fd61df0c278a7dd01b48e9e425dd4bd318923efa999011ecb8a74aa6",
+    "sampleRate": 44100,
+    "encoding": "aac-96000",
+    "normalize": true
+  },
+  "passages": [
+    {
+      "id": "family-meal",
+      "title": "一起做晚餐",
+      "goal": "描述与家人一起准备饭菜",
+      "words": [
+        {
+          "word": "cook",
+          "meaning": "做饭"
+        },
+        {
+          "word": "kitchen",
+          "meaning": "厨房"
+        },
+        {
+          "word": "together",
+          "meaning": "一起"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "I help my father cook.",
+          "zh": "我帮爸爸做饭。"
+        },
+        {
+          "en": "We work in the kitchen.",
+          "zh": "我们在厨房里忙碌。"
+        },
+        {
+          "en": "We make a meal together.",
+          "zh": "我们一起做一顿饭。"
+        },
+        {
+          "en": "The food smells good.",
+          "zh": "饭菜闻起来很香。"
+        }
+      ],
+      "transfer": {
+        "prompt": "把爸爸换成妈妈，补全句子。",
+        "template": "I help my ____ cook.",
+        "answers": [
+          "mother"
+        ],
+        "example": "I help my mother cook."
+      }
+    },
+    {
+      "id": "lost-pencil",
+      "title": "找到我的铅笔",
+      "goal": "描述寻找物品和它所在的位置",
+      "words": [
+        {
+          "word": "pencil",
+          "meaning": "铅笔"
+        },
+        {
+          "word": "under",
+          "meaning": "在……下面"
+        },
+        {
+          "word": "find",
+          "meaning": "找到"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "I cannot find my pencil.",
+          "zh": "我找不到我的铅笔。"
+        },
+        {
+          "en": "I look under the desk.",
+          "zh": "我往书桌下面看。"
+        },
+        {
+          "en": "My pencil is next to my bag.",
+          "zh": "我的铅笔在书包旁边。"
+        },
+        {
+          "en": "I find it and smile.",
+          "zh": "我找到了它，笑了。"
+        }
+      ],
+      "transfer": {
+        "prompt": "把书桌换成桌子，补全句子。",
+        "template": "I look under the ____.",
+        "answers": [
+          "table"
+        ],
+        "example": "I look under the table."
+      }
+    },
+    {
+      "id": "birthday-card",
+      "title": "写一张生日卡",
+      "goal": "用卡片表达对家人的心意",
+      "words": [
+        {
+          "word": "birthday",
+          "meaning": "生日"
+        },
+        {
+          "word": "card",
+          "meaning": "卡片"
+        },
+        {
+          "word": "write",
+          "meaning": "写"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Today is a special day.",
+          "zh": "今天是特别的一天。"
+        },
+        {
+          "en": "I make a birthday card.",
+          "zh": "我制作一张生日卡。"
+        },
+        {
+          "en": "I write a message on it.",
+          "zh": "我在上面写一则留言。"
+        },
+        {
+          "en": "My sister reads it and smiles.",
+          "zh": "姐姐读了卡片，笑了。"
+        }
+      ],
+      "transfer": {
+        "prompt": "把姐姐换成哥哥，补全句子。",
+        "template": "My ____ reads it and smiles.",
+        "answers": [
+          "brother"
+        ],
+        "example": "My brother reads it and smiles."
+      }
+    },
+    {
+      "id": "rainy-day",
+      "title": "雨天去上学",
+      "goal": "描述雨天出行和简单的应对",
+      "words": [
+        {
+          "word": "rain",
+          "meaning": "雨"
+        },
+        {
+          "word": "umbrella",
+          "meaning": "雨伞"
+        },
+        {
+          "word": "wet",
+          "meaning": "湿的"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Rain falls in the morning.",
+          "zh": "早晨下雨了。"
+        },
+        {
+          "en": "I take an umbrella to school.",
+          "zh": "我带一把雨伞去上学。"
+        },
+        {
+          "en": "My shoes get wet.",
+          "zh": "我的鞋湿了。"
+        },
+        {
+          "en": "I put them near the door.",
+          "zh": "我把它们放在门旁边。"
+        }
+      ],
+      "transfer": {
+        "prompt": "把上学改成去公园，补全句子。",
+        "template": "I take an umbrella to the ____.",
+        "answers": [
+          "park"
+        ],
+        "example": "I take an umbrella to the park."
+      }
+    },
+    {
+      "id": "bus-trip",
+      "title": "乘车去学校",
+      "goal": "描述买票、等车和到达",
+      "words": [
+        {
+          "word": "ticket",
+          "meaning": "票"
+        },
+        {
+          "word": "station",
+          "meaning": "车站"
+        },
+        {
+          "word": "arrive",
+          "meaning": "到达"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "I buy a ticket at the station.",
+          "zh": "我在车站买一张票。"
+        },
+        {
+          "en": "I wait for the bus.",
+          "zh": "我等待公共汽车。"
+        },
+        {
+          "en": "The bus arrives at nine.",
+          "zh": "公共汽车九点到达。"
+        },
+        {
+          "en": "I arrive at school on time.",
+          "zh": "我准时到达学校。"
+        }
+      ],
+      "transfer": {
+        "prompt": "把九点换成十点，补全句子。",
+        "template": "The bus arrives at ____.",
+        "answers": [
+          "ten"
+        ],
+        "example": "The bus arrives at ten."
+      }
+    },
+    {
+      "id": "study-habit",
+      "title": "认真完成作业",
+      "goal": "描述完成、检查和休息的顺序",
+      "words": [
+        {
+          "word": "finish",
+          "meaning": "完成"
+        },
+        {
+          "word": "check",
+          "meaning": "检查"
+        },
+        {
+          "word": "rest",
+          "meaning": "休息"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "I finish my homework after dinner.",
+          "zh": "我晚饭后完成家庭作业。"
+        },
+        {
+          "en": "I check my answers.",
+          "zh": "我检查答案。"
+        },
+        {
+          "en": "Then I take a short rest.",
+          "zh": "然后我休息一小会儿。"
+        },
+        {
+          "en": "I feel ready for tomorrow.",
+          "zh": "我觉得已经为明天做好准备。"
+        }
+      ],
+      "transfer": {
+        "prompt": "把晚饭换成午饭，补全句子。",
+        "template": "I finish my homework after ____.",
+        "answers": [
+          "lunch"
+        ],
+        "example": "I finish my homework after lunch."
+      }
+    },
+    {
+      "id": "family-reading",
+      "title": "和家人一起读书",
+      "goal": "把家人称呼放进一段小短文",
+      "words": [
+        {
+          "word": "mother",
+          "meaning": "妈妈"
+        },
+        {
+          "word": "father",
+          "meaning": "爸爸"
+        },
+        {
+          "word": "brother",
+          "meaning": "兄弟"
+        },
+        {
+          "word": "sister",
+          "meaning": "姐妹"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "My mother is a teacher.",
+          "zh": "我妈妈是一名老师。"
+        },
+        {
+          "en": "My father has a book.",
+          "zh": "我爸爸有一本书。"
+        },
+        {
+          "en": "My brother reads with my sister.",
+          "zh": "我的兄弟和姐妹一起读书。"
+        },
+        {
+          "en": "We read at home.",
+          "zh": "我们在家读书。"
+        }
+      ],
+      "transfer": {
+        "prompt": "把妈妈换成爸爸，补全句子。",
+        "template": "My ____ is a teacher.",
+        "answers": [
+          "father"
+        ],
+        "example": "My father is a teacher."
+      }
+    },
+    {
+      "id": "classroom-day",
+      "title": "在教室认识朋友",
+      "goal": "用四句简单英语介绍课堂生活",
+      "words": [
+        {
+          "word": "student",
+          "meaning": "学生"
+        },
+        {
+          "word": "classroom",
+          "meaning": "教室"
+        },
+        {
+          "word": "teacher",
+          "meaning": "老师"
+        },
+        {
+          "word": "friend",
+          "meaning": "朋友"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "I am a student.",
+          "zh": "我是一名学生。"
+        },
+        {
+          "en": "I read in the classroom.",
+          "zh": "我在教室里读书。"
+        },
+        {
+          "en": "My teacher helps me.",
+          "zh": "我的老师帮助我。"
+        },
+        {
+          "en": "I read with my friend.",
+          "zh": "我和朋友一起读书。"
+        }
+      ],
+      "transfer": {
+        "prompt": "把朋友换成老师，补全句子。",
+        "template": "I read with my ____.",
+        "answers": [
+          "teacher"
+        ],
+        "example": "I read with my teacher."
+      }
+    },
+    {
+      "id": "school-bag",
+      "title": "整理我的书包",
+      "goal": "用物品词说清楚书包里有什么",
+      "words": [
+        {
+          "word": "bag",
+          "meaning": "包；袋子"
+        },
+        {
+          "word": "book",
+          "meaning": "书"
+        },
+        {
+          "word": "pen",
+          "meaning": "钢笔"
+        },
+        {
+          "word": "pencil",
+          "meaning": "铅笔"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "My bag is on the desk.",
+          "zh": "我的书包在课桌上。"
+        },
+        {
+          "en": "I put a book in my bag.",
+          "zh": "我把一本书放进书包。"
+        },
+        {
+          "en": "I put a pen in my bag.",
+          "zh": "我把一支钢笔放进书包。"
+        },
+        {
+          "en": "My pencil is in my bag too.",
+          "zh": "我的铅笔也在书包里。"
+        }
+      ],
+      "transfer": {
+        "prompt": "把书换成铅笔，补全句子。",
+        "template": "I put a ____ in my bag.",
+        "answers": [
+          "pencil"
+        ],
+        "example": "I put a pencil in my bag."
+      }
+    },
+    {
+      "id": "breakfast-at-home",
+      "title": "和家人吃早餐",
+      "goal": "用食物词介绍一顿简单早餐",
+      "words": [
+        {
+          "word": "bread",
+          "meaning": "面包"
+        },
+        {
+          "word": "milk",
+          "meaning": "牛奶"
+        },
+        {
+          "word": "egg",
+          "meaning": "鸡蛋"
+        },
+        {
+          "word": "fruit",
+          "meaning": "水果"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Breakfast is ready.",
+          "zh": "早餐准备好了。"
+        },
+        {
+          "en": "I have bread and milk.",
+          "zh": "我吃面包、喝牛奶。"
+        },
+        {
+          "en": "My sister has an egg.",
+          "zh": "我的姐妹吃一个鸡蛋。"
+        },
+        {
+          "en": "We share some fruit.",
+          "zh": "我们分享一些水果。"
+        }
+      ],
+      "transfer": {
+        "prompt": "把牛奶换成水，补全句子。",
+        "template": "I have bread and ____.",
+        "answers": [
+          "water"
+        ],
+        "example": "I have bread and water."
+      }
+    },
+    {
+      "id": "park-colours",
+      "title": "发现公园里的颜色",
+      "goal": "用颜色词描述身边的树和花",
+      "words": [
+        {
+          "word": "green",
+          "meaning": "绿色的"
+        },
+        {
+          "word": "red",
+          "meaning": "红色的"
+        },
+        {
+          "word": "flower",
+          "meaning": "花"
+        },
+        {
+          "word": "bird",
+          "meaning": "鸟"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "I walk to the park.",
+          "zh": "我步行去公园。"
+        },
+        {
+          "en": "The tree is green.",
+          "zh": "这棵树是绿色的。"
+        },
+        {
+          "en": "A red flower is near the tree.",
+          "zh": "一朵红花在树旁边。"
+        },
+        {
+          "en": "I see a bird in the tree.",
+          "zh": "我看见树上有一只鸟。"
+        }
+      ],
+      "transfer": {
+        "prompt": "把红花换成黄花，补全句子。",
+        "template": "A ____ flower is near the tree.",
+        "answers": [
+          "yellow"
+        ],
+        "example": "A yellow flower is near the tree."
+      }
+    },
+    {
+      "id": "kind-neighbour",
+      "title": "邻里之间互相帮助",
+      "goal": "说说邻居的性格和一件互助小事",
+      "words": [
+        {
+          "word": "neighbour",
+          "meaning": "邻居"
+        },
+        {
+          "word": "kind",
+          "meaning": "友善的"
+        },
+        {
+          "word": "polite",
+          "meaning": "有礼貌的"
+        },
+        {
+          "word": "helpful",
+          "meaning": "乐于助人的"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "My neighbour is kind.",
+          "zh": "我的邻居很友善。"
+        },
+        {
+          "en": "She is always polite.",
+          "zh": "她总是很有礼貌。"
+        },
+        {
+          "en": "She is helpful when I need help.",
+          "zh": "当我需要帮助时，她乐于助人。"
+        },
+        {
+          "en": "I help her carry a box.",
+          "zh": "我帮她搬一个箱子。"
+        }
+      ],
+      "transfer": {
+        "prompt": "把箱子换成包，补全句子。",
+        "template": "I help her carry a ____.",
+        "answers": [
+          "bag"
+        ],
+        "example": "I help her carry a bag."
+      }
+    },
+    {
+      "id": "team-game",
+      "title": "球队准备比赛",
+      "goal": "描述球队备赛和自己的心情",
+      "words": [
+        {
+          "word": "team",
+          "meaning": "队伍；团队"
+        },
+        {
+          "word": "ready",
+          "meaning": "准备好的"
+        },
+        {
+          "word": "coach",
+          "meaning": "教练"
+        },
+        {
+          "word": "excited",
+          "meaning": "感到兴奋的"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Our team is ready for the game.",
+          "zh": "我们的队伍为比赛做好了准备。"
+        },
+        {
+          "en": "Our coach helps us practise.",
+          "zh": "我们的教练帮助我们练习。"
+        },
+        {
+          "en": "We play together after school.",
+          "zh": "我们放学后一起打球。"
+        },
+        {
+          "en": "I feel excited about the game.",
+          "zh": "我对这场比赛感到兴奋。"
+        }
+      ],
+      "transfer": {
+        "prompt": "把比赛换成旅行，补全句子。",
+        "template": "I feel excited about the ____.",
+        "answers": [
+          "trip"
+        ],
+        "example": "I feel excited about the trip."
+      }
+    },
+    {
+      "id": "gift-shop",
+      "title": "选一份小礼物",
+      "goal": "用价格和付款表达描述买礼物",
+      "words": [
+        {
+          "word": "buy",
+          "meaning": "买"
+        },
+        {
+          "word": "gift",
+          "meaning": "礼物"
+        },
+        {
+          "word": "price",
+          "meaning": "价格"
+        },
+        {
+          "word": "pay",
+          "meaning": "支付"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "I go to the shop with my friend.",
+          "zh": "我和朋友一起去商店。"
+        },
+        {
+          "en": "I want to buy a gift.",
+          "zh": "我想买一份礼物。"
+        },
+        {
+          "en": "The price is ten yuan.",
+          "zh": "价格是十元。"
+        },
+        {
+          "en": "I pay for the gift and say thank you.",
+          "zh": "我付钱买礼物，并说谢谢。"
+        }
+      ],
+      "transfer": {
+        "prompt": "把礼物换成书，补全句子。",
+        "template": "I want to buy a ____.",
+        "answers": [
+          "book"
+        ],
+        "example": "I want to buy a book."
+      }
+    },
+    {
+      "id": "museum-bus",
+      "title": "乘车去博物馆",
+      "goal": "说清楚会面、等车、出示车票和到达时间",
+      "words": [
+        {
+          "word": "station",
+          "meaning": "车站"
+        },
+        {
+          "word": "wait",
+          "meaning": "等待"
+        },
+        {
+          "word": "ticket",
+          "meaning": "票"
+        },
+        {
+          "word": "arrive",
+          "meaning": "到达"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "I meet my cousin at the station.",
+          "zh": "我在车站和表亲见面。"
+        },
+        {
+          "en": "We wait for the bus.",
+          "zh": "我们等公交车。"
+        },
+        {
+          "en": "I show my ticket to the driver.",
+          "zh": "我向司机出示我的车票。"
+        },
+        {
+          "en": "We arrive at the museum at nine.",
+          "zh": "我们九点到达博物馆。"
+        }
+      ],
+      "transfer": {
+        "prompt": "把博物馆换成学校，补全句子。",
+        "template": "We arrive at the ____ at nine.",
+        "answers": [
+          "school"
+        ],
+        "example": "We arrive at the school at nine."
+      }
+    },
+    {
+      "id": "nurse-role",
+      "title": "像叔叔一样帮助别人",
+      "goal": "介绍一位家人的工作与自己想学习的品质",
+      "words": [
+        {
+          "word": "nurse",
+          "meaning": "护士"
+        },
+        {
+          "word": "hospital",
+          "meaning": "医院"
+        },
+        {
+          "word": "patient",
+          "meaning": "有耐心的"
+        },
+        {
+          "word": "helpful",
+          "meaning": "乐于助人的"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "My uncle is a nurse.",
+          "zh": "我的叔叔是一名护士。"
+        },
+        {
+          "en": "He works in a hospital.",
+          "zh": "他在一家医院工作。"
+        },
+        {
+          "en": "He is patient with children.",
+          "zh": "他对孩子们很有耐心。"
+        },
+        {
+          "en": "I want to be helpful like him.",
+          "zh": "我想像他一样乐于助人。"
+        }
+      ],
+      "transfer": {
+        "prompt": "把叔叔换成阿姨，补全句子。",
+        "template": "My ____ is a nurse.",
+        "answers": [
+          "aunt"
+        ],
+        "example": "My aunt is a nurse."
+      }
+    },
+    {
+      "id": "health-walk",
+      "title": "散步后充满活力",
+      "goal": "用短句介绍散步与自己的感受",
+      "transfer": {
+        "prompt": "把每天换成每个星期日，补全句子。",
+        "template": "I walk every ____ to keep fit.",
+        "answers": [
+          "Sunday"
+        ],
+        "example": "I walk every Sunday to keep fit."
+      },
+      "words": [
+        {
+          "word": "health",
+          "meaning": "健康"
+        },
+        {
+          "word": "fit",
+          "meaning": "健康的"
+        },
+        {
+          "word": "energy",
+          "meaning": "精力；能量"
+        },
+        {
+          "word": "breath",
+          "meaning": "呼吸（名词）"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Health is important to me.",
+          "zh": "健康对我很重要。"
+        },
+        {
+          "en": "I walk every day to keep fit.",
+          "zh": "我每天散步来保持健康。"
+        },
+        {
+          "en": "Walking gives me energy.",
+          "zh": "散步给我活力。"
+        },
+        {
+          "en": "I take a deep breath after my walk.",
+          "zh": "散步后我深吸一口气。"
+        }
+      ]
+    },
+    {
+      "id": "salad-lunch",
+      "title": "一起做午餐沙拉",
+      "goal": "用几个步骤说明怎样准备一份沙拉",
+      "transfer": {
+        "prompt": "把黄瓜换成胡萝卜，补全句子。",
+        "template": "I cut a ____ into small pieces.",
+        "answers": [
+          "carrot"
+        ],
+        "example": "I cut a carrot into small pieces."
+      },
+      "words": [
+        {
+          "word": "bowl",
+          "meaning": "碗"
+        },
+        {
+          "word": "cucumber",
+          "meaning": "黄瓜"
+        },
+        {
+          "word": "cheese",
+          "meaning": "奶酪"
+        },
+        {
+          "word": "salad",
+          "meaning": "沙拉"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "I put a bowl on the table.",
+          "zh": "我把一个碗放在桌上。"
+        },
+        {
+          "en": "I cut a cucumber into small pieces.",
+          "zh": "我把一根黄瓜切成小块。"
+        },
+        {
+          "en": "I add some cheese to the salad.",
+          "zh": "我在沙拉里加一些奶酪。"
+        },
+        {
+          "en": "We share the salad at lunch.",
+          "zh": "我们在午餐时分享沙拉。"
+        }
+      ]
+    },
+    {
+      "id": "recycling-actions",
+      "title": "校园里的环保行动",
+      "goal": "说出清理垃圾、回收和减少塑料的行动",
+      "transfer": {
+        "prompt": "把纸张换成玻璃，补全句子。",
+        "template": "We recycle ____ at school.",
+        "answers": [
+          "glass"
+        ],
+        "example": "We recycle glass at school."
+      },
+      "words": [
+        {
+          "word": "rubbish",
+          "meaning": "垃圾"
+        },
+        {
+          "word": "recycle",
+          "meaning": "回收利用"
+        },
+        {
+          "word": "plastic",
+          "meaning": "塑料"
+        },
+        {
+          "word": "protect",
+          "meaning": "保护"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "We collect rubbish in the park.",
+          "zh": "我们在公园里收集垃圾。"
+        },
+        {
+          "en": "We recycle paper at school.",
+          "zh": "我们在学校回收利用纸张。"
+        },
+        {
+          "en": "We use less plastic every day.",
+          "zh": "我们每天减少塑料的使用。"
+        },
+        {
+          "en": "These actions help protect the earth.",
+          "zh": "这些行动有助于保护地球。"
+        }
+      ]
+    },
+    {
+      "id": "laptop-learning",
+      "title": "用电脑了解海洋",
+      "goal": "描述打开应用、看视频和记录信息的过程",
+      "transfer": {
+        "prompt": "把海洋换成太空，补全句子。",
+        "template": "The app shows a video about ____.",
+        "answers": [
+          "space"
+        ],
+        "example": "The app shows a video about space."
+      },
+      "words": [
+        {
+          "word": "app",
+          "meaning": "应用程序"
+        },
+        {
+          "word": "laptop",
+          "meaning": "笔记本电脑"
+        },
+        {
+          "word": "video",
+          "meaning": "视频"
+        },
+        {
+          "word": "keyboard",
+          "meaning": "键盘"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "I open an app on my laptop.",
+          "zh": "我在笔记本电脑上打开一个应用程序。"
+        },
+        {
+          "en": "The app shows a video about the ocean.",
+          "zh": "这个应用程序展示一段关于海洋的视频。"
+        },
+        {
+          "en": "I use the keyboard to write a note.",
+          "zh": "我用键盘写一则笔记。"
+        },
+        {
+          "en": "I share the note with my class.",
+          "zh": "我和班里的同学分享这则笔记。"
+        }
+      ]
+    },
+    {
+      "id": "dictionary-notes",
+      "title": "查词后记一则笔记",
+      "goal": "介绍查词、记笔记和复习的过程",
+      "transfer": {
+        "prompt": "把词典换成书，补全句子。",
+        "template": "I open my ____.",
+        "answers": [
+          "book"
+        ],
+        "example": "I open my book."
+      },
+      "words": [
+        {
+          "word": "dictionary",
+          "meaning": "词典"
+        },
+        {
+          "word": "notebook",
+          "meaning": "笔记本"
+        },
+        {
+          "word": "note",
+          "meaning": "笔记；便条"
+        },
+        {
+          "word": "practice",
+          "meaning": "练习（名词）"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "I open my dictionary.",
+          "zh": "我打开我的词典。"
+        },
+        {
+          "en": "I write a new word in my notebook.",
+          "zh": "我把一个新单词写在笔记本上。"
+        },
+        {
+          "en": "I read the note aloud.",
+          "zh": "我大声读这则笔记。"
+        },
+        {
+          "en": "Daily practice helps me remember the word.",
+          "zh": "每天的练习帮助我记住这个单词。"
+        }
+      ]
+    },
+    {
+      "id": "team-play",
+      "title": "合作准备一部短剧",
+      "goal": "说出共同规划和表演的过程",
+      "transfer": {
+        "prompt": "把班上的同学换成朋友们，补全句子。",
+        "template": "We perform the play for our ____.",
+        "answers": [
+          "friends"
+        ],
+        "example": "We perform the play for our friends."
+      },
+      "words": [
+        {
+          "word": "project",
+          "meaning": "项目；课题"
+        },
+        {
+          "word": "plan",
+          "meaning": "计划"
+        },
+        {
+          "word": "teamwork",
+          "meaning": "团队合作"
+        },
+        {
+          "word": "perform",
+          "meaning": "表演"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Our project is a short play.",
+          "zh": "我们的项目是一部短剧。"
+        },
+        {
+          "en": "We make a plan together.",
+          "zh": "我们一起制定计划。"
+        },
+        {
+          "en": "Teamwork helps us get ready.",
+          "zh": "团队合作帮助我们做好准备。"
+        },
+        {
+          "en": "We perform the play for our class.",
+          "zh": "我们为班上的同学表演这部短剧。"
+        }
+      ]
+    },
+    {
+      "id": "whose-bags",
+      "title": "分清这些物品属于谁",
+      "goal": "用mine、hers、ours和yours说明物品归属",
+      "transfer": {
+        "prompt": "把她的换成他的，补全句子。",
+        "template": "That red bag is ____.",
+        "answers": [
+          "his"
+        ],
+        "example": "That red bag is his."
+      },
+      "words": [
+        {
+          "word": "mine",
+          "meaning": "我的（名词性物主代词）"
+        },
+        {
+          "word": "hers",
+          "meaning": "她的（名词性物主代词）"
+        },
+        {
+          "word": "ours",
+          "meaning": "我们的（名词性物主代词）"
+        },
+        {
+          "word": "yours",
+          "meaning": "你的；你们的（名词性物主代词）"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "This blue bag is mine.",
+          "zh": "这个蓝色的包是我的。"
+        },
+        {
+          "en": "That red bag is hers.",
+          "zh": "那个红色的包是她的。"
+        },
+        {
+          "en": "The big box is ours.",
+          "zh": "这个大箱子是我们的。"
+        },
+        {
+          "en": "Is this small bag yours?",
+          "zh": "这个小包是你的吗？"
+        }
+      ]
+    },
+    {
+      "id": "packing-trip",
+      "title": "整理出行物品",
+      "goal": "介绍护照、钱包和钥匙放在哪里",
+      "transfer": {
+        "prompt": "把钱包换成车票，补全句子。",
+        "template": "I put my ____ in my pocket.",
+        "answers": [
+          "ticket"
+        ],
+        "example": "I put my ticket in my pocket."
+      },
+      "words": [
+        {
+          "word": "passport",
+          "meaning": "护照"
+        },
+        {
+          "word": "wallet",
+          "meaning": "钱包"
+        },
+        {
+          "word": "pocket",
+          "meaning": "口袋"
+        },
+        {
+          "word": "key",
+          "meaning": "钥匙"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "I put my passport in my bag.",
+          "zh": "我把护照放进包里。"
+        },
+        {
+          "en": "I put my wallet in my pocket.",
+          "zh": "我把钱包放进口袋。"
+        },
+        {
+          "en": "My key is in my pocket.",
+          "zh": "我的钥匙在我的口袋里。"
+        },
+        {
+          "en": "I am ready for the trip.",
+          "zh": "我为这次出行做好准备了。"
+        }
+      ]
+    },
+    {
+      "id": "speech-confidence",
+      "title": "演讲前，先和朋友练一练",
+      "goal": "描述紧张感受以及练习带来的信心",
+      "words": [
+        {
+          "word": "nervous",
+          "meaning": "紧张的"
+        },
+        {
+          "word": "courage",
+          "meaning": "勇气"
+        },
+        {
+          "word": "practice",
+          "meaning": "练习（名词）"
+        },
+        {
+          "word": "confidence",
+          "meaning": "信心"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "I feel nervous before my speech.",
+          "zh": "演讲前我感到紧张。"
+        },
+        {
+          "en": "My friend gives me courage.",
+          "zh": "朋友给我勇气。"
+        },
+        {
+          "en": "I practise with my friend.",
+          "zh": "我和朋友一起练习。"
+        },
+        {
+          "en": "Practice gives me confidence.",
+          "zh": "练习给我信心。"
+        }
+      ],
+      "transfer": {
+        "prompt": "把“演讲”换成“测试”，补全句子。",
+        "template": "I feel nervous before my ____.",
+        "answers": [
+          "test"
+        ],
+        "example": "I feel nervous before my test."
+      }
+    },
+    {
+      "id": "word-help",
+      "title": "遇到生词，先求助再放松",
+      "goal": "描述理解困难、寻求帮助和短暂休息",
+      "words": [
+        {
+          "word": "trouble",
+          "meaning": "困难"
+        },
+        {
+          "word": "understand",
+          "meaning": "理解"
+        },
+        {
+          "word": "suggest",
+          "meaning": "建议"
+        },
+        {
+          "word": "relax",
+          "meaning": "放松"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "I have trouble with this word.",
+          "zh": "我在这个词上遇到了困难。"
+        },
+        {
+          "en": "My teacher helps me understand it.",
+          "zh": "老师帮我理解它。"
+        },
+        {
+          "en": "I suggest a short break.",
+          "zh": "我建议短暂休息一下。"
+        },
+        {
+          "en": "A walk helps me relax.",
+          "zh": "散步帮助我放松。"
+        }
+      ],
+      "transfer": {
+        "prompt": "把“散步”换成“音乐”，补全句子。",
+        "template": "____ helps me relax.",
+        "answers": [
+          "music"
+        ],
+        "example": "Music helps me relax."
+      }
+    },
+    {
+      "id": "reading-corner-setup",
+      "title": "合作布置一个阅读角",
+      "goal": "用动作词描述小组布置阅读角",
+      "words": [
+        {
+          "word": "carry",
+          "meaning": "搬运"
+        },
+        {
+          "word": "lay",
+          "meaning": "放置；铺放"
+        },
+        {
+          "word": "fill",
+          "meaning": "装满"
+        },
+        {
+          "word": "group",
+          "meaning": "小组"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "We carry a box into the hall.",
+          "zh": "我们把一个箱子搬进大厅。"
+        },
+        {
+          "en": "We lay a cloth on the table.",
+          "zh": "我们在桌上铺一块布。"
+        },
+        {
+          "en": "We fill the box with books.",
+          "zh": "我们把这个箱子装满书。"
+        },
+        {
+          "en": "Our group gets ready to read.",
+          "zh": "我们小组准备好开始阅读。"
+        }
+      ],
+      "transfer": {
+        "prompt": "把“书”换成“玩具”（复数），补全句子。",
+        "template": "We fill the box with ____.",
+        "answers": [
+          "toys"
+        ],
+        "example": "We fill the box with toys."
+      }
+    },
+    {
+      "id": "shared-meal",
+      "title": "一起看菜单，选一道菜",
+      "goal": "理解看菜单、点菜和核对账单的过程",
+      "words": [
+        {
+          "word": "menu",
+          "meaning": "菜单"
+        },
+        {
+          "word": "dish",
+          "meaning": "一道菜"
+        },
+        {
+          "word": "meal",
+          "meaning": "一餐；饭"
+        },
+        {
+          "word": "bill",
+          "meaning": "账单"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "We read the menu together.",
+          "zh": "我们一起看菜单。"
+        },
+        {
+          "en": "We pick a dish to share.",
+          "zh": "我们选一道菜一起吃。"
+        },
+        {
+          "en": "The meal is delicious.",
+          "zh": "这顿饭很美味。"
+        },
+        {
+          "en": "We check the bill before we pay.",
+          "zh": "我们在付款前核对账单。"
+        }
+      ],
+      "transfer": {
+        "prompt": "把“菜单”换成“书”（单数），补全句子。",
+        "template": "We read the ____ together.",
+        "answers": [
+          "book"
+        ],
+        "example": "We read the book together."
+      }
+    }
+  ],
+  "checks": {
+    "family-meal": {
+      "question": "Amy helps her father cook in the kitchen. Amy 在哪里帮忙？",
+      "choices": [
+        "图书馆里",
+        "厨房里",
+        "操场上"
+      ],
+      "answer": 1,
+      "explanation": "in the kitchen 表示在厨房里。"
+    },
+    "lost-pencil": {
+      "question": "Ben finds his pencil under the desk. 铅笔在哪里？",
+      "choices": [
+        "书桌下面",
+        "书桌上面",
+        "门旁边"
+      ],
+      "answer": 0,
+      "explanation": "under the desk 表示书桌下面。"
+    },
+    "birthday-card": {
+      "question": "Mia writes a message on a birthday card. Mia 在卡片上做什么？",
+      "choices": [
+        "画一条道路",
+        "写留言",
+        "买车票"
+      ],
+      "answer": 1,
+      "explanation": "writes a message 表示写一则留言。"
+    },
+    "rainy-day": {
+      "question": "Leo takes an umbrella to school on a rainy morning. Leo 带了什么？",
+      "choices": [
+        "一本书",
+        "一个球",
+        "一把雨伞"
+      ],
+      "answer": 2,
+      "explanation": "takes an umbrella 表示带一把雨伞。"
+    },
+    "bus-trip": {
+      "question": "The bus arrives at nine. 公共汽车几点到达？",
+      "choices": [
+        "九点",
+        "十点",
+        "十一点"
+      ],
+      "answer": 0,
+      "explanation": "at nine 表示在九点。"
+    },
+    "study-habit": {
+      "question": "Anna checks her answers after she finishes her homework. Anna 完成作业后做什么？",
+      "choices": [
+        "马上丢掉作业",
+        "检查答案",
+        "买一张车票"
+      ],
+      "answer": 1,
+      "explanation": "checks her answers 表示检查她的答案。"
+    },
+    "family-reading": {
+      "question": "My sister reads at home. 她在哪里读书？",
+      "choices": [
+        "学校里",
+        "家里",
+        "公交车上"
+      ],
+      "answer": 1,
+      "explanation": "at home 表示在家，sister 表示姐妹。"
+    },
+    "classroom-day": {
+      "question": "A student reads with a friend in the classroom. 学生和谁一起读书？",
+      "choices": [
+        "老师",
+        "爸爸",
+        "朋友"
+      ],
+      "answer": 2,
+      "explanation": "with a friend 表示和朋友一起。"
+    },
+    "school-bag": {
+      "question": "My pen is in my bag. 钢笔在哪里？",
+      "choices": [
+        "书包里",
+        "椅子下面",
+        "教室外面"
+      ],
+      "answer": 0,
+      "explanation": "in my bag 表示在我的书包里。"
+    },
+    "breakfast-at-home": {
+      "question": "My brother has bread and milk for breakfast. 他早餐喝什么？",
+      "choices": [
+        "茶",
+        "牛奶",
+        "果汁"
+      ],
+      "answer": 1,
+      "explanation": "milk 是牛奶，for breakfast 表示作为早餐。"
+    },
+    "park-colours": {
+      "question": "A bird is in the green tree. 鸟在哪里？",
+      "choices": [
+        "书包里",
+        "课桌下面",
+        "绿树上"
+      ],
+      "answer": 2,
+      "explanation": "in the green tree 表示在那棵绿树上。"
+    },
+    "kind-neighbour": {
+      "question": "Mia helps her neighbour carry a bag. Mia 帮邻居做什么？",
+      "choices": [
+        "搬一个包",
+        "买一本书",
+        "洗一个杯子"
+      ],
+      "answer": 0,
+      "explanation": "carry a bag 表示提或搬一个包。"
+    },
+    "team-game": {
+      "question": "The game is exciting and Ben feels excited. 谁感到兴奋？",
+      "choices": [
+        "比赛",
+        "Ben",
+        "一本书"
+      ],
+      "answer": 1,
+      "explanation": "excited 描述人的感受，Ben feels excited 表示 Ben 感到兴奋。"
+    },
+    "gift-shop": {
+      "question": "Mia pays ten yuan for a gift. 礼物多少钱？",
+      "choices": [
+        "五元",
+        "十元",
+        "二十元"
+      ],
+      "answer": 1,
+      "explanation": "pays ten yuan 表示付十元。"
+    },
+    "museum-bus": {
+      "question": "Ben waits for the bus at the station. Ben 在等什么？",
+      "choices": [
+        "火车",
+        "自行车",
+        "公交车"
+      ],
+      "answer": 2,
+      "explanation": "waits for the bus 表示在等公交车。"
+    },
+    "nurse-role": {
+      "question": "Mia is patient with children. 这句话中的 patient 是什么意思？",
+      "choices": [
+        "有耐心的",
+        "病人",
+        "粗心的"
+      ],
+      "answer": 0,
+      "explanation": "be patient with someone 表示耐心地对待某人，这里 patient 是形容词。"
+    },
+    "health-walk": {
+      "question": "Walking gives me energy. 这句话说明散步给“我”带来什么？",
+      "choices": [
+        "活力",
+        "一本书",
+        "一张车票"
+      ],
+      "answer": 0,
+      "explanation": "gives me energy 表示给我精力或活力，这里 energy 并不是电能。"
+    },
+    "salad-lunch": {
+      "question": "I add some cheese to the salad. “我”往沙拉里加了什么？",
+      "choices": [
+        "牛奶",
+        "奶酪",
+        "盐"
+      ],
+      "answer": 1,
+      "explanation": "add some cheese 表示加一些奶酪。"
+    },
+    "recycling-actions": {
+      "question": "We recycle paper at school. 他们在学校回收利用什么？",
+      "choices": [
+        "水",
+        "衣服",
+        "纸张"
+      ],
+      "answer": 2,
+      "explanation": "recycle paper 表示回收利用纸张。"
+    },
+    "laptop-learning": {
+      "question": "I use the keyboard to write a note. “我”用键盘做什么？",
+      "choices": [
+        "写一则笔记",
+        "拍一张照片",
+        "画一幅地图"
+      ],
+      "answer": 0,
+      "explanation": "to write a note 表示来写一则笔记。"
+    },
+    "dictionary-notes": {
+      "question": "I write a new word in my notebook. “我”把新单词写在哪里？",
+      "choices": [
+        "词典里",
+        "笔记本上",
+        "门上"
+      ],
+      "answer": 1,
+      "explanation": "in my notebook 表示在我的笔记本上。查词用dictionary，记录新词用notebook。"
+    },
+    "team-play": {
+      "question": "Teamwork helps us get ready. 什么帮助“我们”做好准备？",
+      "choices": [
+        "团队合作",
+        "价签",
+        "雨水"
+      ],
+      "answer": 0,
+      "explanation": "Teamwork 表示团队合作，get ready 表示做好准备。"
+    },
+    "whose-bags": {
+      "question": "That red bag is hers. 红色的包是谁的？",
+      "choices": [
+        "她的",
+        "我们的",
+        "你的"
+      ],
+      "answer": 0,
+      "explanation": "hers单独表示她的某物，这里指她的包。"
+    },
+    "packing-trip": {
+      "question": "I put my wallet in my pocket. 钱包放在哪里？",
+      "choices": [
+        "书包里",
+        "口袋里",
+        "桌上"
+      ],
+      "answer": 1,
+      "explanation": "in my pocket表示在我的口袋里；passport放在bag里，wallet放在pocket里。"
+    },
+    "speech-confidence": {
+      "question": "Practice gives Lily confidence. What helps Lily feel more confident?",
+      "choices": [
+        "练习",
+        "放弃演讲",
+        "忘记朋友"
+      ],
+      "answer": 0,
+      "explanation": "Practice是主语，gives Lily confidence表示给Lily信心。"
+    },
+    "word-help": {
+      "question": "The teacher helps Anna understand a new word. What does Anna learn to do?",
+      "choices": [
+        "理解一个生词",
+        "忘记这个词",
+        "买一本字典"
+      ],
+      "answer": 0,
+      "explanation": "understand a new word表示理解一个生词，老师提供的是理解方面的帮助。"
+    },
+    "reading-corner-setup": {
+      "question": "Our group fills the box with books. What goes into the box?",
+      "choices": [
+        "书",
+        "桌布",
+        "椅子"
+      ],
+      "answer": 0,
+      "explanation": "fill the box with books表示把书装满箱子，with后面是装进去的物品。"
+    },
+    "shared-meal": {
+      "question": "We check the bill before we pay. What do we check?",
+      "choices": [
+        "账单",
+        "天气",
+        "车票"
+      ],
+      "answer": 0,
+      "explanation": "check the bill表示核对账单，before we pay表示付款之前。"
+    }
+  },
+  "vocabulary": {
+    "cook": "做饭",
+    "kitchen": "厨房",
+    "meal": "一顿饭",
+    "smells": "闻起来（smell 的第三人称单数）",
+    "good": "好的；这里指味道香",
+    "father": "爸爸",
+    "my": "我的",
+    "make": "制作；做",
+    "food": "食物；饭菜",
+    "together": "一起",
+    "cannot": "不能",
+    "find": "找到",
+    "pencil": "铅笔",
+    "look": "看",
+    "under": "在……下面",
+    "desk": "书桌",
+    "next": "下一个；next to 表示在旁边",
+    "bag": "包；书包",
+    "smile": "微笑",
+    "today": "今天",
+    "special": "特别的",
+    "day": "一天",
+    "birthday": "生日",
+    "card": "卡片",
+    "write": "写",
+    "message": "留言；消息",
+    "sister": "姐妹；姐姐或妹妹",
+    "reads": "阅读（用于 he、she 等主语后）",
+    "smiles": "微笑（smile 的第三人称单数）",
+    "rain": "雨",
+    "falls": "落下（fall 的第三人称单数）",
+    "take": "拿；带",
+    "umbrella": "雨伞",
+    "shoes": "鞋（复数）",
+    "wet": "湿的",
+    "put": "放；放入",
+    "them": "它们（宾格）",
+    "near": "在……附近；靠近",
+    "door": "门",
+    "buy": "买",
+    "ticket": "票",
+    "station": "车站",
+    "wait": "等待",
+    "bus": "公共汽车",
+    "arrives": "到达（arrive 的第三人称单数）",
+    "nine": "九",
+    "arrive": "到达",
+    "time": "时间；on time 表示准时",
+    "finish": "完成",
+    "homework": "家庭作业",
+    "dinner": "晚饭",
+    "check": "检查",
+    "answers": "答案（复数）",
+    "then": "然后",
+    "short": "短的",
+    "rest": "休息",
+    "feel": "感觉",
+    "ready": "准备好的",
+    "tomorrow": "明天",
+    "is": "是；在",
+    "in": "在……里面；在（某些时间前）",
+    "an": "一（用于元音音素开头的词前）",
+    "mother": "妈妈",
+    "brother": "兄弟；哥哥或弟弟",
+    "teacher": "老师",
+    "student": "学生",
+    "classroom": "教室",
+    "friend": "朋友",
+    "has": "有（用于 he、she 等主语后）",
+    "helps": "帮助（用于 he、she 等主语后）",
+    "pen": "钢笔",
+    "too": "也",
+    "bread": "面包",
+    "milk": "牛奶",
+    "egg": "鸡蛋",
+    "fruit": "水果",
+    "share": "分享",
+    "some": "一些",
+    "park": "公园",
+    "tree": "树",
+    "green": "绿色的",
+    "flower": "花",
+    "see": "看见",
+    "bird": "鸟",
+    "neighbour": "邻居",
+    "kind": "友善的",
+    "always": "总是",
+    "polite": "有礼貌的",
+    "helpful": "乐于助人的；有帮助的",
+    "when": "当……时；什么时候",
+    "need": "需要",
+    "her": "她（宾语）；她的",
+    "box": "箱子；盒子",
+    "game": "游戏；比赛",
+    "coach": "教练",
+    "us": "我们（宾语）",
+    "excited": "感到兴奋的",
+    "shop": "商店",
+    "gift": "礼物",
+    "price": "价格",
+    "ten": "十",
+    "yuan": "元",
+    "pay": "支付",
+    "say": "说",
+    "thank": "感谢",
+    "you": "你；你们",
+    "meet": "会面；遇见",
+    "cousin": "堂兄弟姐妹；表兄弟姐妹",
+    "show": "出示；展示",
+    "driver": "司机",
+    "uncle": "叔叔；舅舅等",
+    "nurse": "护士",
+    "he": "他",
+    "works": "工作（第三人称单数）",
+    "hospital": "医院",
+    "patient": "有耐心的",
+    "children": "孩子们",
+    "be": "是；成为",
+    "him": "他（宾语）",
+    "health": "健康",
+    "important": "重要的",
+    "fit": "健康的",
+    "walking": "散步（作主语）",
+    "gives": "给（第三人称单数）",
+    "energy": "精力；能量",
+    "deep": "深的",
+    "breath": "呼吸（名词）",
+    "bowl": "碗",
+    "cut": "切",
+    "cucumber": "黄瓜",
+    "into": "进入；成为（某种状态）",
+    "small": "小的",
+    "pieces": "块；片（复数）",
+    "add": "添加",
+    "cheese": "奶酪",
+    "salad": "沙拉",
+    "lunch": "午餐",
+    "collect": "收集",
+    "rubbish": "垃圾",
+    "recycle": "回收利用",
+    "paper": "纸；纸张",
+    "use": "使用",
+    "less": "更少的",
+    "plastic": "塑料",
+    "these": "这些",
+    "actions": "行动（复数）",
+    "protect": "保护",
+    "earth": "地球",
+    "open": "打开",
+    "app": "应用程序",
+    "laptop": "笔记本电脑",
+    "shows": "展示（第三人称单数）",
+    "video": "视频",
+    "ocean": "海洋",
+    "keyboard": "键盘",
+    "note": "笔记",
+    "table": "桌子",
+    "dictionary": "词典",
+    "notebook": "笔记本",
+    "aloud": "大声地",
+    "daily": "每天的",
+    "practice": "练习（名词）",
+    "remember": "记住",
+    "project": "项目；课题",
+    "plan": "计划",
+    "teamwork": "团队合作",
+    "perform": "表演",
+    "play": "戏剧；表演",
+    "word": "单词",
+    "new": "新的",
+    "mine": "我的（名词性物主代词）",
+    "hers": "她的（名词性物主代词）",
+    "ours": "我们的（名词性物主代词）",
+    "yours": "你的；你们的（名词性物主代词）",
+    "that": "那个",
+    "big": "大的",
+    "passport": "护照",
+    "wallet": "钱包",
+    "pocket": "口袋",
+    "key": "钥匙",
+    "trip": "出行；旅程",
+    "this": "这个",
+    "blue": "蓝色的",
+    "nervous": "紧张的",
+    "courage": "勇气",
+    "confidence": "信心",
+    "trouble": "困难",
+    "understand": "理解",
+    "suggest": "建议",
+    "relax": "放松",
+    "speech": "演讲",
+    "practise": "练习（动词）",
+    "break": "休息",
+    "carry": "搬运",
+    "lay": "放置；铺放",
+    "fill": "装满",
+    "group": "小组",
+    "menu": "菜单",
+    "dish": "一道菜",
+    "bill": "账单",
+    "hall": "大厅",
+    "cloth": "布",
+    "pick": "挑选",
+    "delicious": "美味的",
+    "gets": "变得；使进入某种状态"
+  },
+  "chunks": {
+    "I help my father cook.": [
+      {
+        "en": "I help",
+        "zh": "我帮助"
+      },
+      {
+        "en": "my father cook",
+        "zh": "爸爸做饭"
+      }
+    ],
+    "We work in the kitchen.": [
+      {
+        "en": "We work",
+        "zh": "我们忙碌"
+      },
+      {
+        "en": "in the kitchen",
+        "zh": "在厨房里"
+      }
+    ],
+    "We make a meal together.": [
+      {
+        "en": "We make a meal",
+        "zh": "我们做一顿饭"
+      },
+      {
+        "en": "together",
+        "zh": "一起"
+      }
+    ],
+    "The food smells good.": [
+      {
+        "en": "The food",
+        "zh": "饭菜"
+      },
+      {
+        "en": "smells good",
+        "zh": "闻起来很香"
+      }
+    ],
+    "I cannot find my pencil.": [
+      {
+        "en": "I cannot find",
+        "zh": "我找不到"
+      },
+      {
+        "en": "my pencil",
+        "zh": "我的铅笔"
+      }
+    ],
+    "I look under the desk.": [
+      {
+        "en": "I look",
+        "zh": "我看"
+      },
+      {
+        "en": "under the desk",
+        "zh": "在书桌下面"
+      }
+    ],
+    "My pencil is next to my bag.": [
+      {
+        "en": "My pencil is",
+        "zh": "我的铅笔在"
+      },
+      {
+        "en": "next to my bag",
+        "zh": "我的书包旁边"
+      }
+    ],
+    "I find it and smile.": [
+      {
+        "en": "I find it",
+        "zh": "我找到它"
+      },
+      {
+        "en": "and smile",
+        "zh": "并笑了"
+      }
+    ],
+    "Today is a special day.": [
+      {
+        "en": "Today is",
+        "zh": "今天是"
+      },
+      {
+        "en": "a special day",
+        "zh": "特别的一天"
+      }
+    ],
+    "I make a birthday card.": [
+      {
+        "en": "I make",
+        "zh": "我制作"
+      },
+      {
+        "en": "a birthday card",
+        "zh": "一张生日卡"
+      }
+    ],
+    "I write a message on it.": [
+      {
+        "en": "I write a message",
+        "zh": "我写一则留言"
+      },
+      {
+        "en": "on it",
+        "zh": "在它上面"
+      }
+    ],
+    "My sister reads it and smiles.": [
+      {
+        "en": "My sister reads it",
+        "zh": "姐姐读它"
+      },
+      {
+        "en": "and smiles",
+        "zh": "并笑了"
+      }
+    ],
+    "Rain falls in the morning.": [
+      {
+        "en": "Rain falls",
+        "zh": "雨落下来"
+      },
+      {
+        "en": "in the morning",
+        "zh": "在早晨"
+      }
+    ],
+    "I take an umbrella to school.": [
+      {
+        "en": "I take an umbrella",
+        "zh": "我带一把雨伞"
+      },
+      {
+        "en": "to school",
+        "zh": "去学校"
+      }
+    ],
+    "My shoes get wet.": [
+      {
+        "en": "My shoes",
+        "zh": "我的鞋"
+      },
+      {
+        "en": "get wet",
+        "zh": "变湿了"
+      }
+    ],
+    "I put them near the door.": [
+      {
+        "en": "I put them",
+        "zh": "我把它们放"
+      },
+      {
+        "en": "near the door",
+        "zh": "在门旁边"
+      }
+    ],
+    "I buy a ticket at the station.": [
+      {
+        "en": "I buy a ticket",
+        "zh": "我买一张票"
+      },
+      {
+        "en": "at the station",
+        "zh": "在车站"
+      }
+    ],
+    "I wait for the bus.": [
+      {
+        "en": "I wait for",
+        "zh": "我等待"
+      },
+      {
+        "en": "the bus",
+        "zh": "公共汽车"
+      }
+    ],
+    "The bus arrives at nine.": [
+      {
+        "en": "The bus arrives",
+        "zh": "公共汽车到达"
+      },
+      {
+        "en": "at nine",
+        "zh": "在九点"
+      }
+    ],
+    "I arrive at school on time.": [
+      {
+        "en": "I arrive at school",
+        "zh": "我到达学校"
+      },
+      {
+        "en": "on time",
+        "zh": "准时"
+      }
+    ],
+    "I finish my homework after dinner.": [
+      {
+        "en": "I finish my homework",
+        "zh": "我完成家庭作业"
+      },
+      {
+        "en": "after dinner",
+        "zh": "在晚饭后"
+      }
+    ],
+    "I check my answers.": [
+      {
+        "en": "I check",
+        "zh": "我检查"
+      },
+      {
+        "en": "my answers",
+        "zh": "我的答案"
+      }
+    ],
+    "Then I take a short rest.": [
+      {
+        "en": "Then",
+        "zh": "然后"
+      },
+      {
+        "en": "I take a short rest",
+        "zh": "我休息一小会儿"
+      }
+    ],
+    "I feel ready for tomorrow.": [
+      {
+        "en": "I feel ready",
+        "zh": "我觉得准备好了"
+      },
+      {
+        "en": "for tomorrow",
+        "zh": "为明天"
+      }
+    ],
+    "My mother is a teacher.": [
+      {
+        "en": "My mother",
+        "zh": "我妈妈"
+      },
+      {
+        "en": "is a teacher",
+        "zh": "是一名老师"
+      }
+    ],
+    "My father has a book.": [
+      {
+        "en": "My father",
+        "zh": "我爸爸"
+      },
+      {
+        "en": "has a book",
+        "zh": "有一本书"
+      }
+    ],
+    "My brother reads with my sister.": [
+      {
+        "en": "My brother reads",
+        "zh": "我的兄弟读书"
+      },
+      {
+        "en": "with my sister",
+        "zh": "和我的姐妹一起"
+      }
+    ],
+    "We read at home.": [
+      {
+        "en": "We read",
+        "zh": "我们读书"
+      },
+      {
+        "en": "at home",
+        "zh": "在家"
+      }
+    ],
+    "I am a student.": [
+      {
+        "en": "I am",
+        "zh": "我是"
+      },
+      {
+        "en": "a student",
+        "zh": "一名学生"
+      }
+    ],
+    "I read in the classroom.": [
+      {
+        "en": "I read",
+        "zh": "我读书"
+      },
+      {
+        "en": "in the classroom",
+        "zh": "在教室里"
+      }
+    ],
+    "My teacher helps me.": [
+      {
+        "en": "My teacher",
+        "zh": "我的老师"
+      },
+      {
+        "en": "helps me",
+        "zh": "帮助我"
+      }
+    ],
+    "I read with my friend.": [
+      {
+        "en": "I read",
+        "zh": "我读书"
+      },
+      {
+        "en": "with my friend",
+        "zh": "和我的朋友一起"
+      }
+    ],
+    "My bag is on the desk.": [
+      {
+        "en": "My bag",
+        "zh": "我的书包"
+      },
+      {
+        "en": "is on the desk",
+        "zh": "在课桌上"
+      }
+    ],
+    "I put a book in my bag.": [
+      {
+        "en": "I put a book",
+        "zh": "我把一本书放"
+      },
+      {
+        "en": "in my bag",
+        "zh": "进我的书包里"
+      }
+    ],
+    "I put a pen in my bag.": [
+      {
+        "en": "I put a pen",
+        "zh": "我把一支钢笔放"
+      },
+      {
+        "en": "in my bag",
+        "zh": "进我的书包里"
+      }
+    ],
+    "My pencil is in my bag too.": [
+      {
+        "en": "My pencil",
+        "zh": "我的铅笔"
+      },
+      {
+        "en": "is in my bag too",
+        "zh": "也在我的书包里"
+      }
+    ],
+    "Breakfast is ready.": [
+      {
+        "en": "Breakfast",
+        "zh": "早餐"
+      },
+      {
+        "en": "is ready",
+        "zh": "准备好了"
+      }
+    ],
+    "I have bread and milk.": [
+      {
+        "en": "I have",
+        "zh": "我吃、喝"
+      },
+      {
+        "en": "bread and milk",
+        "zh": "面包和牛奶"
+      }
+    ],
+    "My sister has an egg.": [
+      {
+        "en": "My sister",
+        "zh": "我的姐妹"
+      },
+      {
+        "en": "has an egg",
+        "zh": "吃一个鸡蛋"
+      }
+    ],
+    "We share some fruit.": [
+      {
+        "en": "We share",
+        "zh": "我们分享"
+      },
+      {
+        "en": "some fruit",
+        "zh": "一些水果"
+      }
+    ],
+    "I walk to the park.": [
+      {
+        "en": "I walk",
+        "zh": "我步行"
+      },
+      {
+        "en": "to the park",
+        "zh": "去公园"
+      }
+    ],
+    "The tree is green.": [
+      {
+        "en": "The tree",
+        "zh": "这棵树"
+      },
+      {
+        "en": "is green",
+        "zh": "是绿色的"
+      }
+    ],
+    "A red flower is near the tree.": [
+      {
+        "en": "A red flower",
+        "zh": "一朵红花"
+      },
+      {
+        "en": "is near the tree",
+        "zh": "在树旁边"
+      }
+    ],
+    "I see a bird in the tree.": [
+      {
+        "en": "I see a bird",
+        "zh": "我看见一只鸟"
+      },
+      {
+        "en": "in the tree",
+        "zh": "在树上"
+      }
+    ],
+    "My neighbour is kind.": [
+      {
+        "en": "My neighbour",
+        "zh": "我的邻居"
+      },
+      {
+        "en": "is kind",
+        "zh": "很友善"
+      }
+    ],
+    "She is always polite.": [
+      {
+        "en": "She is",
+        "zh": "她"
+      },
+      {
+        "en": "always polite",
+        "zh": "总是很有礼貌"
+      }
+    ],
+    "She is helpful when I need help.": [
+      {
+        "en": "She is helpful",
+        "zh": "她乐于助人"
+      },
+      {
+        "en": "when I need help",
+        "zh": "当我需要帮助时"
+      }
+    ],
+    "I help her carry a box.": [
+      {
+        "en": "I help her",
+        "zh": "我帮助她"
+      },
+      {
+        "en": "carry a box",
+        "zh": "搬一个箱子"
+      }
+    ],
+    "Our team is ready for the game.": [
+      {
+        "en": "Our team is ready",
+        "zh": "我们的队伍准备好了"
+      },
+      {
+        "en": "for the game",
+        "zh": "为这场比赛"
+      }
+    ],
+    "Our coach helps us practise.": [
+      {
+        "en": "Our coach helps us",
+        "zh": "我们的教练帮助我们"
+      },
+      {
+        "en": "practise",
+        "zh": "练习"
+      }
+    ],
+    "We play together after school.": [
+      {
+        "en": "We play together",
+        "zh": "我们一起打球"
+      },
+      {
+        "en": "after school",
+        "zh": "在放学后"
+      }
+    ],
+    "I feel excited about the game.": [
+      {
+        "en": "I feel excited",
+        "zh": "我感到兴奋"
+      },
+      {
+        "en": "about the game",
+        "zh": "对于这场比赛"
+      }
+    ],
+    "I go to the shop with my friend.": [
+      {
+        "en": "I go to the shop",
+        "zh": "我去商店"
+      },
+      {
+        "en": "with my friend",
+        "zh": "和我的朋友一起"
+      }
+    ],
+    "I want to buy a gift.": [
+      {
+        "en": "I want to buy",
+        "zh": "我想买"
+      },
+      {
+        "en": "a gift",
+        "zh": "一份礼物"
+      }
+    ],
+    "The price is ten yuan.": [
+      {
+        "en": "The price",
+        "zh": "价格"
+      },
+      {
+        "en": "is ten yuan",
+        "zh": "是十元"
+      }
+    ],
+    "I pay for the gift and say thank you.": [
+      {
+        "en": "I pay for the gift",
+        "zh": "我付钱买礼物"
+      },
+      {
+        "en": "and say thank you",
+        "zh": "并说谢谢"
+      }
+    ],
+    "I meet my cousin at the station.": [
+      {
+        "en": "I meet my cousin",
+        "zh": "我和表亲见面"
+      },
+      {
+        "en": "at the station",
+        "zh": "在车站"
+      }
+    ],
+    "We wait for the bus.": [
+      {
+        "en": "We wait for",
+        "zh": "我们等待"
+      },
+      {
+        "en": "the bus",
+        "zh": "公交车"
+      }
+    ],
+    "I show my ticket to the driver.": [
+      {
+        "en": "I show my ticket",
+        "zh": "我出示我的车票"
+      },
+      {
+        "en": "to the driver",
+        "zh": "向司机"
+      }
+    ],
+    "We arrive at the museum at nine.": [
+      {
+        "en": "We arrive at the museum",
+        "zh": "我们到达博物馆"
+      },
+      {
+        "en": "at nine",
+        "zh": "在九点"
+      }
+    ],
+    "My uncle is a nurse.": [
+      {
+        "en": "My uncle",
+        "zh": "我的叔叔"
+      },
+      {
+        "en": "is a nurse",
+        "zh": "是一名护士"
+      }
+    ],
+    "He works in a hospital.": [
+      {
+        "en": "He works",
+        "zh": "他工作"
+      },
+      {
+        "en": "in a hospital",
+        "zh": "在一家医院里"
+      }
+    ],
+    "He is patient with children.": [
+      {
+        "en": "He is patient",
+        "zh": "他很有耐心"
+      },
+      {
+        "en": "with children",
+        "zh": "对待孩子们"
+      }
+    ],
+    "I want to be helpful like him.": [
+      {
+        "en": "I want",
+        "zh": "我想"
+      },
+      {
+        "en": "to be helpful like him",
+        "zh": "像他一样乐于助人"
+      }
+    ],
+    "Health is important to me.": [
+      {
+        "en": "Health",
+        "zh": "健康"
+      },
+      {
+        "en": "is important to me",
+        "zh": "对我很重要"
+      }
+    ],
+    "I walk every day to keep fit.": [
+      {
+        "en": "I walk every day",
+        "zh": "我每天散步"
+      },
+      {
+        "en": "to keep fit",
+        "zh": "来保持健康"
+      }
+    ],
+    "Walking gives me energy.": [
+      {
+        "en": "Walking",
+        "zh": "散步"
+      },
+      {
+        "en": "gives me energy",
+        "zh": "给我活力"
+      }
+    ],
+    "I take a deep breath after my walk.": [
+      {
+        "en": "I take a deep breath",
+        "zh": "我深吸一口气"
+      },
+      {
+        "en": "after my walk",
+        "zh": "在我的散步结束后"
+      }
+    ],
+    "I put a bowl on the table.": [
+      {
+        "en": "I put a bowl",
+        "zh": "我放一个碗"
+      },
+      {
+        "en": "on the table",
+        "zh": "在桌上"
+      }
+    ],
+    "I cut a cucumber into small pieces.": [
+      {
+        "en": "I cut a cucumber",
+        "zh": "我切一根黄瓜"
+      },
+      {
+        "en": "into small pieces",
+        "zh": "切成小块"
+      }
+    ],
+    "I add some cheese to the salad.": [
+      {
+        "en": "I add some cheese",
+        "zh": "我加一些奶酪"
+      },
+      {
+        "en": "to the salad",
+        "zh": "到沙拉里"
+      }
+    ],
+    "We share the salad at lunch.": [
+      {
+        "en": "We share the salad",
+        "zh": "我们分享沙拉"
+      },
+      {
+        "en": "at lunch",
+        "zh": "在午餐时"
+      }
+    ],
+    "We collect rubbish in the park.": [
+      {
+        "en": "We collect rubbish",
+        "zh": "我们收集垃圾"
+      },
+      {
+        "en": "in the park",
+        "zh": "在公园里"
+      }
+    ],
+    "We recycle paper at school.": [
+      {
+        "en": "We recycle paper",
+        "zh": "我们回收利用纸张"
+      },
+      {
+        "en": "at school",
+        "zh": "在学校"
+      }
+    ],
+    "We use less plastic every day.": [
+      {
+        "en": "We use less plastic",
+        "zh": "我们减少塑料的使用"
+      },
+      {
+        "en": "every day",
+        "zh": "每天"
+      }
+    ],
+    "These actions help protect the earth.": [
+      {
+        "en": "These actions",
+        "zh": "这些行动"
+      },
+      {
+        "en": "help protect the earth",
+        "zh": "有助于保护地球"
+      }
+    ],
+    "I open an app on my laptop.": [
+      {
+        "en": "I open an app",
+        "zh": "我打开一个应用程序"
+      },
+      {
+        "en": "on my laptop",
+        "zh": "在我的笔记本电脑上"
+      }
+    ],
+    "The app shows a video about the ocean.": [
+      {
+        "en": "The app shows a video",
+        "zh": "这个应用程序展示一段视频"
+      },
+      {
+        "en": "about the ocean",
+        "zh": "关于海洋的"
+      }
+    ],
+    "I use the keyboard to write a note.": [
+      {
+        "en": "I use the keyboard",
+        "zh": "我使用键盘"
+      },
+      {
+        "en": "to write a note",
+        "zh": "来写一则笔记"
+      }
+    ],
+    "I share the note with my class.": [
+      {
+        "en": "I share the note",
+        "zh": "我分享这则笔记"
+      },
+      {
+        "en": "with my class",
+        "zh": "和班里的同学一起"
+      }
+    ],
+    "I open my dictionary.": [
+      {
+        "en": "I open",
+        "zh": "我打开"
+      },
+      {
+        "en": "my dictionary",
+        "zh": "我的词典"
+      }
+    ],
+    "I write a new word in my notebook.": [
+      {
+        "en": "I write a new word",
+        "zh": "我写一个新单词"
+      },
+      {
+        "en": "in my notebook",
+        "zh": "在我的笔记本上"
+      }
+    ],
+    "I read the note aloud.": [
+      {
+        "en": "I read the note",
+        "zh": "我读这则笔记"
+      },
+      {
+        "en": "aloud",
+        "zh": "大声地"
+      }
+    ],
+    "Daily practice helps me remember the word.": [
+      {
+        "en": "Daily practice",
+        "zh": "每天的练习"
+      },
+      {
+        "en": "helps me remember the word",
+        "zh": "帮助我记住这个单词"
+      }
+    ],
+    "Our project is a short play.": [
+      {
+        "en": "Our project",
+        "zh": "我们的项目"
+      },
+      {
+        "en": "is a short play",
+        "zh": "是一部短剧"
+      }
+    ],
+    "We make a plan together.": [
+      {
+        "en": "We make a plan",
+        "zh": "我们制定计划"
+      },
+      {
+        "en": "together",
+        "zh": "一起"
+      }
+    ],
+    "Teamwork helps us get ready.": [
+      {
+        "en": "Teamwork",
+        "zh": "团队合作"
+      },
+      {
+        "en": "helps us get ready",
+        "zh": "帮助我们做好准备"
+      }
+    ],
+    "We perform the play for our class.": [
+      {
+        "en": "We perform the play",
+        "zh": "我们表演这部短剧"
+      },
+      {
+        "en": "for our class",
+        "zh": "为班上的同学"
+      }
+    ],
+    "This blue bag is mine.": [
+      {
+        "en": "This blue bag",
+        "zh": "这个蓝色的包"
+      },
+      {
+        "en": "is mine",
+        "zh": "是我的"
+      }
+    ],
+    "That red bag is hers.": [
+      {
+        "en": "That red bag",
+        "zh": "那个红色的包"
+      },
+      {
+        "en": "is hers",
+        "zh": "是她的"
+      }
+    ],
+    "The big box is ours.": [
+      {
+        "en": "The big box",
+        "zh": "这个大箱子"
+      },
+      {
+        "en": "is ours",
+        "zh": "是我们的"
+      }
+    ],
+    "Is this small bag yours?": [
+      {
+        "en": "Is this small bag",
+        "zh": "这个小包是"
+      },
+      {
+        "en": "yours",
+        "zh": "你的吗"
+      }
+    ],
+    "I put my passport in my bag.": [
+      {
+        "en": "I put my passport",
+        "zh": "我放我的护照"
+      },
+      {
+        "en": "in my bag",
+        "zh": "进我的包里"
+      }
+    ],
+    "I put my wallet in my pocket.": [
+      {
+        "en": "I put my wallet",
+        "zh": "我放我的钱包"
+      },
+      {
+        "en": "in my pocket",
+        "zh": "进我的口袋"
+      }
+    ],
+    "My key is in my pocket.": [
+      {
+        "en": "My key",
+        "zh": "我的钥匙"
+      },
+      {
+        "en": "is in my pocket",
+        "zh": "在我的口袋里"
+      }
+    ],
+    "I am ready for the trip.": [
+      {
+        "en": "I am ready",
+        "zh": "我准备好了"
+      },
+      {
+        "en": "for the trip",
+        "zh": "为这次出行"
+      }
+    ],
+    "I feel nervous before my speech.": [
+      {
+        "en": "I feel nervous",
+        "zh": "我感到紧张"
+      },
+      {
+        "en": "before my speech.",
+        "zh": "在我的演讲前。"
+      }
+    ],
+    "My friend gives me courage.": [
+      {
+        "en": "My friend",
+        "zh": "我的朋友"
+      },
+      {
+        "en": "gives me courage.",
+        "zh": "给我勇气。"
+      }
+    ],
+    "I practise with my friend.": [
+      {
+        "en": "I practise",
+        "zh": "我练习"
+      },
+      {
+        "en": "with my friend.",
+        "zh": "和朋友一起。"
+      }
+    ],
+    "Practice gives me confidence.": [
+      {
+        "en": "Practice",
+        "zh": "练习"
+      },
+      {
+        "en": "gives me confidence.",
+        "zh": "给我信心。"
+      }
+    ],
+    "I have trouble with this word.": [
+      {
+        "en": "I have trouble",
+        "zh": "我遇到了困难"
+      },
+      {
+        "en": "with this word.",
+        "zh": "在这个词上。"
+      }
+    ],
+    "My teacher helps me understand it.": [
+      {
+        "en": "My teacher",
+        "zh": "我的老师"
+      },
+      {
+        "en": "helps me understand it.",
+        "zh": "帮我理解它。"
+      }
+    ],
+    "I suggest a short break.": [
+      {
+        "en": "I suggest",
+        "zh": "我建议"
+      },
+      {
+        "en": "a short break.",
+        "zh": "一次短暂的休息。"
+      }
+    ],
+    "A walk helps me relax.": [
+      {
+        "en": "A walk",
+        "zh": "散步"
+      },
+      {
+        "en": "helps me relax.",
+        "zh": "帮助我放松。"
+      }
+    ],
+    "We carry a box into the hall.": [
+      {
+        "en": "We carry a box",
+        "zh": "我们搬一个箱子"
+      },
+      {
+        "en": "into the hall.",
+        "zh": "进大厅。"
+      }
+    ],
+    "We lay a cloth on the table.": [
+      {
+        "en": "We lay a cloth",
+        "zh": "我们铺一块布"
+      },
+      {
+        "en": "on the table.",
+        "zh": "在桌上。"
+      }
+    ],
+    "We fill the box with books.": [
+      {
+        "en": "We fill the box",
+        "zh": "我们装满这个箱子"
+      },
+      {
+        "en": "with books.",
+        "zh": "用书。"
+      }
+    ],
+    "Our group gets ready to read.": [
+      {
+        "en": "Our group",
+        "zh": "我们小组"
+      },
+      {
+        "en": "gets ready to read.",
+        "zh": "准备好开始阅读。"
+      }
+    ],
+    "We read the menu together.": [
+      {
+        "en": "We read the menu",
+        "zh": "我们看菜单"
+      },
+      {
+        "en": "together.",
+        "zh": "一起。"
+      }
+    ],
+    "We pick a dish to share.": [
+      {
+        "en": "We pick a dish",
+        "zh": "我们选一道菜"
+      },
+      {
+        "en": "to share.",
+        "zh": "一起吃。"
+      }
+    ],
+    "The meal is delicious.": [
+      {
+        "en": "The meal",
+        "zh": "这顿饭"
+      },
+      {
+        "en": "is delicious.",
+        "zh": "很美味。"
+      }
+    ],
+    "We check the bill before we pay.": [
+      {
+        "en": "We check the bill",
+        "zh": "我们核对账单"
+      },
+      {
+        "en": "before we pay.",
+        "zh": "在付款前。"
+      }
+    ]
+  },
+  "wordBankLinks": [
+    {
+      "passageId": "family-reading",
+      "entryIds": [
+        "ce2022-p121-c2-r28",
+        "ce2022-p115-c1-r1",
+        "ce2022-p109-c1-r18",
+        "ce2022-p128-c2-r27"
+      ]
+    },
+    {
+      "passageId": "classroom-day",
+      "entryIds": [
+        "ce2022-p130-c1-r27",
+        "ce2022-p110-c2-r20",
+        "ce2022-p131-c1-r14",
+        "ce2022-p115-c2-r27"
+      ]
+    },
+    {
+      "passageId": "school-bag",
+      "entryIds": [
+        "ce2022-p107-c2-r16",
+        "ce2022-p108-c2-r26",
+        "ce2022-p124-c1-r14",
+        "ce2022-p124-c1-r15"
+      ]
+    },
+    {
+      "passageId": "breakfast-at-home",
+      "entryIds": [
+        "ce2022-p109-c1-r11",
+        "ce2022-p121-c2-r8",
+        "ce2022-p113-c2-r13",
+        "ce2022-p116-c1-r4"
+      ]
+    },
+    {
+      "passageId": "park-colours",
+      "entryIds": [
+        "ce2022-p116-c2-r14",
+        "ce2022-p126-c2-r14",
+        "ce2022-p115-c2-r1",
+        "ce2022-p108-c2-r8"
+      ]
+    },
+    {
+      "passageId": "kind-neighbour",
+      "entryIds": [
+        "ce2022-p122-c1-r26",
+        "ce2022-p119-c1-r22",
+        "ce2022-p125-c1-r7",
+        "ce2022-p117-c2-r1"
+      ]
+    },
+    {
+      "passageId": "team-game",
+      "entryIds": [
+        "ce2022-p131-c1-r15",
+        "ce2022-p126-c2-r3",
+        "ce2022-p111-c1-r5",
+        "ce2022-p114-c1-r25"
+      ]
+    },
+    {
+      "passageId": "gift-shop",
+      "entryIds": [
+        "ce2022-p109-c2-r4",
+        "ce2022-p116-c1-r17",
+        "ce2022-p125-c2-r8",
+        "ce2022-p124-c1-r10"
+      ]
+    },
+    {
+      "passageId": "museum-bus",
+      "entryIds": [
+        "ce2022-p130-c1-r8",
+        "ce2022-p133-c2-r1",
+        "ce2022-p131-c2-r27",
+        "ce2022-p107-c1-r17"
+      ]
+    },
+    {
+      "passageId": "nurse-role",
+      "entryIds": [
+        "ce2022-p123-c1-r1",
+        "ce2022-p118-c1-r2",
+        "ce2022-p124-c1-r9",
+        "ce2022-p117-c2-r1"
+      ]
+    },
+    {
+      "passageId": "health-walk",
+      "entryIds": [
+        "ce2022-p117-c1-r19",
+        "ce2022-p115-c1-r23",
+        "ce2022-p114-c1-r1",
+        "ce2022-p109-c1-r14"
+      ]
+    },
+    {
+      "passageId": "salad-lunch",
+      "entryIds": [
+        "ce2022-p109-c1-r6",
+        "ce2022-p112-c1-r5",
+        "ce2022-p110-c1-r27",
+        "ce2022-p127-c2-r7"
+      ]
+    },
+    {
+      "passageId": "recycling-actions",
+      "entryIds": [
+        "ce2022-p127-c1-r27",
+        "ce2022-p126-c2-r13",
+        "ce2022-p124-c2-r21",
+        "ce2022-p125-c2-r25"
+      ]
+    },
+    {
+      "passageId": "laptop-learning",
+      "entryIds": [
+        "ce2022-p107-c1-r9",
+        "ce2022-p119-c2-r16",
+        "ce2022-p133-c1-r16",
+        "ce2022-p119-c1-r16"
+      ]
+    },
+    {
+      "passageId": "dictionary-notes",
+      "entryIds": [
+        "ce2022-p112-c2-r12",
+        "ce2022-p122-c2-r23",
+        "ce2022-p122-c2-r22",
+        "ce2022-p125-c1-r26"
+      ]
+    },
+    {
+      "passageId": "team-play",
+      "entryIds": [
+        "ce2022-p125-c2-r21",
+        "ce2022-p124-c2-r17",
+        "ce2022-p131-c1-r16",
+        "ce2022-p124-c1-r21"
+      ]
+    },
+    {
+      "passageId": "whose-bags",
+      "entryIds": [
+        "ce2022-p121-c2-r10",
+        "ce2022-p117-c2-r6",
+        "ce2022-p123-c2-r5",
+        "ce2022-p135-c2-r3"
+      ]
+    },
+    {
+      "passageId": "packing-trip",
+      "entryIds": [
+        "ce2022-p124-c1-r7",
+        "ce2022-p133-c2-r5",
+        "ce2022-p125-c1-r1",
+        "ce2022-p119-c1-r15"
+      ]
+    },
+    {
+      "passageId": "speech-confidence",
+      "entryIds": [
+        "ce2022-p122-c2-r2",
+        "ce2022-p111-c2-r22",
+        "ce2022-p125-c1-r26",
+        "ce2022-p111-c1-r26"
+      ]
+    },
+    {
+      "passageId": "word-help",
+      "entryIds": [
+        "ce2022-p132-c2-r10",
+        "ce2022-p132-c2-r25",
+        "ce2022-p130-c2-r9",
+        "ce2022-p126-c2-r20"
+      ]
+    },
+    {
+      "passageId": "reading-corner-setup",
+      "entryIds": [
+        "ce2022-p109-c2-r26",
+        "ce2022-p119-c2-r24",
+        "ce2022-p115-c1-r12",
+        "ce2022-p116-c2-r18"
+      ]
+    },
+    {
+      "passageId": "shared-meal",
+      "entryIds": [
+        "ce2022-p121-c1-r28",
+        "ce2022-p113-c1-r2",
+        "ce2022-p121-c1-r16",
+        "ce2022-p108-c2-r5"
+      ]
+    }
+  ],
+  "sentenceVocabulary": {
+    "I have bread and milk.": {
+      "have": "吃、喝（这里表示吃面包、喝牛奶）"
+    },
+    "My sister has an egg.": {
+      "has": "吃（用于第三人称单数）"
+    },
+    "Our team is ready for the game.": {
+      "for": "为……作准备（ready for 搭配）"
+    },
+    "I pay for the gift and say thank you.": {
+      "for": "为……付款（pay for 搭配）"
+    },
+    "He is patient with children.": {
+      "with": "对待（patient with 搭配）"
+    },
+    "I want to be helpful like him.": {
+      "like": "像……一样"
+    },
+    "Health is important to me.": {
+      "to": "对……来说"
+    },
+    "Walking gives me energy.": {
+      "walking": "散步（作主语）",
+      "energy": "精力；活力"
+    },
+    "I take a deep breath after my walk.": {
+      "walk": "散步（名词）",
+      "take": "进行（take a breath 表示吸一口气）"
+    },
+    "I cut a cucumber into small pieces.": {
+      "into": "成为（cut into 表示切成）"
+    },
+    "I add some cheese to the salad.": {
+      "to": "到……里（add to 表示添加到）"
+    },
+    "We share the salad at lunch.": {
+      "at": "在……时"
+    },
+    "The app shows a video about the ocean.": {
+      "about": "关于"
+    },
+    "I share the note with my class.": {
+      "class": "班里的同学；全班"
+    },
+    "Our project is a short play.": {
+      "play": "戏剧；短剧（名词）"
+    },
+    "We make a plan together.": {
+      "make": "制定（make a plan 表示制定计划）"
+    },
+    "Teamwork helps us get ready.": {
+      "get": "变得（get ready 表示做好准备）"
+    },
+    "We perform the play for our class.": {
+      "play": "戏剧；短剧（名词）",
+      "for": "为……；给……看",
+      "class": "班上的同学"
+    },
+    "I am ready for the trip.": {
+      "for": "为……（ready for表示为……做好准备）"
+    },
+    "I have trouble with this word.": {
+      "with": "在……方面（have trouble with 表示在……上有困难）"
+    },
+    "A walk helps me relax.": {
+      "walk": "散步（名词）"
+    },
+    "Our group gets ready to read.": {
+      "gets": "准备（gets ready to read 表示准备好开始阅读）"
+    },
+    "We lay a cloth on the table.": {
+      "lay": "铺放（及物动词，后接要放的物品）"
+    },
+    "We pick a dish to share.": {
+      "dish": "一道菜",
+      "share": "一起享用；分享"
+    }
+  }
+}

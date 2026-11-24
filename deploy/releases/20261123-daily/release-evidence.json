@@ -1,0 +1,131 @@
+{
+  "release": "20261123-daily",
+  "status": "deployed-public-verified",
+  "at": "2026-11-23T04:42:48.240Z",
+  "publicRelease": "20261123-daily",
+  "activated": true,
+  "archiveBytes": 328876153,
+  "checksums": "15501b29c45a1ffcbaa1a3dcdd1ed58055547477ff0913b2a937b134f6e92773  english-learning-daily-image.tar.gz",
+  "image": {
+    "id": "sha256:1af08492414d3915ce1f0da0041aad3809b0cf065bdf6c5899045941b7b4df2e",
+    "architecture": "arm64",
+    "os": "linux"
+  },
+  "newStorageKeys": false,
+  "newSnapshotFormat": false,
+  "sqlMigration": false,
+  "fullRegressionRunThisBatch": false,
+  "historicalFullBaseline": "tmp/browser/full-regression-83-sentences-layout-final-result.json",
+  "currentBrowserEntryCount": 84,
+  "checks": {
+    "learningRules": true,
+    "typecheck": true,
+    "hostProductionBuild": true,
+    "linuxArm64Build": true,
+    "dailyFlow": {
+      "at": "2026-11-23T04:40:44.818Z",
+      "base": "http://localhost:3131",
+      "seededHistory": true,
+      "results": [
+        {
+          "engine": "chromium",
+          "directEntry": true,
+          "cancelNoCompletion": true,
+          "hintNoCompletion": true,
+          "stableFailedRetry": true,
+          "savedReturn": true,
+          "noExtraTask": true,
+          "threeBudgets": true,
+          "standalonePreserved": true,
+          "clickRecheck": true,
+          "changedDomainAtClick": true,
+          "ownerChangeAtClick": true,
+          "damagedPreserved": true,
+          "mobile320": true
+        },
+        {
+          "engine": "webkit",
+          "directEntry": true,
+          "cancelNoCompletion": true,
+          "hintNoCompletion": true,
+          "stableFailedRetry": true,
+          "savedReturn": true,
+          "noExtraTask": true,
+          "threeBudgets": true,
+          "standalonePreserved": true,
+          "clickRecheck": true,
+          "changedDomainAtClick": true,
+          "ownerChangeAtClick": true,
+          "damagedPreserved": true,
+          "mobile320": true
+        }
+      ]
+    },
+    "productionLog": "tmp/browser/daily-final-production.log",
+    "productionAccountLog": "tmp/browser/daily-production-account.log",
+    "content": true
+  },
+  "sourceHashes": {
+    "src/modules/learning/daily-plan.ts": "4c6b3460815c7ee7d3f098e0c040352c2396c8278f7eda4a0fcf1dda9c6c19f4",
+    "src/components/daily-plan.tsx": "cd49672f5c99cf1327d39b435b9aaaa3d9d85f4cb729137fcbd8f6895753c706",
+    "src/components/sentence-expression-training.tsx": "09d683f44b2fb14149f8a8d4dcf7af72b646ef9d61946bfb1716dc2dc940f7ce",
+    "src/app/page.tsx": "6e7ae5cab6f2f0bf3e60627b8e46621f93a12838189fbd80e16043b878c55289",
+    "scripts/browser/daily-sentences.mjs": "129c24170fc40d0fc51954325ddb68bb70ed406f852403e96e188771768e9df4",
+    "scripts/lib/check-daily-sentences.mjs": "a6d267a2ac3a0e7a9fe643b91b124d601907a875d63e0e8d60975089f74c3507",
+    "scripts/check-browser.mjs": "8a856b5cc3e7509e640e5d1d4144efba64073cfc7b950ddf8435815f479cfca2",
+    "scripts/check-learning.mjs": "fbadda0f99440fcada4b1bab33e775a6b07ad32e0bfdde82960c38ce169c5c11"
+  },
+  "performance": [
+    {
+      "scenario": "local-unrestricted",
+      "readyMs": 118,
+      "wordEntryMs": 71,
+      "totals": {
+        "transfer": 475153,
+        "decoded": 1998977
+      },
+      "withinResourceBudget": true
+    },
+    {
+      "scenario": "limited-mobile-390",
+      "readyMs": 2968,
+      "wordEntryMs": 148,
+      "totals": {
+        "transfer": 475153,
+        "decoded": 1998977
+      },
+      "withinResourceBudget": true
+    },
+    {
+      "scenario": "limited-mobile-320",
+      "readyMs": 2944,
+      "wordEntryMs": 134,
+      "totals": {
+        "transfer": 475153,
+        "decoded": 1998977
+      },
+      "withinResourceBudget": true
+    }
+  ],
+  "publicCheckPrepared": "tmp/daily-public-check.mjs",
+  "updatedAt": "2026-11-23T05:00:58.239Z",
+  "nasChecksumVerified": true,
+  "nasCurrentRelease": "20261123-daily",
+  "activationBlocker": null,
+  "activationMethod": "User executed interactive sudo activation",
+  "publicChecks": {
+    "healthNas": true,
+    "healthCloud": true,
+    "healthPublic": true,
+    "flow": "tmp/browser/daily-public-flow-result.json",
+    "sentences": "tmp/browser/daily-public-sentence-result.json",
+    "accounts": "tmp/browser/daily-public-account-result.json",
+    "sessions": "tmp/browser/daily-public-session-result.json"
+  },
+  "preUpdateBackup": {
+    "dump": "before-daily-20261123-125709.dump",
+    "dumpBytes": 14019,
+    "compose": "compose-before-daily-20261123-125709.yaml",
+    "composeBytes": 1997
+  }
+}

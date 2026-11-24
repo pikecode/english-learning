@@ -1,0 +1,6 @@
+import fs from 'node:fs';import path from 'node:path';import assert from 'node:assert/strict';import {audioFingerprint,audioDigest} from './audio-manifest.mjs';import {collectAudioCatalog} from './voicebox-catalog.mjs';
+export async function checkVoiceboxAudio(root){const manifest=JSON.parse(fs.readFileSync(path.join(root,'resources/generated/voicebox-audio-manifest.json'),'utf8')),catalog=await collectAudioCatalog(root);assert.equal(manifest.version,2);assert.equal(manifest.recipe.voice,'af_heart');assert.equal(Object.keys(manifest.files).length,catalog.jobs.length);
+ for(const job of catalog.jobs){const row=manifest.files[job.key];assert.ok(row,`缺少Voicebox音频 ${job.key}`);if(row.text!==job.text||row.fingerprint!==audioFingerprint(job.text,manifest.recipe))throw Error(`音频文本或声音版本过期 ${job.key}`);if(row.digest!==audioDigest(fs.readFileSync(path.join(root,'public/audio',job.key))))throw Error(`音频文件与生成记录不一致 ${job.key}`);assert.ok(Number.isFinite(row.seconds)&&row.seconds>.1&&row.seconds<120);}
+ for(const name of ['word-bank-content','passage-expansion','listening-notices'])assert.deepEqual(JSON.parse(fs.readFileSync(path.join(root,`src/modules/learning/${name}.json`),'utf8')).audio,manifest.recipe);
+ console.log(`Voicebox音频检查通过：${catalog.jobs.length}段同文/声音版本/文件摘要一致，发音教学审核仍独立记录。`);
+}

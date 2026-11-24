@@ -1,0 +1,483 @@
+{
+  "version": 1,
+  "origin": "原创阅读能力训练，非年度真题",
+  "reviewStatus": "teaching-review-pending",
+  "tasks": [
+    {
+      "id": "library-friday",
+      "title": "星期五借书",
+      "sentences": [
+        {
+          "en": "Mia visits the school library every Friday.",
+          "zh": "Mia 每周五去学校图书馆。"
+        },
+        {
+          "en": "She borrows a book about animals.",
+          "zh": "她借一本关于动物的书。"
+        },
+        {
+          "en": "She reads it at home with her brother.",
+          "zh": "她和兄弟在家读这本书。"
+        },
+        {
+          "en": "She returns the book the next Friday.",
+          "zh": "她下个星期五归还这本书。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "when",
+          "question": "When does Mia visit the library?",
+          "translation": "Mia 什么时候去图书馆？",
+          "modelAnswer": "Every Friday.",
+          "answers": [
+            "every friday",
+            "on friday",
+            "on fridays",
+            "friday",
+            "fridays",
+            "she visits the library every friday"
+          ],
+          "evidenceSentence": 0,
+          "explanation": "every Friday 表示每周五。"
+        },
+        {
+          "id": "about",
+          "question": "What is the book about?",
+          "translation": "这本书是关于什么的？",
+          "modelAnswer": "Animals.",
+          "answers": [
+            "animals",
+            "about animals",
+            "it is about animals",
+            "the book is about animals"
+          ],
+          "evidenceSentence": 1,
+          "explanation": "about animals 表示关于动物。"
+        },
+        {
+          "id": "who",
+          "question": "Who reads the book with Mia?",
+          "translation": "谁和 Mia 一起读书？",
+          "modelAnswer": "Her brother.",
+          "answers": [
+            "her brother",
+            "mia's brother",
+            "her brother does",
+            "mia's brother does"
+          ],
+          "evidenceSentence": 2,
+          "explanation": "with her brother 表示和她的兄弟一起。"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "visits",
+          "zh": "到访"
+        },
+        {
+          "en": "library",
+          "zh": "图书馆"
+        },
+        {
+          "en": "borrows",
+          "zh": "借入"
+        },
+        {
+          "en": "animals",
+          "zh": "动物"
+        },
+        {
+          "en": "brother",
+          "zh": "兄弟"
+        },
+        {
+          "en": "returns",
+          "zh": "归还"
+        }
+      ]
+    },
+    {
+      "id": "park-bus",
+      "title": "坐车去公园",
+      "sentences": [
+        {
+          "en": "Ben and his class go to a park on Saturday.",
+          "zh": "Ben 和全班同学在星期六去公园。"
+        },
+        {
+          "en": "They take the bus because the park is far from their school.",
+          "zh": "他们乘公交车，因为公园离学校很远。"
+        },
+        {
+          "en": "They plant three small trees near the lake.",
+          "zh": "他们在湖边种了三棵小树。"
+        },
+        {
+          "en": "Before they leave, they pick up rubbish.",
+          "zh": "离开之前，他们捡起垃圾。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "when",
+          "question": "When do Ben and his class go to the park?",
+          "translation": "Ben 和同学们什么时候去公园？",
+          "modelAnswer": "On Saturday.",
+          "answers": [
+            "on saturday",
+            "saturday",
+            "they go on saturday",
+            "they go to the park on saturday"
+          ],
+          "evidenceSentence": 0,
+          "explanation": "on Saturday 表示在星期六。"
+        },
+        {
+          "id": "how",
+          "question": "How do they get to the park?",
+          "translation": "他们怎样去公园？",
+          "modelAnswer": "By bus.",
+          "answers": [
+            "by bus",
+            "they take the bus",
+            "they go by bus",
+            "they go to the park by bus",
+            "they get there by bus"
+          ],
+          "evidenceSentence": 1,
+          "explanation": "take the bus 可以改写为 by bus。"
+        },
+        {
+          "id": "why",
+          "question": "Why do they take the bus?",
+          "translation": "他们为什么乘公交车？",
+          "modelAnswer": "Because the park is far from their school.",
+          "answers": [
+            "because the park is far from their school",
+            "the park is far from their school",
+            "because it is far from their school",
+            "because the park is far from school",
+            "because it is far",
+            "because the park is far"
+          ],
+          "evidenceSentence": 1,
+          "explanation": "because 后面直接说明原因，公园离学校远。"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "class",
+          "zh": "班级；全班同学"
+        },
+        {
+          "en": "because",
+          "zh": "因为"
+        },
+        {
+          "en": "far",
+          "zh": "远的"
+        },
+        {
+          "en": "plant",
+          "zh": "种植"
+        },
+        {
+          "en": "lake",
+          "zh": "湖"
+        },
+        {
+          "en": "pick up rubbish",
+          "zh": "捡起垃圾"
+        }
+      ]
+    },
+    {
+      "id": "tidy-room",
+      "title": "整理小房间",
+      "sentences": [
+        {
+          "en": "Lily has a small room.",
+          "zh": "Lily 有一个小房间。"
+        },
+        {
+          "en": "Her desk is near the window.",
+          "zh": "她的书桌在窗户旁边。"
+        },
+        {
+          "en": "She puts her books in a blue box on the desk.",
+          "zh": "她把书放进书桌上的一个蓝色盒子里。"
+        },
+        {
+          "en": "She cleans her room every Sunday.",
+          "zh": "她每周日打扫房间。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "where",
+          "question": "Where is Lily's desk?",
+          "translation": "Lily 的书桌在哪里？",
+          "modelAnswer": "Near the window.",
+          "answers": [
+            "near the window",
+            "it is near the window",
+            "her desk is near the window",
+            "the desk is near the window",
+            "next to the window"
+          ],
+          "evidenceSentence": 1,
+          "explanation": "near the window 表示在窗户旁边。"
+        },
+        {
+          "id": "colour",
+          "question": "What colour is the box?",
+          "translation": "盒子是什么颜色的？",
+          "modelAnswer": "Blue.",
+          "answers": [
+            "blue",
+            "it is blue",
+            "the box is blue",
+            "a blue box"
+          ],
+          "evidenceSentence": 2,
+          "explanation": "a blue box 表示一个蓝色的盒子。"
+        },
+        {
+          "id": "when",
+          "question": "When does Lily clean her room?",
+          "translation": "Lily 什么时候打扫房间？",
+          "modelAnswer": "Every Sunday.",
+          "answers": [
+            "every sunday",
+            "on sunday",
+            "on sundays",
+            "sunday",
+            "sundays",
+            "she cleans her room every sunday"
+          ],
+          "evidenceSentence": 3,
+          "explanation": "every Sunday 表示每周日。"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "room",
+          "zh": "房间"
+        },
+        {
+          "en": "desk",
+          "zh": "书桌"
+        },
+        {
+          "en": "near",
+          "zh": "在……旁边；附近"
+        },
+        {
+          "en": "window",
+          "zh": "窗户"
+        },
+        {
+          "en": "puts",
+          "zh": "放入"
+        },
+        {
+          "en": "cleans",
+          "zh": "打扫"
+        }
+      ]
+    },
+    {
+      "id": "art-room-sign",
+      "title": "教室变更指示牌",
+      "sentences": [
+        {
+          "en": "On Friday, the art class moved from Room 201 to Room 305 because the lights in Room 201 were broken.",
+          "zh": "星期五，美术课从201教室搬到了305教室，因为201教室的灯坏了。"
+        },
+        {
+          "en": "Leo made a new sign to show the change.",
+          "zh": "Leo 制作了一块新指示牌来说明这个变化。"
+        },
+        {
+          "en": "Mia joined Leo after lunch, and they put the sign beside the stairs.",
+          "zh": "午饭后 Mia 加入了 Leo，他们把指示牌放在楼梯旁。"
+        },
+        {
+          "en": "Their teacher kept the old sign, but she covered the old room number.",
+          "zh": "老师保留了旧指示牌，但遮住了旧的教室号码。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "new-room",
+          "question": "Which room did the art class move to?",
+          "translation": "美术课搬到了哪间教室？",
+          "modelAnswer": "Room 305.",
+          "answers": [
+            "room 305",
+            "305",
+            "to room 305",
+            "the art class moved to room 305",
+            "it moved to room 305"
+          ],
+          "evidenceSentence": 0,
+          "explanation": "to Room 305表示搬往的目的地，不是原来的201教室。"
+        },
+        {
+          "id": "reason",
+          "question": "Why did Leo make a new sign?",
+          "translation": "Leo 为什么制作新指示牌？",
+          "modelAnswer": "To show the room change.",
+          "answers": [
+            "to show the room change",
+            "to show the change",
+            "because the art class moved to room 305",
+            "to tell students about the new room",
+            "to tell students the art class moved to room 305"
+          ],
+          "evidenceSentence": 1,
+          "explanation": "把第1句的教室变更与第2句的show the change联系起来，说明指示牌的作用。",
+          "evidenceSentences": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "they",
+          "question": "Who does \"they\" refer to in the third sentence?",
+          "translation": "第3句中的 they 指谁？",
+          "modelAnswer": "Mia and Leo.",
+          "answers": [
+            "mia and leo",
+            "leo and mia",
+            "it refers to mia and leo",
+            "the word refers to mia and leo"
+          ],
+          "evidenceSentence": 2,
+          "explanation": "Mia joined Leo点明两个人，后面的they指Mia和Leo。",
+          "evidenceSentences": [
+            1,
+            2
+          ]
+        }
+      ],
+      "glossary": [
+        {
+          "en": "moved",
+          "zh": "搬动；转移"
+        },
+        {
+          "en": "broken",
+          "zh": "坏了的"
+        },
+        {
+          "en": "sign",
+          "zh": "指示牌"
+        },
+        {
+          "en": "stairs",
+          "zh": "楼梯"
+        },
+        {
+          "en": "covered",
+          "zh": "遮住"
+        }
+      ]
+    },
+    {
+      "id": "book-reminder-card",
+      "title": "借书提醒卡",
+      "sentences": [
+        {
+          "en": "Last month, the class book corner often lost books because readers forgot to return them.",
+          "zh": "上个月，班级读书角常丢书，因为读者忘了归还。"
+        },
+        {
+          "en": "Anna made a card for each borrowed book and wrote the reader's name and return date on it.",
+          "zh": "Anna 为每本借出的书制作一张卡片，在上面写读者姓名和还书日期。"
+        },
+        {
+          "en": "She did not charge a fee; instead, she sent a kind reminder when a book was late.",
+          "zh": "她没有收费，而是在书逾期时发送友善的提醒。"
+        },
+        {
+          "en": "After two weeks, most books came back on time, so the class decided to keep the cards.",
+          "zh": "两周后，大多数书按时归还，因此全班决定继续使用这些卡片。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "card-details",
+          "question": "What two things did Anna write on each card?",
+          "translation": "Anna 在每张卡上写了哪两项内容？",
+          "modelAnswer": "The reader's name and return date.",
+          "answers": [
+            "the reader's name and return date",
+            "the reader's name and the return date",
+            "the return date and the reader's name",
+            "the name of the reader and the return date"
+          ],
+          "evidenceSentence": 1,
+          "explanation": "必须同时提到读者姓名和还书日期，不能只回答其中一项。"
+        },
+        {
+          "id": "reminder",
+          "question": "What did Anna do instead of charging a fee?",
+          "translation": "Anna 没有收费，而是做了什么？",
+          "modelAnswer": "She sent a kind reminder.",
+          "answers": [
+            "she sent a kind reminder",
+            "sent a kind reminder",
+            "she sent a reminder",
+            "sent a reminder",
+            "she reminded the reader to return the book"
+          ],
+          "evidenceSentence": 2,
+          "explanation": "instead引出替代做法：发送友善的还书提醒。"
+        },
+        {
+          "id": "keep-cards",
+          "question": "Why did the class decide to keep the cards?",
+          "translation": "全班为什么决定继续使用卡片？",
+          "modelAnswer": "Because most books came back on time.",
+          "answers": [
+            "because most books came back on time",
+            "most books came back on time",
+            "because most books were returned on time",
+            "because the cards helped readers return books on time",
+            "the cards helped readers return books on time"
+          ],
+          "evidenceSentence": 3,
+          "explanation": "原来有人忘记归还，使用卡片后大多数书按时归还，这一效果支持保留卡片的决定。",
+          "evidenceSentences": [
+            0,
+            3
+          ]
+        }
+      ],
+      "glossary": [
+        {
+          "en": "return date",
+          "zh": "归还日期"
+        },
+        {
+          "en": "charge a fee",
+          "zh": "收费"
+        },
+        {
+          "en": "instead",
+          "zh": "作为替代"
+        },
+        {
+          "en": "reminder",
+          "zh": "提醒"
+        },
+        {
+          "en": "on time",
+          "zh": "按时"
+        }
+      ]
+    }
+  ]
+}

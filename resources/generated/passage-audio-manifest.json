@@ -1,0 +1,1749 @@
+{
+  "version": 1,
+  "files": {
+    "family-meal/sentence-0.m4a": {
+      "fingerprint": "557eb422b1fae48d88f36f7789041e6b9787a92a074008079320385a300441f6",
+      "digest": "d8e44d7cec0605861217debcf6cf2cd55cc6bef765fb6b1de9f6eec52c22e0db",
+      "text": "I help my father cook.",
+      "seconds": 1.38,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "family-meal/sentence-1.m4a": {
+      "fingerprint": "7a24c5a915471ea28298b24b80454e32150228339d0fc34a04857db38511e0ca",
+      "digest": "44c1087a4537c6a7220c6674caa0c24a525145ac056c053d18e3757a9cb49dc9",
+      "text": "We work in the kitchen.",
+      "seconds": 1.28,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "family-meal/sentence-2.m4a": {
+      "fingerprint": "51b755bc59271d33d48308928ca5795980899b94e643c9b8bc5462f954d6ccc2",
+      "digest": "7715824807a60791eb62d71a1bffad0a2ac9438a7a48386a4baa196719732dc1",
+      "text": "We make a meal together.",
+      "seconds": 1.3,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "family-meal/sentence-3.m4a": {
+      "fingerprint": "8448644978e7ad36998e0b65300ace71137e060226cda7366d965531218bf3d9",
+      "digest": "d0faf18467c34e054507699eca4d7ac34d57d058553ab7c1286cbe9533c70674",
+      "text": "The food smells good.",
+      "seconds": 1.32,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "family-meal/word-0.m4a": {
+      "fingerprint": "6344cb33ce3681cab6f770eef28317b76772e1e93727f05fbea4967801ed405a",
+      "digest": "85a9cc3821c62b090d38b0989d23fe071e7a63e007e47745ae076d19f3cd9005",
+      "text": "cook",
+      "seconds": 0.58,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "family-meal/word-1.m4a": {
+      "fingerprint": "b8a9532801bb7970034d502dac9b39a1aa57d649b2d6820d1f07bd5ebfb21edc",
+      "digest": "b3a6da4ada3b88f8e02baf3a6405a8afbefe2279857e7b35fc4bd6177ed3a669",
+      "text": "kitchen",
+      "seconds": 0.72,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "family-meal/word-2.m4a": {
+      "fingerprint": "cdfeb7757fc536232cb0c2e682e8622a500df6feb4e8d09aeadde37507fa5c2b",
+      "digest": "7fc8174fa59e5516dcc583c4da118f9f29bcd2bfe1a96f9a468b6bd181b8e42d",
+      "text": "together",
+      "seconds": 0.72,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "lost-pencil/sentence-0.m4a": {
+      "fingerprint": "408cd77770d921d389ab67ea30ea6d6c568fd056ea4e1d4ed4228489e6305fc5",
+      "digest": "c88ab9042f3308d42798aa0b1af06a228b978cd92c01d099d06a595986992293",
+      "text": "I cannot find my pencil.",
+      "seconds": 1.54,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "lost-pencil/sentence-1.m4a": {
+      "fingerprint": "1394b4ef6bbbae582944526618ace1692aab8f22ad7617792e181f102ef6ecc0",
+      "digest": "7b6b8a71b08cd971430f451d019e3e14be8c66d03752148d98aaa850b49ea5f3",
+      "text": "I look under the desk.",
+      "seconds": 1.16,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "lost-pencil/sentence-2.m4a": {
+      "fingerprint": "73ee3eebc84ec6575a9f0632498722c1bc8ba7637c9dba3e8dd4ac8d3ccdc0e7",
+      "digest": "d60b82981a16782037f5dbe335b80cdb8add47958693b86ec8f087ffd8a5b125",
+      "text": "My pencil is next to my bag.",
+      "seconds": 1.8,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "lost-pencil/sentence-3.m4a": {
+      "fingerprint": "7aaabc40bb1d2f001179d375b92c9ed9d5cb85ccc3f278471a0bdaa89125ee1d",
+      "digest": "15bafc6eeb86f4bee2502909ee41366cf561e0b4c81e36dad9f2b88e68e8a8af",
+      "text": "I find it and smile.",
+      "seconds": 1.28,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "lost-pencil/word-0.m4a": {
+      "fingerprint": "c698f3ade09f591392ce10e5cb8e7aaa7de9ae7ad41a433bfbdbebc68da4125d",
+      "digest": "2581e378368c9f6c436aedefaa3d66aade3b3d004c225399408d9e191185dfc2",
+      "text": "pencil",
+      "seconds": 0.74,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "lost-pencil/word-1.m4a": {
+      "fingerprint": "eea2620dafe758a66dcc05e72b8bc1d1c0b57e9687686da2f71cedeae4aac3f8",
+      "digest": "66edb55b65f38a2954d054394f9a8d9077b0381c043788b9e16d2917eb3b6306",
+      "text": "under",
+      "seconds": 0.64,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "lost-pencil/word-2.m4a": {
+      "fingerprint": "103b2766da1a8b0a61d3682ce1db62cd082663e093a938fd832f82f96e4a6052",
+      "digest": "24b3e30118585f0ff55dc33669e13d0d4e9420388c5b2c9203ff84f66884c5ec",
+      "text": "find",
+      "seconds": 0.66,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "birthday-card/sentence-0.m4a": {
+      "fingerprint": "470248b28f4a830bdc2e39fc852a04b228d73ec5ec550ea807f906b7217f0a45",
+      "digest": "d4200e925d18daf57049fde653b9aa979728f3b9c209c0729c60ff0047bcad88",
+      "text": "Today is a special day.",
+      "seconds": 1.42,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "birthday-card/sentence-1.m4a": {
+      "fingerprint": "a1d44bda81b7e53a037116ca105a7c999c07c6b77ebabef15291bb0c42e6fca0",
+      "digest": "6173fb110498c0c42b96a8789444db6c47f495ff7e0ef07c6160c89ed4c85b00",
+      "text": "I make a birthday card.",
+      "seconds": 1.42,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "birthday-card/sentence-2.m4a": {
+      "fingerprint": "b9894e7bda55184d6358e044a278afd72cf69997e641ede2ee265ccfe4b941f2",
+      "digest": "3963038e3dfb2cf75e8372f2d9da667883421121b8917751dcb05163d5ac34f9",
+      "text": "I write a message on it.",
+      "seconds": 1.34,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "birthday-card/sentence-3.m4a": {
+      "fingerprint": "0d9ba8fe1bd8aa4a3de788dc3be268d0f06cf7ca98785021fe970b630aeb0db1",
+      "digest": "23575e13e200b2e511994c56ed58464949e8616feb9f603ada41617692fd186f",
+      "text": "My sister reads it and smiles.",
+      "seconds": 1.76,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "birthday-card/word-0.m4a": {
+      "fingerprint": "10000cdcac66054bc571434f07d1c557de2e2af1ef7b0e29d01c2e69352525a0",
+      "digest": "71f109efb85732aecd742f0456bb0f219d9298fc8b3356acf1430e42d951a3ec",
+      "text": "birthday",
+      "seconds": 0.8,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "birthday-card/word-1.m4a": {
+      "fingerprint": "a7428ec00d876f5704b4abbf83edb0d8c3acb40893acaa2803db49533fd32dff",
+      "digest": "4dac1666a7fce9a23bb0055f3d91c77d9876573f0ce45b35f580aa1796d51430",
+      "text": "card",
+      "seconds": 0.6,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "birthday-card/word-2.m4a": {
+      "fingerprint": "d208f7e485e69896902f3b503603124ff224546231e839a826daf21c4294f4c8",
+      "digest": "28095e7ffeb001c03b37f32ff713d6934b2aabe4d7c918b5020ada23e0641e8d",
+      "text": "write",
+      "seconds": 0.62,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "rainy-day/sentence-0.m4a": {
+      "fingerprint": "ba6c5281c418d0e5f86e05f8075304c368f841a73766847d7174887a091b5b00",
+      "digest": "8d6d83d53180aa8a3ed94a34fafedb26f2b7bdaaf15498d3ca44376caaf6e8b7",
+      "text": "Rain falls in the morning.",
+      "seconds": 1.42,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "rainy-day/sentence-1.m4a": {
+      "fingerprint": "0391946f68112c3ba83e887805e694a56d94d4bc66e4fb980e3fceeaab00dcba",
+      "digest": "3ee828d4d5f099516ff5ed1077f742c7f3f24908d9a6617d4a4f171cde9376d4",
+      "text": "I take an umbrella to school.",
+      "seconds": 1.58,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "rainy-day/sentence-2.m4a": {
+      "fingerprint": "7521e354f8d9741f9f2fe9ecd785dfa2bf7202871f5d64d54d6c4722ca6fca32",
+      "digest": "ccdcaf412ef27b067871f13471cafcf87139ea5eeee9223bf8c5f39ac81815fd",
+      "text": "My shoes get wet.",
+      "seconds": 1.18,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "rainy-day/sentence-3.m4a": {
+      "fingerprint": "06558c683ab177842de12879ccc8f6cb5ff3545c67f3849428037d14970ad81c",
+      "digest": "c831877235ad3a945b6e418e411bf918bb299b2609b046727fbb872ecc37d082",
+      "text": "I put them near the door.",
+      "seconds": 1.36,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "rainy-day/word-0.m4a": {
+      "fingerprint": "32957f6a616270dcb1be993a8646871649793467243dcda67a5adf9997554bab",
+      "digest": "de766a032ed81932f84c0405392c483cbeb79b27bf1f13d6f2a6fa264d3db925",
+      "text": "rain",
+      "seconds": 0.62,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "rainy-day/word-1.m4a": {
+      "fingerprint": "512b271b2b1adfdfe38f237c1cce21b54ef6fa9bd791488206ad521efd05123f",
+      "digest": "9dd2b877888f6940baa9acd3686a357f52710d4e1636a5765c845d2ec273deba",
+      "text": "umbrella",
+      "seconds": 0.76,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "rainy-day/word-2.m4a": {
+      "fingerprint": "e5236935685fdf60a6c5aa8e95e83794cf0a5e9f67f5a7eba3f92e4b18526b0e",
+      "digest": "2abb206a18cc78d9a91dd27529fb085b3ca5be5c03ff082998467e6079130729",
+      "text": "wet",
+      "seconds": 0.62,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "bus-trip/sentence-0.m4a": {
+      "fingerprint": "0859182d4c24f3f7705007d3fa27f9255a52bebd42b767a1bc90e09f98d65277",
+      "digest": "456d0b4747d4961fdfa0d4d42b89588e5fabcb14ef92a0d5361a52d86abeda7a",
+      "text": "I buy a ticket at the station.",
+      "seconds": 1.66,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "bus-trip/sentence-1.m4a": {
+      "fingerprint": "d740c333fb7905f4d7a8c6dae3e693ebb980512ed5cd30e211de9f3e5ce8ac31",
+      "digest": "15fbfbec63ed1033e5f47b12458ae7823cc1464c8ac3dc9b537f7d6697411aa0",
+      "text": "I wait for the bus.",
+      "seconds": 1.22,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "bus-trip/sentence-2.m4a": {
+      "fingerprint": "d12425fb9416e47b9ca275a600e657b7e69d2cd06e7b95c8ba86ac2ec7d7cee4",
+      "digest": "d72faa31be1c5a8b553251205ace3fd2eb430e8ab57d7add10cbf70650cc8198",
+      "text": "The bus arrives at nine.",
+      "seconds": 1.36,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "bus-trip/sentence-3.m4a": {
+      "fingerprint": "bbcab0ce614272d16639a9c9a079912460521d05acd7ecc5787d559061d20032",
+      "digest": "ceb6304b5035bda7bb6a16a5fb0c639cc6b27f0152678a0a558bd65e8c588519",
+      "text": "I arrive at school on time.",
+      "seconds": 1.5,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "bus-trip/word-0.m4a": {
+      "fingerprint": "a434946a1d846894d9705aab4c4d9dbb629d4cabfcf857351baecfd4d55d8d59",
+      "digest": "7b1aad3f49a4c3181cf8bf4c61ed05f1d556e554316b04750c2afc74228e87db",
+      "text": "ticket",
+      "seconds": 0.7,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "bus-trip/word-1.m4a": {
+      "fingerprint": "de0309341d7aa9813751cfa470f9dbf8b34fda2aa453e239937b71cd1a61866a",
+      "digest": "e14cf31349921c9bf72c9ca14bf6e14586c16be74190a1a1102c368e00d7df90",
+      "text": "station",
+      "seconds": 0.8,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "bus-trip/word-2.m4a": {
+      "fingerprint": "29f306208f37cc35bc02384e95a9d1d6f75984f9f285d40d0515839f1c89ed37",
+      "digest": "eb81926cd6b46909678e64a4c1c8999fee7f6e19a58f08a8d7435f0e3b3088c8",
+      "text": "arrive",
+      "seconds": 0.72,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "study-habit/sentence-0.m4a": {
+      "fingerprint": "9a12c8ab676854351539a997f74e7afb90a13dca23b952c39f9f6948a504af29",
+      "digest": "97ca8f4b52b55f8b644f35bb55c5a761f5fae465fcf9fd6329a8c646097b5f54",
+      "text": "I finish my homework after dinner.",
+      "seconds": 1.86,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "study-habit/sentence-1.m4a": {
+      "fingerprint": "65896370ac95b4d751952fe077db60eaede24a5d502e4666b493ca40685a1aa7",
+      "digest": "2d63801e51fd41872195dac1ad2cb4196b2cf23fd17b35c2864b8661fdeb49a7",
+      "text": "I check my answers.",
+      "seconds": 1.38,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "study-habit/sentence-2.m4a": {
+      "fingerprint": "5d3e3a061e139cb33c00e25d9771de8a1daf48793c7e3cc73f7d1cfbaaf9ebeb",
+      "digest": "944caa2601d1e25f8b950b0454bf661087ec571a9ddd59b0daddbd4e7ed3fe84",
+      "text": "Then I take a short rest.",
+      "seconds": 1.52,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "study-habit/sentence-3.m4a": {
+      "fingerprint": "01fc00cb1b7b65ac78e011a4a16458b090750c06a2dca3cb1479e6185ce8ea7e",
+      "digest": "83361082fa5da6ad025f51c71c0591c6cd5b7cdb81ad40f429344755cbcab635",
+      "text": "I feel ready for tomorrow.",
+      "seconds": 1.46,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "study-habit/word-0.m4a": {
+      "fingerprint": "17896f971d5e1c881c9e5dc5abc60d23d6e1388ce59b33fdba1907a7bafb64e3",
+      "digest": "8f13df939e23cea225758952373fb9b41ccafd9fa877515aa56da882fa7ab83c",
+      "text": "finish",
+      "seconds": 0.7,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "study-habit/word-1.m4a": {
+      "fingerprint": "05c063dd85896c2f114778a4f6d9db97dae747accd5c8208a04300fb1bcd5cef",
+      "digest": "0d1f10e0a096da25e52846c6bcc56c1a192600c8b5ef30ddfe7764cd2a58d821",
+      "text": "check",
+      "seconds": 0.58,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "study-habit/word-2.m4a": {
+      "fingerprint": "7394fb55fa4e5287464662d3bac3905853ce5e9894416166ebb0726954cab445",
+      "digest": "0bc0db1bc3df4fcbcb7ab453b267683c6ac9c0c8a048a91e1dec8f1e228d0103",
+      "text": "rest",
+      "seconds": 0.68,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "family-reading/sentence-0.m4a": {
+      "fingerprint": "57b46e6191ee993bb188031a1d2ab43739849574e1de62b56935ff0bde5871d1",
+      "digest": "f1e24eac0d3f90ce513e76b80c0c065b5b164c07df5dbe74308a79f37611cc27",
+      "text": "My mother is a teacher.",
+      "seconds": 1.36,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "family-reading/sentence-1.m4a": {
+      "fingerprint": "bb16639052100fb14bc95c9989089ad12c6645e437b1a3e3aa4685db6e057c6c",
+      "digest": "4f924cde6ee4aaf9578e4fd697d8c050548bd526c11dc02f84afc6164a4ee8be",
+      "text": "My father has a book.",
+      "seconds": 1.36,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "family-reading/sentence-2.m4a": {
+      "fingerprint": "339af8554a16f5995296f0cb675d8a658a89e3a1b443694d2f7daaa893136668",
+      "digest": "447a200e0d24301ef4b2c0ea90b8d6765b59095bfb4924693607033dc1216044",
+      "text": "My brother reads with my sister.",
+      "seconds": 1.84,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "family-reading/sentence-3.m4a": {
+      "fingerprint": "912dba8cd7ea4c64f9492456de7b714d6af27848f4a55b7618a565f7222e8297",
+      "digest": "3682668bf2a7a8e0a1b761a7efc5b104b516d56dcf54882a4faee5a63b6c11fc",
+      "text": "We read at home.",
+      "seconds": 1.02,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "family-reading/word-0.m4a": {
+      "fingerprint": "d2bf082d5f3872793b8e42d64135c1099273be0df8d45a1c898346d5f4cd3c4c",
+      "digest": "2c90085234560206f8694e3354d806c56da57eff428be32f6f3bad49d56cc514",
+      "text": "mother",
+      "seconds": 0.62,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "family-reading/word-1.m4a": {
+      "fingerprint": "2a62e914631b749445b8ec4189416e5e68b09274e7842c5662c36ef67209a0dd",
+      "digest": "a84a52e10838356f5c28895ef8bfccf141232d86b519b20406331a05ea41a1b4",
+      "text": "father",
+      "seconds": 0.66,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "family-reading/word-2.m4a": {
+      "fingerprint": "c202e09a640d96880bdac4f61f5aaeda5d15341471603e42d8eb6528b673d909",
+      "digest": "5c7d1638ee793404f7357e7ca4938b7901b9edd882484ed93b29960be3cc70b8",
+      "text": "brother",
+      "seconds": 0.6,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "family-reading/word-3.m4a": {
+      "fingerprint": "a6bf0625d1127430765ff05f7f8ca30ee5204c967b3a314566d46b031cd60dd3",
+      "digest": "1757d69c0258df623147e7c3839bb2bf4ee123445a8091ce5e278db79584cafa",
+      "text": "sister",
+      "seconds": 0.74,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "classroom-day/sentence-0.m4a": {
+      "fingerprint": "e4df23a08269de6861db6ad509d439e7382427e4c7a5d47f7dc938bea00ff586",
+      "digest": "275b8679c7fd352f775b5637419da1f7b5df2b40e05781400813d597703450eb",
+      "text": "I am a student.",
+      "seconds": 1.02,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "classroom-day/sentence-1.m4a": {
+      "fingerprint": "fa856b053a9cf9995ea41d958f0f139b0206213adb8fefc7100efa3e5c6cab21",
+      "digest": "188176fe137cde04b0ae7d62984079db51d804367650dd03e30536d27337ac12",
+      "text": "I read in the classroom.",
+      "seconds": 1.36,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "classroom-day/sentence-2.m4a": {
+      "fingerprint": "0b899f2a9492a1c9e552388c9ca056b0e8a0fdf6d5f4770498bff3576a6b4a0f",
+      "digest": "af31a1e6da934ab918a71daecf9227361ba194dd02616118a2bbb69045677e10",
+      "text": "My teacher helps me.",
+      "seconds": 1.36,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "classroom-day/sentence-3.m4a": {
+      "fingerprint": "84a0f8c3d3e61e2fa0a5493e5aad76107c8d8e35d3140c9163a21dff1360dab1",
+      "digest": "d1be1ff9ce44240031f48d553c162083ef50c8393c43f745aa3ddecf114b3802",
+      "text": "I read with my friend.",
+      "seconds": 1.3,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "classroom-day/word-0.m4a": {
+      "fingerprint": "ea0ce1a11e81609a53dc09e506b98ad60f18f8a1d0847676e6d863a8accc6729",
+      "digest": "c695ad65669a6bf800871c2c3b8cfefa947f0aec7cf120ed59afb4f548578f7c",
+      "text": "student",
+      "seconds": 0.74,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "classroom-day/word-1.m4a": {
+      "fingerprint": "8b499eb542fc837992fd4d5da7046b9f73b415db62d99dd02d79f4564eff72a0",
+      "digest": "59f0c7ab966a9b9d61f4fc8c1d3954431811e94811c9739705cbacf3aa13474c",
+      "text": "classroom",
+      "seconds": 0.82,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "classroom-day/word-2.m4a": {
+      "fingerprint": "b11f97ffcf79982eedbef3ebdf96b5e5fd0c294a3255808274ff445c65bf7ebf",
+      "digest": "9c85fd00756c2948d7fec7c850edaf21e7c21dea74783c04cd8dacf23460344d",
+      "text": "teacher",
+      "seconds": 0.72,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "classroom-day/word-3.m4a": {
+      "fingerprint": "8712945621030470adbdcebb4cd663fbce7bc814dbc3c926ef2c938042998992",
+      "digest": "37be4d5bdad9c7ed60222a140bbc0a312deb7e9dd00d286b4ee0c010d1c68998",
+      "text": "friend",
+      "seconds": 0.68,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "school-bag/sentence-0.m4a": {
+      "fingerprint": "9daad2162ade13bbf8670bdc300247998a27ee177f3ee1e34dfccdc430acc8f3",
+      "digest": "5cc6b0c4917e5ef29b7434e59bb267bec7d5e16be5e4dcbef919a0ee2427c86e",
+      "text": "My bag is on the desk.",
+      "seconds": 1.32,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "school-bag/sentence-1.m4a": {
+      "fingerprint": "dee7bd073ac19b94819f301a77a03197b9ea95fe4efe5ae71061aee45e87df9b",
+      "digest": "c6958a90840b291f5bb936d2cc33486df2522949e9493ea04eb00f6d5416bd4a",
+      "text": "I put a book in my bag.",
+      "seconds": 1.4,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "school-bag/sentence-2.m4a": {
+      "fingerprint": "311d7f65663f51eb75a6be31b27eb773013339bd486eca5621ece124efdee93a",
+      "digest": "51c031b63f9222c260f59f75adacb40d348e09e48fd7d8f44820e5020b14a137",
+      "text": "I put a pen in my bag.",
+      "seconds": 1.4,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "school-bag/sentence-3.m4a": {
+      "fingerprint": "a52ea4af34f8edc5ca143612e2fa299155c990008c24d4f792504d77d15ac283",
+      "digest": "1cf907b396668c341c60c2fc5a6330c333ef611d7469c7e63a70f26921d069ed",
+      "text": "My pencil is in my bag too.",
+      "seconds": 1.76,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "school-bag/word-0.m4a": {
+      "fingerprint": "945ef1797f3b1c78c1fed6a357a04be22203a95566a09c3bb6e77c2a274c55ba",
+      "digest": "76e03218cea3d8ee8833a4822f7ad088133e510549929fec12a065d12008c80d",
+      "text": "bag",
+      "seconds": 0.6,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "school-bag/word-1.m4a": {
+      "fingerprint": "f67109e043c9ee4196d3c88ea0ee0e52570a8a05197b0495c48f3387bffc7d93",
+      "digest": "8d0966c806c4b1229784c30d89ed05e2e5ec49deb1708079f8dad59de007e4d8",
+      "text": "book",
+      "seconds": 0.58,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "school-bag/word-2.m4a": {
+      "fingerprint": "66cdd023d51b82e3c19dc0572741df03d15be0dd1fa8bbe00aee1e3345da67f7",
+      "digest": "70de5abb62ae244ff29a2c111731f781f5b3414130c5d5bf150a70fa532fc0ab",
+      "text": "pen",
+      "seconds": 0.62,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "school-bag/word-3.m4a": {
+      "fingerprint": "c698f3ade09f591392ce10e5cb8e7aaa7de9ae7ad41a433bfbdbebc68da4125d",
+      "digest": "2581e378368c9f6c436aedefaa3d66aade3b3d004c225399408d9e191185dfc2",
+      "text": "pencil",
+      "seconds": 0.74,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "breakfast-at-home/sentence-0.m4a": {
+      "fingerprint": "db19df0aaa328e5be817d4598369d047d69d31319d31a3249c5fd149a1a6fc44",
+      "digest": "275d503adc994c73fda3887bff0e1b73ab7fda04384f36e212c523b249f51446",
+      "text": "Breakfast is ready.",
+      "seconds": 1.28,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "breakfast-at-home/sentence-1.m4a": {
+      "fingerprint": "1c799e9f402a638c6fa16a03f51887b1d2032c6eb6707d2ed6c18818b545c67f",
+      "digest": "8ad934e8ba6a759dfe1b59e497f428b266062649f63c7619836d3fd30a1e0a84",
+      "text": "I have bread and milk.",
+      "seconds": 1.34,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "breakfast-at-home/sentence-2.m4a": {
+      "fingerprint": "5cb27be976910744c024f2263576ae07ecd38433dd61330387d61af0a9cc2961",
+      "digest": "c3c452bb41c48c26947148cba91e7619491758e6d06d6a2f51d9dc5195a612c0",
+      "text": "My sister has an egg.",
+      "seconds": 1.4,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "breakfast-at-home/sentence-3.m4a": {
+      "fingerprint": "fcd68bd2fdc7826bf4e23617d56283e4238e8695cb185f8d9ca059e0dde98d02",
+      "digest": "9005118f471cdf5f0aa66078fce4b4d08c29f01a8be819d42914cea0d6760531",
+      "text": "We share some fruit.",
+      "seconds": 1.24,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "breakfast-at-home/word-0.m4a": {
+      "fingerprint": "e78fd82d31322bc63a9fd791d149d7ab90c9615dee5aa30514e44d20b17fba6b",
+      "digest": "498c52c9856846c60efb4b51a20a5925571e44b6a030792ba3aa72c93a71c05c",
+      "text": "bread",
+      "seconds": 0.54,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "breakfast-at-home/word-1.m4a": {
+      "fingerprint": "31abd4c6fd41b90fb0bd92e465c27a24c041a8d06967300ae323d8d4fed56a87",
+      "digest": "19dfddfd45bb05af7b69cf3d1968a566a24d8153ab7d82a46c823f05cb3dc545",
+      "text": "milk",
+      "seconds": 0.66,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "breakfast-at-home/word-2.m4a": {
+      "fingerprint": "af743f85c28fe8935bc2b4455079ca914f715f2fd486d25546bc10d703ae2506",
+      "digest": "3d6fa55b7a9e9a3092609b38def9cfa195d9c1614a1bb71e12f77d180f921ba6",
+      "text": "egg",
+      "seconds": 0.56,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "breakfast-at-home/word-3.m4a": {
+      "fingerprint": "32de8f8049ea545257f90474f4beb914ef843db542a84b47c56783a8c16d2412",
+      "digest": "4c0d52557a757219759dfb6960f38e738ea58c7f7c53638d5d50e147070d219b",
+      "text": "fruit",
+      "seconds": 0.68,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "park-colours/sentence-0.m4a": {
+      "fingerprint": "1e0f2a9f269aa0409aaad8428ca4c8ffd167bb03ffa045a68a580a6a4d49c381",
+      "digest": "8867285b2678914e5e0ab68b76622da737e079bc67c834907396a10dfcb0b465",
+      "text": "I walk to the park.",
+      "seconds": 1.2,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "park-colours/sentence-1.m4a": {
+      "fingerprint": "c86abb8564edfa62cad0295aa101cc6a6fb51fb5bd34939beca37c1f44cd10a6",
+      "digest": "e784285f3886f28a2d53270214d12ae14def617ec004025eef78d8df3dccdac0",
+      "text": "The tree is green.",
+      "seconds": 1.08,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "park-colours/sentence-2.m4a": {
+      "fingerprint": "dc16710ccc04e443cb00de40c42b0a4314d66a9350c11269691e7638c4199aa7",
+      "digest": "b56d0ba8a4b5164f6d43336f68ce672e99efc2dbe8a93222ad656e3d6d3bff24",
+      "text": "A red flower is near the tree.",
+      "seconds": 1.7,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "park-colours/sentence-3.m4a": {
+      "fingerprint": "f3dc8b5abf40aace81bf8cbdb10b3a4a3b136319a4d6456d25b3a7fd8571286a",
+      "digest": "832cdc4310fa74509876e82ffe64cffd6bf67cbd0d647f043eb4fd3500213faf",
+      "text": "I see a bird in the tree.",
+      "seconds": 1.46,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "park-colours/word-0.m4a": {
+      "fingerprint": "2900ab9ed85745f55bed8dab51d5e5604fce48b17563cd1f27867be8358dbd91",
+      "digest": "32b7334862413ff393f215b78a1d11efd2a7c9ecee0675c5b0ce40368fc0d1b7",
+      "text": "green",
+      "seconds": 0.7,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "park-colours/word-1.m4a": {
+      "fingerprint": "ceb341c051262dc4f922719b6d86fb47410c5750232d83d2d8289cb5568b8962",
+      "digest": "c992fbf73b3bf044e14cf8af262f85c1cd4367665a9dfb3e27e1b45b1af7ffa0",
+      "text": "red",
+      "seconds": 0.58,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "park-colours/word-2.m4a": {
+      "fingerprint": "279e78f0d5aeebf6ec2a30271f7c831c2deb028735764fad14d9cd83dd4ec173",
+      "digest": "c54ef0653a486cf163d0d64f35b0e4f03c10cc333a3e4945c00f06fcfaf50592",
+      "text": "flower",
+      "seconds": 0.68,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "park-colours/word-3.m4a": {
+      "fingerprint": "bad039620905ae9fbedf67c12ea4376983c7af0e5e5d8f58c5183221f86ec067",
+      "digest": "dc77f20df4899e150da7894a121ab0038bbc4a590195a538b23ba33b0c01224a",
+      "text": "bird",
+      "seconds": 0.62,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "kind-neighbour/sentence-0.m4a": {
+      "fingerprint": "9f4843a8bf45cace4de2089bec4c0ccd017622d05a8f3e8030a91488cef4df19",
+      "digest": "eb631ec2556c24afa9a91894a6cf296b6e10724cc6c35f752c2ef63e2fabff84",
+      "text": "My neighbour is kind.",
+      "seconds": 1.26,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "kind-neighbour/sentence-1.m4a": {
+      "fingerprint": "fe8a3cd7d8fa0408167bcd957c15764dee341c362a85ab5d674c92c03be2d269",
+      "digest": "a0ecbe3f5502e91c15aea2a0143b12538f5f36c640e5af2f5457fdc9978de116",
+      "text": "She is always polite.",
+      "seconds": 1.3,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "kind-neighbour/sentence-2.m4a": {
+      "fingerprint": "91e3152813b501a5dee6fcebf6aff974c2f6c4c3b7ac2a5332e3a5c5f367d505",
+      "digest": "2ae19fe49f415f80fe272dd1b6a7a0a2053aa405b9448f267deeab8ff9ba5439",
+      "text": "She is helpful when I need help.",
+      "seconds": 1.66,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "kind-neighbour/sentence-3.m4a": {
+      "fingerprint": "78f68ce0400a33fa751e397aa171d177f57c0618cc4a6e638516923b276dde8c",
+      "digest": "e534c2936c19db87a3ff8e6b9e5b91b32285fe07dff1b7ddc965d4ef719c1b2e",
+      "text": "I help her carry a box.",
+      "seconds": 1.52,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "kind-neighbour/word-0.m4a": {
+      "fingerprint": "55a93c68c486623f17225bbfbcdec66ee78eedb68e35e4a51471179d67907cf4",
+      "digest": "21b22a13e24986c83337875c684952ff4c5b3f36cba943e8b3846e58e5dbe7e5",
+      "text": "neighbour",
+      "seconds": 0.7,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "kind-neighbour/word-1.m4a": {
+      "fingerprint": "31a008879316c46ea35c5c94eab15fb6bd55ac512800ab915e5f8cf45f27dd9e",
+      "digest": "5fe379dfbdd79b7bcb5ddb85c06955fb77d005460198f66cbc62d9c3bd064c32",
+      "text": "kind",
+      "seconds": 0.66,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "kind-neighbour/word-2.m4a": {
+      "fingerprint": "bfe332504b2a33c1d3fbe5bbe61f02765277ba35f4d5aaff57ae6c578b08e2fc",
+      "digest": "d1f2238bc5fa8f50a8237402dc2d63e0f2258c222ad909fd863a4d8630052048",
+      "text": "polite",
+      "seconds": 0.68,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "kind-neighbour/word-3.m4a": {
+      "fingerprint": "3ad85e44145aea98227f3773603382392da8c36baf69c9ef6e6587a010fe5b8e",
+      "digest": "8a2431fe66677eda1af9e33d22acd7f47ace6afd57f00ba17e6b6609237d3419",
+      "text": "helpful",
+      "seconds": 0.78,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "team-game/sentence-0.m4a": {
+      "fingerprint": "270a20b36cbe8499f0d405f09b77916b8e600f5d4bb28093ee758cbc85bd14f3",
+      "digest": "8d02f9bcc63ed0d1f06186ead776678d9365964b80ef419daa272ac4265c25f7",
+      "text": "Our team is ready for the game.",
+      "seconds": 1.68,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "team-game/sentence-1.m4a": {
+      "fingerprint": "5585c47067d79928e464a72f19c792df7dd91e8d34ed88ad469b957fcdc697fd",
+      "digest": "0891beee300bd6ef5d365b0a663c2761b64fd90f2ecd5c119e6eb7fd06dc7995",
+      "text": "Our coach helps us practise.",
+      "seconds": 1.66,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "team-game/sentence-2.m4a": {
+      "fingerprint": "31dab561401533fdfd8b6857351e5d40e2d52e237b4a5d18b7c794c6de2200a6",
+      "digest": "9143a65a1311f7c27b824b37a0bebe17c8eb9d4cd02edaf8c81ba1e2fbfa91a5",
+      "text": "We play together after school.",
+      "seconds": 1.72,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "team-game/sentence-3.m4a": {
+      "fingerprint": "39b2a31de1215e8ea1639d6d4b59e10d02e0325a822f40b890f2b3f0f76a9410",
+      "digest": "91725c0fa04be62861f774d02477e572748f21db309d1886ead57f4017dee658",
+      "text": "I feel excited about the game.",
+      "seconds": 1.7,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "team-game/word-0.m4a": {
+      "fingerprint": "704dbfb8fb856f1acf5c7aefc54e5f0ebcd4269a44a4fabab4be42a806a85fe7",
+      "digest": "699857567cca03bf5e13127fca4c8b2e8c1c029ecff5c30bafaad8da2ad17e28",
+      "text": "team",
+      "seconds": 0.64,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "team-game/word-1.m4a": {
+      "fingerprint": "f164f6f01678804a874a4c8f2c1b25e4772b87f9e18fe59d140264b2bb024fad",
+      "digest": "0d3da19ce6436ba20c5a7fbcfcf261ce0ece72405af34e5fecf97c01e74a5a80",
+      "text": "ready",
+      "seconds": 0.62,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "team-game/word-2.m4a": {
+      "fingerprint": "fabd9238d4afb25800f8bbd170e77c31d48c7caf4508dd8072a7288e940f448c",
+      "digest": "97bfd0c2b99c55898d691c5febd1d8074a4a4adc8c19c8b725845b9c0a7171ee",
+      "text": "coach",
+      "seconds": 0.58,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "team-game/word-3.m4a": {
+      "fingerprint": "81149f52f4e1ccb8e90716f560af274f0958c1a1d59e178e722268b982a67377",
+      "digest": "33c0bd49c7da5d51905588dde044f0509d157370f576578104166e17695fad19",
+      "text": "excited",
+      "seconds": 0.8,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "gift-shop/sentence-0.m4a": {
+      "fingerprint": "895a46365852404a97db38c17f950031b11c9073eaba11416d2adfc01fda7dd6",
+      "digest": "bd778d8e48005d5c32ace185cd8f7da9c72ff86d652484d3d6dd0b7654b1d040",
+      "text": "I go to the shop with my friend.",
+      "seconds": 1.68,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "gift-shop/sentence-1.m4a": {
+      "fingerprint": "c36189cd321ab7ab50d6f7784141f47ad2b2b1227de3b2fbff6a91e14a13d290",
+      "digest": "299eace917688376f4c3c9eb36f4dbf7c7303645bd8f6dc08cf2d93c227cd8d1",
+      "text": "I want to buy a gift.",
+      "seconds": 1.26,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "gift-shop/sentence-2.m4a": {
+      "fingerprint": "26a7897d688c5ca43cf0e751bdc914596f59d2b1e2ac89b77980ad5683f691c5",
+      "digest": "7be27fd879f08c0590e4cccaa0b3eac01699cf1a77e3f200d443f3f3e5b0b565",
+      "text": "The price is ten yuan.",
+      "seconds": 1.46,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "gift-shop/sentence-3.m4a": {
+      "fingerprint": "4b5800b2bd8bb22405ddc17c37d526bbc8a271746ddb01952437877fe72949df",
+      "digest": "df707ced29e4bf1035ba14294c8b5862304da65ddc6b03720bf17fed552d96d1",
+      "text": "I pay for the gift and say thank you.",
+      "seconds": 1.96,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "gift-shop/word-0.m4a": {
+      "fingerprint": "b1354785786bd07699a29ddfd81210c14247233e70eb42f20e631076dbaccff3",
+      "digest": "39b2f78ff607a67c0b53a3dd55280ef199b736f1cb9582f937e4bd8acad1c556",
+      "text": "buy",
+      "seconds": 0.6,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "gift-shop/word-1.m4a": {
+      "fingerprint": "7b82ed57d97f15979a5126ee0e9e92e59b69bee0652e2681c653f5bf3020eb99",
+      "digest": "6fe00009cbff90d2d0b00cfbabe43d9c0adac84e193bafcb49fb7e835905a598",
+      "text": "gift",
+      "seconds": 0.64,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "gift-shop/word-2.m4a": {
+      "fingerprint": "2be8e417627295238d23eafbfd295fd6b30c55c5e211dbc12c6b3371c075c61d",
+      "digest": "7646c647e68946358edb68ed2700707a8f3afae409d436fb14831adc4c620630",
+      "text": "price",
+      "seconds": 0.68,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "gift-shop/word-3.m4a": {
+      "fingerprint": "c013984fb884c96b182651416e57981c925e90b03e11d7f2162edac364ff568a",
+      "digest": "2f6c3492babbf5b9b0981645bc6e797a39416fb5da6639cb74eeac5951b106c5",
+      "text": "pay",
+      "seconds": 0.58,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "museum-bus/sentence-0.m4a": {
+      "fingerprint": "a790e6b86ef388d095556fbcff3a93b29ca3ab92464dfbdb9e2a960f2f91cfe2",
+      "digest": "f86a43045b833680393feea2cb9d82c3a7e11c53b317429d5a0372ad663faa8d",
+      "text": "I meet my cousin at the station.",
+      "seconds": 1.72,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "museum-bus/sentence-1.m4a": {
+      "fingerprint": "15adc9f3e3c9814ddd6ac3ad791d7cd1fe85c132a1bf31860468d87f9bccbdac",
+      "digest": "ef71c692261c9ba0151d33356dcb7e5e476a82c42b627a7a2ef5ed6e48032806",
+      "text": "We wait for the bus.",
+      "seconds": 1.24,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "museum-bus/sentence-2.m4a": {
+      "fingerprint": "4ac15106b9309d1c112c7739b13e522a133b741dd2cf9498d45a25eadeeee1fc",
+      "digest": "cb6f2300d4b1d3dd9e44abf33f5bbd4fdaacd255ffe5c8dc0251104a2d65bd96",
+      "text": "I show my ticket to the driver.",
+      "seconds": 1.72,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "museum-bus/sentence-3.m4a": {
+      "fingerprint": "f2e48dd32d3228fb592b5299719be6f931386ca96c836de6dba4d076a31a646e",
+      "digest": "a753c6ae92a6dc8227f696d9b4ea423ef926642cc57f3229468fbfa3eb903a9d",
+      "text": "We arrive at the museum at nine.",
+      "seconds": 1.64,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "museum-bus/word-0.m4a": {
+      "fingerprint": "de0309341d7aa9813751cfa470f9dbf8b34fda2aa453e239937b71cd1a61866a",
+      "digest": "e14cf31349921c9bf72c9ca14bf6e14586c16be74190a1a1102c368e00d7df90",
+      "text": "station",
+      "seconds": 0.8,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "museum-bus/word-1.m4a": {
+      "fingerprint": "b4cafd6842edff2237d8a77359b2bd057707f17b0b75e17465a7adefb4ecddce",
+      "digest": "f0a127efb81a6d2ae9d7160e9feae8c66d9da495157db71a96474357b95ad09d",
+      "text": "wait",
+      "seconds": 0.62,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "museum-bus/word-2.m4a": {
+      "fingerprint": "a434946a1d846894d9705aab4c4d9dbb629d4cabfcf857351baecfd4d55d8d59",
+      "digest": "7b1aad3f49a4c3181cf8bf4c61ed05f1d556e554316b04750c2afc74228e87db",
+      "text": "ticket",
+      "seconds": 0.7,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "museum-bus/word-3.m4a": {
+      "fingerprint": "29f306208f37cc35bc02384e95a9d1d6f75984f9f285d40d0515839f1c89ed37",
+      "digest": "eb81926cd6b46909678e64a4c1c8999fee7f6e19a58f08a8d7435f0e3b3088c8",
+      "text": "arrive",
+      "seconds": 0.72,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "nurse-role/sentence-0.m4a": {
+      "fingerprint": "fc3272682bf4935e02f0b133b59bcfc0751e1e650597ef934e46c4b453aea0c7",
+      "digest": "d753173203f16a6e6cbfbc05dc18971864fc06bc5682ae63d12c9609d92bf2d6",
+      "text": "My uncle is a nurse.",
+      "seconds": 1.36,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "nurse-role/sentence-1.m4a": {
+      "fingerprint": "01e9ff0d5ac8eb88d1cd2fb371135d181d25ec157b80ba3cf0a88045550d5fc9",
+      "digest": "380ac5abd8c8477620cbf7e45ac67827065c331cf3ce4de7009bfc8f699af91a",
+      "text": "He works in a hospital.",
+      "seconds": 1.4,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "nurse-role/sentence-2.m4a": {
+      "fingerprint": "08ffb5033853e3ed32f9e124ab128f422a7d31a38c1e4ba3dafab7f67d6dda26",
+      "digest": "767ea1f4e4617cf93c1029d4c64cbe4a7c2147617b406f505c61273ebc1cfc34",
+      "text": "He is patient with children.",
+      "seconds": 1.66,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "nurse-role/sentence-3.m4a": {
+      "fingerprint": "c204625420065c9e0f81c0d2f0e5703ae1c1f7eed90c4453233f9425b9e0599d",
+      "digest": "6f4707349a514804936b42eab12f3f530be655222a3dcfcf1436b5df8901e102",
+      "text": "I want to be helpful like him.",
+      "seconds": 1.62,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "nurse-role/word-0.m4a": {
+      "fingerprint": "b2f8ce59c11190d638cde2d6c7cd293fb7d22021df813558d6dba9ed8a4480ad",
+      "digest": "5fc6d23df2db79af23eff2be810ed5c813563c76346f12d3a26c11ceabcd743a",
+      "text": "nurse",
+      "seconds": 0.68,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "nurse-role/word-1.m4a": {
+      "fingerprint": "6d0d4d093ee52f703178f0edccc678e9a9b0886e2f529a0ab1186ca7c0b82e1b",
+      "digest": "f8860c49158f5f4fad1a51ed96bac8dd23703128cd65229ea96d4d621d5e5335",
+      "text": "hospital",
+      "seconds": 0.84,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "nurse-role/word-2.m4a": {
+      "fingerprint": "2b20a8037309fcf3de3d87a264aba07edaf8179a2cb391a35d5d31d6b27c405f",
+      "digest": "b1ff4000925a5342124bd5616dd41f138612e9f04d17c3a62b6d70412322c516",
+      "text": "patient",
+      "seconds": 0.74,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "nurse-role/word-3.m4a": {
+      "fingerprint": "3ad85e44145aea98227f3773603382392da8c36baf69c9ef6e6587a010fe5b8e",
+      "digest": "8a2431fe66677eda1af9e33d22acd7f47ace6afd57f00ba17e6b6609237d3419",
+      "text": "helpful",
+      "seconds": 0.78,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "health-walk/sentence-0.m4a": {
+      "fingerprint": "2334767894924eec96fa4578e5ba6dacdb0958404477a87e31d01a09f491c036",
+      "digest": "08a27f9efe85fdc319503d3b5c9c04b2c1e5739e3711ac597570ae721be5bf3c",
+      "text": "Health is important to me.",
+      "seconds": 1.48,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "health-walk/sentence-1.m4a": {
+      "fingerprint": "8c32ac465fc184fa9cfef4b9c08f7280e64c1e0df290f608d5be6e72ec1ac431",
+      "digest": "dc8e998733681413d433b65d5cc3fc15d80e3a3eff4c6f2e7e14f6b878c93540",
+      "text": "I walk every day to keep fit.",
+      "seconds": 1.82,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "health-walk/sentence-2.m4a": {
+      "fingerprint": "4f3f62c5513797f4317ed93720a131d7dfe289349a464d4b86ce4110018d353d",
+      "digest": "d0106cae351c46859f1997989f7e559d6dacc4582550ce6004773ea4497ca3d5",
+      "text": "Walking gives me energy.",
+      "seconds": 1.48,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "health-walk/sentence-3.m4a": {
+      "fingerprint": "cd4d816e5999ab6b1018240af202755def393b6506984aff92400edcdf461f01",
+      "digest": "f7e7741ea9a58d9ee18d3796ba00bbf7a4e1e5d1293b019dc2369cb0d3d19125",
+      "text": "I take a deep breath after my walk.",
+      "seconds": 1.86,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "health-walk/word-0.m4a": {
+      "fingerprint": "7704834a8e2e71e492d01bb68937ca40d441bb362e53d90d094be0cb8dd9fbf5",
+      "digest": "3a547ce5caefeab1069eedeaaa48e29135126c2df83df6803eab5f8df095dd61",
+      "text": "health",
+      "seconds": 0.62,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "health-walk/word-1.m4a": {
+      "fingerprint": "a02c1761b22fc69d10e94be8a7fd1e9729ac2e162987863b80c141a182f44e55",
+      "digest": "09dee9e6f0ccd1fe1d81c7de4e25cadacb8045f6bc03dae29008ef368b99f155",
+      "text": "fit",
+      "seconds": 0.56,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "health-walk/word-2.m4a": {
+      "fingerprint": "90f6bf67e50b8245d4bdb88f79006a4ed9f406921462165eb8fc546bbe162f68",
+      "digest": "b545ecd0aa9b3b8fe73a5cf54e462254ba275b6637e6397ddf539491d2711de0",
+      "text": "energy",
+      "seconds": 0.74,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "health-walk/word-3.m4a": {
+      "fingerprint": "6141e4e40bc91ead80d5b025938e04794be0a76ebe34bd27bb0e1230e4db3030",
+      "digest": "ca28884d3515e5b4c9d4d48834067af7d84370286d6c01ac27ec5df8b5565467",
+      "text": "breath",
+      "seconds": 0.66,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "salad-lunch/sentence-0.m4a": {
+      "fingerprint": "7a01c19ba06d9398b523effe7132091e93d61e2106db62ff36f9d71747e986c8",
+      "digest": "d8bfbc09e26e46797ade39f5a582b6fe690819f37364f7e4ac45a3476539ae15",
+      "text": "I put a bowl on the table.",
+      "seconds": 1.48,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "salad-lunch/sentence-1.m4a": {
+      "fingerprint": "0bed63f7f540caba4c636537221169eedb03b65d290f8b1b7b075634e448c672",
+      "digest": "83d348b05612ba5e20c9195b24199f4638f266c2f540c680b5987005dcd2f2c1",
+      "text": "I cut a cucumber into small pieces.",
+      "seconds": 2.12,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "salad-lunch/sentence-2.m4a": {
+      "fingerprint": "d2eebe54d12a64044b02b3776f75bdbe2727d153db11b7659c9cead42d79b948",
+      "digest": "1e80c8c1b18644767aa173c316fbf50c9a7f7865e2eac0ca48b39ed5dbe3a76a",
+      "text": "I add some cheese to the salad.",
+      "seconds": 1.66,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "salad-lunch/sentence-3.m4a": {
+      "fingerprint": "6bc2fbfef79b972974ae532a753c02d3e7d29417458323e912d7db36244830bf",
+      "digest": "e40b8ff36092e8f5aa8bbccfc30ff4b1145c6149d7165c7b004c622992310028",
+      "text": "We share the salad at lunch.",
+      "seconds": 1.58,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "salad-lunch/word-0.m4a": {
+      "fingerprint": "efe8040f0588bc60115a5bf1b1f3c15d04ce557c1e54e576e65e909609a3924d",
+      "digest": "1560c07d0068e964860348e527c96ce0ba3c2da458ab215ae48e4092e34c1d1a",
+      "text": "bowl",
+      "seconds": 0.6,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "salad-lunch/word-1.m4a": {
+      "fingerprint": "0ab1b20c8552a3d0214d28c3c305ec2d105ecca2dcf167c803144d8c226f7cf1",
+      "digest": "fec7f886c497e36afe3d425b822e6c8b49b6a58800b1c6562d27daca2886d0bf",
+      "text": "cucumber",
+      "seconds": 0.8,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "salad-lunch/word-2.m4a": {
+      "fingerprint": "1834d112a7a3f02c02d42b12f066ca2eb11f3f08e58ae6c21f2fc533bea5250f",
+      "digest": "108276403ba595a91754f1cb87d8ba07c2333c4e94add06dcd3e1959695fab14",
+      "text": "cheese",
+      "seconds": 0.7,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "salad-lunch/word-3.m4a": {
+      "fingerprint": "407de3c464655ba2cbd0a3b2a15aea5d46ecffe1db96ff97bde73435bdea4766",
+      "digest": "824bc165d087d81be612599b3b4d4d8db8a486ed136f9d99682cc8bd316d052a",
+      "text": "salad",
+      "seconds": 0.68,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "recycling-actions/sentence-0.m4a": {
+      "fingerprint": "91ead53853a749dd89236ae685934830715add2ba25d59a82d2e447f239f47fb",
+      "digest": "ef76061ad14d1d582dd20434633e767d5fbf72e68bee3f146604dd1a2f4f0c1c",
+      "text": "We collect rubbish in the park.",
+      "seconds": 1.68,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "recycling-actions/sentence-1.m4a": {
+      "fingerprint": "ed6835677e422346418cd027ee5adb373c0fcb8e70ed3aef008a4a24fe03f33d",
+      "digest": "f0347db617ba82f20be2474c88cb49b20b4e37f720bfb05077529091af806a60",
+      "text": "We recycle paper at school.",
+      "seconds": 1.62,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "recycling-actions/sentence-2.m4a": {
+      "fingerprint": "f85f2b996d0561a3e229e8025b6f16dd17bc861061ea453aadc75bd0f9ac6e5e",
+      "digest": "ae2c31d7fd7a09f990b1a880e97d6d5cb0b9ce7300389c6a806277625fe00c36",
+      "text": "We use less plastic every day.",
+      "seconds": 1.8,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "recycling-actions/sentence-3.m4a": {
+      "fingerprint": "ae89e4ee941e645debd0b22620629cd6c7fdb02823142f965f792e767482dc0a",
+      "digest": "2f272c297b6230a1a16023d92b067fddf9e31bfc148057f3dc20a1aab3fefd58",
+      "text": "These actions help protect the earth.",
+      "seconds": 1.82,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "recycling-actions/word-0.m4a": {
+      "fingerprint": "66de527444d4f7a2d83c238bc54c6aa248394f623f6fb1596d5e9bb3beb0c7ac",
+      "digest": "1e1dc359029fc6219edb8ef9f0852ed78129f0b35ac002cba958a9eb8b4bf0ad",
+      "text": "rubbish",
+      "seconds": 0.7,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "recycling-actions/word-1.m4a": {
+      "fingerprint": "954a2463d8e73fb43c2a9a6b093540862faff999912403df5dc5cb2ce3113758",
+      "digest": "1b81c29e4b442bcbe9d1446cd107e1d64186d40e609e53e33894c4261aca58ea",
+      "text": "recycle",
+      "seconds": 0.88,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "recycling-actions/word-2.m4a": {
+      "fingerprint": "d3ebac46378fc8918eef572e6ced54e2fa17e63febb75f927b3d3945d646e931",
+      "digest": "f561423e70a7b974ec2a45aab0a4d2a163a4390e8f2a83bb92bb555de0a2dbd4",
+      "text": "plastic",
+      "seconds": 0.8,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "recycling-actions/word-3.m4a": {
+      "fingerprint": "e35bef44b4dd993d57b41333673801692c7f961a8f19b21f1f7b174d85a4c767",
+      "digest": "c5b78c62377cd928d7688ff586ab7dc056147e963fa56120bab1bb6d41fcd04a",
+      "text": "protect",
+      "seconds": 0.76,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "laptop-learning/sentence-0.m4a": {
+      "fingerprint": "2d9c03e3449529959db472a0cf1ffa2c5094ef0429feb8db5d0f60842758cf3a",
+      "digest": "9ff9df262f30e49f1843d2e921a3140f7f2521c7e3db31145fb415998e336612",
+      "text": "I open an app on my laptop.",
+      "seconds": 1.58,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "laptop-learning/sentence-1.m4a": {
+      "fingerprint": "0187ef799a5caf820d03cc032e617551484aeac8634346e4556581ceac23d9c8",
+      "digest": "6998f3b6e481539cadbcbedcd9024e92cbdcf73afdba6ff7f821332feb34137b",
+      "text": "The app shows a video about the ocean.",
+      "seconds": 1.96,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "laptop-learning/sentence-2.m4a": {
+      "fingerprint": "313f452fa612a5d47e859db83bbf599f0d8b1558e995d98a35d351d9907494f4",
+      "digest": "e6d26a583682d1c05d118231ab99d4850d5f746f3d7a3aabac3a8d4d7c8d6d48",
+      "text": "I use the keyboard to write a note.",
+      "seconds": 1.82,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "laptop-learning/sentence-3.m4a": {
+      "fingerprint": "c9a0c0120aeae399b73e69a4547a1abdf3ad3787eda63e82ad485857ac430f57",
+      "digest": "1eef15621b28461d31ff9ac671475db201b770292456779858f738e02535132b",
+      "text": "I share the note with my class.",
+      "seconds": 1.72,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "laptop-learning/word-0.m4a": {
+      "fingerprint": "0ce26cea98f944a6a8e88b85f0c61f4f4867714dc9a9c4766d21fb90679e1aa3",
+      "digest": "d7fcfa65b9e5b8f34ea3ff5240f2910b96aaa49ac1400f94a55fc01545488154",
+      "text": "app",
+      "seconds": 0.56,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "laptop-learning/word-1.m4a": {
+      "fingerprint": "89bc60bdcbcd8e06a55caae0add06bb4cb0dcb5a86dc883d048ee739683a1697",
+      "digest": "e10329607ed9718905c02f6b9b520ad768cdb758c79862510f77290bc8c29fee",
+      "text": "laptop",
+      "seconds": 0.78,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "laptop-learning/word-2.m4a": {
+      "fingerprint": "505976cb2c8371d59ace6321a48c2c8d5f29c5f344c148c2110b125a8e77b881",
+      "digest": "5398e0463e58e98091365106f9627c4a27259521e02bb4a85267fac4d66f9d8b",
+      "text": "video",
+      "seconds": 0.66,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "laptop-learning/word-3.m4a": {
+      "fingerprint": "138350f3f99332929d446d306fbd90e9e90de6f8b47820b01bd160b42e06766e",
+      "digest": "fe57458baccb3479a9d9f242f7c5897fef9595fc748289adbb5ef1bd6e1e20cb",
+      "text": "keyboard",
+      "seconds": 0.56,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "dictionary-notes/sentence-0.m4a": {
+      "fingerprint": "b8a215b44ced6fb72ce316aa5cebef55d2c04a53ff7df248b4b699f8b1317ab8",
+      "digest": "4e664bdc7a0f233d58325e76eea89715a693088c1729b72256120b2a54b584c8",
+      "text": "I open my dictionary.",
+      "seconds": 1.5,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "dictionary-notes/sentence-1.m4a": {
+      "fingerprint": "74accb9f64b5c223df6fcfa76976490b105b4cecfd513bbda95803ccddc182e4",
+      "digest": "6d5112e994026f7884009a2648a7283c2383b64812337d47c58f0b0938600ecc",
+      "text": "I write a new word in my notebook.",
+      "seconds": 1.76,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "dictionary-notes/sentence-2.m4a": {
+      "fingerprint": "d124f1115144359f6bb95083acc312429543cb157dd3d04b220bf6b00c2404ce",
+      "digest": "23216450d418ef4a53da954b11777e253a7251a3c4b8ffcfd5d0666d646bc803",
+      "text": "I read the note aloud.",
+      "seconds": 1.3,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "dictionary-notes/sentence-3.m4a": {
+      "fingerprint": "d6f79a22c953ceeade9947e8b266be3de4e91b1120060647f224bb3e21c341d7",
+      "digest": "7bc354de644d0ca77f924e36dd3b526a5459c6e5a781bc91981089a6a53b2bd1",
+      "text": "Daily practice helps me remember the word.",
+      "seconds": 2.26,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "dictionary-notes/word-0.m4a": {
+      "fingerprint": "466dfce1292297e36a608d7fd141ce086392a6e99ad6905ffb9e671f83be684e",
+      "digest": "e7c15967603fb8fa2b34b812d84fad4551993e831bb37308e948a626c8a1162d",
+      "text": "dictionary",
+      "seconds": 0.84,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "dictionary-notes/word-1.m4a": {
+      "fingerprint": "412b5e865af6588db902f4a897d9ab13b452e132d4341ee7b7e6712f420c2a19",
+      "digest": "c4af59e922dc7aa5f5f6672dd7526f10b8283028c8a623ce4c2b5f2b2a76b67f",
+      "text": "notebook",
+      "seconds": 0.78,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "dictionary-notes/word-2.m4a": {
+      "fingerprint": "d1571cc5a099178d8924d51ed9fafda3d4b49a09799aa33a695f9cc6bbd5387a",
+      "digest": "209b130842423fd24bfc5a95ddff1aeeb4926dac568b6d40b97b02859b919981",
+      "text": "note",
+      "seconds": 0.62,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "dictionary-notes/word-3.m4a": {
+      "fingerprint": "b3f7b634da88b41f20f6206911b823f87a996a74c7621162d14bec48fedfc040",
+      "digest": "77b09daf3b7d2991837c8bfcfb0f6d49ee5ce7a5a6543c5f89fb3a9d562c9601",
+      "text": "practice",
+      "seconds": 0.86,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "team-play/sentence-0.m4a": {
+      "fingerprint": "9e1019cf766c82c49b6ac1d9200ddabce3e602ebab0f3171ec1a684d56586bda",
+      "digest": "b3517c47076509b9388e6186830af4cc627ea1070a164f3115786317dfd153c3",
+      "text": "Our project is a short play.",
+      "seconds": 1.72,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "team-play/sentence-1.m4a": {
+      "fingerprint": "b41edeea25bea4a9cf1a4c0050fa69e5113bd05bfc9f7b942a2a80661f0f66f9",
+      "digest": "cda118109b2013ef2cff2448cb4a23ca7c243930cb3b02cdb6b915a023463469",
+      "text": "We make a plan together.",
+      "seconds": 1.42,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "team-play/sentence-2.m4a": {
+      "fingerprint": "b43a6f973a3a7ab1a1916a05af0e80b5ea93dc1a9f15a12675bbca6215fe5b36",
+      "digest": "f773abac6bf42850798ea90246e2f984190d7f954f590d235e5f6ca0eacf2338",
+      "text": "Teamwork helps us get ready.",
+      "seconds": 1.62,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "team-play/sentence-3.m4a": {
+      "fingerprint": "95a0464cd025cd6e163fb7e9e9305296dd0c5574f261f77160c5f0b4630741f3",
+      "digest": "ed7561234fd163fc21cf6b53de7108c05a6daf413314422719e3d90443895ea7",
+      "text": "We perform the play for our class.",
+      "seconds": 1.78,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "team-play/word-0.m4a": {
+      "fingerprint": "7337f282be61f39849f4d477af8a18369873207fca07c1648d4d6caf5ef85dc0",
+      "digest": "fad74d1ad373fe3e73e8c27e5c92befc1f8d315bcb774e754f4e0098fbf50103",
+      "text": "project",
+      "seconds": 0.76,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "team-play/word-1.m4a": {
+      "fingerprint": "b37e56da39d4b96774694825fb874aa8e60a56ec9843d751dd1e6def9ab48689",
+      "digest": "48439b39764001831815db126489cd10ec9faaab8367e4681ae4c9197979d4c0",
+      "text": "plan",
+      "seconds": 0.64,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "team-play/word-2.m4a": {
+      "fingerprint": "39a62d0958b77eab65805565de82193552f6587b056f0ae616d90f55c802953a",
+      "digest": "0b182c2f86061d6d2c1f387e433ba66d7aa3a40609e7f35fd5fe3129a2752f9b",
+      "text": "teamwork",
+      "seconds": 0.72,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "team-play/word-3.m4a": {
+      "fingerprint": "5987c69f16423bbd0725b3aa075aea9b42190955a8a328fc9cde74e4adab501a",
+      "digest": "8de2e7de5860a7ceec5fc6cbfb58bd4ee187a8fda1bdab16feaa23b5d95418d0",
+      "text": "perform",
+      "seconds": 0.8,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "whose-bags/sentence-0.m4a": {
+      "fingerprint": "7a84a8867abd692c3faea53bdee5b050545e64f2120912a5c5a185993391f106",
+      "digest": "dff0ed7c923ce32f0620c0bba1fc7bd7477dbccb941887ff19e1935073bfed99",
+      "text": "This blue bag is mine.",
+      "seconds": 1.42,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "whose-bags/sentence-1.m4a": {
+      "fingerprint": "d01827681f4d3e16a16da4822567cc3b19031cc85fbe9f7f5f625a1f4a5773ab",
+      "digest": "c031ed56937686f9edd3c691701fa44f8d935eeb7d5da1d66937c73d7bdd60e5",
+      "text": "That red bag is hers.",
+      "seconds": 1.42,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "whose-bags/sentence-2.m4a": {
+      "fingerprint": "978d90dcb6d8edbb47c7c4d28fd0a897fc3ee5c16d7a1c11db6a701b4bbbf638",
+      "digest": "2ba0668b244023654c056510f360cce939cea0898002be64ee988f8c42204d37",
+      "text": "The big box is ours.",
+      "seconds": 1.46,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "whose-bags/sentence-3.m4a": {
+      "fingerprint": "c6000b55c57f8872290050079fc801a34aef5177b4571e8901e12352a6f33d64",
+      "digest": "de08a52fe46df937f45792d8a226ff14ad472dbb68ca3f98b0ad2e53c14c7e87",
+      "text": "Is this small bag yours?",
+      "seconds": 1.5,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "whose-bags/word-0.m4a": {
+      "fingerprint": "701b9436c657afe9672379d910d200f109054e167d2e46811ace088df233f1e4",
+      "digest": "c328978435818b9f960ea2802d66ba0ac4289f61776750a4d33ff54d894cdfcf",
+      "text": "mine",
+      "seconds": 0.6,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "whose-bags/word-1.m4a": {
+      "fingerprint": "74bf029c0f33bf46037741126e2952df75ec7bea5f72d0df882a518d5a16acf3",
+      "digest": "723dac712a6ad7fcfa193035cd7375d37767c7d8fd6da473518fe7a9e5c12832",
+      "text": "hers",
+      "seconds": 0.68,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "whose-bags/word-2.m4a": {
+      "fingerprint": "434917dbcfe9a25188a873a8b324ef2ec81b7d6c241f61191055784e94260221",
+      "digest": "c509f1eaa1ac8fa26b73c4c1969ce403915f86ed69ea9b21cb3e3be7c85cd78a",
+      "text": "ours",
+      "seconds": 0.72,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "whose-bags/word-3.m4a": {
+      "fingerprint": "bfd0ea1a833512c16898c569cbcdfedfe1342dbcba67c0c01b08db3e27f2d039",
+      "digest": "6ba1e852a99663a85e7e0d117e4ada067fae6a270044f05412541be06d8fc56e",
+      "text": "yours",
+      "seconds": 0.72,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "packing-trip/sentence-0.m4a": {
+      "fingerprint": "b95e168826aa11973351b1bcfacb03f60b99bea238bd19af33de29559da7ceab",
+      "digest": "790d36eba2032e7cca549b65d46fda2d90bdbd2f34d52ab89273b34a2c44a9e5",
+      "text": "I put my passport in my bag.",
+      "seconds": 1.58,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "packing-trip/sentence-1.m4a": {
+      "fingerprint": "cb107ae919a7ff4452b5ea883ec067009bbef3252cbca4ecb52af7434e8e0415",
+      "digest": "c46f874cb278b69228167f112bda05b989bbe6149488f4f43f2dbd5f9eb85662",
+      "text": "I put my wallet in my pocket.",
+      "seconds": 1.68,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "packing-trip/sentence-2.m4a": {
+      "fingerprint": "918b4abb4f6a02c01f0f267d66cf991288a0a18b46cb3b634154e2e69b789b7a",
+      "digest": "64eec1b8b255285ec6b48982246a07de52b0369a17e5621726da695a0b46768b",
+      "text": "My key is in my pocket.",
+      "seconds": 1.54,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "packing-trip/sentence-3.m4a": {
+      "fingerprint": "5b3133f8e1593d5135b6aa8a0e8ebfae2558c80eba8686b9c573dd410256a586",
+      "digest": "502d3e86875e9d87c49bb5dc2d75e313a76083084366dd3bc46fe2fa04b62e36",
+      "text": "I am ready for the trip.",
+      "seconds": 1.28,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "packing-trip/word-0.m4a": {
+      "fingerprint": "a0cca647fa2c3e795e32cf5b95042cca4285b8533fe34240f4c9663ac37c8647",
+      "digest": "7b4511b8853e5b9da4395dd7f8d0e481c356153290e9b4a53e9ae96d20109ba5",
+      "text": "passport",
+      "seconds": 0.8,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "packing-trip/word-1.m4a": {
+      "fingerprint": "375781b85f872ac1bec01e563055d026e475cf5f9ac38c6861bc916e432e9e41",
+      "digest": "1e46491d20b78af4fe3f26fedf10889f737edbd23223676bb0ebdd48d4137549",
+      "text": "wallet",
+      "seconds": 0.7,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "packing-trip/word-2.m4a": {
+      "fingerprint": "470183ad68d0dabe9e926a4857c7698729298a5359cb6040f366a60a09599515",
+      "digest": "82ea09cf4eb6275ba595e71844e83808b1ee50524fb763dd63a1bf4469c627bb",
+      "text": "pocket",
+      "seconds": 0.76,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "packing-trip/word-3.m4a": {
+      "fingerprint": "4c190f459686c2b34818c8f31cc06b265a9b927f413ace297c3b12062e84edaa",
+      "digest": "427de0788bfb03ce6b60779c3ce3f3f3281323d5fb7daba695aeacbdba36ff1f",
+      "text": "key",
+      "seconds": 0.58,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "speech-confidence/sentence-0.m4a": {
+      "fingerprint": "2a82ac1924259e2a97c48d7432f6a951fcf6e88803c42c2a44d7e0299bc9cab1",
+      "digest": "2e5787ca92c133459d65b4e40b2c6cfc64289ac0b11b400872ecc6f414e87a00",
+      "text": "I feel nervous before my speech.",
+      "seconds": 1.9,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "speech-confidence/sentence-1.m4a": {
+      "fingerprint": "4c3daa9518eff810c6b513191d284f6b6332fbbb64a50d334ac6045cf3adb833",
+      "digest": "6a29477571009f698029edfecd4e151eb5f516a41c6438025e5e1a81e7cf6372",
+      "text": "My friend gives me courage.",
+      "seconds": 1.54,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "speech-confidence/sentence-2.m4a": {
+      "fingerprint": "721d1ba036e6b9bd16f840dc0569956e976abed7f3c5a31e05167c87376815fb",
+      "digest": "26111e306ad931944e987bcbaeeb6b91b29ea59ea885f6436cac9565a823d7ea",
+      "text": "I practise with my friend.",
+      "seconds": 1.5,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "speech-confidence/sentence-3.m4a": {
+      "fingerprint": "db9270339b4a2cd9c2e1d8a0a88208036ca64a9b53465cddd3deb0b470eaf259",
+      "digest": "236042e4cca3095b46b17882a9c941338af051841366760f3bb0626bf0e36931",
+      "text": "Practice gives me confidence.",
+      "seconds": 1.74,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "speech-confidence/word-0.m4a": {
+      "fingerprint": "22e0eb0338b4cd6b353738d414e9777c485ec53e9cc85fbbc91874e21643ad93",
+      "digest": "692700d9ee3e92bb502bf4a7c19d8366167867dc6503fde5a1d67b3df0fa8c9f",
+      "text": "nervous",
+      "seconds": 0.78,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "speech-confidence/word-1.m4a": {
+      "fingerprint": "50c256d34ebb1580732eefc1cbd88f2ec1ab601d470588ff6f43db9a441ed225",
+      "digest": "d0a0023d1fe36f79c4a434237d616d669f78b697ab65a992e9e862294e0ae09f",
+      "text": "courage",
+      "seconds": 0.7,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "speech-confidence/word-2.m4a": {
+      "fingerprint": "b3f7b634da88b41f20f6206911b823f87a996a74c7621162d14bec48fedfc040",
+      "digest": "77b09daf3b7d2991837c8bfcfb0f6d49ee5ce7a5a6543c5f89fb3a9d562c9601",
+      "text": "practice",
+      "seconds": 0.86,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "speech-confidence/word-3.m4a": {
+      "fingerprint": "e2e34d7d0204fe4cd693c46da2d05524d417e990ca5fd5db4c874d88dee3c316",
+      "digest": "e21d014dc5a512a6b2e85c107ab8d802474e094e0ad249e3a46f4fbcb42430fe",
+      "text": "confidence",
+      "seconds": 0.92,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "word-help/sentence-0.m4a": {
+      "fingerprint": "64bee0bd54fb9ec390d82cfdaa7c49207b7b48fcee047ead34909499bb5e40b1",
+      "digest": "551b1adc9998dd7fa19330a81cd8d23c2e445ea94c137ff622df982978f24a92",
+      "text": "I have trouble with this word.",
+      "seconds": 1.54,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "word-help/sentence-1.m4a": {
+      "fingerprint": "10e4469b892f70a63cd870fac08b7526aac4d0c28ff8649ed0cadced7a32c33e",
+      "digest": "03da459e390d8f6251993bbc1ce5dd9465955ee11499eea604c557b39bc83045",
+      "text": "My teacher helps me understand it.",
+      "seconds": 1.72,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "word-help/sentence-2.m4a": {
+      "fingerprint": "7432ef9983d4c3fe051380b4ebaf36b5b819bd7b0797e001447f4aceca026227",
+      "digest": "e5c8244dd2be2743f505d44eb003727361fbb22e5ed35cea973eaa6b8d4e0964",
+      "text": "I suggest a short break.",
+      "seconds": 1.42,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "word-help/sentence-3.m4a": {
+      "fingerprint": "a744c4ebd5f3f1aca2469944749f2308c2f6af3bf006962743a7270db31569e6",
+      "digest": "ae966c8b8bd65f030f5f61263ccc4fd057df31925dbfeb6f4786314e29c66b50",
+      "text": "A walk helps me relax.",
+      "seconds": 1.56,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "word-help/word-0.m4a": {
+      "fingerprint": "657e9d3b3da56898bf9d53b100fc940cdc67fde5e2a2195fc5f7a2dfed97ea53",
+      "digest": "bf1cbb74b8bcd352d338b2cf4029a6287e741be99ee93cd6bdf9e1ca9f4c6853",
+      "text": "trouble",
+      "seconds": 0.68,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "word-help/word-1.m4a": {
+      "fingerprint": "913b0b01dcf44d94556dbdb0f3d68b3fa891d93a9199baa3e042191b84a27ff6",
+      "digest": "8041e0d2ed146482bbd670379569a064a46735620ba4d646c2791184fc05159d",
+      "text": "understand",
+      "seconds": 0.88,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "word-help/word-2.m4a": {
+      "fingerprint": "4375c43223a5fa947c92e2fd0c10f366d33cc45e520784387e01f1720df24bda",
+      "digest": "7d2185da33a9fd7318fa551fb3cfb06c3263fe6ed6ad72ddae51f8c37f71f4a9",
+      "text": "suggest",
+      "seconds": 0.82,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "word-help/word-3.m4a": {
+      "fingerprint": "8291e2791f96e9b97c334e59ffe0ac36e128b072b46444759ed21eed770c7cb6",
+      "digest": "d058c7b3927331058bdc2f334a057d24dd87f0425e123b0dd9cf8cfc5adf686b",
+      "text": "relax",
+      "seconds": 0.78,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "reading-corner-setup/sentence-0.m4a": {
+      "fingerprint": "87c7c3a10381b3ade035039f3818792febd6face5e262e200ee4466448972bc4",
+      "digest": "e5a26ae929fe7eb41891bfc4fa04a3f9701682bf928f52a1402e55b9a1a0ed68",
+      "text": "We carry a box into the hall.",
+      "seconds": 1.58,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "reading-corner-setup/sentence-1.m4a": {
+      "fingerprint": "f7b452e1037b1b97c4996b548283690de8bed97ffd46d184b9e9584d49595192",
+      "digest": "68b2f9aa4e5c2866ebd9da3a6d8da9ef5d8d46acde34e8b6adb4fd94d351e85b",
+      "text": "We lay a cloth on the table.",
+      "seconds": 1.58,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "reading-corner-setup/sentence-2.m4a": {
+      "fingerprint": "d0c4fec79f9536d3c026ce6596a45467a09566831864d5309823e71ff6e01965",
+      "digest": "b8cb9498e03761747f5da65e5baa8d8eb180c71c6209f6fefc8a05b3447e079f",
+      "text": "We fill the box with books.",
+      "seconds": 1.56,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "reading-corner-setup/sentence-3.m4a": {
+      "fingerprint": "73a136d16038b176df6551e6ddf6595020f14beab24cdf4d8e3b92ab8959a804",
+      "digest": "4113a5f831710bc05d6f0430e5a7402b704aca11c446580d17278fe6d36dcc59",
+      "text": "Our group gets ready to read.",
+      "seconds": 1.6,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "reading-corner-setup/word-0.m4a": {
+      "fingerprint": "4fe99d492dedf4d9d9cb6acdb9fc77b301859219c920791d3dadf191243be908",
+      "digest": "e4ed9197c27327c46c66b2a84f7a95be767e2d5a3c040b2f05190886c092567a",
+      "text": "carry",
+      "seconds": 0.66,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "reading-corner-setup/word-1.m4a": {
+      "fingerprint": "a53e328b8fc35e0a5dd514f7516cabe07b22e6bd719e13a831173b94b076e07a",
+      "digest": "f4661947db955853450067574df83049dbbecfb79ea7b4bd736035682aac7398",
+      "text": "lay",
+      "seconds": 0.56,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "reading-corner-setup/word-2.m4a": {
+      "fingerprint": "2a42ea90f18d76534a6e42937a49df238778b3fc81e21dd826005cb994f6b77e",
+      "digest": "ba24cb6c3bafc5a5b0e80b16b89c055571b825d7c5f3e5cd96b73d6e729b48cf",
+      "text": "fill",
+      "seconds": 0.62,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "reading-corner-setup/word-3.m4a": {
+      "fingerprint": "8a37c00c341175d7bf642b7dfc1b20d1f07edbb8167d8014fcfff8471e9245a2",
+      "digest": "62298ce405cf2f3d735d726dc91adb4d3c95066770ae4c5838549097117011f7",
+      "text": "group",
+      "seconds": 0.66,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "shared-meal/sentence-0.m4a": {
+      "fingerprint": "7038a6e0ace5a910577a64d9e183ee18c81ee97f18ce8b852bec0f11ddf65610",
+      "digest": "da34964b6eb5cf7756f9a3474ec4374b45a286ee23eec776f942fcd64ab22b8d",
+      "text": "We read the menu together.",
+      "seconds": 1.46,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "shared-meal/sentence-1.m4a": {
+      "fingerprint": "ac83bc071ce347a9f3e2be65ea4c6b0d6b55202a442ebbc9fdb8d36877c5fc77",
+      "digest": "ca92acbe4f0538c174c0068867676ceb8d10847bc9f63da761b68e4a2c3dbd53",
+      "text": "We pick a dish to share.",
+      "seconds": 1.36,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "shared-meal/sentence-2.m4a": {
+      "fingerprint": "28d22e8b1867861613f8d29e20ed935615a508af8e94e6e713fe67c569414368",
+      "digest": "d9a6088a7cec34e27d1bbbed067456318a3df5b18ff1319101dcacb1e49143df",
+      "text": "The meal is delicious.",
+      "seconds": 1.38,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "shared-meal/sentence-3.m4a": {
+      "fingerprint": "fb82ce54bad4fed6bb16d6ad96c7a732849fd27f85d8919d891030b49a4d0009",
+      "digest": "5ffd2d60716d10a0681f9261e20c019108c17c5e05d0cb7c5ffdc9558ad49c2d",
+      "text": "We check the bill before we pay.",
+      "seconds": 1.74,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "shared-meal/word-0.m4a": {
+      "fingerprint": "8b9f296ab4f259a91f1c458deebf210b4a14f95f0324fc383ab72cb726f8427a",
+      "digest": "ae8bb4c57c1a0ad826d841280c3929cecd9b1a159e5877d6769e795b0c36bad9",
+      "text": "menu",
+      "seconds": 0.68,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "shared-meal/word-1.m4a": {
+      "fingerprint": "86dbfd52d477d1b90cfcf3af21cc7927946f8e0cf29fb60c533240da17bb47d5",
+      "digest": "49b1a1a2cd60d809d206113218a916f1c140c14710ce3905a33a4a064209eaed",
+      "text": "dish",
+      "seconds": 0.62,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "shared-meal/word-2.m4a": {
+      "fingerprint": "662b298075b8bb4b0ac69676343048ef8d7e709ddee845cb8f505f2fcb4045de",
+      "digest": "27af1fcdd865e513486c70108244ad4efb3456307f45b821270dd82bed68d055",
+      "text": "meal",
+      "seconds": 0.62,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "shared-meal/word-3.m4a": {
+      "fingerprint": "3329caf506f0256029cb1d13bf480527536873f311b48684dffcac5e5f7207e1",
+      "digest": "d2c5c3798967420db9c17749931dec05c55b4e9340a6616285cff76d1538eb53",
+      "text": "bill",
+      "seconds": 0.6,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.env*
+!.env.example
+*.tsbuildinfo
+tmp/
+
+# Built deployment images stay outside source control.
+deploy/releases/**/*.tar.gz

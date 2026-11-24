@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "status": "source-page-reference-only",
+  "source": {
+    "file": "resources/reference/english-curriculum-standard-2022.pdf",
+    "url": "https://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582349487953.pdf",
+    "sha256": "59ec3971e0dbd6ca487c4e4972cbc80effaf2fd62418d07e5f62c6698fa222fb"
+  },
+  "pages": [
+    {
+      "pdfPage": 140,
+      "printedPage": 133,
+      "observedEntryCount": 22
+    },
+    {
+      "pdfPage": 141,
+      "printedPage": 134,
+      "observedEntryCount": 24
+    },
+    {
+      "pdfPage": 142,
+      "printedPage": 135,
+      "observedEntryCount": 24
+    },
+    {
+      "pdfPage": 143,
+      "printedPage": 136,
+      "observedEntryCount": 24
+    },
+    {
+      "pdfPage": 144,
+      "printedPage": 137,
+      "observedEntryCount": 12
+    }
+  ],
+  "observedEntryCount": 106,
+  "structuredFormsAvailable": false,
+  "note": "Only original page references are provided. The attempted structured batch write was content-filtered and has not been retried."
+}

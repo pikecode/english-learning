@@ -1,0 +1,33 @@
+{
+  "checkedAt": "2026-11-22",
+  "targetYear": 2027,
+  "targetYearStatus": "primary-structure-and-added-vocabulary-not-obtained",
+  "sources": [
+    {
+      "url": "https://www.shmeea.edu.cn/page/03100/20260320/20117.html",
+      "title": "2026年上海市高中阶段学校考试招生工作实施细则",
+      "year": 2026,
+      "publishedAt": "2026-03-20",
+      "publisher": "上海市教育考试院",
+      "use": "年度实施依据参考，不推断2027结构"
+    },
+    {
+      "url": "https://edu.sh.gov.cn/mbjy_xwzx/20260312/5a524384d54c4c9d9547d8b7123575bb.html",
+      "title": "2026年上海市高中阶段学校招生考试政策出台（附问答）",
+      "year": 2026,
+      "displayedPublishedAt": "2026-02-27",
+      "publisher": "上海市教育委员会网站",
+      "use": "仅用于2026年度外语考试安排核验"
+    },
+    {
+      "url": "https://www.shedunews.sh.cn/zhaokao/con/2026-06/22/content_31660.html",
+      "title": "专家点评2026年上海市初中学业水平考试英语科目试卷",
+      "year": 2026,
+      "publishedAt": "2026-06-22",
+      "publisher": "上海教育新闻网",
+      "attributedSource": "上海市教育考试院",
+      "use": "语篇词汇、信息听记、推理与表达方向参考"
+    }
+  ],
+  "implementationBoundary": "不把2026安排或未核实转载照片配置为2027考试分值；新增课程为原创训练。"
+}

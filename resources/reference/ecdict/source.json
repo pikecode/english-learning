@@ -1,0 +1,23 @@
+{
+  "repository": "https://github.com/skywind3000/ECDICT",
+  "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+  "upstreamDeclaredLicense": "MIT",
+  "retrievedAt": "2026-11-22",
+  "files": {
+    "LICENSE": {
+      "url": "https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb9672c0906b63569e0453c2e6abfb9ab182a/LICENSE",
+      "path": "resources/reference/ecdict/LICENSE",
+      "gitBlob": "594da8a1009c6a9b96d0fe8d1689aa192cf187fe",
+      "sha256": "f8552dd246f61a4e064569eae6194a01c6b3d63b03bf27c6ca863593c549ed0f",
+      "bytes": 1063
+    },
+    "ecdict.csv": {
+      "url": "https://raw.githubusercontent.com/skywind3000/ECDICT/39cfb9672c0906b63569e0453c2e6abfb9ab182a/ecdict.csv",
+      "path": "tmp/resources/ecdict.csv",
+      "gitBlob": "0e527e22e0e0d22f012b0ed251a8dddd5891773b",
+      "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+      "bytes": 66009548
+    }
+  },
+  "usageStatus": "authoring-reference-candidates-not-student-content"
+}

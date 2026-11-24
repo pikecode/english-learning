@@ -1,0 +1,3 @@
+import {spawnSync} from 'node:child_process';import path from 'node:path';import os from 'node:os';import {fileURLToPath} from 'node:url';
+const root=fileURLToPath(new URL('../',import.meta.url));function run(executable,args){const r=spawnSync(executable,args,{cwd:root,stdio:'inherit'});if(r.error)throw r.error;if(r.status!==0)process.exit(r.status??1);}
+run(process.execPath,['scripts/voicebox-audio-catalog.mjs']);run(process.env.VOICEBOX_PYTHON||path.join(os.homedir(),'.local/share/voicebox-dev/python/bin/python'),['scripts/generate-voicebox-audio.py','--workers','4','--threads','1']);if(!process.argv.includes('--stage-only'))run(process.execPath,['scripts/publish-voicebox-audio.mjs']);

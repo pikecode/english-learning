@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "status": "original-practice",
+  "reviewStatus": "teaching-review-pending",
+  "tasks": [
+    {
+      "id": "sentence-negative-be-1",
+      "goalId": "negative-be",
+      "goalLabel": "be句的否定",
+      "stage": "foundation",
+      "sourceLessonId": "declarative-negatives",
+      "original": "She is ready.",
+      "translation": "她准备好了。",
+      "instruction": "用not改成否定句，保留原句人称和其他信息。",
+      "answers": [
+        "She is not ready.",
+        "She isn't ready.",
+        "She's not ready."
+      ],
+      "explanation": "在be动词is后加not。is not可缩写为isn’t，也可把She is缩写为She’s。",
+      "modelAnswer": "She is not ready."
+    },
+    {
+      "id": "sentence-negative-do-1",
+      "goalId": "negative-do",
+      "goalLabel": "do/does句的否定",
+      "stage": "foundation",
+      "sourceLessonId": "declarative-negatives",
+      "original": "Tom plays tennis after school.",
+      "translation": "汤姆放学后打网球。",
+      "instruction": "改成否定句，保留原句人称和其他信息。",
+      "answers": [
+        "Tom does not play tennis after school.",
+        "Tom doesn't play tennis after school."
+      ],
+      "explanation": "Tom是第三人称单数，用does not或doesn’t；后面的动词恢复原形play。",
+      "modelAnswer": "Tom does not play tennis after school."
+    },
+    {
+      "id": "sentence-question-be-1",
+      "goalId": "question-be",
+      "goalLabel": "be句的一般疑问",
+      "stage": "foundation",
+      "sourceLessonId": "questions",
+      "original": "Anna is in the library.",
+      "translation": "安娜在图书馆里。",
+      "instruction": "改成一般疑问句，保留原句人称和其他信息。",
+      "answers": [
+        "Is Anna in the library?"
+      ],
+      "explanation": "把be动词is放到主语Anna之前，其他信息保持不变，参考句末尾用问号。",
+      "modelAnswer": "Is Anna in the library?"
+    },
+    {
+      "id": "sentence-question-do-1",
+      "goalId": "question-do",
+      "goalLabel": "do/does句的一般疑问",
+      "stage": "foundation",
+      "sourceLessonId": "questions",
+      "original": "They clean the room every day.",
+      "translation": "他们每天打扫房间。",
+      "instruction": "改成一般疑问句，保留原句人称和其他信息。",
+      "answers": [
+        "Do they clean the room every day?"
+      ],
+      "explanation": "主语they用Do开头，后面保持主语和动词原形clean。",
+      "modelAnswer": "Do they clean the room every day?"
+    },
+    {
+      "id": "sentence-negative-be-2",
+      "goalId": "negative-be",
+      "goalLabel": "be句的否定",
+      "stage": "context-check",
+      "relatedTaskId": "sentence-negative-be-1",
+      "sourceLessonId": "declarative-negatives",
+      "original": "The children are happy today.",
+      "translation": "孩子们今天很高兴。",
+      "instruction": "用not改成否定句，保留原句人称和其他信息。",
+      "answers": [
+        "The children are not happy today.",
+        "The children aren't happy today."
+      ],
+      "explanation": "这里的be动词是are，在它后面加not；are not也可缩写为aren’t。",
+      "modelAnswer": "The children are not happy today."
+    },
+    {
+      "id": "sentence-negative-do-2",
+      "goalId": "negative-do",
+      "goalLabel": "do/does句的否定",
+      "stage": "context-check",
+      "relatedTaskId": "sentence-negative-do-1",
+      "sourceLessonId": "declarative-negatives",
+      "original": "We help Dad on Sundays.",
+      "translation": "我们周日帮助爸爸。",
+      "instruction": "改成否定句，保留原句人称和其他信息。",
+      "answers": [
+        "We do not help Dad on Sundays.",
+        "We don't help Dad on Sundays."
+      ],
+      "explanation": "主语We用do not或don’t，动词help保持原形。",
+      "modelAnswer": "We do not help Dad on Sundays."
+    },
+    {
+      "id": "sentence-question-be-2",
+      "goalId": "question-be",
+      "goalLabel": "be句的一般疑问",
+      "stage": "context-check",
+      "relatedTaskId": "sentence-question-be-1",
+      "sourceLessonId": "questions",
+      "original": "The books are on the desk.",
+      "translation": "这些书在书桌上。",
+      "instruction": "改成一般疑问句，保留原句人称和其他信息。",
+      "answers": [
+        "Are the books on the desk?"
+      ],
+      "explanation": "把are提到主语the books之前。变换句型时保留物品和位置，不改成另一件事。",
+      "modelAnswer": "Are the books on the desk?"
+    },
+    {
+      "id": "sentence-question-do-2",
+      "goalId": "question-do",
+      "goalLabel": "do/does句的一般疑问",
+      "stage": "context-check",
+      "relatedTaskId": "sentence-question-do-1",
+      "sourceLessonId": "questions",
+      "original": "Lisa walks to school.",
+      "translation": "莉萨步行上学。",
+      "instruction": "改成一般疑问句，保留原句人称和其他信息。",
+      "answers": [
+        "Does Lisa walk to school?"
+      ],
+      "explanation": "Lisa是第三人称单数，用Does开头，原句的walks恢复原形walk。",
+      "modelAnswer": "Does Lisa walk to school?"
+    }
+  ]
+}

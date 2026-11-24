@@ -1,0 +1,56 @@
+{
+  "since-for": [
+    {
+      "prompt": "She has played tennis ___ she was ten.",
+      "translation": "她从十岁起就打网球了。",
+      "choices": ["for", "since"],
+      "answer": 1,
+      "explanation": "since 后可接表示过去起点的从句。",
+      "hint": "先理解句意，再回忆本课的结构。"
+    },
+    {
+      "prompt": "We have waited here ___ twenty minutes.",
+      "translation": "我们在这里等了二十分钟。",
+      "choices": ["since", "for"],
+      "answer": 1,
+      "explanation": "twenty minutes 是一段时长，用 for。",
+      "hint": "先理解句意，再回忆本课的结构。"
+    }
+  ],
+  "decide": [
+    {
+      "prompt": "He made a ___ to walk home.",
+      "translation": "他决定步行回家。",
+      "choices": ["decide", "decision", "deciding"],
+      "answer": 1,
+      "explanation": "make a decision 表示作出决定。",
+      "hint": "先理解句意，再回忆本课的结构。"
+    },
+    {
+      "prompt": "We decided ___ at home.",
+      "translation": "我们决定待在家。",
+      "choices": ["staying", "stay", "to stay"],
+      "answer": 2,
+      "explanation": "decide to do，使用 to stay。",
+      "hint": "先理解句意，再回忆本课的结构。"
+    }
+  ],
+  "reported-order": [
+    {
+      "prompt": "Can you tell me ___?",
+      "translation": "你能告诉我她多大了吗？",
+      "choices": ["how old is she", "how old she is"],
+      "answer": 1,
+      "explanation": "宾语从句使用陈述语序 she is。",
+      "hint": "先理解句意，再回忆本课的结构。"
+    },
+    {
+      "prompt": "I do not know ___.",
+      "translation": "我不知道他们需要什么。",
+      "choices": ["what they need", "what do they need"],
+      "answer": 0,
+      "explanation": "what 后接主语 they 和谓语 need。",
+      "hint": "先理解句意，再回忆本课的结构。"
+    }
+  ]
+}

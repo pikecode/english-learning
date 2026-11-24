@@ -1,0 +1,2 @@
+import fs from 'node:fs';import {fileURLToPath} from 'node:url';import {collectAudioCatalog} from './lib/voicebox-catalog.mjs';
+const root=fileURLToPath(new URL('../',import.meta.url)),catalog=await collectAudioCatalog(root);fs.mkdirSync(root+'tmp/voicebox-batch',{recursive:true});fs.writeFileSync(root+'tmp/voicebox-batch/catalog.json',JSON.stringify(catalog,null,2));console.log(JSON.stringify({files:catalog.jobs.length,uniqueText:new Set(catalog.jobs.map(j=>j.text)).size}));

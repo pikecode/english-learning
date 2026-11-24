@@ -1,0 +1,17 @@
+{
+  "source": "Voicebox local Kokoro backend",
+  "voice": "af_heart",
+  "recipe": {
+    "generator": "voicebox",
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 1,
+    "modelRevision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+    "backendFingerprint": "63d25809fd61df0c278a7dd01b48e9e425dd4bd318923efa999011ecb8a74aa6",
+    "sampleRate": 44100,
+    "encoding": "aac-96000",
+    "normalize": true
+  },
+  "reviewStatus": "pending-human-teaching-review",
+  "purpose": "English learning static audio"
+}

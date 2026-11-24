@@ -1,0 +1,1638 @@
+{
+  "version": 1,
+  "origin": "original learning texts",
+  "reviewStatus": "teaching-review-pending",
+  "texts": [
+    {
+      "id": "lost-things-box",
+      "title": "A Box for Lost Things",
+      "titleTranslation": "失物收纳箱",
+      "genre": "story",
+      "sentences": [
+        {
+          "en": "On Monday, Amy found a blue coat on a bench at school.",
+          "zh": "星期一，Amy在学校的一张长凳上发现了一件蓝色外套。",
+          "chunks": [
+            {
+              "en": "On Monday",
+              "zh": "在星期一"
+            },
+            {
+              "en": "Amy found a blue coat",
+              "zh": "Amy发现了一件蓝色外套"
+            },
+            {
+              "en": "on a bench at school",
+              "zh": "在学校的一张长凳上"
+            }
+          ]
+        },
+        {
+          "en": "She took it to the school office, but the office was closed.",
+          "zh": "她把它拿到学校办公室，但办公室关着门。",
+          "chunks": [
+            {
+              "en": "She took it to the school office,",
+              "zh": "她把它拿到学校办公室"
+            },
+            {
+              "en": "but the office was closed",
+              "zh": "但办公室关着门"
+            }
+          ]
+        },
+        {
+          "en": "Instead of taking the coat home, she put it in a clean box beside the office door.",
+          "zh": "她没有把外套带回家，而是放进办公室门旁的一个干净盒子里。",
+          "chunks": [
+            {
+              "en": "Instead of taking the coat home,",
+              "zh": "没有把外套带回家"
+            },
+            {
+              "en": "she put it in a clean box",
+              "zh": "她把它放进一个干净的盒子"
+            },
+            {
+              "en": "beside the office door",
+              "zh": "在办公室门旁"
+            }
+          ]
+        },
+        {
+          "en": "She wrote, \"Lost things: please look here,\" on the box.",
+          "zh": "她在盒子上写着：“失物：请到这里找。”",
+          "chunks": [
+            {
+              "en": "She wrote,",
+              "zh": "她写道"
+            },
+            {
+              "en": "\"Lost things: please look here,\"",
+              "zh": "“失物：请到这里找”"
+            },
+            {
+              "en": "on the box",
+              "zh": "在盒子上"
+            }
+          ]
+        },
+        {
+          "en": "By Friday, the box held a cap, two gloves and a pencil case.",
+          "zh": "到星期五，盒子里放着一顶帽子、两只手套和一个铅笔盒。",
+          "chunks": [
+            {
+              "en": "By Friday,",
+              "zh": "到星期五"
+            },
+            {
+              "en": "the box held",
+              "zh": "盒子里放着"
+            },
+            {
+              "en": "a cap, two gloves and a pencil case",
+              "zh": "一顶帽子、两只手套和一个铅笔盒"
+            }
+          ]
+        },
+        {
+          "en": "Several students found their things there.",
+          "zh": "几位学生在那里找到了自己的东西。",
+          "chunks": [
+            {
+              "en": "Several students",
+              "zh": "几位学生"
+            },
+            {
+              "en": "found their things there",
+              "zh": "在那里找到了自己的东西"
+            }
+          ]
+        },
+        {
+          "en": "The school decided to keep the box.",
+          "zh": "学校决定保留这个盒子。",
+          "chunks": [
+            {
+              "en": "The school decided",
+              "zh": "学校决定"
+            },
+            {
+              "en": "to keep the box",
+              "zh": "保留这个盒子"
+            }
+          ]
+        }
+      ],
+      "glossary": [
+        {
+          "en": "bench",
+          "zh": "长凳"
+        },
+        {
+          "en": "office",
+          "zh": "办公室"
+        },
+        {
+          "en": "was closed",
+          "zh": "关着门"
+        },
+        {
+          "en": "instead of",
+          "zh": "而不是；没有做前一件事"
+        },
+        {
+          "en": "beside",
+          "zh": "在……旁边"
+        },
+        {
+          "en": "held",
+          "zh": "装着；放着（hold的过去式）"
+        },
+        {
+          "en": "pencil case",
+          "zh": "铅笔盒"
+        },
+        {
+          "en": "several",
+          "zh": "几个；几位"
+        }
+      ],
+      "questions": [
+        {
+          "id": "reading-box-place",
+          "skill": "detail",
+          "question": "Where did Amy put the coat?",
+          "translation": "Amy把外套放在哪里？",
+          "choices": [
+            "In her schoolbag.",
+            "In a box beside the office door.",
+            "On a chair at home."
+          ],
+          "choiceTranslations": [
+            "在她的书包里。",
+            "在办公室门旁的一个盒子里。",
+            "在家里的一把椅子上。"
+          ],
+          "answer": 1,
+          "evidence": [
+            2
+          ],
+          "explanation": "第3句说明了盒子的位置。读到 instead of 时，要区分没有采取的行动和实际采取的行动，不能把 home 当作外套最终的位置。",
+          "success": "阅读依据找对了"
+        },
+        {
+          "id": "reading-box-it",
+          "skill": "reference",
+          "question": "What does \"it\" in sentence 2 refer to?",
+          "translation": "第2句中的it指什么？",
+          "choices": [
+            "The blue coat.",
+            "The bench.",
+            "The school office."
+          ],
+          "choiceTranslations": [
+            "那件蓝色外套。",
+            "那张长凳。",
+            "学校办公室。"
+          ],
+          "answer": 0,
+          "evidence": [
+            0,
+            1
+          ],
+          "explanation": "第1句先提到Amy发现蓝色外套，第2句接着说她把它拿到办公室。代词it承接的是被拿走的外套。",
+          "success": "阅读依据找对了"
+        },
+        {
+          "id": "reading-box-purpose",
+          "skill": "inference",
+          "question": "Why did the school probably keep the box?",
+          "translation": "学校很可能为什么保留这个盒子？",
+          "choices": [
+            "It could hide the office door.",
+            "It could help students find lost things.",
+            "It could teach students to buy coats."
+          ],
+          "choiceTranslations": [
+            "它可以遮住办公室的门。",
+            "它可以帮助学生找到失物。",
+            "它可以教学生买外套。"
+          ],
+          "answer": 1,
+          "evidence": [
+            4,
+            5,
+            6
+          ],
+          "explanation": "先看结果：几位学生找到了自己的物品，然后学校决定保留盒子。由前后关系可以推断，学校认可它帮助找回失物的作用。",
+          "success": "阅读依据找对了"
+        }
+      ]
+    },
+    {
+      "id": "garden-observation",
+      "title": "Two Boxes of Plants",
+      "titleTranslation": "两箱植物",
+      "genre": "report",
+      "sentences": [
+        {
+          "en": "Our class has a small garden behind the library.",
+          "zh": "我们班在图书馆后面有一个小花园。",
+          "chunks": [
+            {
+              "en": "Our class has a small garden",
+              "zh": "我们班有一个小花园"
+            },
+            {
+              "en": "behind the library",
+              "zh": "在图书馆后面"
+            }
+          ]
+        },
+        {
+          "en": "Last spring, we planted beans in two boxes.",
+          "zh": "去年春天，我们在两个箱子里种了豆子。",
+          "chunks": [
+            {
+              "en": "Last spring,",
+              "zh": "去年春天"
+            },
+            {
+              "en": "we planted beans",
+              "zh": "我们种了豆子"
+            },
+            {
+              "en": "in two boxes",
+              "zh": "在两个箱子里"
+            }
+          ]
+        },
+        {
+          "en": "One box stood beside a wall and got little sunlight.",
+          "zh": "一个箱子放在墙边，得到的阳光很少。",
+          "chunks": [
+            {
+              "en": "One box stood beside a wall",
+              "zh": "一个箱子放在墙边"
+            },
+            {
+              "en": "and got little sunlight",
+              "zh": "而且得到的阳光很少"
+            }
+          ]
+        },
+        {
+          "en": "The other stood in an open place.",
+          "zh": "另一个放在一个开阔的地方。",
+          "chunks": [
+            {
+              "en": "The other stood",
+              "zh": "另一个放着"
+            },
+            {
+              "en": "in an open place",
+              "zh": "在一个开阔的地方"
+            }
+          ]
+        },
+        {
+          "en": "After two weeks, the plants in the open box were taller.",
+          "zh": "两周后，开阔处箱子里的植物更高。",
+          "chunks": [
+            {
+              "en": "After two weeks,",
+              "zh": "两周后"
+            },
+            {
+              "en": "the plants in the open box",
+              "zh": "开阔处箱子里的植物"
+            },
+            {
+              "en": "were taller",
+              "zh": "更高了"
+            }
+          ]
+        },
+        {
+          "en": "We recorded their height every Friday.",
+          "zh": "我们每个星期五记录它们的高度。",
+          "chunks": [
+            {
+              "en": "We recorded their height",
+              "zh": "我们记录它们的高度"
+            },
+            {
+              "en": "every Friday",
+              "zh": "每个星期五"
+            }
+          ]
+        },
+        {
+          "en": "Our teacher asked us to compare the plants before deciding where to put the boxes.",
+          "zh": "老师让我们先比较这些植物，再决定把箱子放在哪里。",
+          "chunks": [
+            {
+              "en": "Our teacher asked us",
+              "zh": "老师让我们"
+            },
+            {
+              "en": "to compare the plants",
+              "zh": "比较这些植物"
+            },
+            {
+              "en": "before deciding where to put the boxes",
+              "zh": "在决定把箱子放在哪里之前"
+            }
+          ]
+        }
+      ],
+      "glossary": [
+        {
+          "en": "planted",
+          "zh": "种植了"
+        },
+        {
+          "en": "beans",
+          "zh": "豆子（复数）"
+        },
+        {
+          "en": "sunlight",
+          "zh": "阳光"
+        },
+        {
+          "en": "the other",
+          "zh": "另一个（两者中的另一个）"
+        },
+        {
+          "en": "open place",
+          "zh": "开阔的地方"
+        },
+        {
+          "en": "height",
+          "zh": "高度"
+        },
+        {
+          "en": "compare",
+          "zh": "比较"
+        },
+        {
+          "en": "before deciding",
+          "zh": "在决定之前"
+        }
+      ],
+      "questions": [
+        {
+          "id": "reading-garden-main",
+          "skill": "main-idea",
+          "question": "What is the text mainly about?",
+          "translation": "这篇文章主要讲什么？",
+          "choices": [
+            "How a class compared plants in two places.",
+            "How to build a new school library.",
+            "Why students should buy more boxes."
+          ],
+          "choiceTranslations": [
+            "一个班级如何比较两个位置的植物。",
+            "如何建造一座新的学校图书馆。",
+            "学生为什么应该多买箱子。"
+          ],
+          "answer": 0,
+          "evidence": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "explanation": "全文围绕两箱植物的位置、长势和记录展开。图书馆只是交代花园的位置，不是文章的中心。",
+          "success": "阅读依据找对了"
+        },
+        {
+          "id": "reading-garden-time",
+          "skill": "detail",
+          "question": "When did the class record the plants' height?",
+          "translation": "全班什么时候记录植物的高度？",
+          "choices": [
+            "Every Monday.",
+            "Every Friday.",
+            "Only on the first day."
+          ],
+          "choiceTranslations": [
+            "每个星期一。",
+            "每个星期五。",
+            "只在第一天。"
+          ],
+          "answer": 1,
+          "evidence": [
+            5
+          ],
+          "explanation": "第6句中的every Friday直接说明记录的频率与日期。不能用开头的Last spring代替每次记录的时间。",
+          "success": "阅读依据找对了"
+        },
+        {
+          "id": "reading-garden-recorded",
+          "skill": "vocabulary",
+          "question": "What does \"recorded\" in sentence 6 mean?",
+          "translation": "第6句中的recorded是什么意思？",
+          "choices": [
+            "Forgot the numbers.",
+            "Made the plants taller.",
+            "Wrote down the information."
+          ],
+          "choiceTranslations": [
+            "忘记数字。",
+            "使植物长高。",
+            "记下信息。"
+          ],
+          "answer": 2,
+          "evidence": [
+            4,
+            5
+          ],
+          "explanation": "recorded的对象是植物的height，还提到每个星期五都做，因此此处表示记录高度信息，并非让植物长高。",
+          "success": "阅读依据找对了"
+        }
+      ]
+    },
+    {
+      "id": "museum-quiet-hour",
+      "title": "A Quiet Hour at the Museum",
+      "titleTranslation": "博物馆的安静时段",
+      "genre": "notice",
+      "sentences": [
+        {
+          "en": "The town museum will hold a quiet hour from 9 to 10 on Saturday morning.",
+          "zh": "镇上的博物馆将在星期六上午9点到10点举办一个安静时段。",
+          "chunks": [
+            {
+              "en": "The town museum will hold a quiet hour",
+              "zh": "镇上的博物馆将举办一个安静时段"
+            },
+            {
+              "en": "from 9 to 10",
+              "zh": "从9点到10点"
+            },
+            {
+              "en": "on Saturday morning",
+              "zh": "在星期六上午"
+            }
+          ]
+        },
+        {
+          "en": "During this hour, the music and noisy machines will be turned off.",
+          "zh": "在这一小时里，音乐和嘈杂的机器将被关闭。",
+          "chunks": [
+            {
+              "en": "During this hour,",
+              "zh": "在这一小时里"
+            },
+            {
+              "en": "the music and noisy machines",
+              "zh": "音乐和嘈杂的机器"
+            },
+            {
+              "en": "will be turned off",
+              "zh": "将被关闭"
+            }
+          ]
+        },
+        {
+          "en": "The lights will stay on, and visitors can still read the signs.",
+          "zh": "灯会保持亮着，参观者仍然可以阅读标牌。",
+          "chunks": [
+            {
+              "en": "The lights will stay on,",
+              "zh": "灯会保持亮着"
+            },
+            {
+              "en": "and visitors can still read the signs",
+              "zh": "参观者仍然可以阅读标牌"
+            }
+          ]
+        },
+        {
+          "en": "Families who prefer a quieter space are welcome.",
+          "zh": "欢迎喜欢更安静空间的家庭前来。",
+          "chunks": [
+            {
+              "en": "Families who prefer a quieter space",
+              "zh": "喜欢更安静空间的家庭"
+            },
+            {
+              "en": "are welcome",
+              "zh": "受到欢迎"
+            }
+          ]
+        },
+        {
+          "en": "Tickets cost the same as usual.",
+          "zh": "票价和平时一样。",
+          "chunks": [
+            {
+              "en": "Tickets cost",
+              "zh": "门票价格是"
+            },
+            {
+              "en": "the same as usual",
+              "zh": "和平时一样的价格"
+            }
+          ]
+        },
+        {
+          "en": "Please book online by Friday, because only twenty visitors can enter during the quiet hour.",
+          "zh": "请最迟在星期五网上预约，因为安静时段只允许20位参观者进入。",
+          "chunks": [
+            {
+              "en": "Please book online by Friday,",
+              "zh": "请最迟在星期五网上预约"
+            },
+            {
+              "en": "because only twenty visitors can enter",
+              "zh": "因为只允许20位参观者进入"
+            },
+            {
+              "en": "during the quiet hour",
+              "zh": "在安静时段内"
+            }
+          ]
+        }
+      ],
+      "glossary": [
+        {
+          "en": "quiet hour",
+          "zh": "安静时段"
+        },
+        {
+          "en": "during",
+          "zh": "在……期间"
+        },
+        {
+          "en": "turned off",
+          "zh": "被关闭"
+        },
+        {
+          "en": "stay on",
+          "zh": "保持开启；这里指灯保持亮着"
+        },
+        {
+          "en": "prefer",
+          "zh": "更喜欢"
+        },
+        {
+          "en": "as usual",
+          "zh": "和平时一样"
+        },
+        {
+          "en": "book online",
+          "zh": "在网上预约"
+        },
+        {
+          "en": "by Friday",
+          "zh": "最迟在星期五"
+        }
+      ],
+      "questions": [
+        {
+          "id": "reading-museum-deadline",
+          "skill": "detail",
+          "question": "By which day should visitors book?",
+          "translation": "参观者最迟应在哪一天预约？",
+          "choices": [
+            "Thursday.",
+            "Saturday.",
+            "Friday."
+          ],
+          "choiceTranslations": [
+            "星期四。",
+            "星期六。",
+            "星期五。"
+          ],
+          "answer": 2,
+          "evidence": [
+            5
+          ],
+          "explanation": "by Friday表示最迟在星期五，不是等到活动当天才预约。",
+          "success": "阅读依据找对了"
+        },
+        {
+          "id": "reading-museum-this-hour",
+          "skill": "reference",
+          "question": "What does \"this hour\" in sentence 2 mean?",
+          "translation": "第2句中的this hour指哪个时段？",
+          "choices": [
+            "9 to 10 on Saturday morning.",
+            "9 to 10 on Friday morning.",
+            "All day on Saturday."
+          ],
+          "choiceTranslations": [
+            "星期六上午9点到10点。",
+            "星期五上午9点到10点。",
+            "星期六全天。"
+          ],
+          "answer": 0,
+          "evidence": [
+            0,
+            1
+          ],
+          "explanation": "this hour承接第1句已经介绍的quiet hour，即星期六上午9点到10点。",
+          "success": "阅读依据找对了"
+        },
+        {
+          "id": "reading-museum-plan",
+          "skill": "integration",
+          "question": "Which plan follows the quiet-hour notice?",
+          "translation": "哪一个计划符合安静时段的通知要求？",
+          "choices": [
+            "Tom books on Saturday and comes at 9:30 that morning.",
+            "Lily books on Friday and comes at 9:30 on Saturday morning.",
+            "Pat books on Friday and comes at 10:30 on Saturday morning."
+          ],
+          "choiceTranslations": [
+            "Tom星期六预约，当天上午9点半到。",
+            "Lily星期五预约，星期六上午9点半到。",
+            "Pat星期五预约，星期六上午10点半到。"
+          ],
+          "answer": 1,
+          "evidence": [
+            0,
+            5
+          ],
+          "explanation": "要同时核对预约截止日和参观时段。Lily在星期五预约并在星期六9到10点之间到达，两项都符合；Tom预约太晚，Pat到达时安静时段已经结束。",
+          "success": "阅读依据找对了"
+        }
+      ]
+    },
+    {
+      "id": "family-history-video",
+      "title": "History Close to Home",
+      "titleTranslation": "身边的历史",
+      "genre": "story",
+      "sentences": [
+        {
+          "en": "Ben wanted to make a video for his history project.",
+          "zh": "Ben想为他的历史项目制作一段视频。",
+          "chunks": [
+            {
+              "en": "Ben wanted to make a video",
+              "zh": "Ben想制作一段视频"
+            },
+            {
+              "en": "for his history project",
+              "zh": "为他的历史项目"
+            }
+          ]
+        },
+        {
+          "en": "He first planned to film alone after school.",
+          "zh": "他最初计划放学后独自拍摄。",
+          "chunks": [
+            {
+              "en": "He first planned to film alone",
+              "zh": "他最初计划独自拍摄"
+            },
+            {
+              "en": "after school",
+              "zh": "在放学后"
+            }
+          ]
+        },
+        {
+          "en": "Then his grandmother showed him an old photograph of their street.",
+          "zh": "后来，他的奶奶给他看了一张他们那条街道的老照片。",
+          "chunks": [
+            {
+              "en": "Then his grandmother showed him",
+              "zh": "后来他的奶奶给他看"
+            },
+            {
+              "en": "an old photograph of their street",
+              "zh": "一张他们那条街道的老照片"
+            }
+          ]
+        },
+        {
+          "en": "She told him which shops used to be there and how people travelled.",
+          "zh": "她告诉他那里过去有哪些商店，以及人们过去怎样出行。",
+          "chunks": [
+            {
+              "en": "She told him",
+              "zh": "她告诉他"
+            },
+            {
+              "en": "which shops used to be there",
+              "zh": "那里过去有哪些商店"
+            },
+            {
+              "en": "and how people travelled",
+              "zh": "以及人们过去怎样出行"
+            }
+          ]
+        },
+        {
+          "en": "Ben changed his plan and invited her to speak in the video.",
+          "zh": "Ben改变了计划，邀请她在视频中讲述。",
+          "chunks": [
+            {
+              "en": "Ben changed his plan",
+              "zh": "Ben改变了计划"
+            },
+            {
+              "en": "and invited her to speak in the video",
+              "zh": "并邀请她在视频中讲述"
+            }
+          ]
+        },
+        {
+          "en": "His classmates said her memories made the project more interesting.",
+          "zh": "他的同学们说，她的回忆让这个项目更有趣。",
+          "chunks": [
+            {
+              "en": "His classmates said",
+              "zh": "他的同学们说"
+            },
+            {
+              "en": "her memories made the project more interesting",
+              "zh": "她的回忆让这个项目更有趣"
+            }
+          ]
+        },
+        {
+          "en": "Ben learnt that a useful source of information could be close to home.",
+          "zh": "Ben懂得了，有用的信息来源可能就在身边。",
+          "chunks": [
+            {
+              "en": "Ben learnt",
+              "zh": "Ben懂得了"
+            },
+            {
+              "en": "that a useful source of information",
+              "zh": "一个有用的信息来源"
+            },
+            {
+              "en": "could be close to home",
+              "zh": "可能就在身边"
+            }
+          ]
+        }
+      ],
+      "glossary": [
+        {
+          "en": "project",
+          "zh": "项目；课题"
+        },
+        {
+          "en": "film alone",
+          "zh": "独自拍摄"
+        },
+        {
+          "en": "photograph",
+          "zh": "照片"
+        },
+        {
+          "en": "used to be",
+          "zh": "过去曾经是；过去曾经有"
+        },
+        {
+          "en": "invited",
+          "zh": "邀请了"
+        },
+        {
+          "en": "memories",
+          "zh": "回忆（复数）"
+        },
+        {
+          "en": "source of information",
+          "zh": "信息来源"
+        },
+        {
+          "en": "close to home",
+          "zh": "在家附近；这里指就在身边"
+        }
+      ],
+      "questions": [
+        {
+          "id": "reading-history-main",
+          "skill": "main-idea",
+          "question": "What is the text mainly about?",
+          "translation": "这篇文章主要讲什么？",
+          "choices": [
+            "Buying a new camera for school.",
+            "Learning local history from a family member.",
+            "Opening new shops on a street."
+          ],
+          "choiceTranslations": [
+            "为了上学买一台新相机。",
+            "从一位家人那里了解当地历史。",
+            "在一条街上开新商店。"
+          ],
+          "answer": 1,
+          "evidence": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "explanation": "Ben从奶奶的照片和回忆中获取历史信息，并把这些内容用于项目。买相机和开商店都不是故事的主要事件。",
+          "success": "阅读依据找对了"
+        },
+        {
+          "id": "reading-history-her",
+          "skill": "reference",
+          "question": "Whose memories does the phrase \"her memories\" in sentence 6 refer to?",
+          "translation": "第6句中her memories指谁的回忆？",
+          "choices": [
+            "Ben's teacher's.",
+            "Ben's classmate's.",
+            "Ben's grandmother's."
+          ],
+          "choiceTranslations": [
+            "Ben老师的。",
+            "Ben同学的。",
+            "Ben奶奶的。"
+          ],
+          "answer": 2,
+          "evidence": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "explanation": "前面连续介绍奶奶展示照片、讲述过去，并受邀出镜。her承接奶奶，而不是同学们。",
+          "success": "阅读依据找对了"
+        },
+        {
+          "id": "reading-history-plan",
+          "skill": "inference",
+          "question": "Why did Ben probably change his plan?",
+          "translation": "Ben很可能为什么改变计划？",
+          "choices": [
+            "His grandmother could share useful information about the past.",
+            "He wanted his grandmother to buy a new phone.",
+            "His classmates asked him to stop the project."
+          ],
+          "choiceTranslations": [
+            "奶奶可以分享有关过去的有用信息。",
+            "他想让奶奶买一部新手机。",
+            "同学们要求他停止这个项目。"
+          ],
+          "answer": 0,
+          "evidence": [
+            2,
+            3,
+            4
+          ],
+          "explanation": "把第3、4句提供的新信息与第5句的行动联系起来：奶奶知道街道过去的情况，因此她的讲述可以帮助历史项目。文章没有提到买手机或停止项目。",
+          "success": "阅读依据找对了"
+        }
+      ]
+    },
+    {
+      "id": "fix-share-poster",
+      "title": "Fix and Share Morning",
+      "titleTranslation": "修补与分享之晨",
+      "genre": "poster",
+      "sentences": [
+        {
+          "en": "Join us in the school hall this Saturday from 10 a.m. to noon.",
+          "zh": "欢迎来到学校礼堂，时间是本周六上午十点到中午。",
+          "chunks": [
+            {
+              "en": "Join us in the school hall",
+              "zh": "欢迎来到学校礼堂，"
+            },
+            {
+              "en": "this Saturday from 10 a.m. to noon.",
+              "zh": "时间是本周六上午十点到中午。"
+            }
+          ]
+        },
+        {
+          "en": "Students and their families are welcome.",
+          "zh": "学生和他们的家人都欢迎参加。",
+          "chunks": [
+            {
+              "en": "Students and their families",
+              "zh": "学生和他们的家人"
+            },
+            {
+              "en": "are welcome.",
+              "zh": "都欢迎参加。"
+            }
+          ]
+        },
+        {
+          "en": "At the repair desk, volunteers will show you how to fix torn books and cloth bags.",
+          "zh": "在修补台，志愿者会教你怎样修补破损的书和布袋。",
+          "chunks": [
+            {
+              "en": "At the repair desk, volunteers will show you",
+              "zh": "在修补台，志愿者会教你"
+            },
+            {
+              "en": "how to fix torn books and cloth bags.",
+              "zh": "怎样修补破损的书和布袋。"
+            }
+          ]
+        },
+        {
+          "en": "For the book swap, bring a clean book that another reader may enjoy.",
+          "zh": "参加换书时，带一本干净的书，让另一位读者也能享受阅读。",
+          "chunks": [
+            {
+              "en": "For the book swap, bring a clean book",
+              "zh": "参加换书时，带一本干净的书，"
+            },
+            {
+              "en": "that another reader may enjoy.",
+              "zh": "让另一位读者也能享受阅读。"
+            }
+          ]
+        },
+        {
+          "en": "All activities are free, and we provide the tools.",
+          "zh": "所有活动都免费，工具由我们提供。",
+          "chunks": [
+            {
+              "en": "All activities are free,",
+              "zh": "所有活动都免费，"
+            },
+            {
+              "en": "and we provide the tools.",
+              "zh": "工具由我们提供。"
+            }
+          ]
+        },
+        {
+          "en": "If you only want to watch, you do not need to bring an item.",
+          "zh": "如果你只想观看，不需要带待修补的物品。",
+          "chunks": [
+            {
+              "en": "If you only want to watch,",
+              "zh": "如果你只想观看，"
+            },
+            {
+              "en": "you do not need to bring an item.",
+              "zh": "不需要带待修补的物品。"
+            }
+          ]
+        },
+        {
+          "en": "Only twenty families can join, so register at the school office by Thursday.",
+          "zh": "只接待二十个家庭，所以请最迟于周四到学校办公室报名。",
+          "chunks": [
+            {
+              "en": "Only twenty families can join,",
+              "zh": "只接待二十个家庭，"
+            },
+            {
+              "en": "so register at the school office by Thursday.",
+              "zh": "所以请最迟于周四到学校办公室报名。"
+            }
+          ]
+        }
+      ],
+      "glossary": [
+        {
+          "en": "repair",
+          "zh": "修补"
+        },
+        {
+          "en": "torn",
+          "zh": "破损的"
+        },
+        {
+          "en": "book swap",
+          "zh": "换书"
+        },
+        {
+          "en": "provide",
+          "zh": "提供"
+        },
+        {
+          "en": "register",
+          "zh": "报名"
+        }
+      ],
+      "questions": [
+        {
+          "id": "poster-fix-prepare",
+          "skill": "integration",
+          "question": "Amy wants to fix a cloth bag and swap a book. What should she bring?",
+          "translation": "埃米想修补一个布袋并换一本书。她应该带什么？",
+          "choices": [
+            "A cloth bag and a clean book.",
+            "A cloth bag and her own tools.",
+            "A clean book and an electronic toy."
+          ],
+          "choiceTranslations": [
+            "一个布袋和一本干净的书。",
+            "一个布袋和自己的工具。",
+            "一本干净的书和一个电子玩具。"
+          ],
+          "answer": 0,
+          "evidence": [
+            2,
+            3,
+            4
+          ],
+          "explanation": "修补布袋需要带布袋，换书需要带干净的书；第5句说明工具由活动方提供。",
+          "success": "找到了支持答案的信息"
+        },
+        {
+          "id": "poster-fix-watch",
+          "skill": "integration",
+          "question": "What must a family do if they only want to watch?",
+          "translation": "一个家庭如果只想观看，仍必须做什么？",
+          "choices": [
+            "Bring a broken item.",
+            "Register by Thursday.",
+            "Pay for the tools."
+          ],
+          "choiceTranslations": [
+            "带一件坏物品。",
+            "最迟于周四报名。",
+            "支付工具费用。"
+          ],
+          "answer": 1,
+          "evidence": [
+            4,
+            5,
+            6
+          ],
+          "explanation": "只观看无需带物品，活动免费；但限额与周四报名截止仍适用。",
+          "success": "找到了支持答案的信息"
+        },
+        {
+          "id": "poster-fix-purpose",
+          "skill": "main-idea",
+          "question": "What is the main purpose of the event?",
+          "translation": "这场活动的主要目的是什么？",
+          "choices": [
+            "To sell new bags and books.",
+            "To collect money for tools.",
+            "To share repair skills and books."
+          ],
+          "choiceTranslations": [
+            "出售新布袋和新书。",
+            "为工具筹款。",
+            "分享修补技能和书籍。"
+          ],
+          "answer": 2,
+          "evidence": [
+            2,
+            3,
+            4
+          ],
+          "explanation": "修补台教授技能，换书活动分享书籍，而且活动免费，不是售卖或筹款。",
+          "success": "找到了支持答案的信息"
+        }
+      ]
+    },
+    {
+      "id": "river-walk-poster",
+      "title": "River Walk: Check Before You Leave",
+      "titleTranslation": "河边步行：出发前先核对",
+      "genre": "poster",
+      "sentences": [
+        {
+          "en": "For our Saturday river walk, meet at the school gate at 9 a.m.",
+          "zh": "参加周六的河边步行，请上午九点在校门口集合。",
+          "chunks": [
+            {
+              "en": "For our Saturday river walk,",
+              "zh": "参加周六的河边步行，"
+            },
+            {
+              "en": "meet at the school gate at 9 a.m.",
+              "zh": "请上午九点在校门口集合。"
+            }
+          ]
+        },
+        {
+          "en": "The walk takes ninety minutes and costs nothing.",
+          "zh": "步行持续九十分钟，不收取费用。",
+          "chunks": [
+            {
+              "en": "The walk takes ninety minutes",
+              "zh": "步行持续九十分钟，"
+            },
+            {
+              "en": "and costs nothing.",
+              "zh": "不收取费用。"
+            }
+          ]
+        },
+        {
+          "en": "Bring your own water and wear a hat.",
+          "zh": "请自带饮用水，并戴一顶帽子。",
+          "chunks": [
+            {
+              "en": "Bring your own water",
+              "zh": "请自带饮用水，"
+            },
+            {
+              "en": "and wear a hat.",
+              "zh": "并戴一顶帽子。"
+            }
+          ]
+        },
+        {
+          "en": "If there is heavy rain, we will cancel the walk and hold a wildlife photo session in the library at 10 a.m. instead.",
+          "zh": "如果下大雨，我们会取消步行，改为上午十点在图书馆开展野生动物照片活动。",
+          "chunks": [
+            {
+              "en": "If there is heavy rain, we will cancel the walk",
+              "zh": "如果下大雨，我们会取消步行，"
+            },
+            {
+              "en": "and hold a wildlife photo session in the library at 10 a.m. instead.",
+              "zh": "改为上午十点在图书馆开展野生动物照片活动。"
+            }
+          ]
+        },
+        {
+          "en": "Check the school notice page at 8 a.m. before leaving home.",
+          "zh": "请上午八点查看学校通知页面，然后再从家里出发。",
+          "chunks": [
+            {
+              "en": "Check the school notice page at 8 a.m.",
+              "zh": "请上午八点查看学校通知页面，"
+            },
+            {
+              "en": "before leaving home.",
+              "zh": "然后再从家里出发。"
+            }
+          ]
+        },
+        {
+          "en": "Sign up at the school office by 10 a.m. on Friday.",
+          "zh": "请到学校办公室报名，截止时间为周五上午十点。",
+          "chunks": [
+            {
+              "en": "Sign up at the school office",
+              "zh": "请到学校办公室报名，"
+            },
+            {
+              "en": "by 10 a.m. on Friday.",
+              "zh": "截止时间为周五上午十点。"
+            }
+          ]
+        }
+      ],
+      "glossary": [
+        {
+          "en": "ninety",
+          "zh": "九十"
+        },
+        {
+          "en": "cancel",
+          "zh": "取消"
+        },
+        {
+          "en": "wildlife",
+          "zh": "野生动物"
+        },
+        {
+          "en": "instead",
+          "zh": "作为替代"
+        },
+        {
+          "en": "sign up",
+          "zh": "报名"
+        }
+      ],
+      "questions": [
+        {
+          "id": "poster-walk-rain",
+          "skill": "integration",
+          "question": "It is raining heavily on Saturday. Where and when should students meet?",
+          "translation": "周六下着大雨，学生应在何时何地集合？",
+          "choices": [
+            "At the school gate at 9 a.m.",
+            "In the library at 10 a.m.",
+            "In the library at 8 a.m."
+          ],
+          "choiceTranslations": [
+            "上午九点在校门口。",
+            "上午十点在图书馆。",
+            "上午八点在图书馆。"
+          ],
+          "answer": 1,
+          "evidence": [
+            0,
+            3,
+            4
+          ],
+          "explanation": "大雨时用图书馆上午十点的照片活动替代步行；八点是查看通知的时间，不是集合时间。",
+          "success": "找到了支持答案的信息"
+        },
+        {
+          "id": "poster-walk-check",
+          "skill": "inference",
+          "question": "Why should students check the notice before leaving home?",
+          "translation": "为什么学生应在出发前查看通知？",
+          "choices": [
+            "The plan may change because of the weather.",
+            "They need to buy a hat online.",
+            "They can register after the walk begins."
+          ],
+          "choiceTranslations": [
+            "活动安排可能因天气变化。",
+            "他们需要在线购买帽子。",
+            "他们可以等步行开始后再报名。"
+          ],
+          "answer": 0,
+          "evidence": [
+            3,
+            4
+          ],
+          "explanation": "天气会改变活动内容、地点与时间，出发前核对可知道实际安排。",
+          "success": "找到了支持答案的信息"
+        },
+        {
+          "id": "poster-walk-ready",
+          "skill": "integration",
+          "question": "Which student has followed the registration and preparation instructions for a dry day?",
+          "translation": "晴天步行时，哪位学生遵守了报名和准备要求？",
+          "choices": [
+            "Ben registered on Saturday and brought water.",
+            "Amy registered on Friday afternoon and wore a hat.",
+            "Tom registered on Thursday and brought water and a hat."
+          ],
+          "choiceTranslations": [
+            "本在周六报名并带了水。",
+            "埃米在周五下午报名并戴了帽子。",
+            "汤姆在周四报名并带了水和帽子。"
+          ],
+          "answer": 2,
+          "evidence": [
+            2,
+            5
+          ],
+          "explanation": "报名最迟周五上午十点，还要准备水和帽子；周四已报名并备齐物品的汤姆符合两项要求。",
+          "success": "找到了支持答案的信息"
+        }
+      ]
+    },
+    {
+      "id": "park-route-visit",
+      "title": "Plan Your Park Visit",
+      "titleTranslation": "规划公园参观",
+      "genre": "map",
+      "sentences": [
+        {
+          "en": "Gate to Garden: 4 minutes on foot.",
+          "zh": "入口到花园：步行4分钟。",
+          "chunks": [
+            {
+              "en": "Gate to Garden:",
+              "zh": "入口到花园："
+            },
+            {
+              "en": "4 minutes on foot.",
+              "zh": "步行4分钟。"
+            }
+          ]
+        },
+        {
+          "en": "Garden to Museum: 6 minutes on foot.",
+          "zh": "花园到博物馆：步行6分钟。",
+          "chunks": [
+            {
+              "en": "Garden to Museum:",
+              "zh": "花园到博物馆："
+            },
+            {
+              "en": "6 minutes on foot.",
+              "zh": "步行6分钟。"
+            }
+          ]
+        },
+        {
+          "en": "Gate to Cafe: 5 minutes on foot.",
+          "zh": "入口到咖啡馆：步行5分钟。",
+          "chunks": [
+            {
+              "en": "Gate to Cafe:",
+              "zh": "入口到咖啡馆："
+            },
+            {
+              "en": "5 minutes on foot.",
+              "zh": "步行5分钟。"
+            }
+          ]
+        },
+        {
+          "en": "Cafe to Museum: 8 minutes on foot.",
+          "zh": "咖啡馆到博物馆：步行8分钟。",
+          "chunks": [
+            {
+              "en": "Cafe to Museum:",
+              "zh": "咖啡馆到博物馆："
+            },
+            {
+              "en": "8 minutes on foot.",
+              "zh": "步行8分钟。"
+            }
+          ]
+        },
+        {
+          "en": "Museum: open 10:00–16:00; last entry 15:30.",
+          "zh": "博物馆：开放时间10:00至16:00，最后入场时间15:30。",
+          "chunks": [
+            {
+              "en": "Museum:",
+              "zh": "博物馆："
+            },
+            {
+              "en": "open 10:00–16:00; last entry 15:30.",
+              "zh": "开放时间10:00至16:00，最后入场时间15:30。"
+            }
+          ]
+        },
+        {
+          "en": "Cafe: open 09:00–17:00.",
+          "zh": "咖啡馆：开放时间09:00至17:00。",
+          "chunks": [
+            {
+              "en": "Cafe:",
+              "zh": "咖啡馆："
+            },
+            {
+              "en": "open 09:00–17:00.",
+              "zh": "开放时间09:00至17:00。"
+            }
+          ]
+        },
+        {
+          "en": "Garden: open 08:00–17:00.",
+          "zh": "花园：开放时间08:00至17:00。",
+          "chunks": [
+            {
+              "en": "Garden:",
+              "zh": "花园："
+            },
+            {
+              "en": "open 08:00–17:00.",
+              "zh": "开放时间08:00至17:00。"
+            }
+          ]
+        },
+        {
+          "en": "Gate: open 08:00–18:00.",
+          "zh": "入口：开放时间08:00至18:00。",
+          "chunks": [
+            {
+              "en": "Gate:",
+              "zh": "入口："
+            },
+            {
+              "en": "open 08:00–18:00.",
+              "zh": "开放时间08:00至18:00。"
+            }
+          ]
+        },
+        {
+          "en": "The Garden–Museum path closes at 11:00. All other paths remain open.",
+          "zh": "花园至博物馆的路段从11:00起关闭。其他路径保持开放。",
+          "chunks": [
+            {
+              "en": "The Garden–Museum path closes at 11:00.",
+              "zh": "花园至博物馆的路段从11:00起关闭。"
+            },
+            {
+              "en": "All other paths remain open.",
+              "zh": "其他路径保持开放。"
+            }
+          ]
+        },
+        {
+          "en": "Lines show walking paths in both directions. The map is not to scale.",
+          "zh": "连线表示可双向步行的路径。示意图不按比例绘制。",
+          "chunks": [
+            {
+              "en": "Lines show walking paths in both directions.",
+              "zh": "连线表示可双向步行的路径。"
+            },
+            {
+              "en": "The map is not to scale.",
+              "zh": "示意图不按比例绘制。"
+            }
+          ]
+        }
+      ],
+      "glossary": [
+        {
+          "en": "Gate",
+          "zh": "入口"
+        },
+        {
+          "en": "Garden",
+          "zh": "花园"
+        },
+        {
+          "en": "Museum",
+          "zh": "博物馆"
+        },
+        {
+          "en": "Cafe",
+          "zh": "咖啡馆"
+        },
+        {
+          "en": "on foot",
+          "zh": "步行"
+        },
+        {
+          "en": "last entry",
+          "zh": "最后入场"
+        },
+        {
+          "en": "both directions",
+          "zh": "两个方向"
+        },
+        {
+          "en": "not to scale",
+          "zh": "不按比例绘制"
+        }
+      ],
+      "questions": [
+        {
+          "id": "park-map-morning-route",
+          "skill": "integration",
+          "question": "You leave the Gate at 9:50. Which route gets you to the Museum at 10:00?",
+          "translation": "你九点五十分从入口出发，哪条路线能在十点到达博物馆？",
+          "choices": [
+            "Gate to Garden to Museum.",
+            "Gate to Cafe to Museum.",
+            "Both routes take the same time."
+          ],
+          "choiceTranslations": [
+            "入口—花园—博物馆。",
+            "入口—咖啡馆—博物馆。",
+            "两条路线所需时间相同。"
+          ],
+          "answer": 0,
+          "explanation": "花园路线4+6=10分钟，09:50出发可在10:00到达；咖啡馆路线5+8=13分钟，10:03到达。十点时博物馆开放，路段尚未关闭。",
+          "success": "找到了图表中的依据",
+          "evidence": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            8
+          ]
+        },
+        {
+          "id": "park-map-after-closure",
+          "skill": "integration",
+          "question": "You leave the Gate at 11:10. How can you reach the Museum, and how long does it take?",
+          "translation": "你十一点十分从入口出发，怎样到博物馆，需要多久？",
+          "choices": [
+            "Via the Garden, in 10 minutes.",
+            "Via the Cafe, in 13 minutes.",
+            "Via the Cafe, in 8 minutes."
+          ],
+          "choiceTranslations": [
+            "经过花园，十分钟。",
+            "经过咖啡馆，十三分钟。",
+            "经过咖啡馆，八分钟。"
+          ],
+          "answer": 1,
+          "explanation": "十一点十分花园至博物馆的路段已经关闭，应走咖啡馆路线，5+8=13分钟。八分钟只算了咖啡馆到博物馆的一段。",
+          "success": "找到了图表中的依据",
+          "evidence": [
+            2,
+            3,
+            8
+          ]
+        },
+        {
+          "id": "park-map-last-entry",
+          "skill": "detail",
+          "question": "You arrive at the Museum at 15:40. Can you enter?",
+          "translation": "你十五点四十分到达博物馆，还能入场吗？",
+          "choices": [
+            "Yes, because it closes at 16:00.",
+            "No, because the last entry is at 15:30.",
+            "No, because it closes at 15:00."
+          ],
+          "choiceTranslations": [
+            "可以，因为十六点才闭馆。",
+            "不可以，因为最后入场时间是十五点三十分。",
+            "不可以，因为十五点闭馆。"
+          ],
+          "answer": 1,
+          "explanation": "十五点四十虽未到闭馆时间，但已晚于最后入场时间十五点三十，因此不能入场。",
+          "success": "找到了图表中的依据",
+          "evidence": [
+            4
+          ]
+        }
+      ],
+      "routeMap": {
+        "diagram": {
+          "kind": "walking-routes",
+          "notToScale": true,
+          "nodes": [
+            {
+              "id": "gate",
+              "label": "Gate",
+              "x": 45,
+              "y": 180
+            },
+            {
+              "id": "garden",
+              "label": "Garden",
+              "x": 45,
+              "y": 40
+            },
+            {
+              "id": "museum",
+              "label": "Museum",
+              "x": 235,
+              "y": 40
+            },
+            {
+              "id": "cafe",
+              "label": "Cafe",
+              "x": 235,
+              "y": 180
+            }
+          ],
+          "edges": [
+            {
+              "id": "gate-garden",
+              "from": "gate",
+              "to": "garden",
+              "minutes": 4,
+              "evidenceSentence": 0
+            },
+            {
+              "id": "garden-museum",
+              "from": "garden",
+              "to": "museum",
+              "minutes": 6,
+              "evidenceSentence": 1
+            },
+            {
+              "id": "gate-cafe",
+              "from": "gate",
+              "to": "cafe",
+              "minutes": 5,
+              "evidenceSentence": 2
+            },
+            {
+              "id": "cafe-museum",
+              "from": "cafe",
+              "to": "museum",
+              "minutes": 8,
+              "evidenceSentence": 3
+            }
+          ],
+          "closures": [
+            {
+              "edgeId": "garden-museum",
+              "fromTime": "11:00",
+              "evidenceSentence": 8
+            }
+          ]
+        },
+        "places": [
+          {
+            "nodeId": "museum",
+            "opens": "10:00",
+            "closes": "16:00",
+            "lastEntry": "15:30",
+            "evidenceSentence": 4
+          },
+          {
+            "nodeId": "cafe",
+            "opens": "09:00",
+            "closes": "17:00",
+            "evidenceSentence": 5
+          },
+          {
+            "nodeId": "garden",
+            "opens": "08:00",
+            "closes": "17:00",
+            "evidenceSentence": 6
+          },
+          {
+            "nodeId": "gate",
+            "opens": "08:00",
+            "closes": "18:00",
+            "evidenceSentence": 7
+          }
+        ],
+        "noteSentences": [
+          8,
+          9
+        ]
+      }
+    }
+  ]
+}

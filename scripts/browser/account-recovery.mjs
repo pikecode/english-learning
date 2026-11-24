@@ -1,0 +1,76 @@
+import assert from 'node:assert/strict';
+import {chromium,webkit,devices} from 'playwright';
+const engine=process.env.ACCOUNT_ENGINE||'chrome';
+const browser=engine==='webkit'?await webkit.launch():await chromium.launch({channel:process.env.PLAYWRIGHT_CHANNEL||'chrome'});
+const base=process.env.TEST_BASE_URL||'http://localhost:3100';
+const owner='session-recovery-fixture';
+const raw=JSON.stringify({version:1,attempts:[],progress:{}});
+const snapshot={'english-learning-v1':raw};
+try {
+ for(const fault of ['network','server','malformed','rate-limit','timeout']) {
+  const context=await browser.newContext(engine==='webkit'?{...devices['iPhone 13'],viewport:{width:320,height:740}}:{viewport:{width:320,height:740}});
+  const page=await context.newPage(),errors=[];let failing=true,backupRequests=0,writes=0;
+  page.on('pageerror',error=>errors.push(error.message));
+  await page.addInitScript(({owner,raw})=>{localStorage.setItem('english-local-owner-v1',owner);localStorage.setItem('english-learning-v1',raw);},{owner,raw});
+  await page.route('**/api/auth/get-session',async route=>{
+   if(!failing)return route.fulfill({json:{user:{id:owner,name:'恢复测试'},session:{}}});
+   if(fault==='network')return route.abort('failed');
+   if(fault==='timeout')return;
+   if(fault==='server')return route.fulfill({status:503,json:{error:'unavailable'}});
+   if(fault==='malformed')return route.fulfill({json:{}});
+   return route.fulfill({status:429,headers:{'X-Retry-After':'2'},json:{message:'Too many requests'}});
+  });
+  await page.route('**/api/learning-backup',route=>{backupRequests++;if(route.request().method()!=='GET')writes++;return route.fulfill({json:{accountId:owner,scope:'fixture',revision:1,data:snapshot}});});
+  await page.goto(base);await page.getByRole('button',{name:'我的进步',exact:true}).click();
+  const panel=page.locator('#learning-account');
+  await panel.getByText('账号状态暂时未确认，本地学习仍可继续。',{exact:true}).waitFor({timeout:15000});
+  assert.equal(await panel.getByText('登录或创建学习账号',{exact:true}).count(),0);
+  assert.equal(backupRequests,0,'Unconfirmed identity must not start backup synchronization');
+  assert.deepEqual(await page.evaluate(()=>[localStorage.getItem('english-local-owner-v1'),localStorage.getItem('english-learning-v1')]),[owner,raw]);
+  if(fault==='rate-limit')assert.equal(await panel.getByRole('button',{name:/秒后可重试/}).isDisabled(),true);
+  if(fault==='timeout')await panel.getByText('读取账号状态超时，本机记录保留，请重试。',{exact:true}).waitFor();
+  failing=false;
+  await panel.getByRole('button',{name:'重新读取账号状态',exact:true}).click();
+  await panel.getByText('恢复测试',{exact:true}).waitFor();
+  await page.getByText('学习进度已自动同步',{exact:true}).waitFor();
+  assert.equal(writes,0);assert.ok(backupRequests>0);
+  assert.deepEqual(await page.evaluate(()=>[localStorage.getItem('english-local-owner-v1'),localStorage.getItem('english-learning-v1')]),[owner,raw]);
+  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);assert.deepEqual(errors,[]);
+  await context.close();
+ }
+ const context=await browser.newContext({viewport:{width:320,height:740}}),page=await context.newPage();
+ await page.addInitScript(raw=>{localStorage.setItem('english-learning-v1',raw);},raw);
+ await page.route('**/api/auth/get-session',route=>route.fulfill({json:null}));
+ await page.goto(base);await page.getByRole('button',{name:'我的进步',exact:true}).click();
+ await page.locator('#learning-account').getByText('登录或创建学习账号',{exact:true}).waitFor();
+ assert.equal(await page.locator('#learning-account').getByText('账号状态暂时未确认，本地学习仍可继续。',{exact:true}).count(),0);
+ assert.equal(await page.evaluate(()=>localStorage.getItem('english-learning-v1')),raw);
+ await context.close();
+ const cancelContext=await browser.newContext({viewport:{width:320,height:740}}),cancelPage=await cancelContext.newPage();
+ let phase='failed';
+ await cancelPage.addInitScript(({owner,raw})=>{localStorage.setItem('english-local-owner-v1',owner);localStorage.setItem('english-learning-v1',raw);},{owner,raw});
+ await cancelPage.route('**/api/auth/get-session',route=>{
+  if(phase==='failed')return route.fulfill({status:503,json:{error:'unavailable'}});
+  if(phase==='pending')return;
+  return route.fulfill({json:{user:{id:owner,name:'恢复测试'},session:{}}});
+ });
+ await cancelPage.route('**/api/learning-backup',route=>route.fulfill({json:{accountId:owner,scope:'fixture',revision:1,data:snapshot}}));
+ await cancelPage.goto(base);await cancelPage.getByRole('button',{name:'我的进步',exact:true}).click();
+ await cancelPage.getByRole('button',{name:'重新读取账号状态',exact:true}).waitFor();
+ phase='pending';
+ const requested=cancelPage.waitForRequest(request=>new URL(request.url()).pathname==='/api/auth/get-session');
+ await cancelPage.getByRole('button',{name:'重新读取账号状态',exact:true}).click();
+ const pending=await requested;
+ const cancelled=cancelPage.waitForEvent('requestfailed',{predicate:request=>request===pending});
+ await cancelPage.locator('#learning-account').getByText('正在读取账号状态…',{exact:true}).waitFor();
+ await cancelPage.getByLabel('查找知识点',{exact:true}).fill('先读懂句子在说什么');
+ await cancelPage.locator('.map article').filter({has:cancelPage.getByRole('heading',{name:'先读懂句子在说什么',exact:true})}).getByRole('button').click();
+ await cancelPage.getByRole('heading',{name:'先读懂句子在说什么',exact:true}).waitFor();
+ await cancelled;
+ phase='recovered';await cancelPage.getByRole('button',{name:'返回学习地图',exact:true}).click();
+ await cancelPage.getByRole('button',{name:'我的进步',exact:true}).click();
+ await cancelPage.locator('#learning-account').getByText('恢复测试',{exact:true}).waitFor();
+ assert.deepEqual(await cancelPage.evaluate(()=>[localStorage.getItem('english-local-owner-v1'),localStorage.getItem('english-learning-v1')]),[owner,raw]);
+ await cancelContext.close();
+ console.log(`${engine} account recovery passed: controlled network/503/malformed/429/timeout cases, original owner/data retained, no backup before confirmation, in-place retry resumes synchronization, valid empty guest session, no server writes and 320px. Sessions are route fixtures, not real account login evidence.`);
+}finally{await browser.close();}

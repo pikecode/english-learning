@@ -1,0 +1,64 @@
+{
+  "release": "20261123-goals",
+  "status": "deployed-public-verified",
+  "at": "2026-11-23T05:47:49.648Z",
+  "publicRelease": "20261123-goals",
+  "activated": true,
+  "image": {
+    "id": "sha256:87b689b9282898c827dcc5c7c28c8610e616675ed047424b4a06e11c2e2ad79e",
+    "architecture": "arm64",
+    "os": "linux"
+  },
+  "archiveBytes": 329017900,
+  "checksums": "9cca4420b2cf08f4ba36a3842dcbbeb364102f6461f354b71d2432f545286e2b  english-learning-goals-image.tar.gz",
+  "newLearningKeys": false,
+  "newSnapshotFormat": false,
+  "sqlMigration": false,
+  "fullRegressionThisBatch": false,
+  "currentBrowserEntryCount": 85,
+  "historicalFullBaseline": "tmp/browser/full-regression-83-sentences-layout-final-result.json",
+  "checks": {
+    "rules": true,
+    "types": true,
+    "content": true,
+    "hostProductionBuild": true,
+    "linuxArm64Build": true,
+    "productionLog": "tmp/browser/goals-production-final.log",
+    "accounts": "tmp/browser/goals-production-account-result.json",
+    "flow": "tmp/browser/goals-production-flow-result.json",
+    "performance": "tmp/browser/goals-performance-result.json"
+  },
+  "publicCheckPrepared": "tmp/goals-public-check.mjs",
+  "sourceHashes": {
+    "src/modules/learning/learning-goals.ts": "b25ee5ef8bfc514c4e3aac4c1470553b93c07201a8d125aadb251e7e0f84cb83",
+    "src/components/learning-goals.tsx": "883c4dbaf7663f70ddaa22064d56181184fcd063397c518f751a04eedbf65636",
+    "src/components/passage-learning.tsx": "8d1200ac753268c16d2a3007a9a86bbd70ab288e6455700c836d1dac232f14d8",
+    "src/app/page.tsx": "fab57fd77cdd9866949e040d5dac7e0bfcd07b79850ead2bc7a682f196d8761e",
+    "src/app/globals.css": "6072513c04ced9bca5f85c1b96210a9b9ff8bf545896a897f05908bb4bf5c7fe",
+    "scripts/browser/learning-goals.mjs": "e84ad42342d3c2446c7d0cc290602f7c7fce8752a95c4f04ac53f96d157140b8",
+    "scripts/lib/check-learning-goals.mjs": "ece9213edd65c97c32aa0e7b24569ead57a9ba471a4567329808a9ce5ab131c5",
+    "scripts/check-learning.mjs": "5829e907580d76fa6a960844bdd4dd21bef16ba7560898d31251268a0ceede84",
+    "scripts/check-browser.mjs": "1dfc777c31a41c888b6a3c2770318f30bd163e73e5082a5276fa317e83c96052"
+  },
+  "updatedAt": "2026-11-23T06:06:24.258Z",
+  "nasChecksumVerified": true,
+  "nasCurrentRelease": "20261123-goals",
+  "activationBlocker": null,
+  "activationMethod": "User executed interactive sudo activation",
+  "publicChecks": {
+    "healthNas": true,
+    "healthCloud": true,
+    "healthPublic": true,
+    "flow": "tmp/browser/goals-public-flow-result.json",
+    "daily": "tmp/browser/goals-public-daily-result.json",
+    "sentences": "tmp/browser/goals-public-sentence-result.json",
+    "accounts": "tmp/browser/goals-public-account-result.json",
+    "sessions": "tmp/browser/goals-public-session-result.json"
+  },
+  "preUpdateBackup": {
+    "dump": "before-goals-20261123-140358.dump",
+    "dumpBytes": 15319,
+    "compose": "compose-before-goals-20261123-140358.yaml",
+    "composeBytes": 2003
+  }
+}

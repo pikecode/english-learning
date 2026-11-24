@@ -1,0 +1,675 @@
+{
+  "version": 1,
+  "origin": "original learning passages",
+  "reviewStatus": "teaching-review-pending",
+  "texts": [
+    {
+      "id": "reading-corner",
+      "title": "Our Reading Corner",
+      "titleTranslation": "我们的阅读角",
+      "mode": "word-pool",
+      "wordPool": [
+        {
+          "en": "quiet",
+          "zh": "安静的"
+        },
+        {
+          "en": "borrow",
+          "zh": "借入"
+        },
+        {
+          "en": "share",
+          "zh": "分享"
+        },
+        {
+          "en": "return",
+          "zh": "归还"
+        },
+        {
+          "en": "expensive",
+          "zh": "昂贵的"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "We keep our reading corner {{cloze-corner-quiet}} because students read there.",
+          "zh": "我们让阅读角保持安静，因为学生们在那里读书。"
+        },
+        {
+          "en": "Each student can {{cloze-corner-borrow}} a book and take it home.",
+          "zh": "每个学生都能借一本书并带回家。"
+        },
+        {
+          "en": "Please {{cloze-corner-return}} the book next week so another student can read it.",
+          "zh": "请下周归还这本书，让另一位学生也能阅读。"
+        },
+        {
+          "en": "On Friday, we {{cloze-corner-share}} our favourite stories with the class.",
+          "zh": "星期五，我们与全班分享最喜欢的故事。"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "reading corner",
+          "zh": "阅读角"
+        },
+        {
+          "en": "keep ... quiet",
+          "zh": "让……保持安静"
+        },
+        {
+          "en": "take it home",
+          "zh": "把它带回家"
+        },
+        {
+          "en": "another student",
+          "zh": "另一位学生"
+        },
+        {
+          "en": "share ... with",
+          "zh": "与……分享"
+        }
+      ],
+      "blanks": [
+        {
+          "id": "cloze-corner-quiet",
+          "answers": [
+            "quiet"
+          ],
+          "modelAnswer": "quiet",
+          "evidenceSentence": 0,
+          "explanation": "keep后用形容词补充说明reading corner的状态。后文说学生在这里读书，所以quiet符合语境。",
+          "initial": "",
+          "sourceEntryId": "ce2022-p126-c1-r14"
+        },
+        {
+          "id": "cloze-corner-borrow",
+          "answers": [
+            "borrow"
+          ],
+          "modelAnswer": "borrow",
+          "evidenceSentence": 1,
+          "explanation": "把书带回家属于借入，can后用动词原形borrow。",
+          "initial": "",
+          "sourceEntryId": "ce2022-p109-c1-r1"
+        },
+        {
+          "id": "cloze-corner-return",
+          "answers": [
+            "return"
+          ],
+          "modelAnswer": "return",
+          "evidenceSentence": 2,
+          "explanation": "下周让另一位学生阅读，说明应先归还书，return与前句的borrow形成过程上的联系。",
+          "initial": "",
+          "sourceEntryId": "ce2022-p127-c1-r7"
+        },
+        {
+          "id": "cloze-corner-share",
+          "answers": [
+            "share"
+          ],
+          "modelAnswer": "share",
+          "evidenceSentence": 3,
+          "explanation": "share ... with ...表示与别人分享，这里是向全班分享故事。",
+          "initial": "",
+          "sourceEntryId": "ce2022-p128-c1-r21"
+        }
+      ]
+    },
+    {
+      "id": "park-action",
+      "title": "Small Actions in the Park",
+      "titleTranslation": "公园里的小行动",
+      "mode": "initial-letter",
+      "wordPool": [],
+      "sentences": [
+        {
+          "en": "The students visited a park on Saturday. At the gate, they saw a notice: \"Please keep the park {{cloze-park-clean}}.\"",
+          "zh": "星期六，学生们来到一座公园。在大门口，他们看到通知：“请保持公园干净。”"
+        },
+        {
+          "en": "They brought bags to collect {{cloze-park-rubbish}} from the paths.",
+          "zh": "他们带来袋子，收集小路上的垃圾。"
+        },
+        {
+          "en": "They put used paper in a special box to {{cloze-park-recycle}} it.",
+          "zh": "他们把用过的纸放进一个专用箱，以便回收利用。"
+        },
+        {
+          "en": "Their small actions help {{cloze-park-protect}} the environment.",
+          "zh": "他们的小行动有助于保护环境。"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "notice",
+          "zh": "通知；告示"
+        },
+        {
+          "en": "collect",
+          "zh": "收集"
+        },
+        {
+          "en": "paths",
+          "zh": "小路（复数）"
+        },
+        {
+          "en": "used paper",
+          "zh": "用过的纸"
+        },
+        {
+          "en": "a special box",
+          "zh": "一个专用箱"
+        },
+        {
+          "en": "environment",
+          "zh": "环境"
+        }
+      ],
+      "blanks": [
+        {
+          "id": "cloze-park-clean",
+          "answers": [
+            "clean"
+          ],
+          "modelAnswer": "clean",
+          "evidenceSentence": 0,
+          "explanation": "keep the park后需要描述公园状态的形容词。后文收集垃圾，说明目标是保持clean。",
+          "initial": "c",
+          "sourceEntryId": "ce2022-p110-c2-r21"
+        },
+        {
+          "id": "cloze-park-rubbish",
+          "answers": [
+            "rubbish",
+            "refuse"
+          ],
+          "modelAnswer": "rubbish",
+          "evidenceSentence": 1,
+          "explanation": "collect后接收集的东西，结合清理公园可填rubbish。它是名词。 此语境中，表示垃圾的名词refuse也可接受。",
+          "initial": "r",
+          "sourceEntryId": "ce2022-p127-c1-r27"
+        },
+        {
+          "id": "cloze-park-recycle",
+          "answers": [
+            "recycle",
+            "reuse"
+          ],
+          "modelAnswer": "recycle",
+          "evidenceSentence": 2,
+          "explanation": "to后接动词原形，it指用过的纸。放进专用箱的目的是回收利用，即recycle。 文中没有限定处理工艺，因此表示再次使用的reuse也可接受。",
+          "initial": "r",
+          "sourceEntryId": "ce2022-p126-c2-r13"
+        },
+        {
+          "id": "cloze-park-protect",
+          "answers": [
+            "protect",
+            "preserve"
+          ],
+          "modelAnswer": "protect",
+          "evidenceSentence": 3,
+          "explanation": "保护环境用protect the environment，help后可直接接动词原形protect。 表示保护、保全的preserve在此语境中也可接受。",
+          "initial": "p",
+          "sourceEntryId": "ce2022-p125-c2-r25"
+        }
+      ]
+    },
+    {
+      "id": "lost-wallet",
+      "title": "A Wallet at the Gate",
+      "titleTranslation": "大门口的钱包",
+      "mode": "word-pool",
+      "wordPool": [
+        {
+          "en": "mine",
+          "zh": "我的（代替物品）"
+        },
+        {
+          "en": "wallet",
+          "zh": "钱包"
+        },
+        {
+          "en": "gate",
+          "zh": "大门"
+        },
+        {
+          "en": "return",
+          "zh": "归还"
+        },
+        {
+          "en": "oven",
+          "zh": "烤箱"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "After school, I found a {{cloze-wallet-wallet}} with some money and a student card inside.",
+          "zh": "放学后，我发现了一个钱包，里面有一些钱和一张学生卡。"
+        },
+        {
+          "en": "I took it to the school {{cloze-wallet-gate}}, where our teacher was waiting to help students leave safely.",
+          "zh": "我把它带到学校大门口，老师正在那里等候，帮助学生安全离校。"
+        },
+        {
+          "en": "A girl checked the student card and said, \"That is my photo. The wallet is {{cloze-wallet-mine}}.\"",
+          "zh": "一个女孩查看了学生卡，说：“那是我的照片。这个钱包是我的。”"
+        },
+        {
+          "en": "Before I could {{cloze-wallet-return}} it to her, our teacher checked her name against the card.",
+          "zh": "在我把钱包归还给她之前，老师核对了她的姓名是否与卡片相符。"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "student card",
+          "zh": "学生卡"
+        },
+        {
+          "en": "checked ... against",
+          "zh": "将……与……核对"
+        },
+        {
+          "en": "took it to",
+          "zh": "把它带到……"
+        },
+        {
+          "en": "leave safely",
+          "zh": "安全离开"
+        }
+      ],
+      "blanks": [
+        {
+          "id": "cloze-wallet-wallet",
+          "answers": [
+            "wallet"
+          ],
+          "modelAnswer": "wallet",
+          "evidenceSentence": 0,
+          "explanation": "里面有钱和学生卡，结合词池，应是钱包wallet。a后需要单数名词。",
+          "initial": "",
+          "sourceEntryId": "ce2022-p133-c2-r5"
+        },
+        {
+          "id": "cloze-wallet-gate",
+          "answers": [
+            "gate"
+          ],
+          "modelAnswer": "gate",
+          "evidenceSentence": 1,
+          "explanation": "school gate是学校大门口；后面的where引出在这个地点见面。",
+          "initial": "",
+          "sourceEntryId": "ce2022-p116-c1-r12"
+        },
+        {
+          "id": "cloze-wallet-mine",
+          "answers": [
+            "mine"
+          ],
+          "modelAnswer": "mine",
+          "evidenceSentence": 2,
+          "explanation": "女孩说照片是自己的，因此钱包也是“我的”。is后不再接名词，用mine，而不是my。",
+          "initial": "",
+          "sourceEntryId": "ce2022-p121-c2-r10"
+        },
+        {
+          "id": "cloze-wallet-return",
+          "answers": [
+            "return"
+          ],
+          "modelAnswer": "return",
+          "evidenceSentence": 3,
+          "explanation": "确认物主后归还钱包。could后使用动词原形return。",
+          "initial": "",
+          "sourceEntryId": "ce2022-p127-c1-r7"
+        }
+      ]
+    },
+    {
+      "id": "trip-checklist",
+      "title": "Ready for Our Trip",
+      "titleTranslation": "为出行做好准备",
+      "mode": "initial-letter",
+      "wordPool": [],
+      "sentences": [
+        {
+          "en": "Our class will visit another country, so each student must bring a valid {{cloze-trip-passport}} to prove who they are at the border.",
+          "zh": "我们班将去另一个国家，因此每个学生都必须携带有效护照，在边境证明自己的身份。"
+        },
+        {
+          "en": "I put mine in a zipped {{cloze-trip-pocket}} sewn into my coat, so it cannot easily fall out.",
+          "zh": "我把护照放进外套上缝着的带拉链口袋，这样它就不容易掉出来。"
+        },
+        {
+          "en": "We arrive early and have {{cloze-trip-enough}} time to check our bags, so there is no need to hurry.",
+          "zh": "我们提前到达，有足够的时间检查行李，因此无需着急。"
+        },
+        {
+          "en": "The teacher says, \"We will wait here {{cloze-trip-until}} everyone is ready to leave.\"",
+          "zh": "老师说：“我们会在这里等到每个人都准备好出发。”"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "valid",
+          "zh": "有效的"
+        },
+        {
+          "en": "prove who they are",
+          "zh": "证明他们的身份"
+        },
+        {
+          "en": "border",
+          "zh": "边境"
+        },
+        {
+          "en": "zipped",
+          "zh": "带拉链的"
+        },
+        {
+          "en": "sewn into",
+          "zh": "缝在……里面的"
+        },
+        {
+          "en": "fall out",
+          "zh": "掉出来"
+        },
+        {
+          "en": "there is no need to hurry",
+          "zh": "无需着急"
+        }
+      ],
+      "blanks": [
+        {
+          "id": "cloze-trip-passport",
+          "answers": [
+            "passport"
+          ],
+          "modelAnswer": "passport",
+          "evidenceSentence": 0,
+          "explanation": "去另一个国家并在边境证明身份，需要有效护照passport。",
+          "initial": "p",
+          "sourceEntryId": "ce2022-p124-c1-r7"
+        },
+        {
+          "id": "cloze-trip-pocket",
+          "answers": [
+            "pocket",
+            "pouch"
+          ],
+          "modelAnswer": "pocket",
+          "evidenceSentence": 1,
+          "explanation": "外套上缝着、带拉链并能放护照的地方是pocket。pouch表示小袋，缝在外套里的小袋也符合这里的描述，因此可接受。",
+          "initial": "p",
+          "sourceEntryId": "ce2022-p125-c1-r1"
+        },
+        {
+          "id": "cloze-trip-enough",
+          "answers": [
+            "enough",
+            "extra"
+          ],
+          "modelAnswer": "enough",
+          "evidenceSentence": 2,
+          "explanation": "提前到达且无需着急，说明时间足够。enough修饰time；extra表示额外的时间，在此语境也合理。",
+          "initial": "e",
+          "sourceEntryId": "ce2022-p114-c1-r5"
+        },
+        {
+          "id": "cloze-trip-until",
+          "answers": [
+            "until",
+            "unless"
+          ],
+          "modelAnswer": "until",
+          "evidenceSentence": 3,
+          "explanation": "until表示一直等到所有人准备好；unless表示如果还有人没准备好就继续等。在这句话中两种理解都合理，因此均可接受。",
+          "initial": "u",
+          "sourceEntryId": "ce2022-p133-c1-r5"
+        }
+      ]
+    },
+    {
+      "id": "play-room-change",
+      "title": "A New Room for Our Play",
+      "titleTranslation": "为短剧换一间教室",
+      "mode": "word-pool",
+      "wordPool": [
+        {
+          "en": "since",
+          "zh": "自从"
+        },
+        {
+          "en": "therefore",
+          "zh": "因此"
+        },
+        {
+          "en": "except",
+          "zh": "除……之外（不包括）"
+        },
+        {
+          "en": "within",
+          "zh": "在……之内"
+        },
+        {
+          "en": "unless",
+          "zh": "除非"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "We have practised our play {{cloze-room-since}} September.",
+          "zh": "我们从九月起就一直在排练这部短剧。"
+        },
+        {
+          "en": "The hall is busy today; {{cloze-room-therefore}}, we need a different room.",
+          "zh": "今天礼堂在使用中，因此我们需要换一间教室。"
+        },
+        {
+          "en": "All group members are here {{cloze-room-except}} Tom, who is absent today.",
+          "zh": "除了今天缺席的汤姆，小组成员都到齐了。"
+        },
+        {
+          "en": "We must finish our practice {{cloze-room-within}} an hour, because the next group will use the room.",
+          "zh": "我们必须在一小时内结束排练，因为下一组将使用这间教室。"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "have practised",
+          "zh": "一直练习；已经练习（现在完成时）"
+        },
+        {
+          "en": "play",
+          "zh": "戏剧；短剧"
+        },
+        {
+          "en": "hall is busy",
+          "zh": "礼堂在使用中"
+        },
+        {
+          "en": "group members",
+          "zh": "小组成员"
+        },
+        {
+          "en": "absent",
+          "zh": "缺席的"
+        },
+        {
+          "en": "practice",
+          "zh": "练习；排练（名词）"
+        },
+        {
+          "en": "an hour",
+          "zh": "一小时"
+        }
+      ],
+      "blanks": [
+        {
+          "id": "cloze-room-since",
+          "answers": [
+            "since"
+          ],
+          "modelAnswer": "since",
+          "evidenceSentence": 0,
+          "explanation": "September是时间起点，have practised说明持续至今，用since引出从九月开始。",
+          "initial": "",
+          "sourceEntryId": "ce2022-p128-c2-r23"
+        },
+        {
+          "id": "cloze-room-therefore",
+          "answers": [
+            "therefore"
+          ],
+          "modelAnswer": "therefore",
+          "evidenceSentence": 1,
+          "explanation": "礼堂在使用中是原因，需要换教室是结果，因此用therefore连接。",
+          "initial": "",
+          "sourceEntryId": "ce2022-p131-c2-r11"
+        },
+        {
+          "id": "cloze-room-except",
+          "answers": [
+            "except"
+          ],
+          "modelAnswer": "except",
+          "evidenceSentence": 2,
+          "explanation": "All group members与缺席的Tom形成排除关系，except表示不包括Tom。",
+          "initial": "",
+          "sourceEntryId": "ce2022-p114-c1-r24"
+        },
+        {
+          "id": "cloze-room-within",
+          "answers": [
+            "within"
+          ],
+          "modelAnswer": "within",
+          "evidenceSentence": 3,
+          "explanation": "an hour是一段时间，下一组要使用教室，within an hour表示必须在这一小时之内结束。",
+          "initial": "",
+          "sourceEntryId": "ce2022-p134-c2-r7"
+        }
+      ]
+    },
+    {
+      "id": "library-book-sale",
+      "title": "A Book Sale for Our Library",
+      "titleTranslation": "为图书馆准备一场义卖",
+      "mode": "word-pool",
+      "wordPool": [
+        {
+          "en": "volunteer",
+          "zh": "自愿做；志愿者"
+        },
+        {
+          "en": "donate",
+          "zh": "捐赠"
+        },
+        {
+          "en": "meeting",
+          "zh": "会议"
+        },
+        {
+          "en": "celebrate",
+          "zh": "庆祝"
+        },
+        {
+          "en": "expensive",
+          "zh": "昂贵的"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "We want to raise money for our school library. Students can {{cloze-sale-volunteer}} to help at a book sale.",
+          "zh": "我们想为学校图书馆筹款。同学们可以自愿参与图书义卖。"
+        },
+        {
+          "en": "Families may {{cloze-sale-donate}} books they no longer read.",
+          "zh": "家庭可以捐出不再阅读的书。"
+        },
+        {
+          "en": "At our first {{cloze-sale-meeting}}, we make a plan for the sale.",
+          "zh": "在第一次会议上，我们为义卖制定计划。"
+        },
+        {
+          "en": "After the sale, we {{cloze-sale-celebrate}} our teamwork by sharing a meal.",
+          "zh": "义卖结束后，我们一起用餐，庆祝大家的合作。"
+        }
+      ],
+      "glossary": [
+        {
+          "en": "raise money",
+          "zh": "筹款"
+        },
+        {
+          "en": "book sale",
+          "zh": "图书售卖（本篇用于筹款的义卖）"
+        },
+        {
+          "en": "no longer",
+          "zh": "不再"
+        },
+        {
+          "en": "make a plan",
+          "zh": "制定计划"
+        },
+        {
+          "en": "teamwork",
+          "zh": "团队合作"
+        },
+        {
+          "en": "sharing a meal",
+          "zh": "一起用餐"
+        }
+      ],
+      "blanks": [
+        {
+          "id": "cloze-sale-volunteer",
+          "answers": [
+            "volunteer"
+          ],
+          "modelAnswer": "volunteer",
+          "evidenceSentence": 0,
+          "explanation": "can后使用动词原形，volunteer to help表示自愿提供帮助，符合学生参与义卖的语境。",
+          "initial": "",
+          "sourceEntryId": "ce2022-p133-c1-r25"
+        },
+        {
+          "id": "cloze-sale-donate",
+          "answers": [
+            "donate"
+          ],
+          "modelAnswer": "donate",
+          "evidenceSentence": 1,
+          "explanation": "将不再阅读的书用于义卖是捐书，用donate；may后使用动词原形。",
+          "initial": "",
+          "sourceEntryId": "ce2022-p113-c1-r9"
+        },
+        {
+          "id": "cloze-sale-meeting",
+          "answers": [
+            "meeting"
+          ],
+          "modelAnswer": "meeting",
+          "evidenceSentence": 2,
+          "explanation": "our first后需要名词，会上制定义卖计划，因此选meeting。",
+          "initial": "",
+          "sourceEntryId": "ce2022-p121-c1-r25"
+        },
+        {
+          "id": "cloze-sale-celebrate",
+          "answers": [
+            "celebrate"
+          ],
+          "modelAnswer": "celebrate",
+          "evidenceSentence": 3,
+          "explanation": "义卖后共同用餐，庆祝合作，celebrate可直接接庆祝的内容。",
+          "initial": "",
+          "sourceEntryId": "ce2022-p110-c1-r7"
+        }
+      ]
+    }
+  ]
+}

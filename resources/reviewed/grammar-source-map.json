@@ -1,0 +1,1025 @@
+{
+  "version": 1,
+  "reviewedAt": "2026-11-22",
+  "sourceReview": "visual-reference-checked-not-teaching-approval",
+  "source": {
+    "title": "义务教育英语课程标准（2022年版）",
+    "file": "resources/reference/english-curriculum-standard-2022.pdf",
+    "url": "https://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582349487953.pdf",
+    "sha256": "59ec3971e0dbd6ca487c4e4972cbc80effaf2fd62418d07e5f62c6698fa222fb",
+    "physicalPages": [
+      145,
+      146,
+      147,
+      148,
+      149
+    ],
+    "printedPages": [
+      138,
+      139,
+      140,
+      141,
+      142
+    ],
+    "method": "native-pdfkit-render-and-visual-review"
+  },
+  "nodes": [
+    {
+      "id": "noun-count",
+      "label": "可数名词及单复数",
+      "physicalPage": 145,
+      "printedPage": 138,
+      "requirement": "standard"
+    },
+    {
+      "id": "noun-mass",
+      "label": "不可数名词",
+      "physicalPage": 145,
+      "printedPage": 138,
+      "requirement": "standard"
+    },
+    {
+      "id": "noun-proper",
+      "label": "专有名词",
+      "physicalPage": 145,
+      "printedPage": 138,
+      "requirement": "standard"
+    },
+    {
+      "id": "noun-possessive",
+      "label": "名词所有格",
+      "physicalPage": 145,
+      "printedPage": 138,
+      "requirement": "standard"
+    },
+    {
+      "id": "verb-forms",
+      "label": "动词基本形式",
+      "physicalPage": 145,
+      "printedPage": 138,
+      "requirement": "standard"
+    },
+    {
+      "id": "verb-transitivity",
+      "label": "及物与不及物动词",
+      "physicalPage": 145,
+      "printedPage": 138,
+      "requirement": "standard"
+    },
+    {
+      "id": "verb-linking",
+      "label": "系动词",
+      "physicalPage": 145,
+      "printedPage": 138,
+      "requirement": "standard"
+    },
+    {
+      "id": "verb-auxiliary",
+      "label": "助动词",
+      "physicalPage": 145,
+      "printedPage": 138,
+      "requirement": "standard"
+    },
+    {
+      "id": "verb-modal",
+      "label": "情态动词",
+      "physicalPage": 145,
+      "printedPage": 138,
+      "requirement": "standard"
+    },
+    {
+      "id": "adjective-basic",
+      "label": "形容词基本形式",
+      "physicalPage": 145,
+      "printedPage": 138,
+      "requirement": "standard"
+    },
+    {
+      "id": "adjective-comparison",
+      "label": "形容词比较级和最高级",
+      "physicalPage": 145,
+      "printedPage": 138,
+      "requirement": "standard"
+    },
+    {
+      "id": "adverb-basic",
+      "label": "副词基本形式",
+      "physicalPage": 146,
+      "printedPage": 139,
+      "requirement": "standard"
+    },
+    {
+      "id": "adverb-comparison",
+      "label": "副词比较级和最高级",
+      "physicalPage": 146,
+      "printedPage": 139,
+      "requirement": "standard"
+    },
+    {
+      "id": "pronoun-personal",
+      "label": "人称代词",
+      "physicalPage": 146,
+      "printedPage": 139,
+      "requirement": "standard"
+    },
+    {
+      "id": "pronoun-possessive",
+      "label": "物主代词",
+      "physicalPage": 146,
+      "printedPage": 139,
+      "requirement": "standard"
+    },
+    {
+      "id": "pronoun-reflexive",
+      "label": "反身代词",
+      "physicalPage": 146,
+      "printedPage": 139,
+      "requirement": "standard"
+    },
+    {
+      "id": "pronoun-demonstrative",
+      "label": "指示代词",
+      "physicalPage": 146,
+      "printedPage": 139,
+      "requirement": "standard"
+    },
+    {
+      "id": "pronoun-indefinite",
+      "label": "不定代词",
+      "physicalPage": 146,
+      "printedPage": 139,
+      "requirement": "standard"
+    },
+    {
+      "id": "pronoun-interrogative",
+      "label": "疑问代词",
+      "physicalPage": 146,
+      "printedPage": 139,
+      "requirement": "standard"
+    },
+    {
+      "id": "number-cardinal",
+      "label": "基数词",
+      "physicalPage": 146,
+      "printedPage": 139,
+      "requirement": "standard"
+    },
+    {
+      "id": "number-ordinal",
+      "label": "序数词",
+      "physicalPage": 146,
+      "printedPage": 139,
+      "requirement": "standard"
+    },
+    {
+      "id": "preposition",
+      "label": "介词",
+      "physicalPage": 146,
+      "printedPage": 139,
+      "requirement": "standard"
+    },
+    {
+      "id": "conjunction",
+      "label": "连词",
+      "physicalPage": 146,
+      "printedPage": 139,
+      "requirement": "standard"
+    },
+    {
+      "id": "article",
+      "label": "冠词",
+      "physicalPage": 146,
+      "printedPage": 139,
+      "requirement": "standard"
+    },
+    {
+      "id": "formation-compound",
+      "label": "合成法",
+      "physicalPage": 146,
+      "printedPage": 139,
+      "requirement": "standard"
+    },
+    {
+      "id": "interjection",
+      "label": "感叹词",
+      "physicalPage": 146,
+      "printedPage": 139,
+      "requirement": "comprehension-only"
+    },
+    {
+      "id": "formation-derivation",
+      "label": "派生法",
+      "physicalPage": 147,
+      "printedPage": 140,
+      "requirement": "standard"
+    },
+    {
+      "id": "formation-conversion",
+      "label": "转化法",
+      "physicalPage": 147,
+      "printedPage": 140,
+      "requirement": "standard"
+    },
+    {
+      "id": "sentence-declarative",
+      "label": "陈述句",
+      "physicalPage": 147,
+      "printedPage": 140,
+      "requirement": "standard"
+    },
+    {
+      "id": "question-general",
+      "label": "一般疑问句",
+      "physicalPage": 147,
+      "printedPage": 140,
+      "requirement": "standard"
+    },
+    {
+      "id": "question-special",
+      "label": "特殊疑问句",
+      "physicalPage": 147,
+      "printedPage": 140,
+      "requirement": "standard"
+    },
+    {
+      "id": "question-alternative",
+      "label": "选择疑问句",
+      "physicalPage": 147,
+      "printedPage": 140,
+      "requirement": "standard"
+    },
+    {
+      "id": "sentence-imperative",
+      "label": "祈使句",
+      "physicalPage": 147,
+      "printedPage": 140,
+      "requirement": "standard"
+    },
+    {
+      "id": "sentence-exclamatory",
+      "label": "感叹句",
+      "physicalPage": 147,
+      "printedPage": 140,
+      "requirement": "standard"
+    },
+    {
+      "id": "pattern-sv",
+      "label": "主谓句型",
+      "physicalPage": 147,
+      "printedPage": 140,
+      "requirement": "standard"
+    },
+    {
+      "id": "pattern-sp",
+      "label": "主系表句型",
+      "physicalPage": 147,
+      "printedPage": 140,
+      "requirement": "standard"
+    },
+    {
+      "id": "pattern-svo",
+      "label": "主谓宾句型",
+      "physicalPage": 147,
+      "printedPage": 140,
+      "requirement": "standard"
+    },
+    {
+      "id": "pattern-svoo",
+      "label": "主谓宾宾句型",
+      "physicalPage": 147,
+      "printedPage": 140,
+      "requirement": "standard"
+    },
+    {
+      "id": "formation-abbreviation",
+      "label": "缩写和简写",
+      "physicalPage": 147,
+      "printedPage": 140,
+      "requirement": "comprehension-only"
+    },
+    {
+      "id": "pattern-svoc",
+      "label": "主谓宾补句型",
+      "physicalPage": 148,
+      "printedPage": 141,
+      "requirement": "standard"
+    },
+    {
+      "id": "pattern-existential",
+      "label": "存在句",
+      "physicalPage": 148,
+      "printedPage": 141,
+      "requirement": "standard"
+    },
+    {
+      "id": "tense-present",
+      "label": "一般现在时",
+      "physicalPage": 148,
+      "printedPage": 141,
+      "requirement": "standard"
+    },
+    {
+      "id": "tense-past",
+      "label": "一般过去时",
+      "physicalPage": 148,
+      "printedPage": 141,
+      "requirement": "standard"
+    },
+    {
+      "id": "tense-future",
+      "label": "一般将来时",
+      "physicalPage": 148,
+      "printedPage": 141,
+      "requirement": "standard"
+    },
+    {
+      "id": "tense-present-continuous",
+      "label": "现在进行时",
+      "physicalPage": 148,
+      "printedPage": 141,
+      "requirement": "standard"
+    },
+    {
+      "id": "tense-past-continuous",
+      "label": "过去进行时",
+      "physicalPage": 148,
+      "printedPage": 141,
+      "requirement": "standard"
+    },
+    {
+      "id": "tense-present-perfect",
+      "label": "现在完成时",
+      "physicalPage": 148,
+      "printedPage": 141,
+      "requirement": "standard"
+    },
+    {
+      "id": "passive-present",
+      "label": "一般现在时被动语态",
+      "physicalPage": 148,
+      "printedPage": 141,
+      "requirement": "standard"
+    },
+    {
+      "id": "passive-past",
+      "label": "一般过去时被动语态",
+      "physicalPage": 148,
+      "printedPage": 141,
+      "requirement": "standard"
+    },
+    {
+      "id": "passive-future",
+      "label": "一般将来时被动语态",
+      "physicalPage": 148,
+      "printedPage": 141,
+      "requirement": "standard"
+    },
+    {
+      "id": "nonfinite-infinitive",
+      "label": "不定式：宾语、宾补、目的状语",
+      "physicalPage": 148,
+      "printedPage": 141,
+      "requirement": "standard"
+    },
+    {
+      "id": "clause-coordinate",
+      "label": "并列复合句",
+      "physicalPage": 148,
+      "printedPage": 141,
+      "requirement": "standard"
+    },
+    {
+      "id": "clause-object",
+      "label": "宾语从句",
+      "physicalPage": 148,
+      "printedPage": 141,
+      "requirement": "standard"
+    },
+    {
+      "id": "clause-adverbial",
+      "label": "状语从句",
+      "physicalPage": 148,
+      "printedPage": 141,
+      "requirement": "standard"
+    },
+    {
+      "id": "nonfinite-ing",
+      "label": "动词ing形式",
+      "physicalPage": 148,
+      "printedPage": 141,
+      "requirement": "comprehension-only"
+    },
+    {
+      "id": "nonfinite-ed",
+      "label": "动词ed形式",
+      "physicalPage": 148,
+      "printedPage": 141,
+      "requirement": "comprehension-only"
+    },
+    {
+      "id": "clause-relative",
+      "label": "关系从句：that/which/who引导的限定性从句",
+      "physicalPage": 149,
+      "printedPage": 142,
+      "requirement": "recognise-and-understand"
+    },
+    {
+      "id": "agreement",
+      "label": "主谓一致",
+      "physicalPage": 149,
+      "printedPage": 142,
+      "requirement": "comprehension-only"
+    },
+    {
+      "id": "calendar-months",
+      "label": "月份词汇",
+      "reference": "curriculum-vocabulary-supplements.json",
+      "requirement": "vocabulary-reference"
+    },
+    {
+      "id": "calendar-weekdays",
+      "label": "星期词汇",
+      "reference": "curriculum-vocabulary-supplements.json",
+      "requirement": "vocabulary-reference"
+    }
+  ],
+  "lessons": [
+    {
+      "lessonId": "be-verbs",
+      "sourceNodeIds": [
+        "verb-linking",
+        "pattern-sp"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "noun-number",
+      "sourceNodeIds": [
+        "noun-count"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "uncountable-nouns",
+      "sourceNodeIds": [
+        "noun-mass"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "articles",
+      "sourceNodeIds": [
+        "article"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "personal-pronouns",
+      "sourceNodeIds": [
+        "pronoun-personal"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "possessive-pronouns",
+      "sourceNodeIds": [
+        "pronoun-possessive"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "reflexive-pronouns",
+      "sourceNodeIds": [
+        "pronoun-reflexive"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "indefinite-pronouns",
+      "sourceNodeIds": [
+        "pronoun-indefinite"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "adjective-adverb",
+      "sourceNodeIds": [
+        "adjective-basic",
+        "adverb-basic"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "comparatives",
+      "sourceNodeIds": [
+        "adjective-comparison"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "time-prepositions",
+      "sourceNodeIds": [
+        "preposition"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "conjunctions",
+      "sourceNodeIds": [
+        "conjunction",
+        "clause-coordinate"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "present-simple",
+      "sourceNodeIds": [
+        "tense-present"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "past-simple",
+      "sourceNodeIds": [
+        "tense-past"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "future-simple",
+      "sourceNodeIds": [
+        "tense-future"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "present-continuous",
+      "sourceNodeIds": [
+        "tense-present-continuous"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "past-continuous",
+      "sourceNodeIds": [
+        "tense-past-continuous"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "present-perfect",
+      "sourceNodeIds": [
+        "tense-present-perfect"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "modal-verbs",
+      "sourceNodeIds": [
+        "verb-modal"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "passive-voice",
+      "sourceNodeIds": [
+        "passive-present",
+        "passive-past",
+        "passive-future"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "infinitives",
+      "sourceNodeIds": [
+        "nonfinite-infinitive"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "there-be",
+      "sourceNodeIds": [
+        "pattern-existential"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "questions",
+      "sourceNodeIds": [
+        "question-general",
+        "question-special",
+        "pronoun-interrogative"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "imperatives",
+      "sourceNodeIds": [
+        "sentence-imperative"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "exclamations",
+      "sourceNodeIds": [
+        "sentence-exclamatory"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "conditional-time",
+      "sourceNodeIds": [
+        "clause-adverbial"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "relative-clauses",
+      "sourceNodeIds": [
+        "clause-relative"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "来源强调辨认及句意理解，本课不代表所有从句用法。"
+    },
+    {
+      "lessonId": "word-formation",
+      "sourceNodeIds": [
+        "formation-derivation"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "since-for",
+      "sourceNodeIds": [
+        "tense-present-perfect",
+        "preposition"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "decide",
+      "sourceNodeIds": [
+        "nonfinite-infinitive",
+        "formation-derivation"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "reported-order",
+      "sourceNodeIds": [
+        "clause-object"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "numerals",
+      "sourceNodeIds": [
+        "number-cardinal",
+        "number-ordinal"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "place-prepositions",
+      "sourceNodeIds": [
+        "preposition"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "gerunds",
+      "sourceNodeIds": [
+        "nonfinite-ing"
+      ],
+      "mappingType": "practice-beyond-minimum-recognition",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "源项目为理解要求；本课包含原创选词应用，不能据此升级年度要求。"
+    },
+    {
+      "lessonId": "tag-questions",
+      "sourceNodeIds": [
+        "question-general"
+      ],
+      "mappingType": "extension-not-explicitly-listed",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "本次附录未明确单列反意疑问，作为拓展课程。"
+    },
+    {
+      "lessonId": "double-objects",
+      "sourceNodeIds": [
+        "pattern-svoo"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "object-complements",
+      "sourceNodeIds": [
+        "pattern-svoc"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "months-first-half",
+      "sourceNodeIds": [
+        "calendar-months"
+      ],
+      "mappingType": "vocabulary-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "months-second-half",
+      "sourceNodeIds": [
+        "calendar-months"
+      ],
+      "mappingType": "vocabulary-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "weekdays",
+      "sourceNodeIds": [
+        "calendar-weekdays"
+      ],
+      "mappingType": "vocabulary-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "date-expressions",
+      "sourceNodeIds": [
+        "number-ordinal",
+        "preposition"
+      ],
+      "mappingType": "applied-combination",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "yes-no-answers",
+      "sourceNodeIds": [
+        "question-general",
+        "verb-auxiliary",
+        "verb-modal"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "sentence-roles",
+      "sourceNodeIds": [
+        "pattern-sp",
+        "pattern-svo"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应当前微课的小目标，不表示完整覆盖来源项目。"
+    },
+    {
+      "lessonId": "demonstrative-pronouns",
+      "sourceNodeIds": [
+        "pronoun-demonstrative"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅练给定数量与语境中的基础表达，不代表所有指代或所属用法。"
+    },
+    {
+      "lessonId": "noun-possessives",
+      "sourceNodeIds": [
+        "noun-possessive"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅练给定数量与语境中的基础表达，不代表所有指代或所属用法。"
+    },
+    {
+      "lessonId": "alternative-questions",
+      "sourceNodeIds": [
+        "question-alternative"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应明确选择回应或代表性副词比较，不代表全部听辨、口语与新语篇迁移。"
+    },
+    {
+      "lessonId": "adverb-comparison",
+      "sourceNodeIds": [
+        "adverb-comparison"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "仅对应明确选择回应或代表性副词比较，不代表全部听辨、口语与新语篇迁移。"
+    },
+    {
+      "lessonId": "verbs-and-objects",
+      "sourceNodeIds": [
+        "verb-transitivity",
+        "pattern-sv",
+        "pattern-svo"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "只练简单短句中的直接对象与两种介词搭配，不代表所有动词用法。"
+    },
+    {
+      "lessonId": "proper-nouns",
+      "sourceNodeIds": [
+        "noun-proper"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "只练代表性专名书写或已有合成词，不表示全部词汇与用法已掌握。"
+    },
+    {
+      "lessonId": "compound-words",
+      "sourceNodeIds": [
+        "formation-compound"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "只练代表性专名书写或已有合成词，不表示全部词汇与用法已掌握。"
+    },
+    {
+      "lessonId": "declarative-negatives",
+      "sourceNodeIds": [
+        "sentence-declarative"
+      ],
+      "mappingType": "topic-reference",
+      "coverage": "introductory-partial",
+      "teachingReview": "pending",
+      "examYearVerification": "pending",
+      "note": "只比较一般现在时的be否定与do/does not加实义动词原形，不表示所有否定陈述已掌握。"
+    }
+  ]
+}

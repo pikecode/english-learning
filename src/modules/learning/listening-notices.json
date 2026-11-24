@@ -1,0 +1,307 @@
+{
+  "version": 1,
+  "reviewStatus": "teaching-review-pending",
+  "audio": {
+    "generator": "voicebox",
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 1,
+    "modelRevision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+    "backendFingerprint": "63d25809fd61df0c278a7dd01b48e9e425dd4bd318923efa999011ecb8a74aa6",
+    "sampleRate": 44100,
+    "encoding": "aac-96000",
+    "normalize": true
+  },
+  "texts": [
+    {
+      "id": "library-visit",
+      "title": "图书馆出行通知",
+      "sentence": "Hello, everyone. Our class will visit the town library on Friday. We will meet at the school gate at eight fifteen in the morning. Please bring a notebook. We will return to school before lunch. Tell your teacher today if you cannot join us.",
+      "translation": "大家好。我们班将在星期五参观镇上的图书馆。我们将在上午八点十五分在学校大门集合。请带一本笔记本。我们将在午饭前返回学校。如果不能参加，请今天告诉老师。",
+      "glossary": [
+        {
+          "en": "school gate",
+          "zh": "学校大门"
+        },
+        {
+          "en": "eight fifteen",
+          "zh": "八点十五分"
+        },
+        {
+          "en": "bring a notebook",
+          "zh": "带一本笔记本"
+        },
+        {
+          "en": "before lunch",
+          "zh": "午饭前"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listen-library-time",
+          "template": "Meeting time: ____ a.m.",
+          "translation": "集合时间：上午几点？只填空缺的数字或英文时间。",
+          "answers": [
+            "8:15",
+            "8.15",
+            "eight fifteen",
+            "eight-fifteen",
+            "8：15",
+            "08:15",
+            "08.15",
+            "08：15",
+            "quarter past eight",
+            "a quarter past eight"
+          ],
+          "modelAnswer": "eight fifteen",
+          "explanation": "eight fifteen是8点15分，题目已经给出a.m.，不必再填写上午。",
+          "evidence": "We will meet at the school gate at eight fifteen in the morning."
+        },
+        {
+          "id": "listen-library-place",
+          "template": "Meeting place: the school ____.",
+          "translation": "集合地点：学校的哪里？填一个英文单词。",
+          "answers": [
+            "gate"
+          ],
+          "modelAnswer": "gate",
+          "explanation": "at the school gate说明集合地点为学校大门。",
+          "evidence": "We will meet at the school gate at eight fifteen in the morning."
+        },
+        {
+          "id": "listen-library-item",
+          "template": "Bring a ____.",
+          "translation": "需要携带：一本什么？填一个英文单词。",
+          "answers": [
+            "notebook"
+          ],
+          "modelAnswer": "notebook",
+          "explanation": "Please bring a notebook要求携带一本笔记本。",
+          "evidence": "Please bring a notebook."
+        }
+      ]
+    },
+    {
+      "id": "art-club-change",
+      "title": "美术社团变更通知",
+      "sentence": "Good morning. This is a message for the art club. Today's meeting will start at four thirty, not four o'clock. We will meet in the art room because the hall is busy. Please bring some paper. You do not need to bring paint. See you this afternoon.",
+      "translation": "早上好。这是一则给美术社团的通知。今天的活动将在四点半开始，不是四点。我们将在美术教室集合，因为大厅在使用中。请带一些纸。不需要带颜料。下午见。",
+      "glossary": [
+        {
+          "en": "four thirty",
+          "zh": "四点半"
+        },
+        {
+          "en": "not four o'clock",
+          "zh": "不是四点"
+        },
+        {
+          "en": "art room",
+          "zh": "美术教室"
+        },
+        {
+          "en": "some paper",
+          "zh": "一些纸"
+        },
+        {
+          "en": "do not need",
+          "zh": "不需要"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listen-art-time",
+          "template": "New starting time: ____ p.m.",
+          "translation": "变更后的开始时间：下午几点？只填空缺的数字或英文时间。",
+          "answers": [
+            "4:30",
+            "4.30",
+            "four thirty",
+            "four-thirty",
+            "4：30",
+            "04:30",
+            "04.30",
+            "04：30",
+            "half past four"
+          ],
+          "modelAnswer": "four thirty",
+          "explanation": "注意four thirty之后的not four o’clock：最终时间是下午四点半，不是四点。",
+          "evidence": "Today's meeting will start at four thirty, not four o'clock."
+        },
+        {
+          "id": "listen-art-place",
+          "template": "Meeting room: the ____ room.",
+          "translation": "集合教室：什么教室？填一个英文单词。",
+          "answers": [
+            "art"
+          ],
+          "modelAnswer": "art",
+          "explanation": "最终地点是the art room，而不是正在使用的hall。",
+          "evidence": "We will meet in the art room because the hall is busy."
+        },
+        {
+          "id": "listen-art-item",
+          "template": "Bring some ____.",
+          "translation": "需要携带：一些什么？填一个英文单词。",
+          "answers": [
+            "paper"
+          ],
+          "modelAnswer": "paper",
+          "explanation": "需要带paper，后一句明确说不需要带paint，不能把两种物品混淆。",
+          "evidence": "Please bring some paper."
+        }
+      ]
+    },
+    {
+      "id": "lost-wallet-office",
+      "title": "失物认领通知",
+      "sentence": "Good afternoon. A blue wallet was found in the school hall, not in the library. It is now in the school office. If you think it is yours, please come before three forty-five this afternoon. Bring your student card so that a teacher can check your name. You do not need to bring money.",
+      "translation": "下午好。有人在学校大厅发现了一个蓝色钱包，不是在图书馆发现的。它现在放在学校办公室。如果你认为它是你的，请在今天下午三点四十五分前来领取。请带上学生卡，以便老师核对你的姓名。不需要带钱。",
+      "glossary": [
+        {
+          "en": "was found",
+          "zh": "被发现"
+        },
+        {
+          "en": "school hall",
+          "zh": "学校大厅"
+        },
+        {
+          "en": "school office",
+          "zh": "学校办公室"
+        },
+        {
+          "en": "before three forty-five",
+          "zh": "三点四十五分之前"
+        },
+        {
+          "en": "student card",
+          "zh": "学生卡"
+        },
+        {
+          "en": "check your name",
+          "zh": "核对你的姓名"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listen-wallet-place",
+          "template": "The wallet is now in the school ____.",
+          "translation": "钱包现在放在哪里？填一个英文单词，注意不是最初发现的地点。",
+          "answers": [
+            "office"
+          ],
+          "modelAnswer": "office",
+          "explanation": "hall是发现地点，library被否定；now说明目前钱包在school office，应填office。",
+          "evidence": "It is now in the school office."
+        },
+        {
+          "id": "listen-wallet-time",
+          "template": "Collect it before: ____ p.m.",
+          "translation": "领取截止时间：下午几点之前？只填数字或英文时间。",
+          "answers": [
+            "3:45",
+            "3.45",
+            "3：45",
+            "03:45",
+            "03.45",
+            "03：45",
+            "three forty-five",
+            "three forty five",
+            "quarter to four",
+            "a quarter to four"
+          ],
+          "modelAnswer": "three forty-five",
+          "explanation": "before three forty-five表示三点四十五分之前。题目已给p.m.，不必重复下午。quarter to four也是同一时间。",
+          "evidence": "If you think it is yours, please come before three forty-five this afternoon."
+        },
+        {
+          "id": "listen-wallet-item",
+          "template": "Bring your student ____.",
+          "translation": "领取时带什么？补全student后面的一个英文单词。",
+          "answers": [
+            "card"
+          ],
+          "modelAnswer": "card",
+          "explanation": "student card用于老师核对姓名；通知明确说不需要带money，不能填写money。",
+          "evidence": "Bring your student card so that a teacher can check your name."
+        }
+      ]
+    },
+    {
+      "id": "park-volunteers",
+      "title": "公园志愿活动通知",
+      "sentence": "Hello, volunteers. On Saturday, our group will help clean the park. Please meet at the north gate at nine twenty in the morning, not nine thirty. Wear comfortable shoes and bring a pair of gloves. We will give you bags, so you do not need to bring any. If it rains, we will work inside the hall instead.",
+      "translation": "志愿者们好。星期六，我们小组将帮助清理公园。请在上午九点二十分在北门集合，不是九点半。请穿舒适的鞋，并带一副手套。我们会提供袋子，所以你们不需要自带。如果下雨，我们将改在大厅内工作。",
+      "glossary": [
+        {
+          "en": "volunteers",
+          "zh": "志愿者们"
+        },
+        {
+          "en": "north gate",
+          "zh": "北门"
+        },
+        {
+          "en": "nine twenty",
+          "zh": "九点二十分"
+        },
+        {
+          "en": "not nine thirty",
+          "zh": "不是九点半"
+        },
+        {
+          "en": "a pair of gloves",
+          "zh": "一副手套"
+        },
+        {
+          "en": "instead",
+          "zh": "代替；改为"
+        }
+      ],
+      "questions": [
+        {
+          "id": "listen-volunteer-time",
+          "template": "Meeting time: ____ a.m.",
+          "translation": "集合时间：上午几点？只填数字或英文时间，注意更正。",
+          "answers": [
+            "9:20",
+            "9.20",
+            "9：20",
+            "09:20",
+            "09.20",
+            "09：20",
+            "nine twenty",
+            "nine-twenty",
+            "twenty past nine"
+          ],
+          "modelAnswer": "nine twenty",
+          "explanation": "集合时间是nine twenty，不是后面被否定的nine thirty。twenty past nine也表示九点二十分。",
+          "evidence": "Please meet at the north gate at nine twenty in the morning, not nine thirty."
+        },
+        {
+          "id": "listen-volunteer-place",
+          "template": "Meeting place: the ____ gate.",
+          "translation": "集合地点：哪个方向的大门？填一个英文单词。",
+          "answers": [
+            "north"
+          ],
+          "modelAnswer": "north",
+          "explanation": "集合在north gate北门。hall是下雨后改为工作的地点，不是通知规定的集合门。",
+          "evidence": "Please meet at the north gate at nine twenty in the morning, not nine thirty."
+        },
+        {
+          "id": "listen-volunteer-item",
+          "template": "Bring a pair of ____.",
+          "translation": "需要自带一副什么？填复数英文单词。",
+          "answers": [
+            "gloves"
+          ],
+          "modelAnswer": "gloves",
+          "explanation": "需要自带gloves手套；bags由组织者提供。a pair of gloves中gloves使用复数，不填glove。",
+          "evidence": "Wear comfortable shoes and bring a pair of gloves."
+        }
+      ]
+    }
+  ]
+}

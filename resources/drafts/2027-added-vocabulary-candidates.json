@@ -1,0 +1,1196 @@
+{
+  "version": 1,
+  "status": "unverified-target-year-scope",
+  "source": {
+    "originPage": "https://www.sjds.net/a/516104.html",
+    "image": "resources/reference/unverified/2027-added-words-repost.webp",
+    "sha256": "31faf383ab43d994c1f47315f6f321306e675c754eabf46e0df19b2fdf648310",
+    "originalPublisherVerified": false
+  },
+  "transcriptionReviewer": "assistant",
+  "entryCount": 130,
+  "scopeNote": "These are image-transcribed candidates, not a verified official 2027 Shanghai additional vocabulary list. Do not use as a required target or denominator.",
+  "entries": [
+    {
+      "id": "repost-2027-c1-r1",
+      "headwordCandidate": "admit",
+      "source": {
+        "column": 1,
+        "row": 1
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c1-r2",
+      "headwordCandidate": "adventure",
+      "source": {
+        "column": 1,
+        "row": 2
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c1-r3",
+      "headwordCandidate": "ambition",
+      "source": {
+        "column": 1,
+        "row": 3
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c1-r4",
+      "headwordCandidate": "amount",
+      "source": {
+        "column": 1,
+        "row": 4
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c1-r5",
+      "headwordCandidate": "apologize",
+      "source": {
+        "column": 1,
+        "row": 5
+      },
+      "status": "image-transcribed-third-party-unverified",
+      "rawNotation": "apologize (AmE apologise)",
+      "forms": [
+        "apologize",
+        "apologise"
+      ],
+      "notationNeedsReview": true,
+      "notationReview": {
+        "status": "source-label-conflict",
+        "reference": "https://dictionary.cambridge.org/dictionary/english/apologize",
+        "finding": "原图将 apologise 标注为 AmE，与 Cambridge 对英国常用拼写的说明不一致。保留原始标注，不能原样作为教学标签。"
+      }
+    },
+    {
+      "id": "repost-2027-c1-r6",
+      "headwordCandidate": "assistant",
+      "source": {
+        "column": 1,
+        "row": 6
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c1-r7",
+      "headwordCandidate": "attitude",
+      "source": {
+        "column": 1,
+        "row": 7
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c1-r8",
+      "headwordCandidate": "attract",
+      "source": {
+        "column": 1,
+        "row": 8
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c1-r9",
+      "headwordCandidate": "audience",
+      "source": {
+        "column": 1,
+        "row": 9
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c1-r10",
+      "headwordCandidate": "author",
+      "source": {
+        "column": 1,
+        "row": 10
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c1-r11",
+      "headwordCandidate": "battery",
+      "source": {
+        "column": 1,
+        "row": 11
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c1-r12",
+      "headwordCandidate": "beyond",
+      "source": {
+        "column": 1,
+        "row": 12
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c1-r13",
+      "headwordCandidate": "blog",
+      "source": {
+        "column": 1,
+        "row": 13
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c1-r14",
+      "headwordCandidate": "bone",
+      "source": {
+        "column": 1,
+        "row": 14
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c1-r15",
+      "headwordCandidate": "branch",
+      "source": {
+        "column": 1,
+        "row": 15
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c1-r16",
+      "headwordCandidate": "breathe",
+      "source": {
+        "column": 1,
+        "row": 16
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c1-r17",
+      "headwordCandidate": "career",
+      "source": {
+        "column": 1,
+        "row": 17
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c1-r18",
+      "headwordCandidate": "chapter",
+      "source": {
+        "column": 1,
+        "row": 18
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c1-r19",
+      "headwordCandidate": "charge",
+      "source": {
+        "column": 1,
+        "row": 19
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c1-r20",
+      "headwordCandidate": "comment",
+      "source": {
+        "column": 1,
+        "row": 20
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c1-r21",
+      "headwordCandidate": "complain",
+      "source": {
+        "column": 1,
+        "row": 21
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c1-r22",
+      "headwordCandidate": "conclude",
+      "source": {
+        "column": 1,
+        "row": 22
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c1-r23",
+      "headwordCandidate": "contain",
+      "source": {
+        "column": 1,
+        "row": 23
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c1-r24",
+      "headwordCandidate": "costume",
+      "source": {
+        "column": 1,
+        "row": 24
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c1-r25",
+      "headwordCandidate": "court",
+      "source": {
+        "column": 1,
+        "row": 25
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c1-r26",
+      "headwordCandidate": "crash",
+      "source": {
+        "column": 1,
+        "row": 26
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c1-r27",
+      "headwordCandidate": "crowd",
+      "source": {
+        "column": 1,
+        "row": 27
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c1-r28",
+      "headwordCandidate": "cure",
+      "source": {
+        "column": 1,
+        "row": 28
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c1-r29",
+      "headwordCandidate": "custom",
+      "source": {
+        "column": 1,
+        "row": 29
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c1-r30",
+      "headwordCandidate": "damage",
+      "source": {
+        "column": 1,
+        "row": 30
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c2-r1",
+      "headwordCandidate": "decorate",
+      "source": {
+        "column": 2,
+        "row": 1
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c2-r2",
+      "headwordCandidate": "delay",
+      "source": {
+        "column": 2,
+        "row": 2
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c2-r3",
+      "headwordCandidate": "deliver",
+      "source": {
+        "column": 2,
+        "row": 3
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c2-r4",
+      "headwordCandidate": "destroy",
+      "source": {
+        "column": 2,
+        "row": 4
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c2-r5",
+      "headwordCandidate": "device",
+      "source": {
+        "column": 2,
+        "row": 5
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c2-r6",
+      "headwordCandidate": "display",
+      "source": {
+        "column": 2,
+        "row": 6
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c2-r7",
+      "headwordCandidate": "distance",
+      "source": {
+        "column": 2,
+        "row": 7
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c2-r8",
+      "headwordCandidate": "due to",
+      "source": {
+        "column": 2,
+        "row": 8
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c2-r9",
+      "headwordCandidate": "dynasty",
+      "source": {
+        "column": 2,
+        "row": 9
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c2-r10",
+      "headwordCandidate": "earn",
+      "source": {
+        "column": 2,
+        "row": 10
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c2-r11",
+      "headwordCandidate": "economy",
+      "source": {
+        "column": 2,
+        "row": 11
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c2-r12",
+      "headwordCandidate": "elevator",
+      "source": {
+        "column": 2,
+        "row": 12
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c2-r13",
+      "headwordCandidate": "emotion",
+      "source": {
+        "column": 2,
+        "row": 13
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c2-r14",
+      "headwordCandidate": "equipment",
+      "source": {
+        "column": 2,
+        "row": 14
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c2-r15",
+      "headwordCandidate": "essential",
+      "source": {
+        "column": 2,
+        "row": 15
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c2-r16",
+      "headwordCandidate": "eve",
+      "source": {
+        "column": 2,
+        "row": 16
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c2-r17",
+      "headwordCandidate": "exchange",
+      "source": {
+        "column": 2,
+        "row": 17
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c2-r18",
+      "headwordCandidate": "exhibition",
+      "source": {
+        "column": 2,
+        "row": 18
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c2-r19",
+      "headwordCandidate": "exist",
+      "source": {
+        "column": 2,
+        "row": 19
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c2-r20",
+      "headwordCandidate": "experiment",
+      "source": {
+        "column": 2,
+        "row": 20
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c2-r21",
+      "headwordCandidate": "extra",
+      "source": {
+        "column": 2,
+        "row": 21
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c2-r22",
+      "headwordCandidate": "extremely",
+      "source": {
+        "column": 2,
+        "row": 22
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c2-r23",
+      "headwordCandidate": "feature",
+      "source": {
+        "column": 2,
+        "row": 23
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c2-r24",
+      "headwordCandidate": "female",
+      "source": {
+        "column": 2,
+        "row": 24
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c2-r25",
+      "headwordCandidate": "figure",
+      "source": {
+        "column": 2,
+        "row": 25
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c2-r26",
+      "headwordCandidate": "flight",
+      "source": {
+        "column": 2,
+        "row": 26
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c2-r27",
+      "headwordCandidate": "frightened",
+      "source": {
+        "column": 2,
+        "row": 27
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c2-r28",
+      "headwordCandidate": "gain",
+      "source": {
+        "column": 2,
+        "row": 28
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c2-r29",
+      "headwordCandidate": "gap",
+      "source": {
+        "column": 2,
+        "row": 29
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c2-r30",
+      "headwordCandidate": "generation",
+      "source": {
+        "column": 2,
+        "row": 30
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c3-r1",
+      "headwordCandidate": "gesture",
+      "source": {
+        "column": 3,
+        "row": 1
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c3-r2",
+      "headwordCandidate": "giant",
+      "source": {
+        "column": 3,
+        "row": 2
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c3-r3",
+      "headwordCandidate": "goods",
+      "source": {
+        "column": 3,
+        "row": 3
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c3-r4",
+      "headwordCandidate": "handle",
+      "source": {
+        "column": 3,
+        "row": 4
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c3-r5",
+      "headwordCandidate": "harvest",
+      "source": {
+        "column": 3,
+        "row": 5
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c3-r6",
+      "headwordCandidate": "hesitate",
+      "source": {
+        "column": 3,
+        "row": 6
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c3-r7",
+      "headwordCandidate": "identify",
+      "source": {
+        "column": 3,
+        "row": 7
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c3-r8",
+      "headwordCandidate": "image",
+      "source": {
+        "column": 3,
+        "row": 8
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c3-r9",
+      "headwordCandidate": "impress",
+      "source": {
+        "column": 3,
+        "row": 9
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c3-r10",
+      "headwordCandidate": "ingredient",
+      "source": {
+        "column": 3,
+        "row": 10
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c3-r11",
+      "headwordCandidate": "injure",
+      "source": {
+        "column": 3,
+        "row": 11
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c3-r12",
+      "headwordCandidate": "inspire",
+      "source": {
+        "column": 3,
+        "row": 12
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c3-r13",
+      "headwordCandidate": "item",
+      "source": {
+        "column": 3,
+        "row": 13
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c3-r14",
+      "headwordCandidate": "lecture",
+      "source": {
+        "column": 3,
+        "row": 14
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c3-r15",
+      "headwordCandidate": "length",
+      "source": {
+        "column": 3,
+        "row": 15
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c3-r16",
+      "headwordCandidate": "limited",
+      "source": {
+        "column": 3,
+        "row": 16
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c3-r17",
+      "headwordCandidate": "location",
+      "source": {
+        "column": 3,
+        "row": 17
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c3-r18",
+      "headwordCandidate": "major",
+      "source": {
+        "column": 3,
+        "row": 18
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c3-r19",
+      "headwordCandidate": "memory",
+      "source": {
+        "column": 3,
+        "row": 19
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c3-r20",
+      "headwordCandidate": "moral",
+      "source": {
+        "column": 3,
+        "row": 20
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c3-r21",
+      "headwordCandidate": "nearby",
+      "source": {
+        "column": 3,
+        "row": 21
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c3-r22",
+      "headwordCandidate": "network",
+      "source": {
+        "column": 3,
+        "row": 22
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c3-r23",
+      "headwordCandidate": "ordinary",
+      "source": {
+        "column": 3,
+        "row": 23
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c3-r24",
+      "headwordCandidate": "path",
+      "source": {
+        "column": 3,
+        "row": 24
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c3-r25",
+      "headwordCandidate": "personality",
+      "source": {
+        "column": 3,
+        "row": 25
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c3-r26",
+      "headwordCandidate": "persuade",
+      "source": {
+        "column": 3,
+        "row": 26
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c3-r27",
+      "headwordCandidate": "plot",
+      "source": {
+        "column": 3,
+        "row": 27
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c3-r28",
+      "headwordCandidate": "poster",
+      "source": {
+        "column": 3,
+        "row": 28
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c3-r29",
+      "headwordCandidate": "prevent",
+      "source": {
+        "column": 3,
+        "row": 29
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c3-r30",
+      "headwordCandidate": "proposal",
+      "source": {
+        "column": 3,
+        "row": 30
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c4-r1",
+      "headwordCandidate": "rare",
+      "source": {
+        "column": 4,
+        "row": 1
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c4-r2",
+      "headwordCandidate": "rate",
+      "source": {
+        "column": 4,
+        "row": 2
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c4-r3",
+      "headwordCandidate": "recipe",
+      "source": {
+        "column": 4,
+        "row": 3
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c4-r4",
+      "headwordCandidate": "reflect",
+      "source": {
+        "column": 4,
+        "row": 4
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c4-r5",
+      "headwordCandidate": "regular",
+      "source": {
+        "column": 4,
+        "row": 5
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c4-r6",
+      "headwordCandidate": "request",
+      "source": {
+        "column": 4,
+        "row": 6
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c4-r7",
+      "headwordCandidate": "rescue",
+      "source": {
+        "column": 4,
+        "row": 7
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c4-r8",
+      "headwordCandidate": "resource",
+      "source": {
+        "column": 4,
+        "row": 8
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c4-r9",
+      "headwordCandidate": "respond",
+      "source": {
+        "column": 4,
+        "row": 9
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c4-r10",
+      "headwordCandidate": "schedule",
+      "source": {
+        "column": 4,
+        "row": 10
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c4-r11",
+      "headwordCandidate": "security",
+      "source": {
+        "column": 4,
+        "row": 11
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c4-r12",
+      "headwordCandidate": "senior",
+      "source": {
+        "column": 4,
+        "row": 12
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c4-r13",
+      "headwordCandidate": "signal",
+      "source": {
+        "column": 4,
+        "row": 13
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c4-r14",
+      "headwordCandidate": "skin",
+      "source": {
+        "column": 4,
+        "row": 14
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c4-r15",
+      "headwordCandidate": "software",
+      "source": {
+        "column": 4,
+        "row": 15
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c4-r16",
+      "headwordCandidate": "sort",
+      "source": {
+        "column": 4,
+        "row": 16
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c4-r17",
+      "headwordCandidate": "source",
+      "source": {
+        "column": 4,
+        "row": 17
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c4-r18",
+      "headwordCandidate": "structure",
+      "source": {
+        "column": 4,
+        "row": 18
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c4-r19",
+      "headwordCandidate": "struggle",
+      "source": {
+        "column": 4,
+        "row": 19
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c4-r20",
+      "headwordCandidate": "super",
+      "source": {
+        "column": 4,
+        "row": 20
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c4-r21",
+      "headwordCandidate": "sweat",
+      "source": {
+        "column": 4,
+        "row": 21
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c4-r22",
+      "headwordCandidate": "system",
+      "source": {
+        "column": 4,
+        "row": 22
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c4-r23",
+      "headwordCandidate": "tear",
+      "source": {
+        "column": 4,
+        "row": 23
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c4-r24",
+      "headwordCandidate": "theme",
+      "source": {
+        "column": 4,
+        "row": 24
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c4-r25",
+      "headwordCandidate": "theory",
+      "source": {
+        "column": 4,
+        "row": 25
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c4-r26",
+      "headwordCandidate": "throughout",
+      "source": {
+        "column": 4,
+        "row": 26
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c4-r27",
+      "headwordCandidate": "tip",
+      "source": {
+        "column": 4,
+        "row": 27
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c4-r28",
+      "headwordCandidate": "title",
+      "source": {
+        "column": 4,
+        "row": 28
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c4-r29",
+      "headwordCandidate": "topic",
+      "source": {
+        "column": 4,
+        "row": 29
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c4-r30",
+      "headwordCandidate": "track",
+      "source": {
+        "column": 4,
+        "row": 30
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c5-r1",
+      "headwordCandidate": "transport",
+      "source": {
+        "column": 5,
+        "row": 1
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c5-r2",
+      "headwordCandidate": "trick",
+      "source": {
+        "column": 5,
+        "row": 2
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c5-r3",
+      "headwordCandidate": "type",
+      "source": {
+        "column": 5,
+        "row": 3
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c5-r4",
+      "headwordCandidate": "typhoon",
+      "source": {
+        "column": 5,
+        "row": 4
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c5-r5",
+      "headwordCandidate": "unique",
+      "source": {
+        "column": 5,
+        "row": 5
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c5-r6",
+      "headwordCandidate": "update",
+      "source": {
+        "column": 5,
+        "row": 6
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c5-r7",
+      "headwordCandidate": "variety",
+      "source": {
+        "column": 5,
+        "row": 7
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c5-r8",
+      "headwordCandidate": "various",
+      "source": {
+        "column": 5,
+        "row": 8
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c5-r9",
+      "headwordCandidate": "vehicle",
+      "source": {
+        "column": 5,
+        "row": 9
+      },
+      "status": "image-transcribed-third-party-unverified"
+    },
+    {
+      "id": "repost-2027-c5-r10",
+      "headwordCandidate": "web",
+      "source": {
+        "column": 5,
+        "row": 10
+      },
+      "status": "image-transcribed-third-party-unverified"
+    }
+  ]
+}

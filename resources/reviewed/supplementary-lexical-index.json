@@ -1,0 +1,2440 @@
+{
+  "version": 1,
+  "status": "supplementary-source-transcribed-teaching-review-pending",
+  "sourceTable": "resources/reviewed/curriculum-vocabulary-supplements.json",
+  "sourceTableSha256": "97b1f621763a0b02fe0a4a859d886188796a26c9e6c45c78625d98e0d991cd55",
+  "entryCount": 161,
+  "entries": [
+    {
+      "id": "ce2022-numeral-p135-r1-cardinal",
+      "kind": "cardinal",
+      "headword": "one",
+      "forms": [
+        "one"
+      ],
+      "sourceEntryId": "ce2022-numeral-p135-r1",
+      "source": {
+        "pdfPage": 135,
+        "printedPage": 128,
+        "row": 1
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p135-r1-ordinal",
+      "kind": "ordinal",
+      "headword": "first",
+      "forms": [
+        "first"
+      ],
+      "sourceEntryId": "ce2022-numeral-p135-r1",
+      "source": {
+        "pdfPage": 135,
+        "printedPage": 128,
+        "row": 1
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p135-r2-cardinal",
+      "kind": "cardinal",
+      "headword": "two",
+      "forms": [
+        "two"
+      ],
+      "sourceEntryId": "ce2022-numeral-p135-r2",
+      "source": {
+        "pdfPage": 135,
+        "printedPage": 128,
+        "row": 2
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p135-r2-ordinal",
+      "kind": "ordinal",
+      "headword": "second",
+      "forms": [
+        "second"
+      ],
+      "sourceEntryId": "ce2022-numeral-p135-r2",
+      "source": {
+        "pdfPage": 135,
+        "printedPage": 128,
+        "row": 2
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p135-r3-cardinal",
+      "kind": "cardinal",
+      "headword": "three",
+      "forms": [
+        "three"
+      ],
+      "sourceEntryId": "ce2022-numeral-p135-r3",
+      "source": {
+        "pdfPage": 135,
+        "printedPage": 128,
+        "row": 3
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p135-r3-ordinal",
+      "kind": "ordinal",
+      "headword": "third",
+      "forms": [
+        "third"
+      ],
+      "sourceEntryId": "ce2022-numeral-p135-r3",
+      "source": {
+        "pdfPage": 135,
+        "printedPage": 128,
+        "row": 3
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p135-r4-cardinal",
+      "kind": "cardinal",
+      "headword": "four",
+      "forms": [
+        "four"
+      ],
+      "sourceEntryId": "ce2022-numeral-p135-r4",
+      "source": {
+        "pdfPage": 135,
+        "printedPage": 128,
+        "row": 4
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p135-r4-ordinal",
+      "kind": "ordinal",
+      "headword": "fourth",
+      "forms": [
+        "fourth"
+      ],
+      "sourceEntryId": "ce2022-numeral-p135-r4",
+      "source": {
+        "pdfPage": 135,
+        "printedPage": 128,
+        "row": 4
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p135-r5-cardinal",
+      "kind": "cardinal",
+      "headword": "five",
+      "forms": [
+        "five"
+      ],
+      "sourceEntryId": "ce2022-numeral-p135-r5",
+      "source": {
+        "pdfPage": 135,
+        "printedPage": 128,
+        "row": 5
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p135-r5-ordinal",
+      "kind": "ordinal",
+      "headword": "fifth",
+      "forms": [
+        "fifth"
+      ],
+      "sourceEntryId": "ce2022-numeral-p135-r5",
+      "source": {
+        "pdfPage": 135,
+        "printedPage": 128,
+        "row": 5
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p135-r6-cardinal",
+      "kind": "cardinal",
+      "headword": "six",
+      "forms": [
+        "six"
+      ],
+      "sourceEntryId": "ce2022-numeral-p135-r6",
+      "source": {
+        "pdfPage": 135,
+        "printedPage": 128,
+        "row": 6
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p135-r6-ordinal",
+      "kind": "ordinal",
+      "headword": "sixth",
+      "forms": [
+        "sixth"
+      ],
+      "sourceEntryId": "ce2022-numeral-p135-r6",
+      "source": {
+        "pdfPage": 135,
+        "printedPage": 128,
+        "row": 6
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p135-r7-cardinal",
+      "kind": "cardinal",
+      "headword": "seven",
+      "forms": [
+        "seven"
+      ],
+      "sourceEntryId": "ce2022-numeral-p135-r7",
+      "source": {
+        "pdfPage": 135,
+        "printedPage": 128,
+        "row": 7
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p135-r7-ordinal",
+      "kind": "ordinal",
+      "headword": "seventh",
+      "forms": [
+        "seventh"
+      ],
+      "sourceEntryId": "ce2022-numeral-p135-r7",
+      "source": {
+        "pdfPage": 135,
+        "printedPage": 128,
+        "row": 7
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p135-r8-cardinal",
+      "kind": "cardinal",
+      "headword": "eight",
+      "forms": [
+        "eight"
+      ],
+      "sourceEntryId": "ce2022-numeral-p135-r8",
+      "source": {
+        "pdfPage": 135,
+        "printedPage": 128,
+        "row": 8
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p135-r8-ordinal",
+      "kind": "ordinal",
+      "headword": "eighth",
+      "forms": [
+        "eighth"
+      ],
+      "sourceEntryId": "ce2022-numeral-p135-r8",
+      "source": {
+        "pdfPage": 135,
+        "printedPage": 128,
+        "row": 8
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p135-r9-cardinal",
+      "kind": "cardinal",
+      "headword": "nine",
+      "forms": [
+        "nine"
+      ],
+      "sourceEntryId": "ce2022-numeral-p135-r9",
+      "source": {
+        "pdfPage": 135,
+        "printedPage": 128,
+        "row": 9
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p135-r9-ordinal",
+      "kind": "ordinal",
+      "headword": "ninth",
+      "forms": [
+        "ninth"
+      ],
+      "sourceEntryId": "ce2022-numeral-p135-r9",
+      "source": {
+        "pdfPage": 135,
+        "printedPage": 128,
+        "row": 9
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p135-r10-cardinal",
+      "kind": "cardinal",
+      "headword": "ten",
+      "forms": [
+        "ten"
+      ],
+      "sourceEntryId": "ce2022-numeral-p135-r10",
+      "source": {
+        "pdfPage": 135,
+        "printedPage": 128,
+        "row": 10
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p135-r10-ordinal",
+      "kind": "ordinal",
+      "headword": "tenth",
+      "forms": [
+        "tenth"
+      ],
+      "sourceEntryId": "ce2022-numeral-p135-r10",
+      "source": {
+        "pdfPage": 135,
+        "printedPage": 128,
+        "row": 10
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r1-cardinal",
+      "kind": "cardinal",
+      "headword": "eleven",
+      "forms": [
+        "eleven"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r1",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 1
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r1-ordinal",
+      "kind": "ordinal",
+      "headword": "eleventh",
+      "forms": [
+        "eleventh"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r1",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 1
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r2-cardinal",
+      "kind": "cardinal",
+      "headword": "twelve",
+      "forms": [
+        "twelve"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r2",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 2
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r2-ordinal",
+      "kind": "ordinal",
+      "headword": "twelfth",
+      "forms": [
+        "twelfth"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r2",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 2
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r3-cardinal",
+      "kind": "cardinal",
+      "headword": "thirteen",
+      "forms": [
+        "thirteen"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r3",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 3
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r3-ordinal",
+      "kind": "ordinal",
+      "headword": "thirteenth",
+      "forms": [
+        "thirteenth"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r3",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 3
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r4-cardinal",
+      "kind": "cardinal",
+      "headword": "fourteen",
+      "forms": [
+        "fourteen"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r4",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 4
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r4-ordinal",
+      "kind": "ordinal",
+      "headword": "fourteenth",
+      "forms": [
+        "fourteenth"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r4",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 4
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r5-cardinal",
+      "kind": "cardinal",
+      "headword": "fifteen",
+      "forms": [
+        "fifteen"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r5",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 5
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r5-ordinal",
+      "kind": "ordinal",
+      "headword": "fifteenth",
+      "forms": [
+        "fifteenth"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r5",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 5
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r6-cardinal",
+      "kind": "cardinal",
+      "headword": "sixteen",
+      "forms": [
+        "sixteen"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r6",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 6
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r6-ordinal",
+      "kind": "ordinal",
+      "headword": "sixteenth",
+      "forms": [
+        "sixteenth"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r6",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 6
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r7-cardinal",
+      "kind": "cardinal",
+      "headword": "seventeen",
+      "forms": [
+        "seventeen"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r7",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 7
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r7-ordinal",
+      "kind": "ordinal",
+      "headword": "seventeenth",
+      "forms": [
+        "seventeenth"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r7",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 7
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r8-cardinal",
+      "kind": "cardinal",
+      "headword": "eighteen",
+      "forms": [
+        "eighteen"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r8",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 8
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r8-ordinal",
+      "kind": "ordinal",
+      "headword": "eighteenth",
+      "forms": [
+        "eighteenth"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r8",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 8
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r9-cardinal",
+      "kind": "cardinal",
+      "headword": "nineteen",
+      "forms": [
+        "nineteen"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r9",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 9
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r9-ordinal",
+      "kind": "ordinal",
+      "headword": "nineteenth",
+      "forms": [
+        "nineteenth"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r9",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 9
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r10-cardinal",
+      "kind": "cardinal",
+      "headword": "twenty",
+      "forms": [
+        "twenty"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r10",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 10
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r10-ordinal",
+      "kind": "ordinal",
+      "headword": "twentieth",
+      "forms": [
+        "twentieth"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r10",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 10
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r11-cardinal",
+      "kind": "cardinal",
+      "headword": "thirty",
+      "forms": [
+        "thirty"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r11",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 11
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r11-ordinal",
+      "kind": "ordinal",
+      "headword": "thirtieth",
+      "forms": [
+        "thirtieth"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r11",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 11
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r12-cardinal",
+      "kind": "cardinal",
+      "headword": "forty",
+      "forms": [
+        "forty"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r12",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 12
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r12-ordinal",
+      "kind": "ordinal",
+      "headword": "fortieth",
+      "forms": [
+        "fortieth"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r12",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 12
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r13-cardinal",
+      "kind": "cardinal",
+      "headword": "fifty",
+      "forms": [
+        "fifty"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r13",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 13
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r13-ordinal",
+      "kind": "ordinal",
+      "headword": "fiftieth",
+      "forms": [
+        "fiftieth"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r13",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 13
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r14-cardinal",
+      "kind": "cardinal",
+      "headword": "sixty",
+      "forms": [
+        "sixty"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r14",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 14
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r14-ordinal",
+      "kind": "ordinal",
+      "headword": "sixtieth",
+      "forms": [
+        "sixtieth"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r14",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 14
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r15-cardinal",
+      "kind": "cardinal",
+      "headword": "seventy",
+      "forms": [
+        "seventy"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r15",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 15
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r15-ordinal",
+      "kind": "ordinal",
+      "headword": "seventieth",
+      "forms": [
+        "seventieth"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r15",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 15
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r16-cardinal",
+      "kind": "cardinal",
+      "headword": "eighty",
+      "forms": [
+        "eighty"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r16",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 16
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r16-ordinal",
+      "kind": "ordinal",
+      "headword": "eightieth",
+      "forms": [
+        "eightieth"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r16",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 16
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r17-cardinal",
+      "kind": "cardinal",
+      "headword": "ninety",
+      "forms": [
+        "ninety"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r17",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 17
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r17-ordinal",
+      "kind": "ordinal",
+      "headword": "ninetieth",
+      "forms": [
+        "ninetieth"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r17",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 17
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r18-cardinal",
+      "kind": "cardinal",
+      "headword": "hundred",
+      "forms": [
+        "hundred"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r18",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 18
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r18-ordinal",
+      "kind": "ordinal",
+      "headword": "hundredth",
+      "forms": [
+        "hundredth"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r18",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 18
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r19-cardinal",
+      "kind": "cardinal",
+      "headword": "thousand",
+      "forms": [
+        "thousand"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r19",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 19
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-numeral-p136-r20-cardinal",
+      "kind": "cardinal",
+      "headword": "million",
+      "forms": [
+        "million"
+      ],
+      "sourceEntryId": "ce2022-numeral-p136-r20",
+      "source": {
+        "pdfPage": 136,
+        "printedPage": 129,
+        "row": 20
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-month-1",
+      "kind": "month",
+      "headword": "January",
+      "forms": [
+        "January"
+      ],
+      "sourceEntryId": "ce2022-month-1",
+      "source": {
+        "pdfPage": 137,
+        "printedPage": 130,
+        "row": 1
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-month-2",
+      "kind": "month",
+      "headword": "February",
+      "forms": [
+        "February"
+      ],
+      "sourceEntryId": "ce2022-month-2",
+      "source": {
+        "pdfPage": 137,
+        "printedPage": 130,
+        "row": 2
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-month-3",
+      "kind": "month",
+      "headword": "March",
+      "forms": [
+        "March"
+      ],
+      "sourceEntryId": "ce2022-month-3",
+      "source": {
+        "pdfPage": 137,
+        "printedPage": 130,
+        "row": 3
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-month-4",
+      "kind": "month",
+      "headword": "April",
+      "forms": [
+        "April"
+      ],
+      "sourceEntryId": "ce2022-month-4",
+      "source": {
+        "pdfPage": 137,
+        "printedPage": 130,
+        "row": 4
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-month-5",
+      "kind": "month",
+      "headword": "May",
+      "forms": [
+        "May"
+      ],
+      "sourceEntryId": "ce2022-month-5",
+      "source": {
+        "pdfPage": 137,
+        "printedPage": 130,
+        "row": 5
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-month-6",
+      "kind": "month",
+      "headword": "June",
+      "forms": [
+        "June"
+      ],
+      "sourceEntryId": "ce2022-month-6",
+      "source": {
+        "pdfPage": 137,
+        "printedPage": 130,
+        "row": 6
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-month-7",
+      "kind": "month",
+      "headword": "July",
+      "forms": [
+        "July"
+      ],
+      "sourceEntryId": "ce2022-month-7",
+      "source": {
+        "pdfPage": 137,
+        "printedPage": 130,
+        "row": 7
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-month-8",
+      "kind": "month",
+      "headword": "August",
+      "forms": [
+        "August"
+      ],
+      "sourceEntryId": "ce2022-month-8",
+      "source": {
+        "pdfPage": 137,
+        "printedPage": 130,
+        "row": 8
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-month-9",
+      "kind": "month",
+      "headword": "September",
+      "forms": [
+        "September"
+      ],
+      "sourceEntryId": "ce2022-month-9",
+      "source": {
+        "pdfPage": 137,
+        "printedPage": 130,
+        "row": 9
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-month-10",
+      "kind": "month",
+      "headword": "October",
+      "forms": [
+        "October"
+      ],
+      "sourceEntryId": "ce2022-month-10",
+      "source": {
+        "pdfPage": 137,
+        "printedPage": 130,
+        "row": 10
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-month-11",
+      "kind": "month",
+      "headword": "November",
+      "forms": [
+        "November"
+      ],
+      "sourceEntryId": "ce2022-month-11",
+      "source": {
+        "pdfPage": 137,
+        "printedPage": 130,
+        "row": 11
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-month-12",
+      "kind": "month",
+      "headword": "December",
+      "forms": [
+        "December"
+      ],
+      "sourceEntryId": "ce2022-month-12",
+      "source": {
+        "pdfPage": 137,
+        "printedPage": 130,
+        "row": 12
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-weekday-1",
+      "kind": "weekday",
+      "headword": "Monday",
+      "forms": [
+        "Monday"
+      ],
+      "sourceEntryId": "ce2022-weekday-1",
+      "source": {
+        "pdfPage": 137,
+        "printedPage": 130,
+        "row": 1
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-weekday-2",
+      "kind": "weekday",
+      "headword": "Tuesday",
+      "forms": [
+        "Tuesday"
+      ],
+      "sourceEntryId": "ce2022-weekday-2",
+      "source": {
+        "pdfPage": 137,
+        "printedPage": 130,
+        "row": 2
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-weekday-3",
+      "kind": "weekday",
+      "headword": "Wednesday",
+      "forms": [
+        "Wednesday"
+      ],
+      "sourceEntryId": "ce2022-weekday-3",
+      "source": {
+        "pdfPage": 137,
+        "printedPage": 130,
+        "row": 3
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-weekday-4",
+      "kind": "weekday",
+      "headword": "Thursday",
+      "forms": [
+        "Thursday"
+      ],
+      "sourceEntryId": "ce2022-weekday-4",
+      "source": {
+        "pdfPage": 137,
+        "printedPage": 130,
+        "row": 4
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-weekday-5",
+      "kind": "weekday",
+      "headword": "Friday",
+      "forms": [
+        "Friday"
+      ],
+      "sourceEntryId": "ce2022-weekday-5",
+      "source": {
+        "pdfPage": 137,
+        "printedPage": 130,
+        "row": 5
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-weekday-6",
+      "kind": "weekday",
+      "headword": "Saturday",
+      "forms": [
+        "Saturday"
+      ],
+      "sourceEntryId": "ce2022-weekday-6",
+      "source": {
+        "pdfPage": 137,
+        "printedPage": 130,
+        "row": 6
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-weekday-7",
+      "kind": "weekday",
+      "headword": "Sunday",
+      "forms": [
+        "Sunday"
+      ],
+      "sourceEntryId": "ce2022-weekday-7",
+      "source": {
+        "pdfPage": 137,
+        "printedPage": 130,
+        "row": 7
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p137-r1-place",
+      "kind": "place",
+      "headword": "Africa",
+      "forms": [
+        "Africa"
+      ],
+      "sourceEntryId": "ce2022-geo-p137-r1",
+      "source": {
+        "pdfPage": 137,
+        "printedPage": 130,
+        "row": 1
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p137-r1-related",
+      "kind": "related-geographical-word",
+      "headword": "African",
+      "forms": [
+        "African"
+      ],
+      "sourceEntryId": "ce2022-geo-p137-r1",
+      "source": {
+        "pdfPage": 137,
+        "printedPage": 130,
+        "row": 1
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p137-r2-place",
+      "kind": "place",
+      "headword": "America",
+      "forms": [
+        "America"
+      ],
+      "sourceEntryId": "ce2022-geo-p137-r2",
+      "source": {
+        "pdfPage": 137,
+        "printedPage": 130,
+        "row": 2
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p137-r2-related",
+      "kind": "related-geographical-word",
+      "headword": "American",
+      "forms": [
+        "American"
+      ],
+      "sourceEntryId": "ce2022-geo-p137-r2",
+      "source": {
+        "pdfPage": 137,
+        "printedPage": 130,
+        "row": 2
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p137-r3-place",
+      "kind": "place",
+      "headword": "Antarctica",
+      "forms": [
+        "Antarctica"
+      ],
+      "sourceEntryId": "ce2022-geo-p137-r3",
+      "source": {
+        "pdfPage": 137,
+        "printedPage": 130,
+        "row": 3
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p137-r4-place",
+      "kind": "place",
+      "headword": "Asia",
+      "forms": [
+        "Asia"
+      ],
+      "sourceEntryId": "ce2022-geo-p137-r4",
+      "source": {
+        "pdfPage": 137,
+        "printedPage": 130,
+        "row": 4
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p137-r4-related",
+      "kind": "related-geographical-word",
+      "headword": "Asian",
+      "forms": [
+        "Asian"
+      ],
+      "sourceEntryId": "ce2022-geo-p137-r4",
+      "source": {
+        "pdfPage": 137,
+        "printedPage": 130,
+        "row": 4
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p137-r5-place",
+      "kind": "place",
+      "headword": "Australia",
+      "forms": [
+        "Australia"
+      ],
+      "sourceEntryId": "ce2022-geo-p137-r5",
+      "source": {
+        "pdfPage": 137,
+        "printedPage": 130,
+        "row": 5
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p137-r5-related",
+      "kind": "related-geographical-word",
+      "headword": "Australian",
+      "forms": [
+        "Australian"
+      ],
+      "sourceEntryId": "ce2022-geo-p137-r5",
+      "source": {
+        "pdfPage": 137,
+        "printedPage": 130,
+        "row": 5
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r1-place",
+      "kind": "place",
+      "headword": "Britain",
+      "forms": [
+        "Britain"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r1",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 1
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r1-related",
+      "kind": "related-geographical-word",
+      "headword": "British",
+      "forms": [
+        "British"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r1",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 1
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r2-place",
+      "kind": "place",
+      "headword": "Canada",
+      "forms": [
+        "Canada"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r2",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 2
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r2-related",
+      "kind": "related-geographical-word",
+      "headword": "Canadian",
+      "forms": [
+        "Canadian"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r2",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 2
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r3-place",
+      "kind": "place",
+      "headword": "China",
+      "forms": [
+        "China"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r3",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 3
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r3-related",
+      "kind": "related-geographical-word",
+      "headword": "Chinese",
+      "forms": [
+        "Chinese"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r3",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 3
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r4-place",
+      "kind": "place",
+      "headword": "England",
+      "forms": [
+        "England"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r4",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 4
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r4-related",
+      "kind": "related-geographical-word",
+      "headword": "English",
+      "forms": [
+        "English"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r4",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 4
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r5-place",
+      "kind": "place",
+      "headword": "Europe",
+      "forms": [
+        "Europe"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r5",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 5
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r5-related",
+      "kind": "related-geographical-word",
+      "headword": "European",
+      "forms": [
+        "European"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r5",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 5
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r6-place",
+      "kind": "place",
+      "headword": "France",
+      "forms": [
+        "France"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r6",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 6
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r6-related",
+      "kind": "related-geographical-word",
+      "headword": "French",
+      "forms": [
+        "French"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r6",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 6
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r7-place",
+      "kind": "place",
+      "headword": "Germany",
+      "forms": [
+        "Germany"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r7",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 7
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r7-related",
+      "kind": "related-geographical-word",
+      "headword": "German",
+      "forms": [
+        "German"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r7",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 7
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r8-place",
+      "kind": "place",
+      "headword": "India",
+      "forms": [
+        "India"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r8",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 8
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r8-related",
+      "kind": "related-geographical-word",
+      "headword": "Indian",
+      "forms": [
+        "Indian"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r8",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 8
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r9-place",
+      "kind": "place",
+      "headword": "Italy",
+      "forms": [
+        "Italy"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r9",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 9
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r9-related",
+      "kind": "related-geographical-word",
+      "headword": "Italian",
+      "forms": [
+        "Italian"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r9",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 9
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r10-place",
+      "kind": "place",
+      "headword": "Japan",
+      "forms": [
+        "Japan"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r10",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 10
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r10-related",
+      "kind": "related-geographical-word",
+      "headword": "Japanese",
+      "forms": [
+        "Japanese"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r10",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 10
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r11-place",
+      "kind": "place",
+      "headword": "London",
+      "forms": [
+        "London"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r11",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 11
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r12-place",
+      "kind": "place",
+      "headword": "New York",
+      "forms": [
+        "New York"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r12",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 12
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r13-place",
+      "kind": "place",
+      "headword": "New Zealand",
+      "forms": [
+        "New Zealand"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r13",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 13
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r13-related",
+      "kind": "related-geographical-word",
+      "headword": "New Zealander",
+      "forms": [
+        "New Zealander"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r13",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 13
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r14-place",
+      "kind": "place",
+      "headword": "Paris",
+      "forms": [
+        "Paris"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r14",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 14
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r15-place",
+      "kind": "place",
+      "headword": "Russia",
+      "forms": [
+        "Russia"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r15",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 15
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r15-related",
+      "kind": "related-geographical-word",
+      "headword": "Russian",
+      "forms": [
+        "Russian"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r15",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 15
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r16-place",
+      "kind": "place",
+      "headword": "Singapore",
+      "forms": [
+        "Singapore"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r16",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 16
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r16-related",
+      "kind": "related-geographical-word",
+      "headword": "Singaporean",
+      "forms": [
+        "Singaporean"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r16",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 16
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r17-place",
+      "kind": "place",
+      "headword": "South Africa",
+      "forms": [
+        "South Africa"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r17",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 17
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r17-related",
+      "kind": "related-geographical-word",
+      "headword": "South African",
+      "forms": [
+        "South African"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r17",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 17
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r18-place",
+      "kind": "place",
+      "headword": "The Atlantic Ocean",
+      "forms": [
+        "The Atlantic Ocean"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r18",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 18
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r19-place",
+      "kind": "place",
+      "headword": "The Indian Ocean",
+      "forms": [
+        "The Indian Ocean"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r19",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 19
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r20-place",
+      "kind": "place",
+      "headword": "The Pacific Ocean",
+      "forms": [
+        "The Pacific Ocean"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r20",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 20
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r21-place",
+      "kind": "place",
+      "headword": "The United Kingdom",
+      "forms": [
+        "The United Kingdom",
+        "UK"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r21",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 21
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-geo-p138-r22-place",
+      "kind": "place",
+      "headword": "The United States of America",
+      "forms": [
+        "The United States of America",
+        "USA"
+      ],
+      "sourceEntryId": "ce2022-geo-p138-r22",
+      "source": {
+        "pdfPage": 138,
+        "printedPage": 131,
+        "row": 22
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-organization-1",
+      "kind": "organization",
+      "headword": "CPC",
+      "forms": [
+        "CPC",
+        "Communist Party of China"
+      ],
+      "sourceEntryId": "ce2022-organization-1",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 1
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-organization-2",
+      "kind": "organization",
+      "headword": "PLA",
+      "forms": [
+        "PLA",
+        "People’s Liberation Army"
+      ],
+      "sourceEntryId": "ce2022-organization-2",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 2
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-organization-3",
+      "kind": "organization",
+      "headword": "PRC",
+      "forms": [
+        "PRC",
+        "People’s Republic of China"
+      ],
+      "sourceEntryId": "ce2022-organization-3",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 3
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-organization-4",
+      "kind": "organization",
+      "headword": "UN",
+      "forms": [
+        "UN",
+        "United Nations"
+      ],
+      "sourceEntryId": "ce2022-organization-4",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 4
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-organization-5",
+      "kind": "organization",
+      "headword": "UNESCO",
+      "forms": [
+        "UNESCO",
+        "United Nations Educational, Scientific and Cultural Organization"
+      ],
+      "sourceEntryId": "ce2022-organization-5",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 5
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-organization-6",
+      "kind": "organization",
+      "headword": "WHO",
+      "forms": [
+        "WHO",
+        "World Health Organization"
+      ],
+      "sourceEntryId": "ce2022-organization-6",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 6
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-organization-7",
+      "kind": "organization",
+      "headword": "WTO",
+      "forms": [
+        "WTO",
+        "World Trade Organization"
+      ],
+      "sourceEntryId": "ce2022-organization-7",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 7
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-festival-1",
+      "kind": "festival",
+      "headword": "Children’s Day",
+      "forms": [
+        "Children’s Day"
+      ],
+      "sourceEntryId": "ce2022-festival-1",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 1
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-festival-2",
+      "kind": "festival",
+      "headword": "Double Ninth Festival",
+      "forms": [
+        "Double Ninth Festival"
+      ],
+      "sourceEntryId": "ce2022-festival-2",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 2
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-festival-3",
+      "kind": "festival",
+      "headword": "Dragon Boat Festival",
+      "forms": [
+        "Dragon Boat Festival"
+      ],
+      "sourceEntryId": "ce2022-festival-3",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 3
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-festival-4",
+      "kind": "festival",
+      "headword": "Labour Day",
+      "forms": [
+        "Labour Day"
+      ],
+      "sourceEntryId": "ce2022-festival-4",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 4
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-festival-5",
+      "kind": "festival",
+      "headword": "Lantern Festival",
+      "forms": [
+        "Lantern Festival"
+      ],
+      "sourceEntryId": "ce2022-festival-5",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 5
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-festival-6",
+      "kind": "festival",
+      "headword": "Mid-Autumn Festival",
+      "forms": [
+        "Mid-Autumn Festival"
+      ],
+      "sourceEntryId": "ce2022-festival-6",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 6
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-festival-7",
+      "kind": "festival",
+      "headword": "National Day",
+      "forms": [
+        "National Day"
+      ],
+      "sourceEntryId": "ce2022-festival-7",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 7
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-festival-8",
+      "kind": "festival",
+      "headword": "New Year’s Day",
+      "forms": [
+        "New Year’s Day"
+      ],
+      "sourceEntryId": "ce2022-festival-8",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 8
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-festival-9",
+      "kind": "festival",
+      "headword": "PLA Day",
+      "forms": [
+        "PLA Day"
+      ],
+      "sourceEntryId": "ce2022-festival-9",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 9
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-festival-10",
+      "kind": "festival",
+      "headword": "Spring Festival",
+      "forms": [
+        "Spring Festival"
+      ],
+      "sourceEntryId": "ce2022-festival-10",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 10
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-festival-11",
+      "kind": "festival",
+      "headword": "Teachers’ Day",
+      "forms": [
+        "Teachers’ Day"
+      ],
+      "sourceEntryId": "ce2022-festival-11",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 11
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-festival-12",
+      "kind": "festival",
+      "headword": "Tomb-sweeping Day",
+      "forms": [
+        "Tomb-sweeping Day"
+      ],
+      "sourceEntryId": "ce2022-festival-12",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 12
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-festival-13",
+      "kind": "festival",
+      "headword": "Women’s Day",
+      "forms": [
+        "Women’s Day"
+      ],
+      "sourceEntryId": "ce2022-festival-13",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 13
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-landmark-1",
+      "kind": "landmark",
+      "headword": "Mount Huangshan",
+      "forms": [
+        "Mount Huangshan"
+      ],
+      "sourceEntryId": "ce2022-landmark-1",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 1
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-landmark-2",
+      "kind": "landmark",
+      "headword": "Mount Qomolangma",
+      "forms": [
+        "Mount Qomolangma"
+      ],
+      "sourceEntryId": "ce2022-landmark-2",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 2
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-landmark-3",
+      "kind": "landmark",
+      "headword": "Mount Taishan",
+      "forms": [
+        "Mount Taishan"
+      ],
+      "sourceEntryId": "ce2022-landmark-3",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 3
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-landmark-4",
+      "kind": "landmark",
+      "headword": "The Changjiang River",
+      "forms": [
+        "The Changjiang River",
+        "The Yangtze River"
+      ],
+      "sourceEntryId": "ce2022-landmark-4",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 4
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-landmark-5",
+      "kind": "landmark",
+      "headword": "The Great Wall",
+      "forms": [
+        "The Great Wall"
+      ],
+      "sourceEntryId": "ce2022-landmark-5",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 5
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-landmark-6",
+      "kind": "landmark",
+      "headword": "The Palace Museum",
+      "forms": [
+        "The Palace Museum"
+      ],
+      "sourceEntryId": "ce2022-landmark-6",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 6
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-landmark-7",
+      "kind": "landmark",
+      "headword": "The Yellow River",
+      "forms": [
+        "The Yellow River"
+      ],
+      "sourceEntryId": "ce2022-landmark-7",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 7
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-landmark-8",
+      "kind": "landmark",
+      "headword": "Tian’anmen Square",
+      "forms": [
+        "Tian’anmen Square"
+      ],
+      "sourceEntryId": "ce2022-landmark-8",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 8
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-cultural-term-1",
+      "kind": "cultural-term",
+      "headword": "Beijing opera",
+      "forms": [
+        "Beijing opera",
+        "Peking opera"
+      ],
+      "sourceEntryId": "ce2022-cultural-term-1",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 1
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-cultural-term-2",
+      "kind": "cultural-term",
+      "headword": "Beijing roast duck",
+      "forms": [
+        "Beijing roast duck"
+      ],
+      "sourceEntryId": "ce2022-cultural-term-2",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 2
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-cultural-term-3",
+      "kind": "cultural-term",
+      "headword": "hot pot",
+      "forms": [
+        "hot pot"
+      ],
+      "sourceEntryId": "ce2022-cultural-term-3",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 3
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-cultural-term-4",
+      "kind": "cultural-term",
+      "headword": "lunar calendar",
+      "forms": [
+        "lunar calendar"
+      ],
+      "sourceEntryId": "ce2022-cultural-term-4",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 4
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-cultural-term-5",
+      "kind": "cultural-term",
+      "headword": "mooncake",
+      "forms": [
+        "mooncake"
+      ],
+      "sourceEntryId": "ce2022-cultural-term-5",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 5
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-cultural-term-6",
+      "kind": "cultural-term",
+      "headword": "paper-cut",
+      "forms": [
+        "paper-cut"
+      ],
+      "sourceEntryId": "ce2022-cultural-term-6",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 6
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-cultural-term-7",
+      "kind": "cultural-term",
+      "headword": "qipao",
+      "forms": [
+        "qipao"
+      ],
+      "sourceEntryId": "ce2022-cultural-term-7",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 7
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-cultural-term-8",
+      "kind": "cultural-term",
+      "headword": "Spring Festival couplets",
+      "forms": [
+        "Spring Festival couplets"
+      ],
+      "sourceEntryId": "ce2022-cultural-term-8",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 8
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-cultural-term-9",
+      "kind": "cultural-term",
+      "headword": "spring roll",
+      "forms": [
+        "spring roll"
+      ],
+      "sourceEntryId": "ce2022-cultural-term-9",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 9
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-cultural-term-10",
+      "kind": "cultural-term",
+      "headword": "The Silk Road",
+      "forms": [
+        "The Silk Road"
+      ],
+      "sourceEntryId": "ce2022-cultural-term-10",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 10
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    },
+    {
+      "id": "ce2022-cultural-term-11",
+      "kind": "cultural-term",
+      "headword": "Traditional Chinese Medicine",
+      "forms": [
+        "Traditional Chinese Medicine",
+        "TCM"
+      ],
+      "sourceEntryId": "ce2022-cultural-term-11",
+      "source": {
+        "pdfPage": 139,
+        "printedPage": 132,
+        "row": 11
+      },
+      "reviewStatus": "source-transcribed-teaching-review-pending"
+    }
+  ],
+  "notes": [
+    "This is a derived authoring index of supplementary lexical units.",
+    "Main-list overlap and aliases prevent direct addition as a unique word-count target."
+  ]
+}

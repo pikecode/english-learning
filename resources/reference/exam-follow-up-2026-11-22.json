@@ -1,0 +1,25 @@
+{
+  "checkedAt": "2026-11-22",
+  "targetYear": 2027,
+  "targetYearStatus": "primary-structure-and-added-vocabulary-not-obtained",
+  "officialSources": [
+    {
+      "url": "https://www.shmeea.edu.cn/page/03500/",
+      "use": "本次查看中招中考考试规定目录，未从本次检索取得目标年英语原件；不推断未发布"
+    },
+    {
+      "url": "https://www.shmeea.edu.cn/page/08000/20250615/19514.html",
+      "title": "专家点评2025年上海市初中学业水平考试英语科目试卷",
+      "publishedAt": "2025-06-15",
+      "year": 2025,
+      "use": "历史英语能力方向参考；多模态阅读包括路线图、图标、信息表与文字说明，不能当作2027题型分值配置"
+    }
+  ],
+  "unverifiedRepost": {
+    "url": "https://www.sjds.net/a/516104.html",
+    "displayedPublishedAt": "2026-11-22 09:00:16",
+    "status": "repost-not-primary-confirmation",
+    "use": "不将转载标题或文字解读升级为官方结构，不据此配置分值或增补词目标"
+  },
+  "nextProductEvidenceGap": "现有活动海报仍以文字为主，应补充原创路线图与信息表联合阅读；不以尚未核实的年度结构宣称已完成目标覆盖。"
+}

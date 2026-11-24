@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "origin": "original communication practice, not an annual exam paper",
+  "reviewStatus": "teaching-review-pending",
+  "tasks": [
+    {
+      "id": "help-find-book",
+      "title": "帮同学找书",
+      "context": "同学找不到从图书馆借的书，来向你求助。先回应，再说一个办法或询问关键信息。",
+      "question": "Can you help me find my library book?",
+      "translation": "你能帮我找找从图书馆借的书吗？",
+      "model": "Sure. Let's look in the classroom. Where did you last see it?",
+      "modelTranslation": "当然。我们去教室找找吧。你最后一次在哪里见到它？",
+      "frames": [{"en":"Sure. Let's look ...", "zh":"当然。我们去……找找。"},{"en":"Where did you last see it?", "zh":"你最后一次在哪里见到它？"}],
+      "checklist": ["我回应了同学的请求", "我提出了一个寻找办法", "我询问了地点等关键信息"]
+    },
+    {
+      "id": "reply-club-invitation",
+      "title": "回应读书会邀请",
+      "context": "同学邀请你参加周五读书会。可以接受或礼貌谢绝，并给出理由或确认活动信息。",
+      "question": "Would you like to join our reading club on Friday?",
+      "translation": "你愿意在周五参加我们的读书会吗？",
+      "model": "Yes, I'd love to. I enjoy reading stories. What time does the club start?",
+      "modelTranslation": "愿意，我很乐意。我喜欢读故事。读书会几点开始？",
+      "frames": [{"en":"I'd love to, because ...", "zh":"我很愿意，因为……"},{"en":"Thank you, but I can't because ...", "zh":"谢谢，但我不能参加，因为……"}],
+      "checklist": ["我明确接受或礼貌谢绝了邀请", "我补充了理由或兴趣", "我确认了活动信息或说明了安排"]
+    },
+    {
+      "id": "rainy-day-alternative",
+      "title": "雨天换个活动",
+      "context": "原本打算和同学在户外活动，但可能下雨。回应担忧，提出室内活动并说一个理由。",
+      "question": "It may rain tomorrow. What can we do instead of playing outside?",
+      "translation": "明天可能下雨。我们不在外面玩，可以改做什么？",
+      "model": "We can read in the library because it is dry and quiet there.",
+      "modelTranslation": "我们可以去图书馆阅读，因为那里干燥又安静。",
+      "frames": [{"en":"We can ... instead.", "zh":"我们可以改为……"},{"en":"It is a good idea because ...", "zh":"这是个好主意，因为……"}],
+      "checklist": ["我的回应考虑了下雨的情况", "我提出了一项具体的室内活动", "我说明了选择这个活动的理由"]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+import assert from 'node:assert/strict';
+import {randomBytes} from 'node:crypto';
+import {chromium} from 'playwright';
+import {waitForAuthenticatedSession} from './lib/auth-session-ready.mjs';
+const base=process.env.TEST_BASE_URL||'http://localhost:3100';if(!['localhost','127.0.0.1','[::1]'].includes(new URL(base).hostname))throw Error('Conflict check requires local test server');
+const browser=await chromium.launch({channel:process.env.PLAYWRIGHT_CHANNEL||'chrome'});
+try {
+ const context=await browser.newContext({viewport:{width:320,height:740}}),username=`conflict_${Date.now()}`,password=randomBytes(16).toString('hex');
+ const signup=await context.request.post(`${base}/api/auth/sign-up/email`,{data:{username,name:username,password,email:`${username}@learn.invalid`}});assert.ok(signup.ok(),await signup.text());const account=(await signup.json()).user.id;
+ const now=Date.now(),event=(id,days,correct=2)=>({id,lessonId:'since-for',mode:'review',at:new Date(now-days*86400000).toISOString(),correct,total:2,hinted:false});
+ const stable={version:1,attempts:[{...event('first',2),mode:'practice'},event('recent',1)],progress:{'since-for':{level:2,due:new Date(now+2*86400000).toISOString()}}};
+ const older={...stable,attempts:[...stable.attempts,event('arrived-late',3,0)]},snapshot=state=>({'english-learning-v1':JSON.stringify(state)});
+ const current=await(await context.request.get(`${base}/api/learning-backup`)).json();const saved=await context.request.put(`${base}/api/learning-backup`,{headers:{Origin:new URL(base).origin},data:{revision:current.revision,expectedScope:current.scope,data:snapshot(older)}});assert.ok(saved.ok(),await saved.text());const serverBefore=await(await context.request.get(`${base}/api/learning-backup`)).json();
+ await waitForAuthenticatedSession(context.request,base,account);
+ const page=await context.newPage(),errors=[],responses=[];page.on('pageerror',error=>errors.push(error.message));page.on('response',response=>{const pathname=new URL(response.url()).pathname;if(pathname.startsWith('/api/'))responses.push({path:pathname,status:response.status()});});await page.addInitScript(({account,stable})=>{localStorage.setItem('english-local-owner-v1',account);localStorage.setItem('english-learning-v1',JSON.stringify(stable));localStorage.setItem(`english-sync-base:${account}`,JSON.stringify({'english-learning-v1':JSON.stringify(stable)}));},{account,stable});await page.goto(base);
+ try {await page.getByText('两台设备的专项作答时间顺序不一致，本次未自动合并。请核对备份，两端原始记录仍保留。',{exact:true}).waitFor();}catch(error){console.error('Conflict entry diagnostics:',JSON.stringify({responses,pageErrors:errors,syncStatus:await page.locator('.sync-status').allTextContents(),ownerMatches:await page.evaluate(account=>localStorage.getItem('english-local-owner-v1')===account,account)}));throw error;}assert.deepEqual(await page.evaluate(()=>JSON.parse(localStorage.getItem('english-learning-v1'))),stable);
+ await page.getByRole('button',{name:'查看学习备份',exact:true}).click();await page.waitForFunction(()=>document.activeElement.id==='learning-backup'&&document.activeElement.open);assert.equal(await page.getByRole('button',{name:'我的进步',exact:true}).getAttribute('aria-current'),'page');assert.equal(await page.getByRole('button',{name:'确认恢复并刷新',exact:true}).count(),0);
+ const serverAfter=await(await context.request.get(`${base}/api/learning-backup`)).json();assert.equal(serverAfter.revision,serverBefore.revision);assert.deepEqual(serverAfter.data,serverBefore.data);
+ await page.getByRole('button',{name:'今日学习',exact:true}).click();await page.getByRole('button',{name:'开始词卡学习',exact:true}).click();assert.equal(await page.getByRole('button',{name:'结束本次练习后核对备份',exact:true}).isDisabled(),true);await page.locator('#daily-words').getByRole('button',{name:'返回今日学习',exact:true}).click();await page.getByRole('button',{name:'查看学习备份',exact:true}).waitFor();assert.equal(await page.getByRole('button',{name:'查看学习备份',exact:true}).isEnabled(),true);
+ assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);assert.deepEqual(errors,[]);
+ console.log('Sync conflict entry passed: real test account with seeded backdated history, specific reason, preserved local/server snapshots and revision, focus/open backup navigation, no automatic restore, busy learning guard and 320px. This is a constructed conflict, not student data.');
+}finally{await browser.close();}

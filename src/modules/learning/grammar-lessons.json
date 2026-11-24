@@ -1,0 +1,4439 @@
+[
+  {
+    "id": "be-verbs",
+    "title": "am、is 与 are",
+    "category": "语法 · 句子基础",
+    "domain": "句子基础",
+    "prerequisites": [
+      "sentence-roles"
+    ],
+    "goal": "根据主语选择 be 动词",
+    "explanation": "I 配 am，he、she、it 和单数主语配 is，you、we、they 和复数主语配 are。",
+    "example": "I am ready. She is kind. They are here.",
+    "warning": "先找主语，再选择对应形式。",
+    "practice": [
+      {
+        "prompt": "I ___ a student.",
+        "translation": "我是一名学生。",
+        "choices": [
+          "am",
+          "is",
+          "are"
+        ],
+        "answer": 0,
+        "explanation": "主语 I 对应 am。",
+        "hint": "主语是 I。"
+      },
+      {
+        "prompt": "The books ___ on the desk.",
+        "translation": "这些书在桌上。",
+        "choices": [
+          "am",
+          "is",
+          "are"
+        ],
+        "answer": 2,
+        "explanation": "books 是复数，对应 are。",
+        "hint": "看看 books 的数量。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "My sister ___ at home.",
+        "translation": "我的姐姐在家。",
+        "choices": [
+          "are",
+          "is",
+          "am"
+        ],
+        "answer": 1,
+        "explanation": "My sister 是单数，使用 is。",
+        "hint": "一个姐姐或妹妹。"
+      },
+      {
+        "prompt": "We ___ friends.",
+        "translation": "我们是朋友。",
+        "choices": [
+          "is",
+          "am",
+          "are"
+        ],
+        "answer": 2,
+        "explanation": "We 对应 are。",
+        "hint": "We 表示我们。"
+      },
+      {
+        "prompt": "The dog ___ hungry.",
+        "translation": "这只狗饿了。",
+        "choices": [
+          "am",
+          "is",
+          "are"
+        ],
+        "answer": 1,
+        "explanation": "单数主语 The dog 配 is。",
+        "hint": "The dog只指一只狗；先判断单数主语对应哪种be动词。"
+      },
+      {
+        "prompt": "You ___ very kind.",
+        "translation": "你很友善。",
+        "choices": [
+          "is",
+          "am",
+          "are"
+        ],
+        "answer": 2,
+        "explanation": "You 配 are。",
+        "hint": "主语是You，不要用与I或he搭配的be动词。"
+      }
+    ]
+  },
+  {
+    "id": "noun-number",
+    "title": "名词单复数",
+    "category": "语法 · 词类基础",
+    "domain": "词类基础",
+    "prerequisites": [],
+    "goal": "根据数量使用名词复数",
+    "explanation": "可数名词表示多个时通常加 s 或 es，部分词有不规则变化，例如 child 的复数是 children。",
+    "example": "one book → two books; one child → two children",
+    "warning": "数量大于一时，检查名词是否需要变化。",
+    "practice": [
+      {
+        "prompt": "I have two ___.",
+        "translation": "我有两个书包。",
+        "choices": [
+          "bag",
+          "bags",
+          "bages"
+        ],
+        "answer": 1,
+        "explanation": "two 后使用复数 bags。",
+        "hint": "two 表示两个。"
+      },
+      {
+        "prompt": "There are three ___ in the room.",
+        "translation": "房间里有三个孩子。",
+        "choices": [
+          "child",
+          "childs",
+          "children"
+        ],
+        "answer": 2,
+        "explanation": "child 的复数是 children。",
+        "hint": "这是不规则复数。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "She bought four ___.",
+        "translation": "她买了四个盒子。",
+        "choices": [
+          "box",
+          "boxes",
+          "boxs"
+        ],
+        "answer": 1,
+        "explanation": "box 以 x 结尾，复数加 es。",
+        "hint": "box 的结尾是 x。"
+      },
+      {
+        "prompt": "The two ___ are reading.",
+        "translation": "这两个人正在阅读。",
+        "choices": [
+          "man",
+          "mans",
+          "men"
+        ],
+        "answer": 2,
+        "explanation": "man 的不规则复数是 men。",
+        "hint": "man 表示一个成年男子。"
+      },
+      {
+        "prompt": "There are five ___ in the garden.",
+        "translation": "花园里有五个孩子。",
+        "choices": [
+          "child",
+          "children",
+          "childs"
+        ],
+        "answer": 1,
+        "explanation": "child 的复数为 children。",
+        "hint": "five说明不止一个孩子，注意这个名词的复数并非直接加s。"
+      },
+      {
+        "prompt": "I need two ___.",
+        "translation": "我需要两把刷子。",
+        "choices": [
+          "brushs",
+          "brush",
+          "brushes"
+        ],
+        "answer": 2,
+        "explanation": "brush 的复数加 es。",
+        "hint": "two要求复数；以sh结尾的名词通常怎样加复数词尾？"
+      }
+    ]
+  },
+  {
+    "id": "uncountable-nouns",
+    "title": "不可数名词与数量",
+    "category": "语法 · 词类基础",
+    "domain": "词类基础",
+    "prerequisites": [
+      "noun-number"
+    ],
+    "goal": "会用 some 和量词表达不可数名词",
+    "explanation": "water、information 和 advice 等词通常不可数。表达数量时可以使用 a glass of water 或 a piece of advice。",
+    "example": "some water; two pieces of advice",
+    "warning": "不可数名词通常不直接加复数 s。",
+    "practice": [
+      {
+        "prompt": "Can I have some ___?",
+        "translation": "我可以喝一些水吗？",
+        "choices": [
+          "water",
+          "waters",
+          "a water"
+        ],
+        "answer": 0,
+        "explanation": "这里 water 是不可数名词。",
+        "hint": "some 后可以接不可数名词。",
+        "wordMeanings": {
+          "have": "喝；这里用于请求一些水"
+        }
+      },
+      {
+        "prompt": "She gave me a piece of ___.",
+        "translation": "她给了我一条建议。",
+        "choices": [
+          "advices",
+          "advice",
+          "an advice"
+        ],
+        "answer": 1,
+        "explanation": "a piece of advice 表示一条建议。",
+        "hint": "advice 通常不可数。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "We need more ___ about the trip.",
+        "translation": "我们需要更多有关这次旅行的信息。",
+        "choices": [
+          "information",
+          "informations",
+          "an information"
+        ],
+        "answer": 0,
+        "explanation": "information 是不可数名词。",
+        "hint": "信息在这里不加 s。"
+      },
+      {
+        "prompt": "There are two ___ of milk on the table.",
+        "translation": "桌上有两杯牛奶。",
+        "choices": [
+          "glass",
+          "glasses",
+          "milks"
+        ],
+        "answer": 1,
+        "explanation": "数量落在量词 glass 上，two glasses of milk。",
+        "hint": "两个的是杯子。"
+      },
+      {
+        "prompt": "Could you give me some ___?",
+        "translation": "你能给我一些建议吗？",
+        "choices": [
+          "advice",
+          "advices",
+          "an advice"
+        ],
+        "answer": 0,
+        "explanation": "advice 是不可数名词。",
+        "hint": "advice表示建议，通常不可数；some后不需要再加a。"
+      },
+      {
+        "prompt": "I drank a glass of ___.",
+        "translation": "我喝了一杯牛奶。",
+        "choices": [
+          "milks",
+          "milk",
+          "a milk"
+        ],
+        "answer": 1,
+        "explanation": "milk 是不可数名词，数量用 glass 表达。",
+        "hint": "a glass of已经说明一杯的量，后面的饮品名词保持不可数形式。"
+      }
+    ]
+  },
+  {
+    "id": "articles",
+    "title": "a、an 与 the",
+    "category": "语法 · 词类基础",
+    "domain": "词类基础",
+    "prerequisites": [
+      "noun-number"
+    ],
+    "goal": "根据读音与语境使用冠词",
+    "explanation": "首次提到一个可数单数事物常用 a 或 an。元音音素开头用 an。双方明确所指的事物常用 the。",
+    "example": "an apple; a useful book; the book on the desk",
+    "warning": "a 和 an 根据开头的发音选择。",
+    "practice": [
+      {
+        "prompt": "She is eating ___ apple.",
+        "translation": "她在吃一个苹果。",
+        "choices": [
+          "a",
+          "an",
+          "the an"
+        ],
+        "answer": 1,
+        "explanation": "apple 以元音音素开头，用 an。",
+        "hint": "听 apple 的第一个音。"
+      },
+      {
+        "prompt": "I bought a book. ___ book is about science.",
+        "translation": "我买了一本书。这本书是关于科学的。",
+        "choices": [
+          "A",
+          "An",
+          "The"
+        ],
+        "answer": 2,
+        "explanation": "第二次提到同一本书，用 The。",
+        "hint": "前一句已经提过这本书。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "It is ___ useful tool.",
+        "translation": "这是一个有用的工具。",
+        "choices": [
+          "an",
+          "a",
+          "a an"
+        ],
+        "answer": 1,
+        "explanation": "useful 开头是辅音音素 /j/，用 a。",
+        "hint": "根据读音判断。"
+      },
+      {
+        "prompt": "We waited for ___ hour.",
+        "translation": "我们等了一个小时。",
+        "choices": [
+          "a",
+          "the a",
+          "an"
+        ],
+        "answer": 2,
+        "explanation": "hour 的 h 不发音，以元音音素开头，用 an。",
+        "hint": "hour 开头的 h 不发音。"
+      },
+      {
+        "prompt": "She has ___ umbrella.",
+        "translation": "她有一把雨伞。",
+        "choices": [
+          "a",
+          "an",
+          "a an"
+        ],
+        "answer": 1,
+        "explanation": "umbrella 开头是元音音素，用 an。",
+        "hint": "umbrella的开头是元音音素，按声音而不是字母名称选冠词。"
+      },
+      {
+        "prompt": "He is ___ university student.",
+        "translation": "他是一名大学生。",
+        "choices": [
+          "an",
+          "a",
+          "an a"
+        ],
+        "answer": 1,
+        "explanation": "university 开头为辅音音素 /j/，用 a。",
+        "hint": "university虽然以字母u开头，开头声音却是辅音音素。"
+      }
+    ]
+  },
+  {
+    "id": "personal-pronouns",
+    "title": "人称代词主格与宾格",
+    "category": "语法 · 词类基础",
+    "domain": "词类基础",
+    "prerequisites": [],
+    "goal": "根据位置使用 I、me 等代词",
+    "explanation": "代词作主语时用主格，例如 I、she、they。作动词或介词的宾语时通常用宾格，例如 me、her、them。",
+    "example": "She helps me. I talk to her.",
+    "warning": "先看代词在句子中承担什么作用。",
+    "practice": [
+      {
+        "prompt": "___ am happy today.",
+        "translation": "我今天很开心。",
+        "choices": [
+          "Me",
+          "I",
+          "My"
+        ],
+        "answer": 1,
+        "explanation": "句首作主语，使用 I。",
+        "hint": "空格后是 am。"
+      },
+      {
+        "prompt": "Can you help ___?",
+        "translation": "你能帮助我吗？",
+        "choices": [
+          "I",
+          "my",
+          "me"
+        ],
+        "answer": 2,
+        "explanation": "help 后作宾语，使用 me。",
+        "hint": "找 help 的宾语。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "Tom and I are friends. ___ study together.",
+        "translation": "Tom 和我是朋友。我们一起学习。",
+        "choices": [
+          "Us",
+          "We",
+          "Our"
+        ],
+        "answer": 1,
+        "explanation": "空格作主语，使用 We。",
+        "hint": "谁一起学习？"
+      },
+      {
+        "prompt": "This gift is for ___.",
+        "translation": "这份礼物是给她的。",
+        "choices": [
+          "she",
+          "her",
+          "hers"
+        ],
+        "answer": 1,
+        "explanation": "介词 for 后使用宾格 her。",
+        "hint": "介词后面需要宾格。"
+      },
+      {
+        "prompt": "___ is my best friend.",
+        "translation": "她是我最好的朋友。",
+        "choices": [
+          "Her",
+          "She",
+          "Hers"
+        ],
+        "answer": 1,
+        "explanation": "句子主语用 She。",
+        "hint": "空格在is前，代词在这里作主语。"
+      },
+      {
+        "prompt": "The teacher is talking to ___.",
+        "translation": "老师正在和他们说话。",
+        "choices": [
+          "they",
+          "their",
+          "them"
+        ],
+        "answer": 2,
+        "explanation": "介词 to 后用宾格 them。",
+        "hint": "空格在介词to后，需要代词的宾格。"
+      }
+    ]
+  },
+  {
+    "id": "possessive-pronouns",
+    "title": "物主代词",
+    "category": "语法 · 词类基础",
+    "domain": "词类基础",
+    "prerequisites": [
+      "personal-pronouns"
+    ],
+    "goal": "区分 my book 和 mine",
+    "explanation": "my、your、her 等形容词性物主代词后接名词。mine、yours、hers 等名词性物主代词可以独立表示所属物。",
+    "example": "This is my bag. The bag is mine.",
+    "warning": "检查空格后面是否还有名词。",
+    "practice": [
+      {
+        "prompt": "This is ___ pen.",
+        "translation": "这是我的钢笔。",
+        "choices": [
+          "mine",
+          "my",
+          "me"
+        ],
+        "answer": 1,
+        "explanation": "后面有名词 pen，使用 my。",
+        "hint": "pen 已经写在后面。"
+      },
+      {
+        "prompt": "The red bag is ___.",
+        "translation": "红色的包是她的。",
+        "choices": [
+          "her",
+          "she",
+          "hers"
+        ],
+        "answer": 2,
+        "explanation": "空格后没有名词，使用 hers。",
+        "hint": "这里代替她的包。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "These are ___ books.",
+        "translation": "这些是我们的书。",
+        "choices": [
+          "our",
+          "ours",
+          "us"
+        ],
+        "answer": 0,
+        "explanation": "books 前使用 our。",
+        "hint": "后面有 books。"
+      },
+      {
+        "prompt": "Is this ruler ___?",
+        "translation": "这把尺子是你的吗？",
+        "choices": [
+          "your",
+          "you",
+          "yours"
+        ],
+        "answer": 2,
+        "explanation": "独立表示你的尺子，使用 yours。",
+        "hint": "空格后没有名词。"
+      },
+      {
+        "prompt": "The blue bicycle is ___.",
+        "translation": "蓝色的自行车是我们的。",
+        "choices": [
+          "our",
+          "ours",
+          "us"
+        ],
+        "answer": 1,
+        "explanation": "独立表示我们的自行车，用 ours。",
+        "hint": "空格后没有再接bicycle，选能独立表示归属的形式。"
+      },
+      {
+        "prompt": "He cannot find ___ keys.",
+        "translation": "他找不到他的钥匙。",
+        "choices": [
+          "he",
+          "him",
+          "his"
+        ],
+        "answer": 2,
+        "explanation": "名词 keys 前表示所属，用 his。",
+        "hint": "空格后紧接名词keys，需要能放在名词前的物主代词。"
+      }
+    ]
+  },
+  {
+    "id": "reflexive-pronouns",
+    "title": "反身代词",
+    "category": "语法 · 词类基础",
+    "domain": "词类基础",
+    "prerequisites": [
+      "personal-pronouns"
+    ],
+    "goal": "表达自己做和照顾自己",
+    "explanation": "当动作回到主语本身时可以用 myself、yourself、herself 等反身代词。by oneself 表示独自。",
+    "example": "She taught herself English. I made it by myself.",
+    "warning": "反身代词要与所指的人称和数量一致。",
+    "practice": [
+      {
+        "prompt": "I made the cake by ___.",
+        "translation": "我独自做了蛋糕。",
+        "choices": [
+          "myself",
+          "yourself",
+          "himself"
+        ],
+        "answer": 0,
+        "explanation": "I 对应 myself。",
+        "hint": "by oneself 表示独自。"
+      },
+      {
+        "prompt": "She looked at ___ in the mirror.",
+        "translation": "她看着镜子里的自己。",
+        "choices": [
+          "himself",
+          "herself",
+          "itself"
+        ],
+        "answer": 1,
+        "explanation": "She 对应 herself。",
+        "hint": "看镜子里的是她自己。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "Please take care of ___, boys.",
+        "translation": "男孩们，请照顾好自己。",
+        "choices": [
+          "yourself",
+          "yourselves",
+          "ourselves"
+        ],
+        "answer": 1,
+        "explanation": "对多个男孩说话，使用 yourselves。",
+        "hint": "boys 是复数。"
+      },
+      {
+        "prompt": "We enjoyed ___ at the party.",
+        "translation": "我们在聚会上玩得开心。",
+        "choices": [
+          "ourselves",
+          "themselves",
+          "yourselves"
+        ],
+        "answer": 0,
+        "explanation": "We 对应 ourselves，enjoy oneself 表示玩得开心。",
+        "hint": "主语是 We。"
+      },
+      {
+        "prompt": "The boy dressed ___ this morning.",
+        "translation": "这个男孩今天早晨自己穿衣。",
+        "choices": [
+          "herself",
+          "himself",
+          "myself"
+        ],
+        "answer": 1,
+        "explanation": "The boy 对应 himself。",
+        "hint": "The boy给自己穿衣，反身代词要与这个男孩一致。"
+      },
+      {
+        "prompt": "I hope you enjoy ___, Lucy.",
+        "translation": "Lucy，希望你玩得开心。",
+        "choices": [
+          "yourself",
+          "yourselves",
+          "ourselves"
+        ],
+        "answer": 0,
+        "explanation": "对 Lucy 一个人说话，用 yourself。",
+        "hint": "Lucy是一个人，you在这里不是复数。"
+      }
+    ]
+  },
+  {
+    "id": "indefinite-pronouns",
+    "title": "不定代词与形容词",
+    "category": "语法 · 词类基础",
+    "domain": "词类基础",
+    "prerequisites": [],
+    "goal": "使用 something、anything 等表达不确定事物",
+    "explanation": "something 常用于肯定陈述，anything 常用于一般疑问或否定语境。形容词通常放在这些复合不定代词后。",
+    "example": "something interesting; I do not know anything.",
+    "warning": "修饰 something 的形容词放在后面。",
+    "practice": [
+      {
+        "prompt": "I have ___ to tell you.",
+        "translation": "我有一些有趣的事要告诉你。",
+        "choices": [
+          "interesting something",
+          "something interesting",
+          "anything interested"
+        ],
+        "answer": 1,
+        "explanation": "形容词放在 something 后面。",
+        "hint": "先写 something。"
+      },
+      {
+        "prompt": "I did not see ___ in the room.",
+        "translation": "我没看见房间里有人。",
+        "choices": [
+          "anyone",
+          "someone else is",
+          "anyone is"
+        ],
+        "answer": 0,
+        "explanation": "否定句中可用 anyone 作宾语。",
+        "hint": "see 后需要宾语。",
+        "wordMeanings": {
+          "did": "助动词，与not构成一般过去时否定，这里不单独译为“做”"
+        }
+      }
+    ],
+    "review": [
+      {
+        "prompt": "Would you like ___ to drink?",
+        "translation": "你想喝点什么吗？",
+        "choices": [
+          "something",
+          "nothing is",
+          "everyone"
+        ],
+        "answer": 0,
+        "explanation": "表示邀请或期待肯定答复时可以使用 something。",
+        "hint": "这是一句邀请。",
+        "wordMeanings": {
+          "would": "用于委婉地提出邀请",
+          "like": "想要；would like结构的一部分"
+        }
+      },
+      {
+        "prompt": "Is there ___ in this box?",
+        "translation": "这个盒子里有什么东西吗？",
+        "choices": [
+          "anything",
+          "anyone people",
+          "something are"
+        ],
+        "answer": 0,
+        "explanation": "一般询问是否有东西，可以用 anything。",
+        "hint": "问的是物品。"
+      },
+      {
+        "prompt": "Did you hear ___ strange?",
+        "translation": "你听到什么奇怪的声音了吗？",
+        "choices": [
+          "anything",
+          "anywhere",
+          "anyone is"
+        ],
+        "answer": 0,
+        "explanation": "anything strange 表示奇怪的东西或事情。",
+        "hint": "这里询问有没有听到奇怪的事，空格指事物，不是地点。",
+        "wordMeanings": {
+          "did": "助动词，帮助构成一般过去时疑问句，这里不单独译为“做”"
+        }
+      },
+      {
+        "prompt": "There is ___ wrong with my bike.",
+        "translation": "我的自行车出了点问题。",
+        "choices": [
+          "something",
+          "someone",
+          "somewhere"
+        ],
+        "answer": 0,
+        "explanation": "something wrong 表示某处出了问题。",
+        "hint": "wrong描述自行车出了某种问题，空格应指事情而不是人或地点。"
+      }
+    ]
+  },
+  {
+    "id": "adjective-adverb",
+    "title": "形容词与副词",
+    "category": "语法 · 词类基础",
+    "domain": "词类基础",
+    "prerequisites": [
+      "be-verbs"
+    ],
+    "goal": "区分描述状态和修饰动作",
+    "explanation": "形容词常描述人或物，副词常修饰动作。很多副词由形容词加 ly 构成，good 对应副词 well。",
+    "example": "a careful driver; drive carefully; sing well",
+    "warning": "look、feel 等系动词后常接形容词。",
+    "practice": [
+      {
+        "prompt": "Please speak ___.",
+        "translation": "请慢慢说。",
+        "choices": [
+          "slow",
+          "slowly",
+          "slower than"
+        ],
+        "answer": 1,
+        "explanation": "修饰 speak 这个动作，使用 slowly。",
+        "hint": "想想如何说。"
+      },
+      {
+        "prompt": "She looks ___ today.",
+        "translation": "她今天看起来很开心。",
+        "choices": [
+          "happily",
+          "happy",
+          "happiness"
+        ],
+        "answer": 1,
+        "explanation": "looks 是系动词，后接形容词 happy。",
+        "hint": "look 在这里表示看起来。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "He is a ___ student.",
+        "translation": "他是一名细心的学生。",
+        "choices": [
+          "carefully",
+          "careful",
+          "care"
+        ],
+        "answer": 1,
+        "explanation": "student 前用形容词 careful。",
+        "hint": "这里描述学生。"
+      },
+      {
+        "prompt": "The girl sings very ___.",
+        "translation": "这个女孩唱得很好。",
+        "choices": [
+          "good",
+          "well",
+          "better than"
+        ],
+        "answer": 1,
+        "explanation": "修饰 sings，使用副词 well。",
+        "hint": "good 对应的副词是什么？"
+      },
+      {
+        "prompt": "The soup tastes ___.",
+        "translation": "汤尝起来不错。",
+        "choices": [
+          "well",
+          "good",
+          "nicely"
+        ],
+        "answer": 1,
+        "explanation": "tastes 是系动词，后接形容词 good。",
+        "hint": "tastes在这里描述汤的味道，后面接形容词。"
+      },
+      {
+        "prompt": "He answered the question ___.",
+        "translation": "他正确回答了这个问题。",
+        "choices": [
+          "correct",
+          "correctly",
+          "correction"
+        ],
+        "answer": 1,
+        "explanation": "副词 correctly 修饰 answered。",
+        "hint": "空格说明answered这个动作做得怎样，应选副词。"
+      }
+    ]
+  },
+  {
+    "id": "comparatives",
+    "title": "比较级与最高级",
+    "category": "语法 · 词类基础",
+    "domain": "词类基础",
+    "prerequisites": [
+      "adjective-adverb"
+    ],
+    "goal": "表达两者比较和范围内最高程度",
+    "explanation": "两者比较常用比较级加 than。三者或更多范围内的最高程度常用 the 加最高级。长形容词常用 more 或 most。",
+    "example": "taller than; the tallest; more interesting",
+    "warning": "看到 than 时检查比较级。",
+    "practice": [
+      {
+        "prompt": "Tom is ___ than Ben.",
+        "translation": "Tom 比 Ben 高。",
+        "choices": [
+          "tall",
+          "taller",
+          "tallest"
+        ],
+        "answer": 1,
+        "explanation": "than 引出比较，使用 taller。",
+        "hint": "两个人进行比较。"
+      },
+      {
+        "prompt": "This is the ___ book in the shop.",
+        "translation": "这是店里最有趣的书。",
+        "choices": [
+          "more interesting",
+          "most interesting",
+          "interesting"
+        ],
+        "answer": 1,
+        "explanation": "in the shop 表示范围，the 后用最高级。",
+        "hint": "表示最有趣。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "My room is ___ than yours.",
+        "translation": "我的房间比你的大。",
+        "choices": [
+          "big",
+          "bigger",
+          "biggest"
+        ],
+        "answer": 1,
+        "explanation": "big 的比较级双写 g 加 er。",
+        "hint": "than 是线索。"
+      },
+      {
+        "prompt": "She is the ___ runner in our class.",
+        "translation": "她是我们班最快的跑步者。",
+        "choices": [
+          "fast",
+          "faster",
+          "fastest"
+        ],
+        "answer": 2,
+        "explanation": "班级范围内最快，使用 fastest。",
+        "hint": "有 the 和范围 in our class。"
+      },
+      {
+        "prompt": "This bag is ___ than that one.",
+        "translation": "这个包比那个轻。",
+        "choices": [
+          "light",
+          "lighter",
+          "lightest"
+        ],
+        "answer": 1,
+        "explanation": "than 前用比较级 lighter。",
+        "hint": "than that one表明在比较两个包，选择比较级。"
+      },
+      {
+        "prompt": "It is the ___ day of the week.",
+        "translation": "这是一周中最冷的一天。",
+        "choices": [
+          "cold",
+          "colder",
+          "coldest"
+        ],
+        "answer": 2,
+        "explanation": "一周范围内最冷，用最高级 coldest。",
+        "hint": "the和of the week表示在一周范围内比较，想想最高级。"
+      }
+    ]
+  },
+  {
+    "id": "time-prepositions",
+    "title": "时间介词 in、on、at",
+    "category": "语法 · 词类基础",
+    "domain": "词类基础",
+    "prerequisites": [],
+    "goal": "根据时间单位选择介词",
+    "explanation": "具体日期或星期前常用 on，月份和年份前常用 in，具体钟点前常用 at。",
+    "example": "on Monday; in June; at seven",
+    "warning": "注意 on Monday morning 这样的具体某天早晨。",
+    "practice": [
+      {
+        "prompt": "We meet ___ Monday.",
+        "translation": "我们星期一见面。",
+        "choices": [
+          "in",
+          "on",
+          "at"
+        ],
+        "answer": 1,
+        "explanation": "星期前用 on。",
+        "hint": "Monday 是星期一。"
+      },
+      {
+        "prompt": "The class starts ___ eight o'clock.",
+        "translation": "课程八点开始。",
+        "choices": [
+          "at",
+          "in",
+          "on"
+        ],
+        "answer": 0,
+        "explanation": "具体钟点前用 at。",
+        "hint": "eight o'clock 是具体时刻。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "Her birthday is ___ July.",
+        "translation": "她的生日在七月。",
+        "choices": [
+          "on",
+          "at",
+          "in"
+        ],
+        "answer": 2,
+        "explanation": "月份前用 in。",
+        "hint": "July 是月份。"
+      },
+      {
+        "prompt": "We visited him ___ Sunday morning.",
+        "translation": "我们在星期日早晨拜访了他。",
+        "choices": [
+          "in",
+          "on",
+          "at"
+        ],
+        "answer": 1,
+        "explanation": "具体某一天的早晨用 on。",
+        "hint": "是具体的 Sunday morning。"
+      },
+      {
+        "prompt": "The train leaves ___ 6:30.",
+        "translation": "火车六点半发车。",
+        "choices": [
+          "in",
+          "at",
+          "on"
+        ],
+        "answer": 1,
+        "explanation": "具体时刻前用 at。",
+        "hint": "6:30是具体时刻，想想几点钟前用哪个介词。"
+      },
+      {
+        "prompt": "We will have a party ___ Friday evening.",
+        "translation": "我们星期五晚上会举办聚会。",
+        "choices": [
+          "on",
+          "in",
+          "at"
+        ],
+        "answer": 0,
+        "explanation": "具体星期的晚上用 on。",
+        "hint": "Friday evening是具体某一天的晚上，不是泛指所有晚上。",
+        "wordMeanings": {
+          "have": "举办（聚会）"
+        }
+      }
+    ]
+  },
+  {
+    "id": "conjunctions",
+    "title": "and、but、so 与 because",
+    "category": "语法 · 句子连接",
+    "domain": "句子连接",
+    "prerequisites": [],
+    "goal": "根据意思连接句子",
+    "explanation": "and 表示并列，but 表示转折，so 表示结果，because 表示原因。先理解前后两部分的关系。",
+    "example": "It was late, so we went home.",
+    "warning": "because 和 so 通常不在同一句因果连接中同时使用。",
+    "practice": [
+      {
+        "prompt": "I was tired, ___ I went to bed early.",
+        "translation": "我累了，所以早早睡觉。",
+        "choices": [
+          "but",
+          "so",
+          "or"
+        ],
+        "answer": 1,
+        "explanation": "后半句是结果，用 so。",
+        "hint": "累了导致早睡。"
+      },
+      {
+        "prompt": "She likes tea, ___ I like milk.",
+        "translation": "她喜欢茶，而我喜欢牛奶。",
+        "choices": [
+          "but",
+          "because",
+          "so"
+        ],
+        "answer": 0,
+        "explanation": "前后形成对比，用 but。",
+        "hint": "比较两个人不同的喜好。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "I stayed home ___ it was raining.",
+        "translation": "因为下雨，我待在家里。",
+        "choices": [
+          "so",
+          "because",
+          "but"
+        ],
+        "answer": 1,
+        "explanation": "后面解释原因，用 because。",
+        "hint": "下雨是原因。"
+      },
+      {
+        "prompt": "Take a coat, ___ you may feel cold.",
+        "translation": "带件外套，否则你可能会冷。",
+        "choices": [
+          "and",
+          "because",
+          "or"
+        ],
+        "answer": 2,
+        "explanation": "or 在这里表示否则。",
+        "hint": "后半句是没有带外套的后果。"
+      },
+      {
+        "prompt": "I like swimming ___ running.",
+        "translation": "我喜欢游泳和跑步。",
+        "choices": [
+          "and",
+          "because",
+          "so"
+        ],
+        "answer": 0,
+        "explanation": "两个并列爱好用 and。",
+        "hint": "swimming与running是并列的两项爱好，没有因果关系。"
+      },
+      {
+        "prompt": "He was ill, ___ he still came to school.",
+        "translation": "他生病了，但仍然来上学。",
+        "choices": [
+          "so",
+          "because",
+          "but"
+        ],
+        "answer": 2,
+        "explanation": "前后转折，用 but。",
+        "hint": "生病了却仍然来上学，前后意思是转折关系。"
+      }
+    ]
+  },
+  {
+    "id": "present-simple",
+    "title": "一般现在时",
+    "category": "语法 · 动词时态",
+    "domain": "动词时态",
+    "prerequisites": [
+      "be-verbs",
+      "personal-pronouns"
+    ],
+    "goal": "描述习惯和经常发生的事",
+    "explanation": "一般现在时常描述习惯或事实。主语为第三人称单数时，实义动词通常加 s 或 es。does 后用动词原形。",
+    "example": "She reads every day. Does he like football?",
+    "warning": "不要在 does 后继续使用动词第三人称单数形式。",
+    "practice": [
+      {
+        "prompt": "She ___ to school every day.",
+        "translation": "她每天步行上学。",
+        "choices": [
+          "walk",
+          "walks",
+          "walking"
+        ],
+        "answer": 1,
+        "explanation": "She 是第三人称单数，使用 walks。",
+        "hint": "every day 表示习惯。"
+      },
+      {
+        "prompt": "Does he ___ music?",
+        "translation": "他喜欢音乐吗？",
+        "choices": [
+          "likes",
+          "like",
+          "liked"
+        ],
+        "answer": 1,
+        "explanation": "does 后使用动词原形 like。",
+        "hint": "前面已经有 Does。",
+        "wordMeanings": {
+          "does": "助动词，帮助构成一般现在时疑问句，这里不单独译为“做”"
+        }
+      }
+    ],
+    "review": [
+      {
+        "prompt": "My parents ___ in Shanghai.",
+        "translation": "我的父母在上海工作。",
+        "choices": [
+          "works",
+          "work",
+          "working"
+        ],
+        "answer": 1,
+        "explanation": "parents 是复数，使用 work。",
+        "hint": "主语是两位父母。"
+      },
+      {
+        "prompt": "He does not ___ coffee.",
+        "translation": "他不喝咖啡。",
+        "choices": [
+          "drinks",
+          "drink",
+          "drank"
+        ],
+        "answer": 1,
+        "explanation": "does not 后用原形 drink。",
+        "hint": "助动词后还原动词。",
+        "wordMeanings": {
+          "does": "助动词，与not构成一般现在时否定，这里不单独译为“做”"
+        }
+      },
+      {
+        "prompt": "My brother ___ English every morning.",
+        "translation": "我弟弟每天早晨学习英语。",
+        "choices": [
+          "study",
+          "studies",
+          "studied"
+        ],
+        "answer": 1,
+        "explanation": "单数主语配 studies。",
+        "hint": "every morning表示习惯；My brother是第三人称单数。"
+      },
+      {
+        "prompt": "Do they ___ near here?",
+        "translation": "他们住在附近吗？",
+        "choices": [
+          "lives",
+          "lived",
+          "live"
+        ],
+        "answer": 2,
+        "explanation": "Do 后用原形 live。",
+        "hint": "句首已有Do，空格中的实义动词应使用原形。",
+        "wordMeanings": {
+          "do": "助动词，帮助构成一般现在时疑问句，这里不单独译为“做”"
+        }
+      }
+    ]
+  },
+  {
+    "id": "past-simple",
+    "title": "一般过去时",
+    "category": "语法 · 动词时态",
+    "domain": "动词时态",
+    "prerequisites": [
+      "present-simple"
+    ],
+    "goal": "描述已经结束的过去事件",
+    "explanation": "一般过去时描述过去发生的动作。动词使用过去式，did 后恢复原形。常见线索有 yesterday、last week。",
+    "example": "We visited a museum yesterday. Did you go?",
+    "warning": "go 的过去式是 went，did 后使用 go。",
+    "practice": [
+      {
+        "prompt": "We ___ a museum yesterday.",
+        "translation": "我们昨天参观了博物馆。",
+        "choices": [
+          "visit",
+          "visited",
+          "visiting"
+        ],
+        "answer": 1,
+        "explanation": "yesterday 表示过去，使用 visited。",
+        "hint": "昨天发生的事。"
+      },
+      {
+        "prompt": "Did she ___ the book?",
+        "translation": "她归还这本书了吗？",
+        "choices": [
+          "returned",
+          "returns",
+          "return"
+        ],
+        "answer": 2,
+        "explanation": "did 后用原形 return。",
+        "hint": "前面有 Did。",
+        "wordMeanings": {
+          "did": "助动词，帮助构成一般过去时疑问句，这里不单独译为“做”"
+        }
+      }
+    ],
+    "review": [
+      {
+        "prompt": "I ___ to the park last Sunday.",
+        "translation": "我上星期日去了公园。",
+        "choices": [
+          "go",
+          "went",
+          "gone"
+        ],
+        "answer": 1,
+        "explanation": "go 的过去式是 went。",
+        "hint": "last Sunday 表示过去。"
+      },
+      {
+        "prompt": "He did not ___ TV last night.",
+        "translation": "他昨晚没有看电视。",
+        "choices": [
+          "watched",
+          "watch",
+          "watching"
+        ],
+        "answer": 1,
+        "explanation": "did not 后用 watch。",
+        "hint": "否定句中用原形。",
+        "wordMeanings": {
+          "did": "助动词，与not构成一般过去时否定，这里不单独译为“做”"
+        }
+      },
+      {
+        "prompt": "She ___ a new bag last week.",
+        "translation": "她上星期买了一个新包。",
+        "choices": [
+          "buys",
+          "bought",
+          "buy"
+        ],
+        "answer": 1,
+        "explanation": "buy 的过去式是 bought。",
+        "hint": "last week表示事情已在过去发生，选择过去时表达。"
+      },
+      {
+        "prompt": "We did not ___ late yesterday.",
+        "translation": "我们昨天没有很晚到达。",
+        "choices": [
+          "arrive",
+          "arrived",
+          "arriving"
+        ],
+        "answer": 0,
+        "explanation": "did not 后用原形 arrive。",
+        "hint": "did not已经表示过去，后面的动词要还原。",
+        "wordMeanings": {
+          "did": "助动词，与not构成一般过去时否定，这里不单独译为“做”"
+        }
+      }
+    ]
+  },
+  {
+    "id": "future-simple",
+    "title": "一般将来时",
+    "category": "语法 · 动词时态",
+    "domain": "动词时态",
+    "prerequisites": [
+      "present-simple"
+    ],
+    "goal": "表达计划和将来事件",
+    "explanation": "will 加动词原形可以表示将来，be going to 加动词原形常用于计划或意图。",
+    "example": "I will call you tomorrow. We are going to visit a museum.",
+    "warning": "will 后的动词不加 s。",
+    "practice": [
+      {
+        "prompt": "She will ___ here tomorrow.",
+        "translation": "她明天会来这里。",
+        "choices": [
+          "comes",
+          "come",
+          "came"
+        ],
+        "answer": 1,
+        "explanation": "will 后用原形 come。",
+        "hint": "tomorrow 表示明天。"
+      },
+      {
+        "prompt": "We are going to ___ football.",
+        "translation": "我们打算踢足球。",
+        "choices": [
+          "play",
+          "played",
+          "playing"
+        ],
+        "answer": 0,
+        "explanation": "be going to 后接动词原形。",
+        "hint": "to 后使用原形。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "I ___ you next week.",
+        "translation": "我下星期会看望你。",
+        "choices": [
+          "visited",
+          "will visit",
+          "visiting"
+        ],
+        "answer": 1,
+        "explanation": "next week 指将来，使用 will visit。",
+        "hint": "下星期还没到。"
+      },
+      {
+        "prompt": "They will not ___ late.",
+        "translation": "他们不会迟到。",
+        "choices": [
+          "are",
+          "be",
+          "were"
+        ],
+        "answer": 1,
+        "explanation": "will 后的 be 动词使用原形 be。",
+        "hint": "will 后还原。"
+      },
+      {
+        "prompt": "They ___ a picnic next Sunday.",
+        "translation": "他们下星期日将去野餐。",
+        "choices": [
+          "had",
+          "will have",
+          "having"
+        ],
+        "answer": 1,
+        "explanation": "next Sunday 表示将来，使用 will have。",
+        "hint": "next Sunday指将来，选择能够完整表示将来动作的词组。"
+      },
+      {
+        "prompt": "She is going to ___ a letter.",
+        "translation": "她打算写一封信。",
+        "choices": [
+          "wrote",
+          "writing",
+          "write"
+        ],
+        "answer": 2,
+        "explanation": "be going to 后接原形 write。",
+        "hint": "is going to已经表示将来计划，to后接动词原形。"
+      }
+    ]
+  },
+  {
+    "id": "present-continuous",
+    "title": "现在进行时",
+    "category": "语法 · 动词时态",
+    "domain": "动词时态",
+    "prerequisites": [
+      "be-verbs"
+    ],
+    "goal": "描述正在发生的动作",
+    "explanation": "现在进行时由 am、is、are 加动词 ing 形式构成，用于描述正在进行的动作。",
+    "example": "She is reading now. They are playing outside.",
+    "warning": "be 动词和 ing 形式要同时出现。",
+    "practice": [
+      {
+        "prompt": "Look! The children ___ football.",
+        "translation": "看！孩子们正在踢足球。",
+        "choices": [
+          "play",
+          "are playing",
+          "played"
+        ],
+        "answer": 1,
+        "explanation": "Look 引出眼前正在发生的动作，使用 are playing。",
+        "hint": "先选 be，再加 ing。"
+      },
+      {
+        "prompt": "I am ___ a letter now.",
+        "translation": "我现在正在写信。",
+        "choices": [
+          "write",
+          "writing",
+          "wrote"
+        ],
+        "answer": 1,
+        "explanation": "am 后接 writing，write 去 e 加 ing。",
+        "hint": "write 的 e 要去掉。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "Listen! Someone ___ at the door.",
+        "translation": "听！有人正在敲门。",
+        "choices": [
+          "is knocking",
+          "knocked",
+          "knock"
+        ],
+        "answer": 0,
+        "explanation": "Listen 提示当前动作，使用 is knocking。",
+        "hint": "Someone 作单数。"
+      },
+      {
+        "prompt": "We ___ having lunch now.",
+        "translation": "我们现在正在吃午饭。",
+        "choices": [
+          "am",
+          "is",
+          "are"
+        ],
+        "answer": 2,
+        "explanation": "主语 We 配 are，组成 are having。",
+        "hint": "找主语 We。"
+      },
+      {
+        "prompt": "Be quiet! The baby ___.",
+        "translation": "安静！宝宝正在睡觉。",
+        "choices": [
+          "sleeps yesterday",
+          "is sleeping",
+          "slept"
+        ],
+        "answer": 1,
+        "explanation": "眼前正在发生的动作使用 is sleeping。",
+        "hint": "Be quiet说明宝宝此刻正在休息，选择完整的现在进行时。"
+      },
+      {
+        "prompt": "The boys are ___ in the park now.",
+        "translation": "男孩们正在公园里奔跑。",
+        "choices": [
+          "run",
+          "running",
+          "ran"
+        ],
+        "answer": 1,
+        "explanation": "run 的 ing 形式双写 n。",
+        "hint": "句中已有are和now，空格要补上动词的ing形式。"
+      }
+    ]
+  },
+  {
+    "id": "past-continuous",
+    "title": "过去进行时",
+    "category": "语法 · 动词时态",
+    "domain": "动词时态",
+    "prerequisites": [
+      "past-simple",
+      "present-continuous"
+    ],
+    "goal": "描述过去某个时刻正在发生的动作",
+    "explanation": "过去进行时由 was 或 were 加动词 ing 形式构成。它常交代过去某个时刻的背景动作。",
+    "example": "I was reading at eight last night.",
+    "warning": "时刻在过去，be 动词也要使用过去式。",
+    "practice": [
+      {
+        "prompt": "I ___ at eight last night.",
+        "translation": "我昨晚八点正在阅读。",
+        "choices": [
+          "am reading",
+          "was reading",
+          "read now"
+        ],
+        "answer": 1,
+        "explanation": "过去八点正在进行，使用 was reading。",
+        "hint": "at eight last night 是过去时刻。"
+      },
+      {
+        "prompt": "They ___ playing when I arrived.",
+        "translation": "我到达时，他们正在玩。",
+        "choices": [
+          "was",
+          "were",
+          "are"
+        ],
+        "answer": 1,
+        "explanation": "They 是复数，过去进行时使用 were。",
+        "hint": "主语 They 配 were。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "She ___ dinner when the phone rang.",
+        "translation": "电话响时，她正在做晚饭。",
+        "choices": [
+          "was cooking",
+          "cooks",
+          "is cooking"
+        ],
+        "answer": 0,
+        "explanation": "过去事件发生时的背景动作，用 was cooking。",
+        "hint": "rang 是过去事件。"
+      },
+      {
+        "prompt": "We were ___ TV at nine yesterday evening.",
+        "translation": "我们昨天晚上九点正在看电视。",
+        "choices": [
+          "watch",
+          "watching",
+          "watched"
+        ],
+        "answer": 1,
+        "explanation": "were 后接 watching 构成过去进行时。",
+        "hint": "需要 ing 形式。"
+      },
+      {
+        "prompt": "At this time yesterday, he ___ a bike.",
+        "translation": "昨天这个时候，他正在骑自行车。",
+        "choices": [
+          "was riding",
+          "is riding",
+          "rides"
+        ],
+        "answer": 0,
+        "explanation": "过去某时正在进行，使用 was riding。",
+        "hint": "At this time yesterday是过去的某一时刻，选择过去进行时。"
+      },
+      {
+        "prompt": "What were you ___ when I called?",
+        "translation": "我打电话时你正在做什么？",
+        "choices": [
+          "do",
+          "did",
+          "doing"
+        ],
+        "answer": 2,
+        "explanation": "were 后用 doing。",
+        "hint": "前面已经有were，空格还需要哪一种动词形式组成进行时？"
+      }
+    ]
+  },
+  {
+    "id": "present-perfect",
+    "title": "现在完成时的结构",
+    "category": "语法 · 动词时态",
+    "domain": "动词时态",
+    "prerequisites": [
+      "past-simple"
+    ],
+    "goal": "使用 have 或 has 加过去分词",
+    "explanation": "现在完成时由 have 或 has 加过去分词构成，常表示过去的动作与现在有关，或从过去持续到现在。",
+    "example": "I have finished my homework. She has lived here for years.",
+    "warning": "过去分词可能是不规则形式，例如 go 的过去分词是 gone。",
+    "practice": [
+      {
+        "prompt": "I have ___ my homework.",
+        "translation": "我已经完成作业了。",
+        "choices": [
+          "finish",
+          "finished",
+          "finishing"
+        ],
+        "answer": 1,
+        "explanation": "have 后接过去分词 finished。",
+        "hint": "先找 have。",
+        "wordMeanings": {
+          "have": "完成时助动词，与后面的动词一起表示已经完成"
+        }
+      },
+      {
+        "prompt": "She ___ lived here for two years.",
+        "translation": "她在这里住了两年了。",
+        "choices": [
+          "have",
+          "has",
+          "is"
+        ],
+        "answer": 1,
+        "explanation": "She 为第三人称单数，使用 has。",
+        "hint": "She 配 has。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "We have already ___ lunch.",
+        "translation": "我们已经吃过午饭了。",
+        "choices": [
+          "eat",
+          "ate",
+          "eaten"
+        ],
+        "answer": 2,
+        "explanation": "eat 的过去分词是 eaten。",
+        "hint": "需要过去分词。",
+        "wordMeanings": {
+          "have": "完成时助动词；这里和后面的动词一起表示已经吃过"
+        }
+      },
+      {
+        "prompt": "He has not ___ the film yet.",
+        "translation": "他还没有看过这部电影。",
+        "choices": [
+          "see",
+          "saw",
+          "seen"
+        ],
+        "answer": 2,
+        "explanation": "see 的过去分词是 seen。",
+        "hint": "has 后接过去分词。",
+        "wordMeanings": {
+          "has": "完成时助动词；这里用于还没有做过某事的表达"
+        }
+      },
+      {
+        "prompt": "They have ___ the game.",
+        "translation": "他们已经赢得了比赛。",
+        "choices": [
+          "win",
+          "won",
+          "winning"
+        ],
+        "answer": 1,
+        "explanation": "win 的过去分词为 won。",
+        "hint": "前面已有have，现在完成时还需要过去分词。",
+        "wordMeanings": {
+          "have": "完成时助动词，与后面的动词一起表示已经发生"
+        }
+      },
+      {
+        "prompt": "My father ___ just come back.",
+        "translation": "我的父亲刚回来。",
+        "choices": [
+          "have",
+          "has",
+          "is"
+        ],
+        "answer": 1,
+        "explanation": "单数主语 My father 配 has。",
+        "hint": "空格要与come组成现在完成时，先判断My father的人称和数量。"
+      }
+    ]
+  },
+  {
+    "id": "modal-verbs",
+    "title": "情态动词",
+    "category": "语法 · 动词用法",
+    "domain": "动词用法",
+    "prerequisites": [
+      "present-simple"
+    ],
+    "goal": "在 can、must、should 后使用原形",
+    "explanation": "can 表示能力，must 表示必须，should 表示建议。情态动词后面使用动词原形。must not 表示禁止。",
+    "example": "You should drink water. You must not run here.",
+    "warning": "must not 表示不许，do not have to 表示不必。",
+    "practice": [
+      {
+        "prompt": "You should ___ more water.",
+        "translation": "你应该多喝水。",
+        "choices": [
+          "drinks",
+          "drink",
+          "drank"
+        ],
+        "answer": 1,
+        "explanation": "should 后接原形 drink。",
+        "hint": "情态动词后还原。"
+      },
+      {
+        "prompt": "You ___ run in the museum. It is not allowed.",
+        "translation": "博物馆里不允许奔跑。",
+        "choices": [
+          "must not",
+          "do not have to",
+          "can"
+        ],
+        "answer": 0,
+        "explanation": "禁止做某事用 must not。",
+        "hint": "not allowed 表示不允许。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "My little sister can ___ well.",
+        "translation": "我的小妹妹游泳游得很好。",
+        "choices": [
+          "swims",
+          "swim",
+          "swimming"
+        ],
+        "answer": 1,
+        "explanation": "can 后接 swim。",
+        "hint": "can 表示能够。"
+      },
+      {
+        "prompt": "You ___ bring food. Lunch is provided.",
+        "translation": "你不必带食物，这里提供午餐。",
+        "choices": [
+          "must not",
+          "do not have to",
+          "must"
+        ],
+        "answer": 1,
+        "explanation": "表示没有必要，使用 do not have to。",
+        "hint": "提供午餐意味着不必自带。"
+      },
+      {
+        "prompt": "We must ___ the rules.",
+        "translation": "我们必须遵守规则。",
+        "choices": [
+          "follows",
+          "follow",
+          "followed"
+        ],
+        "answer": 1,
+        "explanation": "must 后用原形 follow。",
+        "hint": "must是情态动词，后面的实义动词用原形。"
+      },
+      {
+        "prompt": "You ___ use your phone here. It is forbidden.",
+        "translation": "这里禁止使用手机。",
+        "choices": [
+          "must not",
+          "do not have to",
+          "can"
+        ],
+        "answer": 0,
+        "explanation": "禁止用 must not。",
+        "hint": "forbidden表示被禁止，要表达不许，而不是没有必要。"
+      }
+    ]
+  },
+  {
+    "id": "passive-voice",
+    "title": "被动语态",
+    "category": "语法 · 语态",
+    "domain": "语态",
+    "prerequisites": [
+      "past-simple",
+      "present-simple"
+    ],
+    "goal": "根据时态使用 be 加过去分词",
+    "explanation": "被动语态强调动作的承受者，基本形式是 be 加过去分词。一般现在时用 am、is、are，过去时用 was、were，将来时用 will be。",
+    "example": "The room is cleaned every day. The bridge was built last year.",
+    "warning": "先看动作由谁承受，再判断时态。",
+    "practice": [
+      {
+        "prompt": "The classroom ___ every day.",
+        "translation": "教室每天被打扫。",
+        "choices": [
+          "cleans",
+          "is cleaned",
+          "cleaned"
+        ],
+        "answer": 1,
+        "explanation": "教室是被打扫的对象，每天表示一般现在时。",
+        "hint": "用 is 加过去分词。"
+      },
+      {
+        "prompt": "The bridge ___ last year.",
+        "translation": "这座桥去年建成。",
+        "choices": [
+          "is built",
+          "was built",
+          "builds"
+        ],
+        "answer": 1,
+        "explanation": "last year 表示过去，使用 was built。",
+        "hint": "bridge 是动作承受者。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "These books ___ by many students.",
+        "translation": "这些书被很多学生阅读。",
+        "choices": [
+          "are read",
+          "reads",
+          "is read"
+        ],
+        "answer": 0,
+        "explanation": "主语复数，用 are 加过去分词 read。",
+        "hint": "books 是复数。"
+      },
+      {
+        "prompt": "The meeting ___ tomorrow.",
+        "translation": "会议将于明天举行。",
+        "choices": [
+          "held",
+          "will be held",
+          "was held"
+        ],
+        "answer": 1,
+        "explanation": "tomorrow 是将来，用 will be held。",
+        "hint": "将来被动结构。"
+      },
+      {
+        "prompt": "The windows ___ yesterday.",
+        "translation": "这些窗户昨天被清洁了。",
+        "choices": [
+          "were cleaned",
+          "are cleaned",
+          "clean"
+        ],
+        "answer": 0,
+        "explanation": "复数主语和过去时间配 were cleaned。",
+        "hint": "窗户是被清洁的对象，yesterday又提示过去时间。"
+      },
+      {
+        "prompt": "A new school ___ next year.",
+        "translation": "一所新学校将于明年建成。",
+        "choices": [
+          "was built",
+          "will be built",
+          "builds"
+        ],
+        "answer": 1,
+        "explanation": "将来被动用 will be built。",
+        "hint": "学校是被建造的，next year提示将来；同时考虑被动和将来。"
+      }
+    ]
+  },
+  {
+    "id": "infinitives",
+    "title": "动词不定式",
+    "category": "语法 · 动词用法",
+    "domain": "动词用法",
+    "prerequisites": [
+      "present-simple"
+    ],
+    "goal": "使用 to do 表达计划和目的",
+    "explanation": "want、plan、decide 等动词后常接 to 加动词原形。不定式也可表达做某事的目的。",
+    "example": "I want to learn English. I went there to help.",
+    "warning": "不定式中的 to 后接动词原形。",
+    "practice": [
+      {
+        "prompt": "I want ___ a doctor.",
+        "translation": "我想成为医生。",
+        "choices": [
+          "to be",
+          "being",
+          "be"
+        ],
+        "answer": 0,
+        "explanation": "want to do，所以使用 to be。",
+        "hint": "want 后接 to do。"
+      },
+      {
+        "prompt": "She went to the library ___ books.",
+        "translation": "她去图书馆是为了借书。",
+        "choices": [
+          "borrow",
+          "to borrow",
+          "borrowed"
+        ],
+        "answer": 1,
+        "explanation": "to borrow 表示目的。",
+        "hint": "去图书馆为了什么？"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "We plan ___ a tree.",
+        "translation": "我们计划种一棵树。",
+        "choices": [
+          "planting",
+          "to plant",
+          "planted"
+        ],
+        "answer": 1,
+        "explanation": "plan 后接 to do。",
+        "hint": "计划做某事。"
+      },
+      {
+        "prompt": "He asked me ___ early.",
+        "translation": "他请我早点来。",
+        "choices": [
+          "come",
+          "came",
+          "to come"
+        ],
+        "answer": 2,
+        "explanation": "ask somebody to do，使用 to come。",
+        "hint": "ask 后的动作结构。"
+      },
+      {
+        "prompt": "They agreed ___ us.",
+        "translation": "他们同意帮助我们。",
+        "choices": [
+          "help",
+          "helping",
+          "to help"
+        ],
+        "answer": 2,
+        "explanation": "agree 后接 to do。",
+        "hint": "agree后接不定式表示同意做某事，空格需要保留to。"
+      },
+      {
+        "prompt": "I got up early ___ the bus.",
+        "translation": "我早起是为了赶上公交车。",
+        "choices": [
+          "to catch",
+          "catching",
+          "caught"
+        ],
+        "answer": 0,
+        "explanation": "to catch 表示目的。",
+        "hint": "早起是为了赶公交车，空格表达目的。"
+      }
+    ]
+  },
+  {
+    "id": "there-be",
+    "title": "there be 存在句",
+    "category": "语法 · 句子基础",
+    "domain": "句子基础",
+    "prerequisites": [
+      "be-verbs",
+      "noun-number"
+    ],
+    "goal": "描述某处有什么",
+    "explanation": "there is 后通常接单数名词或不可数名词，there are 后接复数名词。",
+    "example": "There is a book on the desk. There are two chairs.",
+    "warning": "there be 描述存在，have 常表示某人拥有。",
+    "practice": [
+      {
+        "prompt": "There ___ a tree near the house.",
+        "translation": "房子旁边有一棵树。",
+        "choices": [
+          "is",
+          "are",
+          "have"
+        ],
+        "answer": 0,
+        "explanation": "a tree 是单数，用 is。",
+        "hint": "一棵树。"
+      },
+      {
+        "prompt": "There ___ two books in my bag.",
+        "translation": "我的包里有两本书。",
+        "choices": [
+          "is",
+          "are",
+          "has"
+        ],
+        "answer": 1,
+        "explanation": "two books 是复数，用 are。",
+        "hint": "两本书。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "There ___ some water in the bottle.",
+        "translation": "瓶子里有些水。",
+        "choices": [
+          "are",
+          "is",
+          "have"
+        ],
+        "answer": 1,
+        "explanation": "water 不可数，用 is。",
+        "hint": "water 的数量形式。"
+      },
+      {
+        "prompt": "___ there any students in the classroom?",
+        "translation": "教室里有学生吗？",
+        "choices": [
+          "Is",
+          "Has",
+          "Are"
+        ],
+        "answer": 2,
+        "explanation": "students 是复数，使用 Are there。",
+        "hint": "复数存在句的一般疑问形式。"
+      },
+      {
+        "prompt": "There ___ some apples in the box.",
+        "translation": "盒子里有一些苹果。",
+        "choices": [
+          "is",
+          "are",
+          "has"
+        ],
+        "answer": 1,
+        "explanation": "apples 是复数，使用 are。",
+        "hint": "真正要说明存在的是some apples，注意名词的复数。"
+      },
+      {
+        "prompt": "There ___ a bus stop near our school.",
+        "translation": "我们学校附近有一个公交站。",
+        "choices": [
+          "are",
+          "have",
+          "is"
+        ],
+        "answer": 2,
+        "explanation": "a bus stop 是单数，使用 is。",
+        "hint": "a bus stop是一个公交车站，存在句的be动词与它一致。"
+      }
+    ]
+  },
+  {
+    "id": "questions",
+    "title": "一般疑问句与特殊疑问句",
+    "category": "语法 · 句子基础",
+    "domain": "句子基础",
+    "prerequisites": [
+      "be-verbs",
+      "present-simple"
+    ],
+    "goal": "根据回答选择疑问词与助动词",
+    "explanation": "一般疑问句通常把 be、助动词或情态动词放在主语前。特殊疑问句还需要 what、where、when、why、how 等疑问词。",
+    "example": "Do you like music? Where do you live?",
+    "warning": "根据问的是地点、时间还是原因选择疑问词。",
+    "practice": [
+      {
+        "prompt": "___ do you live? In Shanghai.",
+        "translation": "你住在哪里？在上海。",
+        "choices": [
+          "When",
+          "Where",
+          "Why"
+        ],
+        "answer": 1,
+        "explanation": "回答是地点，使用 Where。",
+        "hint": "Shanghai 是地点。",
+        "wordMeanings": {
+          "do": "助动词，帮助构成一般现在时疑问句，这里不单独译为“做”"
+        }
+      },
+      {
+        "prompt": "___ she like reading?",
+        "translation": "她喜欢阅读吗？",
+        "choices": [
+          "Does",
+          "Do",
+          "Is"
+        ],
+        "answer": 0,
+        "explanation": "实义动词 like 的第三人称单数疑问句用 Does。",
+        "hint": "主语 she。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "___ are you late? Because I missed the bus.",
+        "translation": "你为什么迟到？因为我错过公交车。",
+        "choices": [
+          "Where",
+          "Why",
+          "Who"
+        ],
+        "answer": 1,
+        "explanation": "Because 解释原因，对应 Why。",
+        "hint": "问原因。"
+      },
+      {
+        "prompt": "___ is your birthday? In May.",
+        "translation": "你的生日是什么时候？五月。",
+        "choices": [
+          "When",
+          "What colour",
+          "Who"
+        ],
+        "answer": 0,
+        "explanation": "回答为时间，使用 When。",
+        "hint": "May 是月份。",
+        "wordMeanings": {
+          "may": "五月"
+        }
+      },
+      {
+        "prompt": "___ do you go to school? By bus.",
+        "translation": "你怎么去上学？乘公交车。",
+        "choices": [
+          "How",
+          "Who",
+          "Why"
+        ],
+        "answer": 0,
+        "explanation": "By bus 回答交通方式，用 How。",
+        "hint": "By bus回答交通方式；要问怎样去，而不是谁或为什么。",
+        "wordMeanings": {
+          "do": "助动词，帮助构成一般现在时疑问句，这里不单独译为“做”"
+        }
+      },
+      {
+        "prompt": "___ are you reading? A storybook.",
+        "translation": "你在读什么？一本故事书。",
+        "choices": [
+          "Where",
+          "What",
+          "When"
+        ],
+        "answer": 1,
+        "explanation": "询问阅读的内容，用 What。",
+        "hint": "A storybook回答阅读的内容，而不是地点或时间。"
+      }
+    ]
+  },
+  {
+    "id": "imperatives",
+    "title": "祈使句",
+    "category": "语法 · 句子基础",
+    "domain": "句子基础",
+    "prerequisites": [],
+    "goal": "表达请求和规则",
+    "explanation": "祈使句常用动词原形开头，否定形式常用 do not 或 dont 加动词原形。",
+    "example": "Please sit down. Do not run here.",
+    "warning": "祈使句通常省略主语 you。",
+    "practice": [
+      {
+        "prompt": "Please ___ the door.",
+        "translation": "请打开门。",
+        "choices": [
+          "opens",
+          "open",
+          "opening"
+        ],
+        "answer": 1,
+        "explanation": "祈使句用原形 open。",
+        "hint": "Please 后表达请求。"
+      },
+      {
+        "prompt": "___ run in the classroom.",
+        "translation": "不要在教室里奔跑。",
+        "choices": [
+          "Not",
+          "Does not",
+          "Do not"
+        ],
+        "answer": 2,
+        "explanation": "否定祈使句用 Do not。",
+        "hint": "禁止做某事。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "___ careful when you cross the road.",
+        "translation": "过马路时要小心。",
+        "choices": [
+          "Be",
+          "Is",
+          "Are"
+        ],
+        "answer": 0,
+        "explanation": "be 动词在祈使句中用原形 Be。",
+        "hint": "句子表达提醒。"
+      },
+      {
+        "prompt": "Please ___ quiet in the library.",
+        "translation": "在图书馆请保持安静。",
+        "choices": [
+          "be",
+          "are",
+          "is"
+        ],
+        "answer": 0,
+        "explanation": "祈使句用 be 原形。",
+        "hint": "这里省略了 you。"
+      },
+      {
+        "prompt": "___ touch the hot pot.",
+        "translation": "不要碰热锅。",
+        "choices": [
+          "Not",
+          "Do not",
+          "Does not"
+        ],
+        "answer": 1,
+        "explanation": "否定祈使句使用 Do not。",
+        "hint": "hot pot很烫，这是一句劝阻；否定祈使句怎样开头？"
+      },
+      {
+        "prompt": "Please ___ me your name.",
+        "translation": "请告诉我你的名字。",
+        "choices": [
+          "tell",
+          "tells",
+          "telling"
+        ],
+        "answer": 0,
+        "explanation": "祈使句用动词原形 tell。",
+        "hint": "Please后是祈使句，动词用原形，不随主语变化。"
+      }
+    ]
+  },
+  {
+    "id": "exclamations",
+    "title": "感叹句",
+    "category": "语法 · 句子基础",
+    "domain": "句子基础",
+    "prerequisites": [
+      "adjective-adverb",
+      "articles"
+    ],
+    "goal": "选择 what 或 how 表达感叹",
+    "explanation": "What 常修饰名词短语，How 常修饰形容词或副词。可以先找出被感叹的核心内容。",
+    "example": "What a beautiful day! How beautiful the day is!",
+    "warning": "What a 加形容词加可数单数名词。",
+    "practice": [
+      {
+        "prompt": "___ a lovely day!",
+        "translation": "多么美好的一天！",
+        "choices": [
+          "How",
+          "What",
+          "What an"
+        ],
+        "answer": 1,
+        "explanation": "a lovely day 是名词短语，前用 What。",
+        "hint": "空格后已经有 a。"
+      },
+      {
+        "prompt": "___ fast he runs!",
+        "translation": "他跑得真快！",
+        "choices": [
+          "What",
+          "How",
+          "What a"
+        ],
+        "answer": 1,
+        "explanation": "fast 是副词，用 How。",
+        "hint": "感叹跑得多快。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "___ interesting books they are!",
+        "translation": "这些书真有趣！",
+        "choices": [
+          "What",
+          "How",
+          "What a"
+        ],
+        "answer": 0,
+        "explanation": "books 是复数名词，使用 What。",
+        "hint": "复数名词前不加 a。"
+      },
+      {
+        "prompt": "___ happy she looks!",
+        "translation": "她看起来多开心啊！",
+        "choices": [
+          "What a",
+          "What",
+          "How"
+        ],
+        "answer": 2,
+        "explanation": "happy 是形容词，使用 How。",
+        "hint": "空格后是形容词。"
+      },
+      {
+        "prompt": "___ useful information it is!",
+        "translation": "这是多么有用的信息啊！",
+        "choices": [
+          "What",
+          "What a",
+          "How"
+        ],
+        "answer": 0,
+        "explanation": "information 不可数，名词短语前用 What。",
+        "hint": "information不可数，不能用a；空格后还有形容词和名词。"
+      },
+      {
+        "prompt": "___ carefully she writes!",
+        "translation": "她写得多认真啊！",
+        "choices": [
+          "What",
+          "How",
+          "What a"
+        ],
+        "answer": 1,
+        "explanation": "carefully 是副词，用 How。",
+        "hint": "carefully是副词，后面接主语和谓语；这里感叹的是动作做得怎样。"
+      }
+    ]
+  },
+  {
+    "id": "conditional-time",
+    "title": "条件与时间状语从句",
+    "category": "语法 · 句子连接",
+    "domain": "句子连接",
+    "prerequisites": [
+      "future-simple",
+      "present-simple"
+    ],
+    "goal": "在将来语境的条件或时间从句中用一般现在时",
+    "explanation": "主句谈将来时，if、when 等引导的条件或时间从句常用一般现在时表示将来。",
+    "example": "If it rains tomorrow, we will stay home.",
+    "warning": "这里的 if 引导条件，不是表示是否的宾语从句。",
+    "practice": [
+      {
+        "prompt": "If it ___ tomorrow, we will stay home.",
+        "translation": "如果明天下雨，我们会待在家。",
+        "choices": [
+          "will rain",
+          "rains",
+          "rained"
+        ],
+        "answer": 1,
+        "explanation": "条件从句中一般现在时表示将来。",
+        "hint": "if 从句用一般现在时。"
+      },
+      {
+        "prompt": "I will call you when I ___.",
+        "translation": "我到达时会给你打电话。",
+        "choices": [
+          "arrive",
+          "will arrive",
+          "arrived"
+        ],
+        "answer": 0,
+        "explanation": "when 引导的时间从句用 arrive。",
+        "hint": "主句已经使用 will。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "If she ___ hard, she will improve.",
+        "translation": "如果她努力学习，她会进步。",
+        "choices": [
+          "will study",
+          "studies",
+          "studied"
+        ],
+        "answer": 1,
+        "explanation": "she 的一般现在时形式为 studies。",
+        "hint": "study 变第三人称单数。"
+      },
+      {
+        "prompt": "We will leave after he ___ back.",
+        "translation": "他回来后我们会离开。",
+        "choices": [
+          "will come",
+          "came",
+          "comes"
+        ],
+        "answer": 2,
+        "explanation": "after 时间从句中使用 comes。",
+        "hint": "用一般现在时表示将来。"
+      },
+      {
+        "prompt": "If you ___ ready, we will start.",
+        "translation": "如果你准备好了，我们就开始。",
+        "choices": [
+          "will be",
+          "are",
+          "were"
+        ],
+        "answer": 1,
+        "explanation": "条件从句用一般现在时，you 配 are。",
+        "hint": "主句will start表达将来，if条件从句通常用一般现在时。"
+      },
+      {
+        "prompt": "I will wait until she ___.",
+        "translation": "我会一直等到她回来。",
+        "choices": [
+          "returns",
+          "will return",
+          "returned"
+        ],
+        "answer": 0,
+        "explanation": "until 时间从句用一般现在时表示将来。",
+        "hint": "主句表达将来等待，until时间从句通常不用will。"
+      }
+    ]
+  },
+  {
+    "id": "relative-clauses",
+    "title": "理解关系从句",
+    "category": "语法 · 句子连接",
+    "domain": "句子连接",
+    "prerequisites": [
+      "present-simple"
+    ],
+    "goal": "理解 who、which、that 引导的限定性关系从句",
+    "explanation": "关系从句跟在名词后补充识别信息。who 常指人，which 常指物，that 可以指人或物。重点先读懂它修饰哪个名词。",
+    "example": "The girl who sits next to me is my friend.",
+    "warning": "先找到从句前面的名词，再理解从句描述。",
+    "practice": [
+      {
+        "prompt": "The girl who wears a red hat is my sister. Who is my sister?",
+        "translation": "戴红帽子的女孩是我妹妹。谁是我妹妹？",
+        "choices": [
+          "戴红帽子的女孩",
+          "所有女孩",
+          "红帽子本身"
+        ],
+        "answer": 0,
+        "explanation": "who 从句修饰 The girl，描述戴红帽子的女孩。",
+        "hint": "找到 who 前面的名词。"
+      },
+      {
+        "prompt": "This is the book that I borrowed yesterday. Which book is it?",
+        "translation": "这是我昨天借的那本书。是哪本书？",
+        "choices": [
+          "明天要买的书",
+          "昨天借的书",
+          "所有书"
+        ],
+        "answer": 1,
+        "explanation": "that 从句说明是哪本 book。",
+        "hint": "borrowed yesterday 是识别信息。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "The boy who helped me is Tom. What did Tom do?",
+        "translation": "帮助我的那个男孩是 Tom。他做了什么？",
+        "choices": [
+          "他帮助了我",
+          "他丢了书",
+          "他迟到了"
+        ],
+        "answer": 0,
+        "explanation": "who helped me 修饰 The boy。",
+        "hint": "helped me 表示帮助了我。",
+        "wordMeanings": {
+          "did": "助动词，帮助构成一般过去时疑问句，这里不单独译为“做”",
+          "do": "做（这里问汤姆做了什么）"
+        }
+      },
+      {
+        "prompt": "I like the song which you played. Which song do I like?",
+        "translation": "我喜欢你播放的那首歌。我喜欢哪首？",
+        "choices": [
+          "所有歌曲",
+          "你播放的那首",
+          "我没听过的那首"
+        ],
+        "answer": 1,
+        "explanation": "which 从句说明是 you played 的歌。",
+        "hint": "先找到被修饰的 song。",
+        "wordMeanings": {
+          "do": "助动词，帮助构成一般现在时疑问句，这里不单独译为“做”"
+        }
+      },
+      {
+        "prompt": "The man who drives the bus is my uncle. What does my uncle do?",
+        "translation": "开这辆公交车的人是我叔叔。他做什么？",
+        "choices": [
+          "开公交车",
+          "修自行车",
+          "教英语"
+        ],
+        "answer": 0,
+        "explanation": "who drives the bus 描述 The man。",
+        "hint": "who从句描述这位叔叔做什么，找到其中的动作与对象。",
+        "wordMeanings": {
+          "does": "助动词，帮助构成一般现在时疑问句，这里不单独译为“做”",
+          "do": "做；从事（这里询问职业）"
+        }
+      },
+      {
+        "prompt": "The cake that Dad made is delicious. Who made the cake?",
+        "translation": "爸爸做的蛋糕很好吃。谁做了蛋糕？",
+        "choices": [
+          "妈妈",
+          "爸爸",
+          "我"
+        ],
+        "answer": 1,
+        "explanation": "that Dad made 说明爸爸做的蛋糕。",
+        "hint": "that Dad made中，Dad是made这个动作的执行者。"
+      }
+    ]
+  },
+  {
+    "id": "word-formation",
+    "title": "常见派生词与词性",
+    "category": "语法 · 构词与搭配",
+    "domain": "构词与搭配",
+    "prerequisites": [],
+    "goal": "根据语境选择相关词的正确词性",
+    "explanation": "词缀可以帮助辨认词义和词性，例如 careful、carefully、careless。空格前后的结构也能提示需要名词、形容词还是副词。",
+    "example": "careful → carefully; happy → happiness",
+    "warning": "同一个词根的不同形式不能任意替换。",
+    "practice": [
+      {
+        "prompt": "She drives ___.",
+        "translation": "她开车很小心。",
+        "choices": [
+          "careful",
+          "carefully",
+          "care"
+        ],
+        "answer": 1,
+        "explanation": "修饰 drives 用副词 carefully。",
+        "hint": "修饰动作。"
+      },
+      {
+        "prompt": "The news brought us ___.",
+        "translation": "这个消息带给我们快乐。",
+        "choices": [
+          "happy",
+          "happily",
+          "happiness"
+        ],
+        "answer": 2,
+        "explanation": "这里需要名词 happiness。",
+        "hint": "bring somebody something。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "He is a ___ person.",
+        "translation": "他是个乐于助人的人。",
+        "choices": [
+          "help",
+          "helpful",
+          "helpfully"
+        ],
+        "answer": 1,
+        "explanation": "person 前用形容词 helpful。",
+        "hint": "描述人。"
+      },
+      {
+        "prompt": "Please read the instructions ___.",
+        "translation": "请仔细阅读说明。",
+        "choices": [
+          "careful",
+          "carefully",
+          "careless"
+        ],
+        "answer": 1,
+        "explanation": "修饰 read 用 carefully。",
+        "hint": "read 是动作。"
+      },
+      {
+        "prompt": "He is a ___. He works at a school.",
+        "translation": "他是一名老师，在学校工作。",
+        "choices": [
+          "teach",
+          "teacher",
+          "teaching are"
+        ],
+        "answer": 1,
+        "explanation": "表示人的名词为 teacher。",
+        "hint": "a后面要表示人的可数名词，后一句的school提供职业语境。"
+      },
+      {
+        "prompt": "It was a ___ trip. We enjoyed it.",
+        "translation": "这是一次精彩的旅行，我们很享受。",
+        "choices": [
+          "wonderfully",
+          "wonderful",
+          "wonder"
+        ],
+        "answer": 1,
+        "explanation": "trip 前用形容词 wonderful。",
+        "hint": "空格在trip前修饰旅行，需要形容词，而不是副词或名词。"
+      }
+    ]
+  },
+  {
+    "id": "numerals",
+    "title": "基数词与序数词",
+    "category": "语法 · 基数词与序数词",
+    "domain": "词类基础",
+    "prerequisites": [
+      "noun-number"
+    ],
+    "goal": "分清数量和次序，表达楼层与生日",
+    "explanation": "基数词表示几个，如 two、six；序数词表示第几个，如 second、sixth。表示楼层等次序时常用 the 加序数词，my 等限定词后不再加 the。",
+    "example": "I have two brothers. Our classroom is on the second floor.",
+    "warning": "注意特殊拼写：one → first，two → second，three → third，twelve → twelfth。",
+    "practice": [
+      {
+        "prompt": "June is the ___ month of the year.",
+        "translation": "六月是一年中的第六个月。",
+        "choices": [
+          "six",
+          "sixth",
+          "sixes"
+        ],
+        "answer": 1,
+        "explanation": "month 前表示第六，用序数词 sixth。",
+        "hint": "这是数量还是排列的次序？"
+      },
+      {
+        "prompt": "I have ___ brothers.",
+        "translation": "我有两个兄弟。",
+        "choices": [
+          "two",
+          "second",
+          "twice"
+        ],
+        "answer": 0,
+        "explanation": "表示两个兄弟的数量，用 two。",
+        "hint": "这里在回答有几个。",
+        "wordMeanings": {
+          "have": "有；这里表示有几个兄弟"
+        }
+      }
+    ],
+    "review": [
+      {
+        "prompt": "Our classroom is on the ___ floor.",
+        "translation": "我们的教室在三楼。",
+        "choices": [
+          "three",
+          "third",
+          "thirteen"
+        ],
+        "answer": 1,
+        "explanation": "楼层表示次序，用 third。",
+        "hint": "the 后表示第几层。"
+      },
+      {
+        "prompt": "Today is my ___ birthday.",
+        "translation": "今天是我的十二岁生日。",
+        "choices": [
+          "twelve",
+          "twelfth",
+          "twenty"
+        ],
+        "answer": 1,
+        "explanation": "第十二个生日用 twelfth；my 后不加 the。",
+        "hint": "注意 twelve 的序数词拼写。"
+      },
+      {
+        "prompt": "We need ___ chairs for six people.",
+        "translation": "六个人需要六把椅子。",
+        "choices": [
+          "sixth",
+          "six",
+          "sixths"
+        ],
+        "answer": 1,
+        "explanation": "chairs 前表示数量，用 six。",
+        "hint": "数一数需要几把椅子。"
+      },
+      {
+        "prompt": "Her office is on the ___ floor.",
+        "translation": "她的办公室在五楼。",
+        "choices": [
+          "five",
+          "fifth",
+          "fifteen"
+        ],
+        "answer": 1,
+        "explanation": "第五层用 fifth。",
+        "hint": "楼层表示排列次序。"
+      }
+    ]
+  },
+  {
+    "id": "place-prepositions",
+    "title": "方位介词与空间关系",
+    "category": "语法 · 方位介词与空间关系",
+    "domain": "词类基础",
+    "prerequisites": [
+      "be-verbs"
+    ],
+    "goal": "用 in、on、under 和 between 描述位置",
+    "explanation": "in 表示在内部，on 表示在表面上，under 表示在下方。between ... and ... 表示在两者之间。先理解空间关系，再选择介词。",
+    "example": "The keys are in the bag. The cat is under the table.",
+    "warning": "between 后描述两者时，通常用 and 连接。",
+    "practice": [
+      {
+        "prompt": "The keys are ___ the bag, not outside it.",
+        "translation": "钥匙在包里面，不在外面。",
+        "choices": [
+          "in",
+          "under",
+          "above"
+        ],
+        "answer": 0,
+        "explanation": "not outside 表明在包内部，用 in。",
+        "hint": "想一想内部与外部的区别。"
+      },
+      {
+        "prompt": "The cat is ___ the table, below its top.",
+        "translation": "猫在桌子下面，位置低于桌面。",
+        "choices": [
+          "on",
+          "under",
+          "above"
+        ],
+        "answer": 1,
+        "explanation": "低于桌面且在桌子下方，用 under。",
+        "hint": "below 提示在下方。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "The picture is ___ the wall.",
+        "translation": "画挂在墙上。",
+        "choices": [
+          "in",
+          "on",
+          "under"
+        ],
+        "answer": 1,
+        "explanation": "画在墙的表面上，用 on。",
+        "hint": "想一想墙的表面。"
+      },
+      {
+        "prompt": "The school is between the park ___ the library.",
+        "translation": "学校在公园和图书馆之间。",
+        "choices": [
+          "but",
+          "or",
+          "and"
+        ],
+        "answer": 2,
+        "explanation": "between ... and ... 连接两个位置。",
+        "hint": "between 的常见搭配是什么？"
+      },
+      {
+        "prompt": "The milk is ___ the bottle.",
+        "translation": "牛奶在瓶子里面。",
+        "choices": [
+          "on",
+          "in",
+          "under"
+        ],
+        "answer": 1,
+        "explanation": "牛奶位于瓶子内部，用 in。",
+        "hint": "瓶子是容器。"
+      },
+      {
+        "prompt": "My shoes are ___ the bed, below it.",
+        "translation": "我的鞋在床下面。",
+        "choices": [
+          "above",
+          "on",
+          "under"
+        ],
+        "answer": 2,
+        "explanation": "below it 提示鞋位于床下，用 under。",
+        "hint": "注意表示下方的线索。"
+      }
+    ]
+  },
+  {
+    "id": "gerunds",
+    "title": "动名词与常见搭配",
+    "category": "语法 · 动名词与常见搭配",
+    "domain": "构词与搭配",
+    "prerequisites": [
+      "infinitives"
+    ],
+    "goal": "在 enjoy、finish、practise 和介词后使用 doing",
+    "explanation": "enjoy、finish、practise 后通常接动词的 ing 形式；介词后接动词时也常用 ing 形式。与 decide to do 等不定式搭配分开记忆。",
+    "example": "I enjoy reading. She is good at drawing.",
+    "warning": "不要把所有动词后的结构都写成 to do；look forward to 中的 to 是介词。",
+    "practice": [
+      {
+        "prompt": "I enjoy ___ books after school.",
+        "translation": "我喜欢放学后读书。",
+        "choices": [
+          "read",
+          "reading",
+          "to read"
+        ],
+        "answer": 1,
+        "explanation": "enjoy doing，使用 reading。",
+        "hint": "enjoy 后常接哪种动词形式？"
+      },
+      {
+        "prompt": "She finished ___ her homework.",
+        "translation": "她完成了家庭作业。",
+        "choices": [
+          "doing",
+          "do",
+          "to do"
+        ],
+        "answer": 0,
+        "explanation": "finish doing，使用 doing。",
+        "hint": "回想 finish 的搭配。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "He is good at ___ pictures.",
+        "translation": "他擅长画画。",
+        "choices": [
+          "draw",
+          "to draw",
+          "drawing"
+        ],
+        "answer": 2,
+        "explanation": "介词 at 后接 drawing。",
+        "hint": "at 在这里是介词。"
+      },
+      {
+        "prompt": "We practise ___ English every day.",
+        "translation": "我们每天练习说英语。",
+        "choices": [
+          "speaking",
+          "speak",
+          "to speak"
+        ],
+        "answer": 0,
+        "explanation": "practise doing，使用 speaking。",
+        "hint": "practise 后接动词 ing 形式。"
+      },
+      {
+        "prompt": "Thank you for ___ me.",
+        "translation": "谢谢你帮助我。",
+        "choices": [
+          "help",
+          "helping",
+          "to help"
+        ],
+        "answer": 1,
+        "explanation": "介词 for 后接 helping。",
+        "hint": "介词后接动词时需要变化。"
+      },
+      {
+        "prompt": "I look forward to ___ you.",
+        "translation": "我期待见到你。",
+        "choices": [
+          "meet",
+          "meeting",
+          "met"
+        ],
+        "answer": 1,
+        "explanation": "look forward to 中 to 是介词，后接 meeting。",
+        "hint": "这里的 to 不是不定式符号。"
+      }
+    ]
+  },
+  {
+    "id": "tag-questions",
+    "title": "反意疑问句基础",
+    "category": "语法 · 反意疑问句基础",
+    "domain": "句子基础",
+    "prerequisites": [
+      "questions",
+      "present-simple"
+    ],
+    "goal": "根据前半句选择附加疑问部分",
+    "explanation": "基础反意疑问句通常前肯后否、前否后肯，附加部分的助动词、be 动词或情态动词与前句对应，主语常用代词。含 never 等否定意义词的前句按否定处理。",
+    "example": "She is ready, isn't she? You do not like tea, do you?",
+    "warning": "先判断肯定或否定，再核对动词形式和代词；本课不覆盖所有特殊反意问法。",
+    "practice": [
+      {
+        "prompt": "She is ready, ___?",
+        "translation": "她准备好了，是吗？",
+        "choices": [
+          "isn't she",
+          "is she",
+          "doesn't she"
+        ],
+        "answer": 0,
+        "explanation": "前句肯定且用 is，附加部分用否定 isn't she。",
+        "hint": "找前句的 be 动词。"
+      },
+      {
+        "prompt": "You do not like tea, ___?",
+        "translation": "你不喜欢茶，是吗？",
+        "choices": [
+          "don't you",
+          "do you",
+          "are you"
+        ],
+        "answer": 1,
+        "explanation": "前句 do not 为否定，附加部分用肯定 do you。",
+        "hint": "前句已经是否定。",
+        "wordMeanings": {
+          "do": "助动词，与not构成一般现在时否定，这里不单独译为“做”"
+        }
+      }
+    ],
+    "review": [
+      {
+        "prompt": "He can swim, ___?",
+        "translation": "他会游泳，是吗？",
+        "choices": [
+          "doesn't he",
+          "can he",
+          "can't he"
+        ],
+        "answer": 2,
+        "explanation": "肯定 can 对应否定 can't。",
+        "hint": "保留相同的情态动词。"
+      },
+      {
+        "prompt": "They went home, ___?",
+        "translation": "他们回家了，是吗？",
+        "choices": [
+          "didn't they",
+          "do they",
+          "weren't they"
+        ],
+        "answer": 0,
+        "explanation": "went 是一般过去时实义动词，附加部分用 didn't they。",
+        "hint": "went 的过去时疑问形式需要 did。"
+      },
+      {
+        "prompt": "She has finished her work, ___?",
+        "translation": "她已经完成工作了，是吗？",
+        "choices": [
+          "doesn't she",
+          "has she",
+          "hasn't she"
+        ],
+        "answer": 2,
+        "explanation": "完成时助动词 has 对应否定 hasn't she。",
+        "hint": "这里的 has 是完成时助动词。",
+        "wordMeanings": {
+          "has": "完成时助动词，与finished一起表示已经完成"
+        }
+      },
+      {
+        "prompt": "He never drives to work, ___?",
+        "translation": "他从不开车上班，是吗？",
+        "choices": [
+          "doesn't he",
+          "does he",
+          "is he"
+        ],
+        "answer": 1,
+        "explanation": "never 含否定意义，后半句用肯定 does he。",
+        "hint": "never 相当于已经表达否定。"
+      }
+    ]
+  },
+  {
+    "id": "double-objects",
+    "title": "双宾语与 to、for",
+    "category": "语法 · 双宾语与 to、for",
+    "domain": "句子基础",
+    "prerequisites": [
+      "personal-pronouns"
+    ],
+    "goal": "用 to 和 for 转换常见双宾语表达",
+    "explanation": "give、send、show、lend 等词可以接人和物，也可把物放在前面，再用 to 引出接受者。buy、make 表示为某人买或制作东西时常用 for。按动词搭配记忆。",
+    "example": "She gave me a book. → She gave a book to me. He bought a gift for me.",
+    "warning": "不是所有动词都能任意使用两个宾语；to 与 for 的选择要结合具体动词。",
+    "practice": [
+      {
+        "prompt": "She gave a book ___ her brother.",
+        "translation": "她把一本书给了弟弟。",
+        "choices": [
+          "to",
+          "of",
+          "at"
+        ],
+        "answer": 0,
+        "explanation": "give something to somebody 表示把某物给某人。",
+        "hint": "接受者放在物后面时用什么介词？"
+      },
+      {
+        "prompt": "My dad bought a bike ___ me.",
+        "translation": "爸爸为我买了一辆自行车。",
+        "choices": [
+          "to",
+          "for",
+          "at"
+        ],
+        "answer": 1,
+        "explanation": "buy something for somebody 表示为某人买某物。",
+        "hint": "buy 的转换常用 for。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "Please show the photo ___ us.",
+        "translation": "请把这张照片给我们看。",
+        "choices": [
+          "of",
+          "at",
+          "to"
+        ],
+        "answer": 2,
+        "explanation": "show something to somebody。",
+        "hint": "show 后先放物，再引出人。"
+      },
+      {
+        "prompt": "She sent an email ___ her teacher.",
+        "translation": "她给老师发了一封电子邮件。",
+        "choices": [
+          "to",
+          "of",
+          "at"
+        ],
+        "answer": 0,
+        "explanation": "send something to somebody。",
+        "hint": "想想邮件的接收者。"
+      },
+      {
+        "prompt": "I lent my pen ___ Tom.",
+        "translation": "我把钢笔借给了汤姆。",
+        "choices": [
+          "at",
+          "to",
+          "of"
+        ],
+        "answer": 1,
+        "explanation": "lend something to somebody 表示把某物借给某人。",
+        "hint": "lend 表示借出。"
+      },
+      {
+        "prompt": "He made a cake ___ his sister.",
+        "translation": "他为姐姐做了一个蛋糕。",
+        "choices": [
+          "to",
+          "at",
+          "for"
+        ],
+        "answer": 2,
+        "explanation": "make something for somebody 表示为某人制作某物。",
+        "hint": "注意 make 在这里表示制作。"
+      }
+    ]
+  },
+  {
+    "id": "object-complements",
+    "title": "宾语补足语基础",
+    "category": "语法 · 宾语补足语基础",
+    "domain": "句子基础",
+    "prerequisites": [
+      "adjective-adverb",
+      "personal-pronouns"
+    ],
+    "goal": "用形容词补充说明宾语的状态",
+    "explanation": "make、keep、find 等词后可用宾语加形容词，说明宾语变得怎样、保持怎样或被发现怎样。形容词说明人或物的状态，不能直接换成副词。",
+    "example": "The story made me happy. Keep the room clean.",
+    "warning": "happy、clean 等词说明宾语的状态，不是在修饰动作的方式。",
+    "practice": [
+      {
+        "prompt": "The story made me ___.",
+        "translation": "这个故事让我开心。",
+        "choices": [
+          "happy",
+          "happily",
+          "happiness"
+        ],
+        "answer": 0,
+        "explanation": "happy 补充说明 me 的状态。",
+        "hint": "这里需要说明我变得怎样。"
+      },
+      {
+        "prompt": "Please keep the room ___.",
+        "translation": "请保持房间干净。",
+        "choices": [
+          "cleanly",
+          "clean",
+          "cleaning"
+        ],
+        "answer": 1,
+        "explanation": "keep the room clean 中 clean 是宾补。",
+        "hint": "描述房间的状态。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "We found the film ___.",
+        "translation": "我们觉得这部电影很有趣。",
+        "choices": [
+          "interest",
+          "interestingly",
+          "interesting"
+        ],
+        "answer": 2,
+        "explanation": "interesting 说明 film 的特点。",
+        "hint": "电影本身具有怎样的特点？"
+      },
+      {
+        "prompt": "The news made her ___.",
+        "translation": "这个消息使她难过。",
+        "choices": [
+          "sad",
+          "sadly",
+          "sadness"
+        ],
+        "answer": 0,
+        "explanation": "sad 是形容词，说明 her 的状态。",
+        "hint": "用形容词说明她的感受。"
+      },
+      {
+        "prompt": "Keep the windows ___, please.",
+        "translation": "请保持窗户开着。",
+        "choices": [
+          "openly",
+          "open",
+          "opening"
+        ],
+        "answer": 1,
+        "explanation": "open 是形容词，表示窗户开着的状态。",
+        "hint": "不是描述动作做得怎样。"
+      },
+      {
+        "prompt": "They found the question ___.",
+        "translation": "他们发现这道题很难。",
+        "choices": [
+          "difficulty",
+          "difficultly",
+          "difficult"
+        ],
+        "answer": 2,
+        "explanation": "difficult 作宾补，说明 question 的难度。",
+        "hint": "说明题目的特点要用形容词。"
+      }
+    ]
+  },
+  {
+    "id": "months-first-half",
+    "title": "上半年月份",
+    "category": "词汇 · 时间基础",
+    "domain": "词汇基础",
+    "prerequisites": [
+      "time-prepositions"
+    ],
+    "goal": "认出一月到六月的英文",
+    "explanation": "January 一月，February 二月，March 三月，April 四月，May 五月，June 六月。表达在某个月通常用 in 加月份。",
+    "example": "The holiday begins in June.",
+    "exampleTranslation": "假期在六月开始。",
+    "warning": "月份名称的首字母要大写。",
+    "sourceEntryIds": [
+      "ce2022-month-1",
+      "ce2022-month-2",
+      "ce2022-month-3",
+      "ce2022-month-4",
+      "ce2022-month-5",
+      "ce2022-month-6"
+    ],
+    "practice": [
+      {
+        "prompt": "The winter trip is in ___. (一月)",
+        "translation": "冬季旅行在一月。",
+        "choices": [
+          "January",
+          "June",
+          "March"
+        ],
+        "answer": 0,
+        "explanation": "January 表示一月。",
+        "hint": "先找到括号中的中文月份或星期，再回忆对应的英文。"
+      },
+      {
+        "prompt": "My birthday is in ___. (二月)",
+        "translation": "我的生日在二月。",
+        "choices": [
+          "April",
+          "February",
+          "May"
+        ],
+        "answer": 1,
+        "explanation": "February 表示二月，注意拼写中包含 r。",
+        "hint": "先找到括号中的中文月份或星期，再回忆对应的英文。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "We start the project in ___. (三月)",
+        "translation": "我们在三月开始这个项目。",
+        "choices": [
+          "May",
+          "January",
+          "March"
+        ],
+        "answer": 2,
+        "explanation": "March 表示三月。",
+        "hint": "先找到括号中的中文月份或星期，再回忆对应的英文。"
+      },
+      {
+        "prompt": "The park opens in ___. (四月)",
+        "translation": "公园在四月开放。",
+        "choices": [
+          "April",
+          "February",
+          "June"
+        ],
+        "answer": 0,
+        "explanation": "April 表示四月。",
+        "hint": "先找到括号中的中文月份或星期，再回忆对应的英文。"
+      },
+      {
+        "prompt": "We visit the museum in ___. (五月)",
+        "translation": "我们在五月参观博物馆。",
+        "choices": [
+          "June",
+          "May",
+          "March"
+        ],
+        "answer": 1,
+        "explanation": "大写的 May 在这里表示五月。",
+        "hint": "先找到括号中的中文月份或星期，再回忆对应的英文。"
+      },
+      {
+        "prompt": "The holiday begins in ___. (六月)",
+        "translation": "假期在六月开始。",
+        "choices": [
+          "January",
+          "April",
+          "June"
+        ],
+        "answer": 2,
+        "explanation": "June 表示六月，July 才表示七月。",
+        "hint": "先找到括号中的中文月份或星期，再回忆对应的英文。"
+      }
+    ]
+  },
+  {
+    "id": "months-second-half",
+    "title": "下半年月份",
+    "category": "词汇 · 时间基础",
+    "domain": "词汇基础",
+    "prerequisites": [
+      "time-prepositions"
+    ],
+    "goal": "认出七月到十二月的英文",
+    "explanation": "July 七月，August 八月，September 九月，October 十月，November 十一月，December 十二月。通过活动安排联系月份的意思。",
+    "example": "The new term starts in September.",
+    "exampleTranslation": "新学期在九月开始。",
+    "warning": "月份名称的首字母要大写。",
+    "sourceEntryIds": [
+      "ce2022-month-7",
+      "ce2022-month-8",
+      "ce2022-month-9",
+      "ce2022-month-10",
+      "ce2022-month-11",
+      "ce2022-month-12"
+    ],
+    "practice": [
+      {
+        "prompt": "We swim in ___. (七月)",
+        "translation": "我们在七月游泳。",
+        "choices": [
+          "August",
+          "July",
+          "December"
+        ],
+        "answer": 1,
+        "explanation": "July 表示七月。",
+        "hint": "先找到括号中的中文月份或星期，再回忆对应的英文。"
+      },
+      {
+        "prompt": "My cousin visits in ___. (八月)",
+        "translation": "我的表亲在八月来访。",
+        "choices": [
+          "August",
+          "October",
+          "November"
+        ],
+        "answer": 0,
+        "explanation": "August 表示八月。",
+        "hint": "先找到括号中的中文月份或星期，再回忆对应的英文。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "The new term starts in ___. (九月)",
+        "translation": "新学期在九月开始。",
+        "choices": [
+          "December",
+          "November",
+          "September"
+        ],
+        "answer": 2,
+        "explanation": "September 表示九月。",
+        "hint": "先找到括号中的中文月份或星期，再回忆对应的英文。"
+      },
+      {
+        "prompt": "The sports day is in ___. (十月)",
+        "translation": "运动日在十月举行。",
+        "choices": [
+          "October",
+          "July",
+          "August"
+        ],
+        "answer": 0,
+        "explanation": "October 表示十月。",
+        "hint": "先找到括号中的中文月份或星期，再回忆对应的英文。"
+      },
+      {
+        "prompt": "The art show is in ___. (十一月)",
+        "translation": "艺术展在十一月举行。",
+        "choices": [
+          "September",
+          "November",
+          "July"
+        ],
+        "answer": 1,
+        "explanation": "November 表示十一月。",
+        "hint": "先找到括号中的中文月份或星期，再回忆对应的英文。"
+      },
+      {
+        "prompt": "The year ends in ___. (十二月)",
+        "translation": "一年在十二月结束。",
+        "choices": [
+          "November",
+          "August",
+          "December"
+        ],
+        "answer": 2,
+        "explanation": "December 表示十二月。",
+        "hint": "先找到括号中的中文月份或星期，再回忆对应的英文。"
+      }
+    ]
+  },
+  {
+    "id": "weekdays",
+    "title": "星期与活动安排",
+    "category": "词汇 · 时间基础",
+    "domain": "词汇基础",
+    "prerequisites": [
+      "time-prepositions"
+    ],
+    "goal": "认出七天的英文名称",
+    "explanation": "Monday 星期一，Tuesday 星期二，Wednesday 星期三，Thursday 星期四，Friday 星期五，Saturday 星期六，Sunday 星期日。表达在星期几通常用 on。",
+    "example": "We read in the library on Friday.",
+    "exampleTranslation": "我们星期五在图书馆读书。",
+    "warning": "星期名称的首字母要大写。",
+    "sourceEntryIds": [
+      "ce2022-weekday-1",
+      "ce2022-weekday-2",
+      "ce2022-weekday-3",
+      "ce2022-weekday-4",
+      "ce2022-weekday-5",
+      "ce2022-weekday-6",
+      "ce2022-weekday-7"
+    ],
+    "practice": [
+      {
+        "prompt": "We have music on ___. (星期一)",
+        "translation": "我们星期一有音乐课。",
+        "choices": [
+          "Monday",
+          "Tuesday",
+          "Sunday"
+        ],
+        "answer": 0,
+        "explanation": "Monday 表示星期一。",
+        "hint": "先找到括号中的中文月份或星期，再回忆对应的英文。",
+        "wordMeanings": {
+          "have": "上（课）；have music表示上音乐课",
+          "music": "音乐课"
+        }
+      },
+      {
+        "prompt": "We play football on ___. (星期二)",
+        "translation": "我们星期二踢足球。",
+        "choices": [
+          "Wednesday",
+          "Tuesday",
+          "Friday"
+        ],
+        "answer": 1,
+        "explanation": "Tuesday 表示星期二，Thursday 表示星期四。",
+        "hint": "先找到括号中的中文月份或星期，再回忆对应的英文。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "The club meets on ___. (星期三)",
+        "translation": "社团在星期三集合。",
+        "choices": [
+          "Friday",
+          "Monday",
+          "Wednesday"
+        ],
+        "answer": 2,
+        "explanation": "Wednesday 表示星期三。",
+        "hint": "先找到括号中的中文月份或星期，再回忆对应的英文。"
+      },
+      {
+        "prompt": "The trip is on ___. (星期四)",
+        "translation": "旅行安排在星期四。",
+        "choices": [
+          "Thursday",
+          "Saturday",
+          "Monday"
+        ],
+        "answer": 0,
+        "explanation": "Thursday 表示星期四。",
+        "hint": "先找到括号中的中文月份或星期，再回忆对应的英文。"
+      },
+      {
+        "prompt": "We clean the classroom on ___. (星期五)",
+        "translation": "我们星期五打扫教室。",
+        "choices": [
+          "Tuesday",
+          "Friday",
+          "Saturday"
+        ],
+        "answer": 1,
+        "explanation": "Friday 表示星期五。",
+        "hint": "先找到括号中的中文月份或星期，再回忆对应的英文。"
+      },
+      {
+        "prompt": "The shop opens on ___. (星期六和星期日)",
+        "translation": "这家商店在星期六和星期日营业。",
+        "choices": [
+          "Friday and Saturday",
+          "Sunday and Monday",
+          "Saturday and Sunday"
+        ],
+        "answer": 2,
+        "explanation": "Saturday 是星期六，Sunday 是星期日。",
+        "hint": "先找到括号中的中文月份或星期，再回忆对应的英文。"
+      }
+    ]
+  },
+  {
+    "id": "date-expressions",
+    "title": "日期表达与活动时间",
+    "category": "语法 · 日期表达",
+    "domain": "词汇基础",
+    "prerequisites": [
+      "months-first-half",
+      "months-second-half",
+      "numerals",
+      "time-prepositions"
+    ],
+    "goal": "读懂具体日期，选择日期序数表达和介词",
+    "explanation": "日期可写21 April或April 21，也能见到21st April；朗读可说the twenty-first of April。序数缩写通常看末位：1用st、2用nd、3用rd，其余用th，但11、12、13都用th。具体某一天前通常用on。",
+    "example": "The school trip is on 21 April. We meet on the twenty-first of April.",
+    "exampleTranslation": "学校旅行在4月21日。我们在4月21日集合。",
+    "warning": "11th、12th、13th都用th，不能只看个位。in April是月份，on 21 April是具体日期。",
+    "practice": [
+      {
+        "prompt": "The school trip is on ___. (4月21日)",
+        "translation": "学校旅行在4月21日。",
+        "choices": [
+          "21st April",
+          "21th April",
+          "21nd April"
+        ],
+        "answer": 0,
+        "explanation": "21的日期序数缩写是21st。April表示四月，21st April可表示4月21日。",
+        "hint": "21不属于11～13，看看末位数字。"
+      },
+      {
+        "prompt": "We will meet ___ 12 May.",
+        "translation": "我们将在5月12日集合。",
+        "choices": [
+          "in",
+          "on",
+          "at"
+        ],
+        "answer": 1,
+        "explanation": "12 May是5月12日这一天，具体日期前用on。",
+        "hint": "这里是整个月，还是具体哪一天？",
+        "wordMeanings": {
+          "may": "五月"
+        }
+      }
+    ],
+    "review": [
+      {
+        "prompt": "The reading club starts on ___. (6月22日)",
+        "translation": "读书会在6月22日开始。",
+        "choices": [
+          "22th June",
+          "22nd June",
+          "22rd June"
+        ],
+        "answer": 1,
+        "explanation": "22不属于11～13，末位2对应nd，因此写22nd June。",
+        "hint": "先看是否属于11～13，再看末位。"
+      },
+      {
+        "prompt": "The art show is on ___. (10月23日)",
+        "translation": "艺术展在10月23日举行。",
+        "choices": [
+          "23st October",
+          "23th October",
+          "23rd October"
+        ],
+        "answer": 2,
+        "explanation": "23的序数缩写是23rd，October是十月。",
+        "hint": "23的末位是3，留意序数词尾。"
+      },
+      {
+        "prompt": "The notice says: 'Book sale: 11 July.' The sale is on the ___ of July.",
+        "translation": "通知写着“图书义卖：7月11日”。义卖在7月的第11天举行。",
+        "choices": [
+          "eleven",
+          "eleventh",
+          "first"
+        ],
+        "answer": 1,
+        "explanation": "11 July读作the eleventh of July，表示第11天用eleventh。",
+        "hint": "这里需要序数表达，不是几个的数量。"
+      },
+      {
+        "prompt": "The race is on 13 August. It is on the ___ of August.",
+        "translation": "比赛在8月13日，也就是八月的第13天举行。",
+        "choices": [
+          "thirteenth",
+          "thirteen",
+          "third"
+        ],
+        "answer": 0,
+        "explanation": "13日用thirteenth，不能因为末位是3就用third。",
+        "hint": "11、12、13是需要整体记住的一组。"
+      }
+    ]
+  },
+  {
+    "id": "yes-no-answers",
+    "title": "一般疑问句的简短回答",
+    "category": "语法 · 提问与回应",
+    "domain": "句子基础",
+    "prerequisites": [
+      "questions",
+      "personal-pronouns",
+      "past-simple",
+      "modal-verbs"
+    ],
+    "goal": "让简短回答的人称、助动词和肯否定与问题对应",
+    "explanation": "先找问句开头的be、助动词或情态动词，再用相应形式回答。Is Amy ready?可以回答Yes, she is.；Does Leo play football?否定回答用No, he does not.。回答Are you...?时，要从自己的角度改用I。",
+    "example": "Are you in the club? Yes, I am. Can she swim? No, she cannot.",
+    "exampleTranslation": "你是这个社团的成员吗？是的。她会游泳吗？不会。",
+    "warning": "不要把所有简短回答都写成do；注意人称变化，以及No后的否定。",
+    "practice": [
+      {
+        "prompt": "Is Amy ready? Yes, ___.",
+        "translation": "艾米准备好了吗？是的，她准备好了。",
+        "choices": [
+          "she is",
+          "she does",
+          "she ready"
+        ],
+        "answer": 0,
+        "explanation": "问句用Is，Amy用she替代，肯定回答用she is。",
+        "hint": "先看Is，再把Amy换成相应的主语代词。"
+      },
+      {
+        "prompt": "Does Leo play football? No, ___.",
+        "translation": "利奥踢足球吗？不，他不踢。",
+        "choices": [
+          "he doesn't",
+          "he isn't",
+          "he don't"
+        ],
+        "answer": 0,
+        "explanation": "问句用Does，No表示否定，所以回答用he doesn't，即he does not。",
+        "hint": "问题开头是Does，No后还要保留否定含义。",
+        "wordMeanings": {
+          "does": "助动词，帮助构成一般现在时疑问句，这里不单独译为“做”"
+        }
+      }
+    ],
+    "review": [
+      {
+        "prompt": "Do your friends read every day? Yes, ___.",
+        "translation": "你的朋友们每天读书吗？是的，他们每天读。",
+        "choices": [
+          "they are",
+          "they do",
+          "they does"
+        ],
+        "answer": 1,
+        "explanation": "your friends是复数，用they替代，问句Do对应回答do。",
+        "hint": "先把your friends换成复数代词，再看问句的Do。",
+        "wordMeanings": {
+          "do": "助动词，帮助构成一般现在时疑问句，这里不单独译为“做”"
+        }
+      },
+      {
+        "prompt": "Did your brother finish the work? Yes, ___.",
+        "translation": "你的哥哥完成工作了吗？是的，他完成了。",
+        "choices": [
+          "he does",
+          "he was",
+          "he did"
+        ],
+        "answer": 2,
+        "explanation": "问句用Did询问过去的动作，回答保留相应的助动词did。",
+        "hint": "回答也要和Did表示的过去时间一致。",
+        "wordMeanings": {
+          "did": "助动词，帮助构成一般过去时疑问句，这里不单独译为“做”"
+        }
+      },
+      {
+        "prompt": "Can your sister swim? No, ___.",
+        "translation": "你的姐姐会游泳吗？不，她不会。",
+        "choices": [
+          "she can't",
+          "she doesn't",
+          "she isn't"
+        ],
+        "answer": 0,
+        "explanation": "Can询问能力，No表示不会，所以使用cannot或其缩写。",
+        "hint": "这是问能不能做某事，不是问通常做不做；注意No。"
+      },
+      {
+        "prompt": "Are you in the reading club? Yes, ___.",
+        "translation": "你是读书会的成员吗？是的，我是。",
+        "choices": [
+          "you are",
+          "I am",
+          "I are"
+        ],
+        "answer": 1,
+        "explanation": "对方向你提问，回答时主语换成I，be动词也要相应变化。",
+        "hint": "回答的是你自己：把you改成I后，be动词应怎样变化？"
+      }
+    ]
+  },
+  {
+    "id": "sentence-roles",
+    "title": "先读懂句子在说什么",
+    "category": "语法 · 句子成分入门",
+    "domain": "句子基础",
+    "prerequisites": [],
+    "goal": "找出句子谈论的对象、动作和动作涉及的对象",
+    "explanation": "主语是句子谈论的人或事物；谓语中的动词表示动作或状态。Tom reads a book.在说Tom，reads是动作，a book是阅读涉及的对象，也就是宾语。不是每句都有宾语。The dog is hungry.在说这只狗的状态，hungry不是动作涉及的对象。",
+    "example": "Tom reads a book. The dog is hungry.",
+    "exampleTranslation": "汤姆读一本书。这只狗饿了。",
+    "warning": "本课先看简单主动句和状态句；主语不总是动作执行者，不能把be后面所有内容都当成宾语。",
+    "practice": [
+      {
+        "prompt": "In 'Tom reads a book.', who does the action?",
+        "translation": "在“汤姆读一本书”中，谁做了读书这个动作？请找出主语。",
+        "choices": [
+          "Tom",
+          "a book",
+          "reads"
+        ],
+        "answer": 0,
+        "explanation": "句子在说Tom做什么，所以Tom是主语；a book是阅读涉及的对象。",
+        "hint": "先问一句：是谁在读？不要把读的东西当成读的人。",
+        "wordMeanings": {
+          "does": "做；执行（这里指做这个动作）"
+        }
+      },
+      {
+        "prompt": "In 'Amy opens the door.', find the object.",
+        "translation": "在“艾米打开门”中，动作涉及哪个对象？请找出宾语。",
+        "choices": [
+          "Amy",
+          "opens",
+          "the door"
+        ],
+        "answer": 2,
+        "explanation": "Amy是打开门的人，opens是动作，the door是被打开的对象。",
+        "hint": "想想艾米打开的是什么，不是问谁来打开。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "In 'We clean the classroom.', which word tells the action?",
+        "translation": "在“我们打扫教室”中，哪个词表示动作？请找出谓语中的动词。",
+        "choices": [
+          "We",
+          "clean",
+          "the classroom"
+        ],
+        "answer": 1,
+        "explanation": "clean表示打扫这个动作；We是主语，the classroom是动作涉及的对象。",
+        "hint": "这里要找做了什么，不是找谁在做或打扫哪里。"
+      },
+      {
+        "prompt": "In 'The boys play football.', who does the action?",
+        "translation": "在“这些男孩踢足球”中，谁做了这个动作？请找出主语。",
+        "choices": [
+          "football",
+          "play",
+          "The boys"
+        ],
+        "answer": 2,
+        "explanation": "The boys是做踢球动作的人，主语可以是一个词组。",
+        "hint": "主语不一定只有一个词，找出完整的“谁”。",
+        "wordMeanings": {
+          "does": "做；执行（这里指做这个动作）"
+        }
+      },
+      {
+        "prompt": "In 'I need some water.', find the object.",
+        "translation": "在“我需要一些水”中，需要的对象是什么？请找出宾语。",
+        "choices": [
+          "some water",
+          "I",
+          "need"
+        ],
+        "answer": 0,
+        "explanation": "I是句子谈论的人，need表示需要，some water是需要的对象。",
+        "hint": "问自己：需要的是什么？把数量词也一起保留。"
+      },
+      {
+        "prompt": "In 'The dog is hungry.', who or what is described?",
+        "translation": "在“这只狗饿了”中，句子在描述谁的状态？请找出主语。",
+        "choices": [
+          "is",
+          "The dog",
+          "hungry"
+        ],
+        "answer": 1,
+        "explanation": "The dog是被描述状态的对象，也是主语；hungry说明状态，不是宾语。",
+        "hint": "这里没有一个做事情的动作，但句子仍然有谈论的对象。"
+      }
+    ]
+  },
+  {
+    "id": "demonstrative-pronouns",
+    "title": "this、that与these、those",
+    "category": "语法 · 指示代词",
+    "domain": "词类基础",
+    "prerequisites": [
+      "be-verbs",
+      "noun-number"
+    ],
+    "goal": "在给定物品场景中区分远近和单复数指代",
+    "explanation": "指近处一个用this，远处一个用that；近处多个用these，远处多个用those。单数指代通常与is和单数名词搭配，复数与are和复数名词搭配。本课只练明确远近的物品场景。",
+    "example": "This is my bag here. Those are my books over there.",
+    "exampleTranslation": "这里这个是我的书包。那边那些是我的书。",
+    "warning": "先看一个还是多个，再看近处还是远处；其他交流场景的this/that用法不能只靠距离判断。",
+    "practice": [
+      {
+        "prompt": "___ is my bag here. (近处的一个)",
+        "translation": "这里这个是我的书包。",
+        "choices": [
+          "This",
+          "That",
+          "These"
+        ],
+        "answer": 0,
+        "explanation": "bag是一个，题目明确近处，因此使用This。",
+        "hint": "先看bag和is，再看题目给出的近处条件。"
+      },
+      {
+        "prompt": "___ are my books over there. (远处的多个)",
+        "translation": "那边那些是我的书。",
+        "choices": [
+          "These",
+          "That",
+          "Those"
+        ],
+        "answer": 2,
+        "explanation": "books和are对应多个，over there及中文条件明确远处，选择Those。",
+        "hint": "不能只看远处，还要与are和books的数量一致。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "___ is our school over there. (远处的一个)",
+        "translation": "那边那所是我们的学校。",
+        "choices": [
+          "That",
+          "These",
+          "This"
+        ],
+        "answer": 0,
+        "explanation": "一所school是单数，且在远处，所以使用That。",
+        "hint": "学校虽然可以很大，在这里仍是一所；再看远近。"
+      },
+      {
+        "prompt": "___ are my pencils here. (近处的多个)",
+        "translation": "这里这些是我的铅笔。",
+        "choices": [
+          "This",
+          "These",
+          "Those"
+        ],
+        "answer": 1,
+        "explanation": "pencils为复数且在近处，使用These。",
+        "hint": "here说明近处，are和pencils说明多个。"
+      },
+      {
+        "prompt": "This ___ is new.",
+        "translation": "这本书是新的。",
+        "choices": [
+          "books",
+          "book",
+          "bags"
+        ],
+        "answer": 1,
+        "explanation": "This指一个，后接单数名词book，与is一致。",
+        "hint": "This与is都给出了单数线索。"
+      },
+      {
+        "prompt": "Those ___ are red.",
+        "translation": "那些苹果是红色的。",
+        "choices": [
+          "apples",
+          "apple",
+          "bag"
+        ],
+        "answer": 0,
+        "explanation": "Those指多个，应接复数名词apples，与are一致。",
+        "hint": "Those和are是否允许后面只用一个苹果的形式？"
+      }
+    ]
+  },
+  {
+    "id": "noun-possessives",
+    "title": "名词所有格：是谁的",
+    "category": "语法 · 名词所有格",
+    "domain": "词类基础",
+    "prerequisites": [
+      "noun-number",
+      "sentence-roles"
+    ],
+    "goal": "根据所有者的数量选择所属表达，并辨认of结构",
+    "explanation": "表示所属时，单数名词通常加's；以s结尾的复数名词只加撇号，不以s结尾的复数仍加's。也可用of结构说明所属或部分关系，例如the door of the classroom。不同情境可能有不止一种合法表达。",
+    "example": "Amy's bag is blue. The teachers' room is next to ours.",
+    "exampleTranslation": "艾米的书包是蓝色的。老师们的房间在我们的房间旁边。",
+    "warning": "先数所有者，不是数后面的物品；children已经是复数，不能先写成childrens。",
+    "practice": [
+      {
+        "prompt": "This is ___ bag. (Amy的)",
+        "translation": "这是艾米的书包。",
+        "choices": [
+          "Amy's",
+          "Amys",
+          "Amy"
+        ],
+        "answer": 0,
+        "explanation": "Amy是一个人的名字，表示她的书包时加's。",
+        "hint": "这里需要表达谁的书包，而不是只写人名。"
+      },
+      {
+        "prompt": "The ___ room is next to ours. (老师们的)",
+        "translation": "老师们的房间在我们的房间旁边。",
+        "choices": [
+          "teachers",
+          "teacher's",
+          "teachers'"
+        ],
+        "answer": 2,
+        "explanation": "老师们对应teachers，复数已经以s结尾，表示所属再加一个撇号。",
+        "hint": "中文写的是老师们；先确定所有者是一个还是多个。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "That is my ___ bike. (弟弟的)",
+        "translation": "那是我弟弟的自行车。",
+        "choices": [
+          "brothers'",
+          "brother's",
+          "brother"
+        ],
+        "answer": 1,
+        "explanation": "这里是一个弟弟的自行车，单数brother加's。",
+        "hint": "只有一个弟弟，不要把他误写成多个兄弟。"
+      },
+      {
+        "prompt": "The ___ playground is behind the school. (孩子们的)",
+        "translation": "孩子们的操场在学校后面。",
+        "choices": [
+          "childrens'",
+          "children",
+          "children's"
+        ],
+        "answer": 2,
+        "explanation": "children已经是复数且不以s结尾，表示所属时加's。",
+        "hint": "children本身是否还需要再加复数s？再考虑所属。"
+      },
+      {
+        "prompt": "My ___ office is on the second floor. (父母的)",
+        "translation": "我父母的办公室在二楼。",
+        "choices": [
+          "parents'",
+          "parent's",
+          "parents"
+        ],
+        "answer": 0,
+        "explanation": "父母是复数parents，已经以s结尾，表示所属时只加撇号。",
+        "hint": "这里说父母两人，先把所有者的数量确定下来。"
+      },
+      {
+        "prompt": "___ is open. (教室的门)",
+        "translation": "教室的门开着。",
+        "choices": [
+          "The door of the classroom",
+          "The classroom of the door",
+          "The door the classroom"
+        ],
+        "answer": 0,
+        "explanation": "the door of the classroom表示教室的门；of连接门与教室的部分关系。",
+        "hint": "要说的是门，教室说明这扇门属于哪里；注意两个名词的顺序。"
+      }
+    ]
+  },
+  {
+    "id": "alternative-questions",
+    "title": "选择疑问句：明确选哪一项",
+    "category": "语法 · 选择疑问句",
+    "domain": "句子基础",
+    "prerequisites": [
+      "yes-no-answers",
+      "weekdays"
+    ],
+    "goal": "根据给定意图回应列出选项的疑问句",
+    "explanation": "选择疑问句常用or列出选项。要说明选哪一项，例如Tea or milk?可以回答Milk, please.。单说Yes或No没有说明选择了哪一项。真实交流也可按实际情况回答两个都要或都不要；本课按题目给出的意图作答。",
+    "example": "Is the meeting on Monday or Tuesday? It is on Tuesday.",
+    "exampleTranslation": "会议在星期一还是星期二？在星期二。",
+    "warning": "先找问题提供的选项，再按题目意图给出明确选择；不要把明确选择和一般的肯否定回答混淆。",
+    "practice": [
+      {
+        "prompt": "Would you like tea or milk? (选择牛奶)",
+        "translation": "你想喝茶还是牛奶？请明确选择牛奶。",
+        "choices": [
+          "Milk, please.",
+          "Yes, I would.",
+          "No, I don't."
+        ],
+        "answer": 0,
+        "explanation": "本题要求选择牛奶，Milk, please.明确说出所选的饮品。",
+        "hint": "回答要说清楚选的是哪个饮品，不只是愿不愿意。",
+        "wordMeanings": {
+          "would": "用于委婉地询问意愿",
+          "like": "想要；would like结构的一部分"
+        }
+      },
+      {
+        "prompt": "Is the meeting on Monday or Tuesday? (星期二)",
+        "translation": "会议在星期一还是星期二？请明确回答星期二。",
+        "choices": [
+          "Yes, it is.",
+          "It is on Tuesday.",
+          "No, it isn't."
+        ],
+        "answer": 1,
+        "explanation": "问题列出两个日期，It is on Tuesday.说明会议在星期二。",
+        "hint": "Yes或No不能告诉对方会议是哪一天。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "Do you want the red bag or the blue one? (蓝色的)",
+        "translation": "你想要红色的包还是蓝色的？请明确选择蓝色的。",
+        "choices": [
+          "Yes, I do.",
+          "No, I don't.",
+          "The blue one, please."
+        ],
+        "answer": 2,
+        "explanation": "本题的意图是选择蓝色的包，应明确说The blue one, please.。",
+        "hint": "对方要知道选哪个颜色，不只是问你想不想要。",
+        "wordMeanings": {
+          "do": "助动词，帮助构成一般现在时疑问句，这里不单独译为“做”"
+        }
+      },
+      {
+        "prompt": "Will you walk or take the bus? (乘公交)",
+        "translation": "你会步行还是乘公交车？请明确选择乘公交车。",
+        "choices": [
+          "Yes, I will.",
+          "I'll take the bus.",
+          "No, I won't."
+        ],
+        "answer": 1,
+        "explanation": "I'll take the bus.明确给出出行方式，I will的缩写不改变选择含义。",
+        "hint": "把所选的出行方式说出来，才回答了两个选项之间的选择。",
+        "wordMeanings": {
+          "take": "乘坐（公交车）"
+        }
+      },
+      {
+        "prompt": "Which is your book, the big one or the small one? (小的)",
+        "translation": "哪本是你的书，大的还是小的？请明确回答小的。",
+        "choices": [
+          "The small one.",
+          "Yes, it is.",
+          "No, it isn't."
+        ],
+        "answer": 0,
+        "explanation": "The small one.明确指出小的那本书。",
+        "hint": "这里是在两本书中选一本，不是只问是不是你的。"
+      },
+      {
+        "prompt": "Can you meet today or tomorrow? (明天)",
+        "translation": "你今天还是明天能见面？请明确回答明天。",
+        "choices": [
+          "Yes, I can.",
+          "No, I can't.",
+          "Tomorrow."
+        ],
+        "answer": 2,
+        "explanation": "本题要求说明约见日期，Tomorrow.明确选择明天。",
+        "hint": "问题要知道什么时候能见面，回答所选日期。"
+      }
+    ]
+  },
+  {
+    "id": "adverb-comparison",
+    "title": "副词比较：动作做得怎样",
+    "category": "语法 · 副词比较",
+    "domain": "词类基础",
+    "prerequisites": [
+      "adjective-adverb",
+      "comparatives"
+    ],
+    "goal": "在动作语境中表达更快、更仔细及范围内的最高程度",
+    "explanation": "副词说明动作做得怎样。两者比较时，可用faster、harder或more carefully等表达，常见线索是than。比较范围内的最高程度可用fastest、most carefully等。well的比较表达是better和best，不能只给所有副词加er。",
+    "example": "She runs faster than I do. Please listen more carefully.",
+    "exampleTranslation": "她比我跑得快。请听得更仔细。",
+    "warning": "先判断修饰的是动作，再看两者比较还是范围内最高程度。hardly不是hard的比较级。",
+    "practice": [
+      {
+        "prompt": "Leo runs ___ than I do.",
+        "translation": "利奥比我跑得更快。",
+        "choices": [
+          "fast",
+          "faster",
+          "fastest"
+        ],
+        "answer": 1,
+        "explanation": "runs是动作，than I do表示两者比较，用faster。",
+        "hint": "这里有than，要表达比另一个人更快。",
+        "wordMeanings": {
+          "do": "这里代替前面的run，表示跑步"
+        }
+      },
+      {
+        "prompt": "Please listen ___ than before.",
+        "translation": "请比以前听得更仔细。",
+        "choices": [
+          "more carefully",
+          "careful",
+          "most carefully"
+        ],
+        "answer": 0,
+        "explanation": "listen需要副词修饰，than before表示比较，用more carefully。",
+        "hint": "先选能说明听这个动作的形式，再看than的比较线索。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "Amy writes ___ than she did last year.",
+        "translation": "艾米比去年写得更清楚。",
+        "choices": [
+          "clearly",
+          "more clearly",
+          "most clearly"
+        ],
+        "answer": 1,
+        "explanation": "writes需要副词，than引出与过去表现的比较，用more clearly。",
+        "hint": "是在说字写得怎样，并与去年比较。",
+        "wordMeanings": {
+          "did": "这里代替前面的write，表示过去写得怎样"
+        }
+      },
+      {
+        "prompt": "Of the three students, Ben speaks English ___.",
+        "translation": "三个学生中，本的英语说得最好。",
+        "choices": [
+          "well",
+          "better",
+          "best"
+        ],
+        "answer": 2,
+        "explanation": "在三人范围内表示说得最好，well的最高级表达是best。",
+        "hint": "中文明确要求范围内最好，不只是说得好或更好。"
+      },
+      {
+        "prompt": "Mia works ___ than Tom.",
+        "translation": "米娅比汤姆工作得更努力。",
+        "choices": [
+          "hardest",
+          "harder",
+          "hardly"
+        ],
+        "answer": 1,
+        "explanation": "than Tom表示两者比较，用harder；hardly表示几乎不，不是更努力。",
+        "hint": "比较两个人的工作方式，不要把hardly误认为比较形式。"
+      },
+      {
+        "prompt": "Of all the players, Leo runs ___.",
+        "translation": "所有球员中，利奥跑得最快。",
+        "choices": [
+          "fastest",
+          "faster",
+          "fast"
+        ],
+        "answer": 0,
+        "explanation": "中文要求在所有球员中最快，用最高级fastest。",
+        "hint": "这是整个范围内最快，不是只和另一个人比较。"
+      }
+    ]
+  },
+  {
+    "id": "verbs-and-objects",
+    "title": "动词后面一定要接对象吗",
+    "category": "语法 · 动词与宾语",
+    "domain": "句子基础",
+    "prerequisites": [
+      "sentence-roles",
+      "place-prepositions"
+    ],
+    "goal": "区分不带宾语的短句、直接对象与介词连接的对象",
+    "explanation": "The baby sleeps.不带宾语也能表达完整意思。Leo reads a story.中，a story直接跟在动词后，是宾语。有的表达要先用介词，例如arrive at school和listen to me。同一个动词也可能有不同用法：Amy opened the door.有直接宾语，The door opened.没有。",
+    "example": "Amy opened the door. The door opened. Please listen to me.",
+    "exampleTranslation": "艾米打开了门。门开了。请听我说。",
+    "warning": "先看当前句子，不能把动词永远固定成一种用法；介词后的对象不是动词直接接的宾语，也不能给所有动词任意加to。",
+    "practice": [
+      {
+        "prompt": "The baby sleeps. Does this sentence have an object?",
+        "translation": "宝宝睡觉。这个句子有宾语吗？",
+        "choices": [
+          "Yes.",
+          "No."
+        ],
+        "answer": 1,
+        "explanation": "The baby是主语，sleeps表示动作，这个主谓句不带宾语也完整。",
+        "hint": "句子只说明宝宝在睡觉，没有说睡一个什么东西。",
+        "wordMeanings": {
+          "does": "助动词，帮助构成一般现在时疑问句，这里不单独译为“做”"
+        }
+      },
+      {
+        "prompt": "Leo reads a story. Which part is the object?",
+        "translation": "利奥读一个故事。哪部分是动词直接接的宾语？",
+        "choices": [
+          "Leo",
+          "reads",
+          "a story"
+        ],
+        "answer": 2,
+        "explanation": "Leo是读故事的人，reads是动作，a story是阅读涉及的直接对象。",
+        "hint": "要找读的内容，不是找读的人或读这个动作。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "The door opened. Does the verb have an object here?",
+        "translation": "门开了。这里的动词有宾语吗？",
+        "choices": [
+          "Yes.",
+          "No."
+        ],
+        "answer": 1,
+        "explanation": "这句描述门开了，The door是主语，opened后没有直接宾语。",
+        "hint": "这和某个人打开门的句子不同，先看这句有没有动作后的直接对象。",
+        "wordMeanings": {
+          "does": "助动词，帮助构成一般现在时疑问句，这里不单独译为“做”"
+        }
+      },
+      {
+        "prompt": "I like music. Which part is the object?",
+        "translation": "我喜欢音乐。哪部分是动词直接接的宾语？",
+        "choices": [
+          "I",
+          "like",
+          "music"
+        ],
+        "answer": 2,
+        "explanation": "I是主语，like是动词，music是喜欢的直接对象。",
+        "hint": "问自己喜欢的是什么，不是问谁喜欢。"
+      },
+      {
+        "prompt": "We arrived ___ school.",
+        "translation": "我们到达了学校。",
+        "choices": [
+          "at",
+          "to",
+          "不填"
+        ],
+        "answer": 0,
+        "explanation": "这里arrived不能直接接school，表达到达学校用arrived at school。",
+        "hint": "school不是arrived直接接的宾语，想想到达学校的介词搭配。"
+      },
+      {
+        "prompt": "Please ___ me. (听我说)",
+        "translation": "请听我说。",
+        "choices": [
+          "listen",
+          "listen to",
+          "listen at"
+        ],
+        "answer": 1,
+        "explanation": "表达听某人说话时使用listen to somebody；me在介词to后面。",
+        "hint": "这里需要完整的听某人说话的搭配，不能直接把listen和me拼在一起。"
+      }
+    ]
+  },
+  {
+    "id": "proper-nouns",
+    "title": "人名地名与专名大写",
+    "category": "语法 · 专有名词",
+    "domain": "词类基础",
+    "prerequisites": [
+      "months-first-half",
+      "weekdays"
+    ],
+    "goal": "按给定语境书写专名，并区分句首普通名词的大写",
+    "explanation": "人名、城市名、语言名、月份和星期名称在常规书写中要注意大写，例如Amy、Shanghai、English、May和Monday。但句首普通名词也要大写，不能只看到首字母大写就断定它是专名。",
+    "example": "Amy lives in Shanghai. Books are useful.",
+    "exampleTranslation": "艾米住在上海。书很有用。",
+    "warning": "句首大写不等于专名；本课练常规书写，不把海报上的全大写排版一概判错。",
+    "practice": [
+      {
+        "prompt": "We live in ___. (上海)",
+        "translation": "我们住在上海。请选择常规专名书写。",
+        "choices": [
+          "Shanghai",
+          "shanghai",
+          "shangHai"
+        ],
+        "answer": 0,
+        "explanation": "城市名Shanghai在常规书写中首字母大写，其余字母不随意大写。",
+        "hint": "这是城市的名字，不是泛指某个城市的普通名词。"
+      },
+      {
+        "prompt": "I learn ___ at school. (英语)",
+        "translation": "我在学校学习英语。请选择常规语言名称书写。",
+        "choices": [
+          "english",
+          "English",
+          "EngLish"
+        ],
+        "answer": 1,
+        "explanation": "语言名称English首字母大写，不是随意把中间字母大写。",
+        "hint": "这里是在说一门语言的名称。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "The club meets on ___. (星期一)",
+        "translation": "社团在星期一集合。请选择常规星期名称书写。",
+        "choices": [
+          "monday",
+          "Monday",
+          "monDay"
+        ],
+        "answer": 1,
+        "explanation": "星期名称Monday首字母大写。",
+        "hint": "回忆星期名称在英语中的书写规则。"
+      },
+      {
+        "prompt": "Her name is ___. (艾米)",
+        "translation": "她的名字叫艾米。请选择常规人名书写。",
+        "choices": [
+          "amy",
+          "aMy",
+          "Amy"
+        ],
+        "answer": 2,
+        "explanation": "Amy是人名，常规书写时首字母大写。",
+        "hint": "空格填的是一个人的名字。"
+      },
+      {
+        "prompt": "May is a month. Which word is the name of a month?",
+        "translation": "May是一个月份名称。哪一个词是月份的专名？",
+        "choices": [
+          "May",
+          "month",
+          "a"
+        ],
+        "answer": 0,
+        "explanation": "May表示具体的五月，是月份名称；month泛指月份，不是专名。",
+        "hint": "区分具体的月份名称与泛指月份的普通名词。",
+        "wordMeanings": {
+          "may": "五月"
+        }
+      },
+      {
+        "prompt": "'Books' is at the start of 'Books are useful.' Which statement is correct?",
+        "translation": "Books位于“书很有用”这个句子的开头。哪项说法正确？",
+        "choices": [
+          "Books在这里是普通名词，句首大写",
+          "Books一定是人名",
+          "所有首字母大写词都是专名"
+        ],
+        "answer": 0,
+        "explanation": "Books在这里泛指书，大写是因为在句首，不能据此认为是专有名词。",
+        "hint": "先看这个词在句中表示一般事物，还是某个特定名字。"
+      }
+    ]
+  },
+  {
+    "id": "compound-words",
+    "title": "合成词：用词块帮助记忆",
+    "category": "语法 · 构词线索",
+    "domain": "构词与搭配",
+    "prerequisites": [
+      "sentence-roles"
+    ],
+    "goal": "借熟悉词块辨认已有常用合成词",
+    "explanation": "有些已有单词由两个词块组合，词块能帮助记忆，例如school和bag组成schoolbag，rain和coat组成raincoat。合成词可能连写、分写或带连字符，不能任意把两个词拼起来造词，也不能保证词义总是机械相加。",
+    "example": "I put my notebook in my schoolbag.",
+    "exampleTranslation": "我把笔记本放进书包。",
+    "warning": "本课只识别已有常用词；词块是记忆线索，不是任意拼词的规则。",
+    "practice": [
+      {
+        "prompt": "A bag for school is a ___.",
+        "translation": "上学用的书包用哪一个词表示？",
+        "choices": [
+          "schoolbag",
+          "classroom",
+          "raincoat"
+        ],
+        "answer": 0,
+        "explanation": "school和bag组合成已有的常用词schoolbag，表示书包。",
+        "hint": "先看用途school，再看物品bag。"
+      },
+      {
+        "prompt": "A coat for rain is a ___.",
+        "translation": "下雨时穿的雨衣用哪一个词表示？",
+        "choices": [
+          "notebook",
+          "raincoat",
+          "schoolbag"
+        ],
+        "answer": 1,
+        "explanation": "rain与coat组合的raincoat表示雨衣。",
+        "hint": "词块分别提示下雨和外套。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "A room for a class is a ___.",
+        "translation": "供一个班上课用的教室用哪一个词表示？",
+        "choices": [
+          "raincoat",
+          "weekend",
+          "classroom"
+        ],
+        "answer": 2,
+        "explanation": "class和room构成classroom，表示教室。",
+        "hint": "把班级与房间这两个词块联系起来。"
+      },
+      {
+        "prompt": "A book for notes is a ___.",
+        "translation": "用来记笔记的笔记本用哪一个词表示？",
+        "choices": [
+          "schoolbag",
+          "notebook",
+          "classroom"
+        ],
+        "answer": 1,
+        "explanation": "note与book构成notebook，表示笔记本。",
+        "hint": "先找笔记这个用途，再找本子这个物品。"
+      },
+      {
+        "prompt": "Combine foot and ball to name a sport: ___.",
+        "translation": "把foot和ball组合，选择表示足球这项运动的已有单词。",
+        "choices": [
+          "football",
+          "basketball",
+          "volleyball"
+        ],
+        "answer": 0,
+        "explanation": "foot和ball组合为football，表示本题所说的足球运动。",
+        "hint": "按题目给定的两个词块找已有单词。"
+      },
+      {
+        "prompt": "Which word combines play and ground?",
+        "translation": "哪个已有单词由play和ground两个词块组合？",
+        "choices": [
+          "player",
+          "playing",
+          "playground"
+        ],
+        "answer": 2,
+        "explanation": "playground由play和ground组合，表示操场或游乐场；player与playing不是这两个词块的组合。",
+        "hint": "两个词块都应在这个已有单词中保留。"
+      }
+    ]
+  },
+  {
+    "id": "declarative-negatives",
+    "title": "陈述句：不是与不做",
+    "category": "语法 · 基础否定陈述",
+    "domain": "句子基础",
+    "prerequisites": [
+      "be-verbs",
+      "present-simple"
+    ],
+    "goal": "区分be后的not与do、does not后的动词原形",
+    "explanation": "说“不是”或“不做”时，先看句子里的动词。含am、is、are的简单句，在be后面加not：They are not at home. 一般现在时的实义动词否定句，用do not或does not加动词原形：Tom does not like football. 第三人称单数用does not，后面的like不再加s。",
+    "example": "They are not at home. Tom does not like football.",
+    "exampleTranslation": "他们不在家。汤姆不喜欢足球。",
+    "warning": "本课只比较一般现在时的基础否定句；不要在be后再加do，也不要把do/does not推广到所有时态。",
+    "practice": [
+      {
+        "prompt": "They ___ at home.",
+        "translation": "他们不在家。",
+        "choices": [
+          "do not are",
+          "are not",
+          "not are"
+        ],
+        "answer": 1,
+        "explanation": "原句含are，在are后加not，不需要do。",
+        "hint": "先看表达“在家”的状态用哪个be动词，not放在be后。"
+      },
+      {
+        "prompt": "Tom ___ football.",
+        "translation": "汤姆不喜欢足球。",
+        "choices": [
+          "does not like",
+          "does not likes",
+          "is not like"
+        ],
+        "answer": 0,
+        "explanation": "like是实义动词，Tom是第三人称单数，用does not like。",
+        "hint": "这里不是“是”，而是“不喜欢”；does后面的动词要用原形。"
+      }
+    ],
+    "review": [
+      {
+        "prompt": "We ___ bikes.",
+        "translation": "我们没有自行车。",
+        "choices": [
+          "are not have",
+          "not have",
+          "do not have"
+        ],
+        "answer": 2,
+        "explanation": "这里have表示拥有，是实义动词。主语We使用do not have。",
+        "hint": "先看have在这里表示“有”；主语We的实义动词否定形式需要do。"
+      },
+      {
+        "prompt": "Amy ___ busy today.",
+        "translation": "艾米今天不忙。",
+        "choices": [
+          "does not is",
+          "is not",
+          "not is"
+        ],
+        "answer": 1,
+        "explanation": "busy说明状态，主语Amy使用is，在is后加not。",
+        "hint": "先把“艾米很忙”说成Amy is busy，再考虑not的位置。"
+      },
+      {
+        "prompt": "He ___ to school on Sundays.",
+        "translation": "他星期日不上学。",
+        "choices": [
+          "does not go",
+          "does not goes",
+          "is not go"
+        ],
+        "answer": 0,
+        "explanation": "go是实义动词，He的否定句用does not加原形go。",
+        "hint": "主语是He；加了does not之后，go还需要加s吗？"
+      },
+      {
+        "prompt": "The bag ___ heavy.",
+        "translation": "这个包不重。",
+        "choices": [
+          "does not be",
+          "not is",
+          "is not"
+        ],
+        "answer": 2,
+        "explanation": "heavy说明包的状态，单数主语使用is not。",
+        "hint": "这里说的是“包不重”的状态，不是在描述包做什么动作。"
+      }
+    ]
+  }
+]

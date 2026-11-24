@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "attempts": [
+    {
+      "id": "question-event",
+      "lessonId": "be-verbs",
+      "mode": "practice",
+      "at": "2026-11-20T00:00:00Z",
+      "correct": 1,
+      "total": 1,
+      "hinted": false,
+      "responses": [
+        [
+          0,
+          "q1-88293a0c4018d8d8",
+          0,
+          0,
+          null
+        ]
+      ]
+    }
+  ],
+  "progress": {
+    "be-verbs": {
+      "level": 1,
+      "due": "2026-11-21T00:00:00.000Z"
+    }
+  },
+  "questionVersions": {
+    "q1-cc980bbd4075f4e9": {
+      "lessonId": "be-verbs",
+      "lessonTitle": "am、is 与 are",
+      "question": {
+        "prompt": "I ___ a student.",
+        "choices": [
+          "am",
+          "is",
+          "are"
+        ],
+        "answer": 0,
+        "explanation": "主语 I 对应 am。",
+        "hint": "主语是 I。",
+        "translation": "我是一名学生。"
+      }
+    },
+    "q1-88293a0c4018d8d8": {
+      "lessonId": "be-verbs",
+      "lessonTitle": "am、is 与 are",
+      "question": {
+        "prompt": "I ___ a student.",
+        "choices": [
+          "am",
+          "is",
+          "are"
+        ],
+        "answer": 0,
+        "explanation": "主语 I 对应 am。（修订说明）",
+        "hint": "主语是 I。",
+        "translation": "我是一名学生。"
+      }
+    }
+  }
+}

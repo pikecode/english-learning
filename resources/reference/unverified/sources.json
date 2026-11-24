@@ -1,0 +1,20 @@
+[
+  {
+    "file": "2027-structure-repost.webp",
+    "url": "https://img.bim99.cn/img/1010/2026-09-24/1010_17902614545423.webp",
+    "originPage": "https://www.sjds.net/a/516104.html",
+    "retrievedAt": "2026-11-22",
+    "sha256": "bc13d28a83a8e9bfdaeb80764bf4ec1a64acede56bb049e9db49fe9b54431fe0",
+    "status": "third-party-repost-unverified",
+    "use": "reference-only-not-in-student-app"
+  },
+  {
+    "file": "2027-added-words-repost.webp",
+    "url": "https://img.bim99.cn/img/1010/2026-09-24/1010_17902615697293.webp",
+    "originPage": "https://www.sjds.net/a/516104.html",
+    "retrievedAt": "2026-11-22",
+    "sha256": "31faf383ab43d994c1f47315f6f321306e675c754eabf46e0df19b2fdf648310",
+    "status": "third-party-repost-unverified",
+    "use": "reference-only-not-in-student-app"
+  }
+]

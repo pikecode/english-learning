@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "origin": "original multimodal reading draft",
+  "reviewStatus": "teaching-review-pending",
+  "integrationStatus": "draft-not-student-course",
+  "id": "park-route-visit",
+  "title": "Plan Your Park Visit",
+  "titleTranslation": "规划公园参观",
+  "diagram": {
+    "kind": "walking-routes",
+    "notToScale": true,
+    "nodes": [
+      {"id": "gate", "label": "Gate", "x": 45, "y": 180},
+      {"id": "garden", "label": "Garden", "x": 45, "y": 40},
+      {"id": "museum", "label": "Museum", "x": 235, "y": 40},
+      {"id": "cafe", "label": "Cafe", "x": 235, "y": 180}
+    ],
+    "edges": [
+      {"id": "gate-garden", "from": "gate", "to": "garden", "minutes": 4},
+      {"id": "garden-museum", "from": "garden", "to": "museum", "minutes": 6},
+      {"id": "gate-cafe", "from": "gate", "to": "cafe", "minutes": 5},
+      {"id": "cafe-museum", "from": "cafe", "to": "museum", "minutes": 8}
+    ],
+    "closures": [{"edgeId": "garden-museum", "fromTime": "11:00"}]
+  },
+  "places": [
+    {"nodeId": "museum", "opens": "10:00", "closes": "16:00", "lastEntry": "15:30"},
+    {"nodeId": "cafe", "opens": "09:00", "closes": "17:00"},
+    {"nodeId": "garden", "opens": "08:00", "closes": "17:00"},
+    {"nodeId": "gate", "opens": "08:00", "closes": "18:00"}
+  ],
+  "questions": [
+    {
+      "id": "morning-route",
+      "skill": "integration",
+      "question": "You leave the Gate at 9:50. Which route gets you to the Museum at 10:00?",
+      "translation": "你九点五十分从入口出发，哪条路线能在十点到达博物馆？",
+      "choices": ["Gate to Garden to Museum.", "Gate to Cafe to Museum.", "Both routes take the same time."],
+      "choiceTranslations": ["入口—花园—博物馆。", "入口—咖啡馆—博物馆。", "两条路线所需时间相同。"],
+      "answer": 0,
+      "evidenceEdges": ["gate-garden", "garden-museum", "gate-cafe", "cafe-museum"],
+      "evidencePlaces": ["museum"],
+      "explanation": "花园路线4+6=10分钟，09:50出发可在10:00到达；咖啡馆路线5+8=13分钟，10:03到达。十点时博物馆开放，路段尚未关闭。"
+    },
+    {
+      "id": "after-closure",
+      "skill": "integration",
+      "question": "You leave the Gate at 11:10. How can you reach the Museum, and how long does it take?",
+      "translation": "你十一点十分从入口出发，怎样到博物馆，需要多久？",
+      "choices": ["Via the Garden, in 10 minutes.", "Via the Cafe, in 13 minutes.", "Via the Cafe, in 8 minutes."],
+      "choiceTranslations": ["经过花园，十分钟。", "经过咖啡馆，十三分钟。", "经过咖啡馆，八分钟。"],
+      "answer": 1,
+      "evidenceEdges": ["gate-cafe", "cafe-museum"],
+      "evidenceClosures": ["garden-museum"],
+      "explanation": "十一点十分花园至博物馆的路段已经关闭，应走咖啡馆路线，5+8=13分钟。八分钟只算了咖啡馆到博物馆的一段。"
+    },
+    {
+      "id": "last-entry",
+      "skill": "detail",
+      "question": "You arrive at the Museum at 15:40. Can you enter?",
+      "translation": "你十五点四十分到达博物馆，还能入场吗？",
+      "choices": ["Yes, because it closes at 16:00.", "No, because the last entry is at 15:30.", "No, because it closes at 15:00."],
+      "choiceTranslations": ["可以，因为十六点才闭馆。", "不可以，因为最后入场时间是十五点三十分。", "不可以，因为十五点闭馆。"],
+      "answer": 1,
+      "evidencePlaces": ["museum"],
+      "explanation": "十五点四十虽未到闭馆时间，但已晚于最后入场时间十五点三十，因此不能入场。"
+    }
+  ]
+}

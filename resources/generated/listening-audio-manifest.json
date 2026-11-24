@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "files": {
+    "listening-notices/library-visit.m4a": {
+      "fingerprint": "c0575a3269ef59c058e29065bacfb18528bbb52286666875b1941ce664c471f9",
+      "digest": "29129b867f70b3378c40e7f96fccf9accedd1f41de1d4591a4f4dbd8a6553bd4",
+      "text": "Hello, everyone. Our class will visit the town library on Friday. We will meet at the school gate at eight fifteen in the morning. Please bring a notebook. We will return to school before lunch. Tell your teacher today if you cannot join us.",
+      "seconds": 13.84,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "listening-notices/art-club-change.m4a": {
+      "fingerprint": "7b139479c58b097bc6f1530737e6199249e8761c8411ad5a141f2d0797fc7a4a",
+      "digest": "94a740782409dc53489e4ce408d623dbecc28609040fefb68a96d4cd5471698c",
+      "text": "Good morning. This is a message for the art club. Today's meeting will start at four thirty, not four o'clock. We will meet in the art room because the hall is busy. Please bring some paper. You do not need to bring paint. See you this afternoon.",
+      "seconds": 14.14,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "listening-notices/lost-wallet-office.m4a": {
+      "fingerprint": "0fc460ec039625d91ac75a1adee2110c5521679d668d91e885b67035275aa4eb",
+      "digest": "f61e5384bf5ec1e725a47a161fbbeb521baa2098f69806b37cad225286d2b37d",
+      "text": "Good afternoon. A blue wallet was found in the school hall, not in the library. It is now in the school office. If you think it is yours, please come before three forty-five this afternoon. Bring your student card so that a teacher can check your name. You do not need to bring money.",
+      "seconds": 15.8,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    },
+    "listening-notices/park-volunteers.m4a": {
+      "fingerprint": "a7552bdd1776f816ff83668e7f04eb9dce50efdea37643b0dbff2c515b415524",
+      "digest": "a1bb893947e084d8cf4f4b4a04dbb1e566cf347c512505e722c6dcc58e67dead",
+      "text": "Hello, volunteers. On Saturday, our group will help clean the park. Please meet at the north gate at nine twenty in the morning, not nine thirty. Wear comfortable shoes and bring a pair of gloves. We will give you bags, so you do not need to bring any. If it rains, we will work inside the hall instead.",
+      "seconds": 17.32,
+      "generator": "voicebox",
+      "voice": "af_heart"
+    }
+  }
+}

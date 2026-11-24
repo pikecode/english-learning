@@ -1,0 +1,55 @@
+{
+  "at": "2026-11-23T14:59:30.410Z",
+  "status": "pilot-not-teaching-approved",
+  "personality": false,
+  "voices": [
+    {
+      "generationId": "d7bb5484-705f-4368-9258-6567da5cf54a",
+      "engine": "kokoro",
+      "voice": "af_heart",
+      "text": "mother",
+      "textSha256": "cf0622ef2a661cd2f11b0b644e40e4e00eb962918424a8c8ba53842fdf290235",
+      "seconds": 0.62,
+      "sampleRate": 24000,
+      "sourceSha256": "f04cb7611e721bc10f7582ace5cab456c28cc95f2d63f1279cd7fbda89055ada",
+      "outputSha256": "c5756d8d2d4cc8bcd74a62a70a4c48c98327d0908fdcb2c5998da36acfcff993",
+      "output": "public/audio/voicebox-preview/heart-word.m4a"
+    },
+    {
+      "generationId": "fce08232-70af-408d-a54f-b6fb0e728491",
+      "engine": "kokoro",
+      "voice": "af_heart",
+      "text": "My mother is a teacher.",
+      "textSha256": "c5df970de4d42e93e4e6b3d32b7ebec5b0e1702825845ae5b4e11690da937a4f",
+      "seconds": 1.36,
+      "sampleRate": 24000,
+      "sourceSha256": "0b7ce2404d2f4b734ac59723f0fbc28e539fc0cccb64a23298c036ac18bee4d0",
+      "outputSha256": "559a211f66c989c779c3d3c26f2aa8ce9ea6d95631ca45ce4f33882018c5942c",
+      "output": "public/audio/voicebox-preview/heart-sentence.m4a"
+    },
+    {
+      "generationId": "105a03ce-4511-4ad6-a758-9998acf13364",
+      "engine": "qwen_custom_voice",
+      "voice": "Aiden",
+      "text": "mother",
+      "textSha256": "cf0622ef2a661cd2f11b0b644e40e4e00eb962918424a8c8ba53842fdf290235",
+      "seconds": 0.8,
+      "sampleRate": 24000,
+      "sourceSha256": "a7288480c85ef8227e36f24e8bac44e44010bf3516d69089d0916715724b3432",
+      "outputSha256": "401f39fa0673cb5746090bf464f65a8c6ec2eb47920f51af39888c97fa07371f",
+      "output": "public/audio/voicebox-preview/aiden-word.m4a"
+    },
+    {
+      "generationId": "eea09ee6-71d4-4131-841b-3d7c7973b433",
+      "engine": "qwen_custom_voice",
+      "voice": "Aiden",
+      "text": "My mother is a teacher.",
+      "textSha256": "c5df970de4d42e93e4e6b3d32b7ebec5b0e1702825845ae5b4e11690da937a4f",
+      "seconds": 1.28,
+      "sampleRate": 24000,
+      "sourceSha256": "dc5b298d9dbcb1071ab84bdb9bcbd3d68c0ae39c5f2c4121d8c80a40e28425ca",
+      "outputSha256": "141615ddbe31db7dbfd8491ebbd110402634b49eae9401b2a37f1b168d71c4a6",
+      "output": "public/audio/voicebox-preview/aiden-sentence.m4a"
+    }
+  ]
+}

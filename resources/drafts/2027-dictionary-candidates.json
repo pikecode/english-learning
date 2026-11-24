@@ -1,0 +1,3031 @@
+{
+  "version": 1,
+  "status": "authoring-candidates-not-student-content",
+  "scopeStatus": "target-year-scope-unverified",
+  "sourceIndex": "resources/drafts/2027-added-vocabulary-candidates.json",
+  "sourceIndexSha256": "d33fcae044a518d5436f0b4806c3d90ccd4c4ad90b782110624b7859c019916c",
+  "dictionary": {
+    "repository": "https://github.com/skywind3000/ECDICT",
+    "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+    "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+    "upstreamDeclaredLicense": "MIT",
+    "licenseFile": "resources/reference/ecdict/LICENSE"
+  },
+  "entryCount": 130,
+  "matchedEntryCount": 130,
+  "entriesWithChineseTranslation": 130,
+  "entriesWithPhonetic": 128,
+  "missingChineseTranslation": [],
+  "unmatchedHeadwords": [],
+  "notes": [
+    "Dictionary translations, phonetics and morphology require contextual and teaching review.",
+    "Upstream exam tags do not establish Shanghai target-year requirements.",
+    "Matching an entry is not a learning or mastery record."
+  ],
+  "entries": [
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c1-r1",
+      "headword": "admit",
+      "matches": [
+        {
+          "form": "admit",
+          "records": [
+            {
+              "word": "admit",
+              "phonetic": "әd'mit",
+              "translation": "vt. 承认, 接受, 允许进入, 容许\\nvi. 开向, 容许, 承认",
+              "definition": "v. declare to be true or admit the existence or reality or truth of\\nv. allow to enter; grant entry to\\nv. allow participation in or the right to be part of; permit to exercise the rights, functions, and responsibilities of\\nv. afford possibility",
+              "pos": "",
+              "exchange": "p:admitted/d:admitted/3:admits/i:admitting",
+              "tag": "gk cet4 ky toefl"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c1-r2",
+      "headword": "adventure",
+      "matches": [
+        {
+          "form": "adventure",
+          "records": [
+            {
+              "word": "adventure",
+              "phonetic": "әd'ventʃә",
+              "translation": "n. 冒险, 冒险经历\\nv. 冒险",
+              "definition": "n. a wild and exciting undertaking (not necessarily lawful)",
+              "pos": "",
+              "exchange": "s:adventures/i:adventuring/p:adventured/3:adventures/d:adventured",
+              "tag": "gk cet4 ky toefl"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c1-r3",
+      "headword": "ambition",
+      "matches": [
+        {
+          "form": "ambition",
+          "records": [
+            {
+              "word": "ambition",
+              "phonetic": "æm'biʃәn",
+              "translation": "n. 野心, 志向",
+              "definition": "n. a cherished desire\\nn. a strong drive for success\\nv. have as one's ambition",
+              "pos": "",
+              "exchange": "s:ambitions",
+              "tag": "gk cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c1-r4",
+      "headword": "amount",
+      "matches": [
+        {
+          "form": "amount",
+          "records": [
+            {
+              "word": "amount",
+              "phonetic": "ә'maunt",
+              "translation": "n. 总数, 总额\\nvi. 总计, 等同",
+              "definition": "n. the relative magnitude of something with reference to a criterion\\nv. be tantamount or equivalent to",
+              "pos": "",
+              "exchange": "s:amounts/p:amounted/3:amounts/i:amounting/d:amounted",
+              "tag": "gk cet4 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c1-r5",
+      "headword": "apologize",
+      "matches": [
+        {
+          "form": "apologize",
+          "records": [
+            {
+              "word": "apologize",
+              "phonetic": "ә'pɒlәdʒaiz",
+              "translation": "vi. 道歉, 辩解",
+              "definition": "v. acknowledge faults or shortcomings or failing\\nv. defend, explain, clear away, or make excuses for by reasoning",
+              "pos": "",
+              "exchange": "p:apologized/i:apologizing/3:apologizes/d:apologized",
+              "tag": "gk cet4 toefl gre"
+            }
+          ]
+        },
+        {
+          "form": "apologise",
+          "records": [
+            {
+              "word": "apologise",
+              "phonetic": "ә'pɔlәdʒaiz",
+              "translation": "vi. 道歉（等于apologize）",
+              "definition": "v defend, explain, clear away, or make excuses for by reasoning\\nv acknowledge faults or shortcomings or failing",
+              "pos": "",
+              "exchange": "p:apologised/i:apologising/d:apologised/3:apologises",
+              "tag": "ky"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c1-r6",
+      "headword": "assistant",
+      "matches": [
+        {
+          "form": "assistant",
+          "records": [
+            {
+              "word": "assistant",
+              "phonetic": "ә'sistәnt",
+              "translation": "n. 助手, 助理, 助教\\na. 有帮助的, 辅助的, 助理的",
+              "definition": "n. a person who contributes to the fulfillment of a need or furtherance of an effort or purpose",
+              "pos": "",
+              "exchange": "s:assistants",
+              "tag": "gk cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c1-r7",
+      "headword": "attitude",
+      "matches": [
+        {
+          "form": "attitude",
+          "records": [
+            {
+              "word": "attitude",
+              "phonetic": "'ætitju:d",
+              "translation": "n. 态度, 看法, 姿势\\n[医] 体态, 姿势, 态度",
+              "definition": "n. a complex mental state involving beliefs and feelings and values and dispositions to act in certain ways\\nn. a theatrical pose created for effect\\nn. position of aircraft or spacecraft relative to a frame of reference (the horizon or direction of motion)",
+              "pos": "",
+              "exchange": "s:attitudes",
+              "tag": "gk cet4 ky"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c1-r8",
+      "headword": "attract",
+      "matches": [
+        {
+          "form": "attract",
+          "records": [
+            {
+              "word": "attract",
+              "phonetic": "ә'trækt",
+              "translation": "vt. 吸引, 诱惑\\nvi. 有吸引力",
+              "definition": "v. direct toward itself or oneself by means of some psychological power or physical attributes\\nv. be attractive to\\nv. exert a force on (a body) causing it to approach or prevent it from moving away",
+              "pos": "",
+              "exchange": "d:attracted/p:attracted/3:attracts/i:attracting",
+              "tag": "gk cet4 ky toefl"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c1-r9",
+      "headword": "audience",
+      "matches": [
+        {
+          "form": "audience",
+          "records": [
+            {
+              "word": "audience",
+              "phonetic": "'ɒ:diәns",
+              "translation": "n. 听众, 观众, 读者\\n[法] 听讼, 观众, 听众",
+              "definition": "n. a gathering of spectators or listeners at a (usually public) performance\\nn. the part of the general public interested in a source of information or entertainment",
+              "pos": "",
+              "exchange": "s:audiences",
+              "tag": "gk cet4 cet6 ky toefl ielts gre"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c1-r10",
+      "headword": "author",
+      "matches": [
+        {
+          "form": "author",
+          "records": [
+            {
+              "word": "author",
+              "phonetic": "'ɒ:θә",
+              "translation": "n. 作家, 作家的著作, 创始人\\n[法] 作者, 著作人, 本人",
+              "definition": "v. be the author of",
+              "pos": "",
+              "exchange": "s:authors/i:authoring/p:authored/3:authors/d:authored",
+              "tag": "gk cet4 cet6 ky ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c1-r11",
+      "headword": "battery",
+      "matches": [
+        {
+          "form": "battery",
+          "records": [
+            {
+              "word": "battery",
+              "phonetic": "'bætәri",
+              "translation": "n. 电池, 殴打\\n[化] 蓄电池",
+              "definition": "n. group of guns or missile launchers operated together at one place\\nn. a device that produces electricity; may have several primary or secondary cells arranged in parallel or series\\nn. a collection of related things intended for use together\\nn. a unit composed of the pitcher and catcher",
+              "pos": "",
+              "exchange": "s:batteries",
+              "tag": "gk cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c1-r12",
+      "headword": "beyond",
+      "matches": [
+        {
+          "form": "beyond",
+          "records": [
+            {
+              "word": "beyond",
+              "phonetic": "bi'jɒnd",
+              "translation": "prep. 超过, 在那一边, 迟于\\nadv. 在远处\\nn. 更远处",
+              "definition": "r. farther along in space or time or degree\\nr. on the farther side from the observer\\nr. in addition",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk cet4 ky"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": false,
+      "sourceEntryId": "repost-2027-c1-r13",
+      "headword": "blog",
+      "matches": [
+        {
+          "form": "blog",
+          "records": [
+            {
+              "word": "blog",
+              "phonetic": "",
+              "translation": "n. 博客；部落格；网络日志",
+              "definition": "v. read, write, or edit a shared on-line journal",
+              "pos": "",
+              "exchange": "i:blogging/p:blogged/3:blogs/d:blogged/s:blogs",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c1-r14",
+      "headword": "bone",
+      "matches": [
+        {
+          "form": "bone",
+          "records": [
+            {
+              "word": "bone",
+              "phonetic": "bәun",
+              "translation": "n. 骨头, 骨, 骨制品\\nvt. 剔骨\\nvi. 专心致志",
+              "definition": "n. rigid connective tissue that makes up the skeleton of vertebrates\\nn. the porous calcified substance from which bones are made\\nn. a shade of white the color of bleached bones\\nv. remove the bones from",
+              "pos": "",
+              "exchange": "s:bones/i:boning/p:boned/3:bones/d:boned",
+              "tag": "gk cet4 ky"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c1-r15",
+      "headword": "branch",
+      "matches": [
+        {
+          "form": "branch",
+          "records": [
+            {
+              "word": "branch",
+              "phonetic": "bræntʃ",
+              "translation": "n. 树枝, 支店, 支流, 分部\\nvi. 分支, 出枝\\nvt. 分割, 用枝状叶脉刺绣花纹装饰\\n[计] 分支, 目录分支",
+              "definition": "n. a division of some larger or more complex organization\\nn. a division of a stem, or secondary stem arising from the main stem of a plant\\nn. a part of a forked or branching shape\\nn. a stream or river connected to a larger one",
+              "pos": "",
+              "exchange": "s:branches/i:branching/p:branched/3:branches/d:branched",
+              "tag": "gk cet4 ky ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c1-r16",
+      "headword": "breathe",
+      "matches": [
+        {
+          "form": "breathe",
+          "records": [
+            {
+              "word": "breathe",
+              "phonetic": "bri:ð",
+              "translation": "vi. 呼吸, 生存, 低语\\nvt. 呼吸, 使喘息, 发散, 低声说",
+              "definition": "v. draw air into, and expel out of, the lungs\\nv. be alive\\nv. impart as if by breathing\\nv. allow the passage of air through",
+              "pos": "",
+              "exchange": "i:breathing/p:breathed/3:breathes/d:breathed",
+              "tag": "zk gk cet4 ky toefl"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c1-r17",
+      "headword": "career",
+      "matches": [
+        {
+          "form": "career",
+          "records": [
+            {
+              "word": "career",
+              "phonetic": "kә'riә",
+              "translation": "n. 事业, 生涯, 成功\\n[法] 职业, 专业, 履历",
+              "definition": "n. the particular occupation for which you are trained\\nn. the general progression of your working or professional life\\nv. move headlong at high speed",
+              "pos": "",
+              "exchange": "s:careers/p:careered/i:careering/3:careers/d:careered",
+              "tag": "cet4 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c1-r18",
+      "headword": "chapter",
+      "matches": [
+        {
+          "form": "chapter",
+          "records": [
+            {
+              "word": "chapter",
+              "phonetic": "'tʃæptә",
+              "translation": "n. 章, 篇, 重要章节\\n[计] 章; 段",
+              "definition": "n. a subdivision of a written work; usually numbered and titled\\nn. any distinct period in history or in a person's life\\nn. a local branch of some fraternity or association\\nn. an ecclesiastical assembly of the monks in a monastery or even of the canons of a church",
+              "pos": "",
+              "exchange": "s:chapters",
+              "tag": "gk cet4 cet6 ky ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c1-r19",
+      "headword": "charge",
+      "matches": [
+        {
+          "form": "charge",
+          "records": [
+            {
+              "word": "charge",
+              "phonetic": "tʃɑ:dʒ",
+              "translation": "n. 指控, 费用, 冲锋, 电荷, 炸药, 主管, 被托管人, 命令\\nvt. 控诉, 加罪于, 使充满, 使充电, 使承担\\nvi. 冲锋, 要价, 收费",
+              "definition": "n. an impetuous rush toward someone or something\\nn. (criminal law) a pleading describing some wrong or offense\\nn. the price charged for some article or service\\nn. the quantity of unbalanced electricity in a body (either positive or negative) and construed as an excess or deficiency of electrons",
+              "pos": "",
+              "exchange": "s:charges/d:charged/p:charged/i:charging/3:charges",
+              "tag": "gk cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c1-r20",
+      "headword": "comment",
+      "matches": [
+        {
+          "form": "comment",
+          "records": [
+            {
+              "word": "comment",
+              "phonetic": "'kɒment",
+              "translation": "n. 注解, 批评, 评论, 备注\\nvi. 评论, 注解\\n[计] 备注",
+              "definition": "n. a written explanation or criticism or illustration that is added to a book or other textual material\\nv. make or write a comment on\\nv. explain or interpret something",
+              "pos": "",
+              "exchange": "s:comments/p:commented/i:commenting/d:commented/3:comments",
+              "tag": "gk cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c1-r21",
+      "headword": "complain",
+      "matches": [
+        {
+          "form": "complain",
+          "records": [
+            {
+              "word": "complain",
+              "phonetic": "kәm'plein",
+              "translation": "v. 抱怨, 抗议, 控诉",
+              "definition": "v. express complaints, discontent, displeasure, or unhappiness\\nv. make a formal accusation; bring a formal charge",
+              "pos": "",
+              "exchange": "p:complained/i:complaining/d:complained/3:complains",
+              "tag": "cet4 cet6 ky toefl"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c1-r22",
+      "headword": "conclude",
+      "matches": [
+        {
+          "form": "conclude",
+          "records": [
+            {
+              "word": "conclude",
+              "phonetic": "kәn'klu:d",
+              "translation": "vt. 结束, 作结论, 推断\\nvi. 结束, 推断",
+              "definition": "v. bring to a close\\nv. reach a conclusion after a discussion or deliberation\\nv. come to a close\\nv. reach agreement on",
+              "pos": "",
+              "exchange": "p:concluded/d:concluded/3:concludes/i:concluding",
+              "tag": "gk cet4 cet6 ky toefl"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c1-r23",
+      "headword": "contain",
+      "matches": [
+        {
+          "form": "contain",
+          "records": [
+            {
+              "word": "contain",
+              "phonetic": "kәn'tein",
+              "translation": "vt. 包含, 容纳, 控制\\nvi. 自制",
+              "definition": "v. be divisible by\\nv. be capable of holding or containing",
+              "pos": "",
+              "exchange": "3:contains/i:containing/p:contained/d:contained",
+              "tag": "gk cet4 cet6 ky toefl gre"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c1-r24",
+      "headword": "costume",
+      "matches": [
+        {
+          "form": "costume",
+          "records": [
+            {
+              "word": "costume",
+              "phonetic": "'kɒstju:m",
+              "translation": "n. 装束, 服装",
+              "definition": "n. the attire worn in a play or at a fancy dress ball\\nn. unusual or period attire not characteristic of or appropriate to the time and place\\nn. the prevalent fashion of dress (including accessories and hair style as well as garments)\\nn. the attire characteristic of a country or a time or a social class",
+              "pos": "",
+              "exchange": "s:costumes/p:costumed/d:costumed/i:costuming/3:costumes",
+              "tag": "cet6 ky toefl ielts gre"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c1-r25",
+      "headword": "court",
+      "matches": [
+        {
+          "form": "court",
+          "records": [
+            {
+              "word": "court",
+              "phonetic": "kɒ:t",
+              "translation": "n. 法院, 庭院, 奉承\\nvt. 献殷勤, 追求, 招致\\nvi. 求爱",
+              "definition": "n. an assembly (including one or more judges) to conduct judicial business\\nn. a room in which a lawcourt sits\\nn. the sovereign and his advisers who are the governing power of a state\\nn. a specially marked horizontal area within which a game is played",
+              "pos": "",
+              "exchange": "s:courts/i:courting/p:courted/d:courted/3:courts",
+              "tag": "gk cet4 cet6 ky toefl gre"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c1-r26",
+      "headword": "crash",
+      "matches": [
+        {
+          "form": "crash",
+          "records": [
+            {
+              "word": "crash",
+              "phonetic": "kræʃ",
+              "translation": "n. 哗啦声, 猛撞, 崩溃, 粗布\\nv. 撞碎, 破碎, (使)...坠毁\\na. 速成的\\n[计] 崩溃",
+              "definition": "n. a serious accident (usually involving one or more vehicles)\\nn. a sudden large decline of business or the prices of stocks (especially one that causes additional failures)\\nn. the act of colliding with something\\nn. (computer science) an event that causes a computer system to become inoperative",
+              "pos": "",
+              "exchange": "p:crashed/i:crashing/d:crashed/s:crashes/3:crashes",
+              "tag": "gk cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c1-r27",
+      "headword": "crowd",
+      "matches": [
+        {
+          "form": "crowd",
+          "records": [
+            {
+              "word": "crowd",
+              "phonetic": "kraud",
+              "translation": "n. 群众, 一伙人\\nvt. 拥挤, 挤满, 挤进",
+              "definition": "n. a large number of things or people considered together\\nn. an informal body of friends\\nv. fill or occupy to the point of overflowing\\nv. to gather together in large numbers",
+              "pos": "",
+              "exchange": "s:crowds/p:crowded/d:crowded/i:crowding/3:crowds",
+              "tag": "gk cet4 cet6 ky toefl"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c1-r28",
+      "headword": "cure",
+      "matches": [
+        {
+          "form": "cure",
+          "records": [
+            {
+              "word": "cure",
+              "phonetic": "kjuә",
+              "translation": "n. 治疗, 治愈, 治疗法\\nvt. 治疗, 治愈, 改正, 腌制, 加工处理, 使硫化\\nvi. 受治疗, 被加工处理, 被硫化",
+              "definition": "v. prepare by drying, salting, or chemical processing in order to preserve\\nv. make (substances) hard and improve their usability\\nv. be or become preserved",
+              "pos": "",
+              "exchange": "d:cured/s:cures/i:curing/p:cured/3:cures",
+              "tag": "gk cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c1-r29",
+      "headword": "custom",
+      "matches": [
+        {
+          "form": "custom",
+          "records": [
+            {
+              "word": "custom",
+              "phonetic": "'kʌstәm",
+              "translation": "n. 习惯, 风俗, 海关, 自定义\\na. 定制的\\n[计] 定制; 自定义",
+              "definition": "n. accepted or habitual practice\\nn. a specific practice of long standing\\nn. habitual patronage",
+              "pos": "",
+              "exchange": "s:customs",
+              "tag": "gk cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c1-r30",
+      "headword": "damage",
+      "matches": [
+        {
+          "form": "damage",
+          "records": [
+            {
+              "word": "damage",
+              "phonetic": "'dæmidʒ",
+              "translation": "n. 损害, 伤害\\nv. 损害",
+              "definition": "n. the occurrence of a change for the worse\\nn. loss of military equipment\\nn. the act of damaging something or someone\\nv. inflict damage upon",
+              "pos": "",
+              "exchange": "s:damages/d:damaged/i:damaging/p:damaged/3:damages",
+              "tag": "gk cet4 cet6 ky ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c2-r1",
+      "headword": "decorate",
+      "matches": [
+        {
+          "form": "decorate",
+          "records": [
+            {
+              "word": "decorate",
+              "phonetic": "'dekәreit",
+              "translation": "v. 装饰",
+              "definition": "v. make more attractive by adding ornament, colour, etc.\\nv. award a mark of honor, such as a medal, to",
+              "pos": "",
+              "exchange": "d:decorated/p:decorated/i:decorating/3:decorates",
+              "tag": "gk cet4 cet6 ky toefl ielts gre"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c2-r2",
+      "headword": "delay",
+      "matches": [
+        {
+          "form": "delay",
+          "records": [
+            {
+              "word": "delay",
+              "phonetic": "di'lei",
+              "translation": "n. 耽搁, 迟滞\\nv. 耽搁, 延迟\\n[计] 延迟, 延时",
+              "definition": "n. time during which some action is awaited\\nn. the act of delaying; inactivity resulting in something being put off until a later time\\nv. cause to be slowed down or delayed\\nv. act later than planned, scheduled, or required",
+              "pos": "",
+              "exchange": "d:delayed/s:delays/p:delayed/i:delaying/3:delays",
+              "tag": "gk cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c2-r3",
+      "headword": "deliver",
+      "matches": [
+        {
+          "form": "deliver",
+          "records": [
+            {
+              "word": "deliver",
+              "phonetic": "di'livә",
+              "translation": "vt. 递送, 陈述, 释放, 发表, 引渡, 投递, 交付\\n[经] 交运",
+              "definition": "v. deliver (a speech, oration, or idea)\\nv. bring to a destination, make a delivery\\nv. utter (an exclamation, noise, etc.)\\nv. save from sins",
+              "pos": "",
+              "exchange": "d:delivered/i:delivering/p:delivered/3:delivers",
+              "tag": "gk cet4 ky ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c2-r4",
+      "headword": "destroy",
+      "matches": [
+        {
+          "form": "destroy",
+          "records": [
+            {
+              "word": "destroy",
+              "phonetic": "di'strɒi",
+              "translation": "vt. 破坏, 毁坏, 消灭",
+              "definition": "v. do away with, cause the destruction or undoing of\\nv. destroy completely; damage irreparably\\nv. put (an animal) to death",
+              "pos": "",
+              "exchange": "d:destroyed/i:destroying/p:destroyed/3:destroys",
+              "tag": "gk cet4 cet6 ky"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c2-r5",
+      "headword": "device",
+      "matches": [
+        {
+          "form": "device",
+          "records": [
+            {
+              "word": "device",
+              "phonetic": "di'vais",
+              "translation": "n. 装置, 设计, 策略, 发明物, 设备\\n[计] 设备; DOS内部命令:该命令要求DOS安装一个设备驱动程序",
+              "definition": "n. an instrumentality invented for a particular purpose\\nn. something in an artistic work designed to achieve a particular effect\\nn. any clever maneuver\\nn. any ornamental pattern or design (as in embroidery)",
+              "pos": "",
+              "exchange": "s:devices",
+              "tag": "cet4 cet6 ky toefl"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c2-r6",
+      "headword": "display",
+      "matches": [
+        {
+          "form": "display",
+          "records": [
+            {
+              "word": "display",
+              "phonetic": "dis'plei",
+              "translation": "n. 显示, 陈列, 炫耀, 显示器\\nvt. 陈列, 显示, 表现, 夸示\\n[计] 显示器; 显示",
+              "definition": "n. something intended to communicate a particular impression\\nn. something shown to the public\\nn. a visual representation of something\\nn. behavior that makes your feelings public",
+              "pos": "",
+              "exchange": "d:displayed/s:displays/i:displaying/3:displays/p:displayed",
+              "tag": "cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c2-r7",
+      "headword": "distance",
+      "matches": [
+        {
+          "form": "distance",
+          "records": [
+            {
+              "word": "distance",
+              "phonetic": "'distәns",
+              "translation": "n. 距离, 远方, 遥远\\n[计] 位距",
+              "definition": "n. the property created by the space between two objects or points\\nn. a distant region\\nn. size of the gap between two places\\nn. indifference by personal withdrawal",
+              "pos": "",
+              "exchange": "s:distances/i:distancing/d:distanced/p:distanced/3:distances",
+              "tag": "gk cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": false,
+      "sourceEntryId": "repost-2027-c2-r8",
+      "headword": "due to",
+      "matches": [
+        {
+          "form": "due to",
+          "records": [
+            {
+              "word": "due to",
+              "phonetic": "",
+              "translation": "由于, 应归于",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c2-r9",
+      "headword": "dynasty",
+      "matches": [
+        {
+          "form": "dynasty",
+          "records": [
+            {
+              "word": "dynasty",
+              "phonetic": "'dainæsti",
+              "translation": "n. 朝代, 王朝",
+              "definition": "n. a sequence of powerful leaders in the same family",
+              "pos": "",
+              "exchange": "s:dynasties",
+              "tag": "gk ky"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c2-r10",
+      "headword": "earn",
+      "matches": [
+        {
+          "form": "earn",
+          "records": [
+            {
+              "word": "earn",
+              "phonetic": "ә:n",
+              "translation": "vt. 赚得, 获得, 博得\\n[计] 欧州科学研究网",
+              "definition": "v. acquire or deserve by one's efforts or actions",
+              "pos": "",
+              "exchange": "i:earning/d:earned/p:earned/3:earns",
+              "tag": "gk cet4 ky"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c2-r11",
+      "headword": "economy",
+      "matches": [
+        {
+          "form": "economy",
+          "records": [
+            {
+              "word": "economy",
+              "phonetic": "i'kɒnәmi",
+              "translation": "n. 经济, 理财, 节约\\n[医] 经济, 整体",
+              "definition": "n. the system of production and distribution and consumption\\nn. the efficient use of resources\\nn. frugality in the expenditure of money or resources\\nn. an act of economizing; reduction in cost",
+              "pos": "",
+              "exchange": "s:economies",
+              "tag": "cet4 cet6 ky ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c2-r12",
+      "headword": "elevator",
+      "matches": [
+        {
+          "form": "elevator",
+          "records": [
+            {
+              "word": "elevator",
+              "phonetic": "'eliveitә",
+              "translation": "n. 电梯, 升降机\\n[化] 提升机",
+              "definition": "n. lifting device consisting of a platform or cage that is raised and lowered mechanically in a vertical shaft in order to move people from one floor to another in a building\\nn. the airfoil on the tailplane of an aircraft that makes it ascend or descend",
+              "pos": "",
+              "exchange": "s:elevators",
+              "tag": "cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c2-r13",
+      "headword": "emotion",
+      "matches": [
+        {
+          "form": "emotion",
+          "records": [
+            {
+              "word": "emotion",
+              "phonetic": "i'mәuʃәn",
+              "translation": "n. 情绪, 激动, 强烈的情感\\n[医] 情绪, 情感",
+              "definition": "n. any strong feeling",
+              "pos": "",
+              "exchange": "s:emotions",
+              "tag": "cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c2-r14",
+      "headword": "equipment",
+      "matches": [
+        {
+          "form": "equipment",
+          "records": [
+            {
+              "word": "equipment",
+              "phonetic": "i'kwipmәnt",
+              "translation": "n. 装备, 设备, 才能\\n[化] 设备; 装备; 装置",
+              "definition": "n. an instrumentality needed for an undertaking or to perform a service",
+              "pos": "",
+              "exchange": "s:equipments",
+              "tag": "gk cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c2-r15",
+      "headword": "essential",
+      "matches": [
+        {
+          "form": "essential",
+          "records": [
+            {
+              "word": "essential",
+              "phonetic": "i'senʃәl",
+              "translation": "n. 要素, 要点, 本质\\na. 必要的, 重要的, 本质的\\n[计] 本质冒险",
+              "definition": "s. absolutely necessary; vitally necessary\\na. basic and fundamental\\na. being or relating to or containing the essence of a plant etc",
+              "pos": "",
+              "exchange": "s:essentials",
+              "tag": "cet4 cet6 ky toefl ielts gre"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c2-r16",
+      "headword": "eve",
+      "matches": [
+        {
+          "form": "eve",
+          "records": [
+            {
+              "word": "eve",
+              "phonetic": "i:v",
+              "translation": "n. 前夕, 前夜",
+              "definition": "n. (Old Testament) Adam's wife in Judeo-Christian mythology: the first woman and mother of the human race; God created Eve from Adam's rib and placed Adam and Eve in the Garden of Eden\\nn. the day before\\nn. the period immediately before something",
+              "pos": "",
+              "exchange": "s:eves",
+              "tag": "cet4 ky"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c2-r17",
+      "headword": "exchange",
+      "matches": [
+        {
+          "form": "exchange",
+          "records": [
+            {
+              "word": "exchange",
+              "phonetic": "iks'tʃeindʒ",
+              "translation": "n. 交换, (电话)交换局, 交换机, 汇兑, 交易所\\nv. 交换, 交易, 兑换\\n[计] 交换; 电话局",
+              "definition": "n. chemical process in which one atom or ion or group changes places with another\\nn. a mutual expression of views (especially an unpleasant one)\\nn. the act of changing one thing for another thing\\nn. the act of giving something in return for something received",
+              "pos": "",
+              "exchange": "s:exchanges/d:exchanged/p:exchanged/i:exchanging/3:exchanges",
+              "tag": "gk cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c2-r18",
+      "headword": "exhibition",
+      "matches": [
+        {
+          "form": "exhibition",
+          "records": [
+            {
+              "word": "exhibition",
+              "phonetic": ".eksi'biʃәn",
+              "translation": "n. 表现, 展览会, 展览品\\n[医] 投药, 展览, 展出",
+              "definition": "n. the act of exhibiting\\nn. a collection of things (goods or works of art etc.) for public display",
+              "pos": "",
+              "exchange": "s:exhibitions",
+              "tag": "gk cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c2-r19",
+      "headword": "exist",
+      "matches": [
+        {
+          "form": "exist",
+          "records": [
+            {
+              "word": "exist",
+              "phonetic": "ig'zist",
+              "translation": "vi. 存在, 生存, 发生",
+              "definition": "v. have an existence, be extant\\nv. support oneself",
+              "pos": "",
+              "exchange": "3:exists/p:existed/d:existed/i:existing",
+              "tag": "gk cet4 cet6 ky toefl"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c2-r20",
+      "headword": "experiment",
+      "matches": [
+        {
+          "form": "experiment",
+          "records": [
+            {
+              "word": "experiment",
+              "phonetic": "ik'sperimәnt",
+              "translation": "n. 实验, 试验, 实验仪器\\nvi. 实验, 尝试",
+              "definition": "n. the act of conducting a controlled test or investigation\\nn. the testing of an idea\\nn. a venture at something new or different\\nv. to conduct a test or investigation",
+              "pos": "",
+              "exchange": "s:experiments/i:experimenting/d:experimented/p:experimented/3:experiments",
+              "tag": "zk gk cet4 cet6 ky ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c2-r21",
+      "headword": "extra",
+      "matches": [
+        {
+          "form": "extra",
+          "records": [
+            {
+              "word": "extra",
+              "phonetic": "'ekstrә",
+              "translation": "n. 额外的事物, 另外的收费\\na. 额外的, 特别的\\nadv. 额外地, 特别地, 非常地",
+              "definition": "n. an additional edition of a newspaper (usually to report a crisis)\\nn. something additional of the same kind\\ns. added to a regular schedule\\ns. further or added",
+              "pos": "",
+              "exchange": "s:extras",
+              "tag": "gk cet4 cet6 ky ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c2-r22",
+      "headword": "extremely",
+      "matches": [
+        {
+          "form": "extremely",
+          "records": [
+            {
+              "word": "extremely",
+              "phonetic": "ik'stri:mli",
+              "translation": "adv. 极端地, 非常地",
+              "definition": "r. to an extreme degree",
+              "pos": "",
+              "exchange": "",
+              "tag": "gk cet4 cet6"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c2-r23",
+      "headword": "feature",
+      "matches": [
+        {
+          "form": "feature",
+          "records": [
+            {
+              "word": "feature",
+              "phonetic": "'fi:tʃә",
+              "translation": "n. 面孔的一部分(如眼、口等), 特征, 容貌, 特色, 特写\\nvt. 是...的特色, 特写, 放映\\nvi. 起重要作用\\n[计] 特性",
+              "definition": "n. a prominent attribute or aspect of something\\nn. the characteristic parts of a person's face: eyes and nose and mouth and chin\\nn. the principal (full-length) film in a program at a movie theater\\nn. a special or prominent article in a newspaper or magazine",
+              "pos": "",
+              "exchange": "s:features/i:featuring/3:features/d:featured/p:featured",
+              "tag": "cet4 cet6 ky ielts gre"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c2-r24",
+      "headword": "female",
+      "matches": [
+        {
+          "form": "female",
+          "records": [
+            {
+              "word": "female",
+              "phonetic": "'fi:meil",
+              "translation": "n. 女性, 女人, 雌性动物\\na. 女性的, 女子的",
+              "definition": "n. an animal that produces gametes (ova) that can be fertilized by male gametes (spermatozoa)\\nn. a person who belongs to the sex that can have babies\\na. being the sex (of plant or animal) that produces fertilizable gametes (ova) from which offspring develop\\ns. characteristic of or peculiar to a woman",
+              "pos": "",
+              "exchange": "s:females",
+              "tag": "gk cet4 cet6 ky ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c2-r25",
+      "headword": "figure",
+      "matches": [
+        {
+          "form": "figure",
+          "records": [
+            {
+              "word": "figure",
+              "phonetic": "'figә",
+              "translation": "n. 数字, 价格, 图形, 形状\\nvt. 描绘, 表示, 演算, 认为\\nvi. 计算, 出现, 估计",
+              "definition": "n. a diagram or picture illustrating textual material\\nn. a model of a bodily form (especially of a person)\\nn. a combination of points and lines and planes that form a visible palpable shape\\nn. an amount of money expressed numerically",
+              "pos": "",
+              "exchange": "s:figures/p:figured/d:figured/3:figures/i:figuring",
+              "tag": "gk cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c2-r26",
+      "headword": "flight",
+      "matches": [
+        {
+          "form": "flight",
+          "records": [
+            {
+              "word": "flight",
+              "phonetic": "flait",
+              "translation": "n. 飞行, 射程, 逃走, 飞跃, 飞机航程, 班机, 迁徙, 飞逝\\nvi. 迁徙\\nvt. 射击(飞禽), 为(箭)装上羽毛, 使惊飞",
+              "definition": "n. a formation of aircraft in flight\\nn. an instance of traveling by air\\nn. a stairway (set of steps) between one floor or landing and the next\\nn. an air force unit smaller than a squadron",
+              "pos": "",
+              "exchange": "s:flights/i:flighting/p:flighted/3:flights/d:flighted",
+              "tag": "gk ielts gre"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c2-r27",
+      "headword": "frightened",
+      "matches": [
+        {
+          "form": "frightened",
+          "records": [
+            {
+              "word": "frightened",
+              "phonetic": "'frait(ә)nd",
+              "translation": "a. 受惊吓的, 受惊的, (非正式)害怕...的",
+              "definition": "s. made afraid",
+              "pos": "",
+              "exchange": "d:frightened/0:frightened/1:dp/p:frightened",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c2-r28",
+      "headword": "gain",
+      "matches": [
+        {
+          "form": "gain",
+          "records": [
+            {
+              "word": "gain",
+              "phonetic": "gein",
+              "translation": "n. 增益, 获得, 利润, 收获, 增加\\nvt. 得到, 增进, 赚到\\nvi. 获利, 增加\\n[计] 增益",
+              "definition": "n. the amount by which the revenue of a business exceeds its cost of operating\\nv. obtain advantages, such as points, etc.\\nv. increase or develop\\nv. earn on some commercial or business transaction; earn as salary or wages",
+              "pos": "",
+              "exchange": "d:gained/s:gains/p:gained/i:gaining/3:gains",
+              "tag": "gk cet4 cet6 ky"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c2-r29",
+      "headword": "gap",
+      "matches": [
+        {
+          "form": "gap",
+          "records": [
+            {
+              "word": "gap",
+              "phonetic": "gæp",
+              "translation": "n. 缝隙, 缺口, 间断, 间距, 通用汇编程序\\nvt. 打开缺口, 造成缝隙\\nvi. 豁开\\n[计] 通用汇编程序, 图形应用程序, 间距",
+              "definition": "n. a conspicuous disparity or difference as between two figures\\nn. a narrow opening\\nn. a difference (especially an unfortunate difference) between two opinions or two views or two situations\\nv. make an opening or gap in",
+              "pos": "",
+              "exchange": "s:gaps/i:gapping/p:gapped/3:gaps/d:gapped",
+              "tag": "cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c2-r30",
+      "headword": "generation",
+      "matches": [
+        {
+          "form": "generation",
+          "records": [
+            {
+              "word": "generation",
+              "phonetic": ".dʒenә'reiʃәn",
+              "translation": "n. 一代, 一世, 产生\\n[医] 生殖, 世代",
+              "definition": "n. group of genetically related organisms constituting a single step in the line of descent\\nn. the normal time between successive generations\\nn. a stage of technological development or innovation\\nn. the production of heat or electricity",
+              "pos": "",
+              "exchange": "s:generations",
+              "tag": "gk cet4 cet6 ky gre"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c3-r1",
+      "headword": "gesture",
+      "matches": [
+        {
+          "form": "gesture",
+          "records": [
+            {
+              "word": "gesture",
+              "phonetic": "'dʒestʃә",
+              "translation": "n. 手势, 姿态\\nvi. 作手势, 作姿态",
+              "definition": "n. motion of hands or body to emphasize or help to express a thought or feeling\\nn. the use of movements (especially of the hands) to communicate familiar or prearranged signals\\nn. something done as an indication of intention",
+              "pos": "",
+              "exchange": "s:gestures/p:gestured/i:gesturing/3:gestures/d:gestured",
+              "tag": "zk gk cet4 cet6 ky ielts gre"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c3-r2",
+      "headword": "giant",
+      "matches": [
+        {
+          "form": "giant",
+          "records": [
+            {
+              "word": "giant",
+              "phonetic": "'dʒaiәnt",
+              "translation": "n. 巨人, 大力士, 巨大怪物\\na. 庞大的, 巨大的",
+              "definition": "n. any creature of exceptional size\\nn. an unusually large enterprise\\nn. a very large person; impressive in size or qualities\\nn. someone or something that is abnormally large and powerful",
+              "pos": "",
+              "exchange": "s:giants",
+              "tag": "cet4 cet6 ky toefl"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c3-r3",
+      "headword": "goods",
+      "matches": [
+        {
+          "form": "goods",
+          "records": [
+            {
+              "word": "goods",
+              "phonetic": "guds",
+              "translation": "n. 货物\\n[经] 货物, 商品, 动产",
+              "definition": "n benefit\\nn moral excellence or admirableness\\nn that which is pleasing or valuable or useful\\nn articles of commerce",
+              "pos": "",
+              "exchange": "s:goods/0:goods/1:s",
+              "tag": "gk cet4 cet6 ky ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c3-r4",
+      "headword": "handle",
+      "matches": [
+        {
+          "form": "handle",
+          "records": [
+            {
+              "word": "handle",
+              "phonetic": "hændl",
+              "translation": "n. 柄, 把手, 把柄, 柄状物, 手感\\nvt. 触摸, 运用, 买卖, 处理, 操作\\nvi. 搬运, 易于操纵\\nn. 句柄\\n[计] 句柄",
+              "definition": "n. the appendage to an object that is designed to be held in order to use or move it\\nv. touch, lift, or hold with the hands\\nv. show and train",
+              "pos": "",
+              "exchange": "d:handled/i:handling/p:handled/s:handles/3:handles",
+              "tag": "gk cet4 cet6 ky toefl gre"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c3-r5",
+      "headword": "harvest",
+      "matches": [
+        {
+          "form": "harvest",
+          "records": [
+            {
+              "word": "harvest",
+              "phonetic": "'hɑ:vist",
+              "translation": "n. 收获, 成果, 收获物, 收获期\\nv. 收割, 收获",
+              "definition": "n. the consequence of an effort or activity\\nn. the gathering of a ripened crop\\nn. the season for gathering crops\\nv. remove from a culture or a living or dead body, as for the purposes of transplantation",
+              "pos": "",
+              "exchange": "d:harvested/i:harvesting/s:harvests/p:harvested/3:harvests",
+              "tag": "gk cet4 cet6 ky toefl"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c3-r6",
+      "headword": "hesitate",
+      "matches": [
+        {
+          "form": "hesitate",
+          "records": [
+            {
+              "word": "hesitate",
+              "phonetic": "'heziteit",
+              "translation": "vi. 犹豫, 迟疑, 踌躇, 支吾, 停顿",
+              "definition": "v. pause or hold back in uncertainty or unwillingness\\nv. interrupt temporarily an activity before continuing",
+              "pos": "",
+              "exchange": "p:hesitated/i:hesitating/3:hesitates/d:hesitated",
+              "tag": "cet4 cet6 ky toefl"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c3-r7",
+      "headword": "identify",
+      "matches": [
+        {
+          "form": "identify",
+          "records": [
+            {
+              "word": "identify",
+              "phonetic": "ai'dentifai",
+              "translation": "vt. 识别, 认为...等同于, 确定, 使参与\\nvi. 一致, 认同",
+              "definition": "v. recognize as being; establish the identity of someone or something\\nv. consider (oneself) as similar to somebody else\\nv. conceive of as united or associated\\nv. identify as in botany or biology, for example",
+              "pos": "",
+              "exchange": "d:identified/i:identifying/3:identifies/p:identified",
+              "tag": "cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c3-r8",
+      "headword": "image",
+      "matches": [
+        {
+          "form": "image",
+          "records": [
+            {
+              "word": "image",
+              "phonetic": "'imidʒ",
+              "translation": "n. 影像, 肖像, 想象, 图像, 形象, 翻版\\nvt. 作...的像, 反映, 想象, 象征\\nn. 图像\\n[计] 图象",
+              "definition": "n. an iconic mental representation\\nn. (mathematics) the set of values of the dependent variable for which a function is defined\\nn. the general impression that something (a person or organization or product) presents to the public\\nv. render visible, as by means of MRI",
+              "pos": "",
+              "exchange": "s:images/i:imaging/d:imaged/p:imaged/3:images",
+              "tag": "cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c3-r9",
+      "headword": "impress",
+      "matches": [
+        {
+          "form": "impress",
+          "records": [
+            {
+              "word": "impress",
+              "phonetic": "im'pres",
+              "translation": "n. 印象, 特征, 印记\\nvt. 使有印象, 印, 铭刻, 传送, 影响, 强征\\nvi. 给人印象",
+              "definition": "n. the act of coercing someone into government service\\nv. impress positively\\nv. produce or try to produce a vivid impression of\\nv. mark or stamp with or as if with pressure",
+              "pos": "",
+              "exchange": "d:impressed/p:impressed/i:impressing/3:impresses",
+              "tag": "gk cet4 cet6 ky"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c3-r10",
+      "headword": "ingredient",
+      "matches": [
+        {
+          "form": "ingredient",
+          "records": [
+            {
+              "word": "ingredient",
+              "phonetic": "in'gri:diәnt",
+              "translation": "n. 成分, 因素\\n[化] 配合剂; 拼料; 成分; 组分",
+              "definition": "n. a component of a mixture or compound\\nn. food that is a component of a mixture in cooking",
+              "pos": "",
+              "exchange": "s:ingredients",
+              "tag": "cet4 cet6 ky toefl ielts gre"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c3-r11",
+      "headword": "injure",
+      "matches": [
+        {
+          "form": "injure",
+          "records": [
+            {
+              "word": "injure",
+              "phonetic": "'indʒә",
+              "translation": "vt. 伤害, 损害, 使受冤屈\\n[医] 损伤",
+              "definition": "v. cause injuries or bodily harm to",
+              "pos": "",
+              "exchange": "d:injured/p:injured/i:injuring/3:injures",
+              "tag": "gk cet4 cet6 ky toefl"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c3-r12",
+      "headword": "inspire",
+      "matches": [
+        {
+          "form": "inspire",
+          "records": [
+            {
+              "word": "inspire",
+              "phonetic": "in'spaiә",
+              "translation": "vt. 使感动, 激发, 启示, 吸入, 鼓舞, 产生, 使生灵感\\nvi. 吸入, 赋予灵感",
+              "definition": "v. heighten or intensify\\nv. supply the inspiration for",
+              "pos": "",
+              "exchange": "d:inspired/p:inspired/3:inspires/i:inspiring",
+              "tag": "gk cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c3-r13",
+      "headword": "item",
+      "matches": [
+        {
+          "form": "item",
+          "records": [
+            {
+              "word": "item",
+              "phonetic": "'aitәm",
+              "translation": "n. 项目, 条款, 一则, 项\\n[计] 项",
+              "definition": "n. a distinct part that can be specified separately in a group of things that could be enumerated on a list\\nn. a whole individual unit; especially when included in a list or collection\\nr. (used when listing or enumerating items) also",
+              "pos": "",
+              "exchange": "s:items",
+              "tag": "cet4 ky ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c3-r14",
+      "headword": "lecture",
+      "matches": [
+        {
+          "form": "lecture",
+          "records": [
+            {
+              "word": "lecture",
+              "phonetic": "'lektʃә",
+              "translation": "n. 演讲, 谴责, 讲稿\\nvt. 演讲, 训诫, 说教\\nvi. 讲演",
+              "definition": "n. a speech that is open to the public\\nn. a lengthy rebuke\\nn. teaching by giving a discourse on some subject (typically to a class)\\nv. deliver a lecture or talk",
+              "pos": "",
+              "exchange": "s:lectures/i:lecturing/p:lectured/d:lectured/3:lectures",
+              "tag": "gk cet4 cet6 ky ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c3-r15",
+      "headword": "length",
+      "matches": [
+        {
+          "form": "length",
+          "records": [
+            {
+              "word": "length",
+              "phonetic": "leŋθ",
+              "translation": "n. 长度, 长, 期间, 一段\\n[计] 记录长度; 块长; 字长",
+              "definition": "n. the linear extent in space from one end to the other; the longest dimension of something that is fixed in place\\nn. the property of being the extent of something from beginning to end\\nn. a section of something that is long and narrow",
+              "pos": "",
+              "exchange": "s:lengths",
+              "tag": "gk cet4 cet6 ky ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c3-r16",
+      "headword": "limited",
+      "matches": [
+        {
+          "form": "limited",
+          "records": [
+            {
+              "word": "limited",
+              "phonetic": "'limitid",
+              "translation": "a. 有限制的, 有限的, 有限责任的\\nn. 特别快车",
+              "definition": "a. small in range or scope\\ns. including only a part\\ns. mediocre\\ns. not excessive",
+              "pos": "",
+              "exchange": "0:limit/1:dp/d:limited/p:limited",
+              "tag": "cet4 cet6 ky gre"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c3-r17",
+      "headword": "location",
+      "matches": [
+        {
+          "form": "location",
+          "records": [
+            {
+              "word": "location",
+              "phonetic": "lәu'keiʃәn",
+              "translation": "n. 位置, 场所, 特定区域\\n[计] 位置",
+              "definition": "n. a point or extent in space\\nn. a workplace away from a studio at which some or all of a movie may be made",
+              "pos": "",
+              "exchange": "s:locations",
+              "tag": "cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c3-r18",
+      "headword": "major",
+      "matches": [
+        {
+          "form": "major",
+          "records": [
+            {
+              "word": "major",
+              "phonetic": "'meidʒә",
+              "translation": "n. 主修课, 成年人, 陆军少校\\na. 主要的, 较多的, 大部分的, 成年的, 严重的\\nvi. 主修\\n[计] 主要, 主要刻度",
+              "definition": "n. a commissioned military officer in the United States Army or Air Force or Marines; below lieutenant colonel and above captain\\nn. British statesman who was prime minister from 1990 until 1997 (born in 1943)\\nn. a university student who is studying a particular field as the principal subject\\nn. the principal field of study of a student at a university",
+              "pos": "",
+              "exchange": "s:majors/i:majoring/p:majored/3:majors/d:majored",
+              "tag": "gk cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c3-r19",
+      "headword": "memory",
+      "matches": [
+        {
+          "form": "memory",
+          "records": [
+            {
+              "word": "memory",
+              "phonetic": "'memәri",
+              "translation": "n. 记忆, 记忆力, 回忆, 纪念, 存储\\nn. 内存\\n[计] 存储器, 内存, 查看内存实用程序",
+              "definition": "n. something that is remembered\\nn. the cognitive processes whereby past experience is remembered\\nn. the power of retaining and recalling past experience\\nn. an electronic memory device",
+              "pos": "",
+              "exchange": "s:memories",
+              "tag": "zk gk cet4 cet6 ky toefl"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c3-r20",
+      "headword": "moral",
+      "matches": [
+        {
+          "form": "moral",
+          "records": [
+            {
+              "word": "moral",
+              "phonetic": "'mɒrәl",
+              "translation": "n. 道德, 品行, 寓意\\na. 道德的, 品性端正的, 精神上的",
+              "definition": "n. the significance of a story or event\\na. concerned with principles of right and wrong or conforming to standards of behavior and character based on those principles\\ns. psychological rather than physical or tangible in effect",
+              "pos": "",
+              "exchange": "s:morals",
+              "tag": "gk cet4 cet6 ky toefl"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c3-r21",
+      "headword": "nearby",
+      "matches": [
+        {
+          "form": "nearby",
+          "records": [
+            {
+              "word": "nearby",
+              "phonetic": "'niәbai",
+              "translation": "a. 附近的, 近旁的\\nadv. 在附近, 近旁地\\nprep. 在...附近",
+              "definition": "s. close at hand\\nr. not far away in relative terms",
+              "pos": "",
+              "exchange": "",
+              "tag": "gk cet4 cet6 ky"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c3-r22",
+      "headword": "network",
+      "matches": [
+        {
+          "form": "network",
+          "records": [
+            {
+              "word": "network",
+              "phonetic": "'netwә:k",
+              "translation": "n. 网络, 广播网, 网状物\\n[计] 网络",
+              "definition": "n. an interconnected system of things or people\\nn. (broadcasting) a communication system consisting of a group of broadcasting stations that all transmit the same programs\\nn. a system of intersecting lines or channels\\nn. (electronics) a system of interconnected electronic components or circuits",
+              "pos": "",
+              "exchange": "s:networks/i:networking/d:networked/p:networked/3:networks",
+              "tag": "gk cet4 cet6 ky ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c3-r23",
+      "headword": "ordinary",
+      "matches": [
+        {
+          "form": "ordinary",
+          "records": [
+            {
+              "word": "ordinary",
+              "phonetic": "'ɒ:dinәri",
+              "translation": "a. 平常的, 普通的, 平凡的\\nn. 平常的人(或事)",
+              "definition": "n. a judge of a probate court\\nn. the expected or commonplace condition or situation\\nn. a clergyman appointed to prepare condemned prisoners for death\\nn. an early bicycle with a very large front wheel and small back wheel",
+              "pos": "",
+              "exchange": "s:ordinaries",
+              "tag": "gk cet4 cet6 ky ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c3-r24",
+      "headword": "path",
+      "matches": [
+        {
+          "form": "path",
+          "records": [
+            {
+              "word": "path",
+              "phonetic": "pɑ:θ",
+              "translation": "n. 路径, 小路, 道路, 途径, 路线, 轨道\\n[计] 路径; DOS内部命令:设定DOS读取程序的路径",
+              "definition": "n. a way especially designed for a particular use\\nn. an established line of travel or access\\nn. a line or route along which something travels or moves",
+              "pos": "",
+              "exchange": "s:paths",
+              "tag": "zk gk cet4 cet6 ky toefl"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c3-r25",
+      "headword": "personality",
+      "matches": [
+        {
+          "form": "personality",
+          "records": [
+            {
+              "word": "personality",
+              "phonetic": ".pә:sә'næliti",
+              "translation": "n. 个性, 人格, (团体、地方、国家)特有特性, 名人\\n[医] 人格; 个性",
+              "definition": "n. the complex of all the attributes--behavioral, temperamental, emotional and mental--that characterize a unique individual\\nn. a person of considerable prominence",
+              "pos": "",
+              "exchange": "s:personalities",
+              "tag": "cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c3-r26",
+      "headword": "persuade",
+      "matches": [
+        {
+          "form": "persuade",
+          "records": [
+            {
+              "word": "persuade",
+              "phonetic": "pә'sweid",
+              "translation": "vt. 劝, 使相信, 恳求, 敦促, 说服\\nvi. 劝服, 被说服",
+              "definition": "v. cause somebody to adopt a certain position, belief, or course of action; twist somebody's arm",
+              "pos": "",
+              "exchange": "d:persuaded/p:persuaded/i:persuading/3:persuades",
+              "tag": "gk cet4 cet6 ky toefl"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c3-r27",
+      "headword": "plot",
+      "matches": [
+        {
+          "form": "plot",
+          "records": [
+            {
+              "word": "plot",
+              "phonetic": "plɒt",
+              "translation": "n. 小块土地, 地区图, 图, 阴谋, 情节\\nvt. 划分, 绘图, 密谋\\nvi. 密谋, 策划\\n[计] 绘制",
+              "definition": "n. a secret scheme to do something (especially something underhand or illegal)\\nn. a small area of ground covered by specific vegetation\\nn. the story that is told in a novel or play or movie etc.\\nn. a chart or map showing the movements or progress of an object",
+              "pos": "",
+              "exchange": "s:plots/i:plotting/d:plotted/p:plotted/3:plots",
+              "tag": "gk cet4 cet6 ky toefl ielts gre"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c3-r28",
+      "headword": "poster",
+      "matches": [
+        {
+          "form": "poster",
+          "records": [
+            {
+              "word": "poster",
+              "phonetic": "'pәustә",
+              "translation": "n. 海报, 招贴, 驿马",
+              "definition": "n. a sign posted in a public place as an advertisement",
+              "pos": "",
+              "exchange": "s:posters",
+              "tag": "gk cet6 ky toefl ielts gre"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c3-r29",
+      "headword": "prevent",
+      "matches": [
+        {
+          "form": "prevent",
+          "records": [
+            {
+              "word": "prevent",
+              "phonetic": "pri'vent",
+              "translation": "v. 预防, 防止, 阻止, 妨碍",
+              "definition": "v. keep from happening or arising; make impossible\\nv. stop (someone or something) from doing something or being in a certain state",
+              "pos": "",
+              "exchange": "i:preventing/d:prevented/3:prevents/p:prevented",
+              "tag": "zk gk cet4 cet6 ky toefl"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c3-r30",
+      "headword": "proposal",
+      "matches": [
+        {
+          "form": "proposal",
+          "records": [
+            {
+              "word": "proposal",
+              "phonetic": "prә'pәuzl",
+              "translation": "n. 提议, 计划, 求婚\\n[经] 提案, 申请, 投标",
+              "definition": "n. something proposed (such as a plan or assumption)\\nn. the act of making a proposal",
+              "pos": "",
+              "exchange": "s:proposals",
+              "tag": "cet4 cet6 ky toefl gre"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c4-r1",
+      "headword": "rare",
+      "matches": [
+        {
+          "form": "rare",
+          "records": [
+            {
+              "word": "rare",
+              "phonetic": "rєә",
+              "translation": "a. 稀罕的, 罕有的, 珍奇的, 稀薄的, 半熟的, 非常好的\\nadv. 非常",
+              "definition": "s. not widely known; especially valued for its uncommonness\\ns. recurring only at long intervals\\ns. not widely distributed\\ns. having low density",
+              "pos": "",
+              "exchange": "r:rarer/t:rarest/i:raring",
+              "tag": "gk cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c4-r2",
+      "headword": "rate",
+      "matches": [
+        {
+          "form": "rate",
+          "records": [
+            {
+              "word": "rate",
+              "phonetic": "reit",
+              "translation": "n. 比率, 率, 速度, 价格, 费用, 等级\\nvt. 估价, 认为, 鉴定等级, 责骂\\nvi. 被评价, 责骂",
+              "definition": "n. a magnitude or frequency relative to a time unit\\nn. amount of a charge or payment relative to some basis\\nn. a quantity or amount or measure considered as a proportion of another quantity or amount or measure\\nv. assign a rank or rating to",
+              "pos": "",
+              "exchange": "s:rates/d:rated/p:rated/i:rating/3:rates",
+              "tag": "gk cet4 cet6 ky ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c4-r3",
+      "headword": "recipe",
+      "matches": [
+        {
+          "form": "recipe",
+          "records": [
+            {
+              "word": "recipe",
+              "phonetic": "'resipi",
+              "translation": "n. 食谱, 处方, 秘诀\\n[医] 取(处方头语), 处方",
+              "definition": "n. directions for making something",
+              "pos": "",
+              "exchange": "s:recipes",
+              "tag": "gk cet6 ky toefl ielts gre"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c4-r4",
+      "headword": "reflect",
+      "matches": [
+        {
+          "form": "reflect",
+          "records": [
+            {
+              "word": "reflect",
+              "phonetic": "ri'flekt",
+              "translation": "vt. 反射, 反映, 招致, 深思\\nvi. 被反射, 映出, 深思, 考虑, 指责",
+              "definition": "v. manifest or bring back\\nv. to throw or bend back (from a surface)\\nv. be bright by reflecting or casting light\\nv. show an image of",
+              "pos": "",
+              "exchange": "3:reflects/d:reflected/i:reflecting/p:reflected",
+              "tag": "gk cet4 cet6 ky gre"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c4-r5",
+      "headword": "regular",
+      "matches": [
+        {
+          "form": "regular",
+          "records": [
+            {
+              "word": "regular",
+              "phonetic": "'regjulә",
+              "translation": "a. 规则的, 常例的, 有秩序的, 整齐的, 等边的, 定期的, 经常的, 合格的, 常备军的\\nn. 正规军, 正式队员\\nadv. 经常地\\nn. 正常体\\n[计] 正常体",
+              "definition": "n. a regular patron\\nn. a soldier in the regular army\\nn. a dependable follower (especially in party politics)\\nn. a garment size for persons of average height and weight",
+              "pos": "",
+              "exchange": "s:regulars",
+              "tag": "gk cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c4-r6",
+      "headword": "request",
+      "matches": [
+        {
+          "form": "request",
+          "records": [
+            {
+              "word": "request",
+              "phonetic": "ri'kwest",
+              "translation": "n. 请求, 需要, 申请书\\nvt. 请求, 要求, 邀请\\n[计] 请求",
+              "definition": "n. a formal message requesting something that is submitted to an authority\\nn. the verbal act of requesting\\nv. express the need or desire for; ask for\\nv. ask (a person) to do something",
+              "pos": "",
+              "exchange": "s:requests/d:requested/i:requesting/p:requested/3:requests",
+              "tag": "gk cet4 cet6 ky toefl ielts gre"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c4-r7",
+      "headword": "rescue",
+      "matches": [
+        {
+          "form": "rescue",
+          "records": [
+            {
+              "word": "rescue",
+              "phonetic": "'reskju:",
+              "translation": "n. 援救, 解救, 营救\\nvt. 援救, 救出, 营救",
+              "definition": "n. recovery or preservation from loss or danger\\nv. free from harm or evil\\nv. take forcibly from legal custody",
+              "pos": "",
+              "exchange": "d:rescued/p:rescued/i:rescuing/3:rescues/s:rescues",
+              "tag": "gk cet4 cet6 ky toefl ielts gre"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c4-r8",
+      "headword": "resource",
+      "matches": [
+        {
+          "form": "resource",
+          "records": [
+            {
+              "word": "resource",
+              "phonetic": "ri'sɒ:s",
+              "translation": "n. 资源, 财力, 办法, 策略, 急智, 消遣\\n[计] 资源",
+              "definition": "n. available source of wealth; a new or reserve supply that can be drawn upon when needed\\nn. a source of aid or support that may be drawn upon when needed\\nn. the ability to deal resourcefully with unusual problems",
+              "pos": "",
+              "exchange": "s:resources/d:resourced/i:resourcing/p:resourced",
+              "tag": "cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c4-r9",
+      "headword": "respond",
+      "matches": [
+        {
+          "form": "respond",
+          "records": [
+            {
+              "word": "respond",
+              "phonetic": "ri'spɒnd",
+              "translation": "vt. 以...回答\\nvi. 回答, 响应, 回报, 有反应, 承担责任",
+              "definition": "v. respond favorably or as hoped",
+              "pos": "",
+              "exchange": "i:responding/p:responded/d:responded/3:responds",
+              "tag": "gk cet4 cet6 ky toefl"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c4-r10",
+      "headword": "schedule",
+      "matches": [
+        {
+          "form": "schedule",
+          "records": [
+            {
+              "word": "schedule",
+              "phonetic": "'skedʒuәl",
+              "translation": "n. 时间表, 一览表, 计划表, 议事日程\\nvt. 预定, 编制目录, 制...表, 安排",
+              "definition": "n. an ordered list of times at which things are planned to occur\\nv. plan for an activity or event\\nv. make a schedule; plan the time and place for events",
+              "pos": "",
+              "exchange": "d:scheduled/s:schedules/i:scheduling/p:scheduled/3:schedules",
+              "tag": "gk cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c4-r11",
+      "headword": "security",
+      "matches": [
+        {
+          "form": "security",
+          "records": [
+            {
+              "word": "security",
+              "phonetic": "si'kjuriti",
+              "translation": "n. 安全, 安全性, 防护物, 保安, 可靠性, 担保人, 抵押品, 保证金\\n[计] 安全性, 保密性, 安全检查程序",
+              "definition": "n. the state of being free from danger or injury\\nn. defense against financial failure; financial independence\\nn. freedom from anxiety or fear\\nn. a formal declaration that documents a fact of relevance to finance and investment; the holder has a right to receive interest or dividends",
+              "pos": "",
+              "exchange": "s:securities",
+              "tag": "gk cet4 cet6 ky toefl"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c4-r12",
+      "headword": "senior",
+      "matches": [
+        {
+          "form": "senior",
+          "records": [
+            {
+              "word": "senior",
+              "phonetic": "'si:njә",
+              "translation": "n. 年长者, 资深者, 毕业班学生\\na. 年长的, 高级的, 资深的",
+              "definition": "n. an undergraduate student during the year preceding graduation\\na. older; higher in rank; longer in length of tenure or service\\ns. used of the fourth and final year in United States high school or college",
+              "pos": "",
+              "exchange": "s:seniors",
+              "tag": "gk cet4 cet6 ky ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c4-r13",
+      "headword": "signal",
+      "matches": [
+        {
+          "form": "signal",
+          "records": [
+            {
+              "word": "signal",
+              "phonetic": "'signl",
+              "translation": "n. 信号, 暗号, 近因, 导火线\\nvt. 向...作信号, 标志, 用信号通知\\nvi. 发信号\\na. 作为信号的, 显著的\\n[计] 信号",
+              "definition": "n. any nonverbal action or gesture that encodes a message\\nn. any incitement to action\\nn. an electric quantity (voltage or current or field strength) whose modulation represents coded information about the source from which it comes\\ns. notably out of the ordinary",
+              "pos": "",
+              "exchange": "s:signals/p:signalled/d:signalled/i:signalling/3:signals",
+              "tag": "gk cet4 cet6 ky ielts gre"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c4-r14",
+      "headword": "skin",
+      "matches": [
+        {
+          "form": "skin",
+          "records": [
+            {
+              "word": "skin",
+              "phonetic": "skin",
+              "translation": "n. 皮肤, 皮\\nvt. 剥皮, 在...植皮\\nvi. 长皮, 愈合, 蜕皮",
+              "definition": "n. a natural protective body covering and site of the sense of touch\\nn. an outer surface (usually thin)\\nn. a person's skin regarded as their life\\nn. a bag serving as a container for liquids; it is made from the hide of an animal",
+              "pos": "",
+              "exchange": "s:skins/p:skinned/i:skinning/d:skinned/3:skins",
+              "tag": "gk cet4 cet6 ky ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c4-r15",
+      "headword": "software",
+      "matches": [
+        {
+          "form": "software",
+          "records": [
+            {
+              "word": "software",
+              "phonetic": "'sɒftwєә",
+              "translation": "n. 软件\\n[计] 软设备",
+              "definition": "n. (computer science) written programs or procedures or rules and associated documentation pertaining to the operation of a computer system and that are stored in read/write memory",
+              "pos": "",
+              "exchange": "",
+              "tag": "gk cet4 cet6 ky"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c4-r16",
+      "headword": "sort",
+      "matches": [
+        {
+          "form": "sort",
+          "records": [
+            {
+              "word": "sort",
+              "phonetic": "sɒ:t",
+              "translation": "n. 种类, 方式, 品质, 态度, 举止\\nvt. 分类, 排序, 挑选\\nvi. 交往, 协调\\n[计] 排序; DOS外部命令:从标准输入设备接收数据, 整个数据输入完后\\n对它以行为单位进行排序, 然后在标准输出设备上输出",
+              "definition": "n. an approximate definition or example\\nn. a person of a particular character or nature\\nn. an operation that segregates items into groups according to a specified criterion",
+              "pos": "",
+              "exchange": "s:sorts/d:sorted/i:sorting/p:sorted/3:sorts",
+              "tag": "zk gk cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c4-r17",
+      "headword": "source",
+      "matches": [
+        {
+          "form": "source",
+          "records": [
+            {
+              "word": "source",
+              "phonetic": "sɒ:s",
+              "translation": "n. 来源, 水源, 根源, 原始资料, 源\\n[计] 来源, 源程序",
+              "definition": "n. a document (or organization) from which information is obtained\\nn. anything that provides inspiration for later work\\nn. a facility where something is available\\nn. (technology) a process by which energy or a substance enters a system",
+              "pos": "",
+              "exchange": "s:sources/d:sourced/i:sourcing/p:sourced/3:sources",
+              "tag": "cet4 cet6 ky ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c4-r18",
+      "headword": "structure",
+      "matches": [
+        {
+          "form": "structure",
+          "records": [
+            {
+              "word": "structure",
+              "phonetic": "'strʌktʃә",
+              "translation": "n. 结构, 构造, 建筑物\\nvt. 构成, 组织",
+              "definition": "n. a thing constructed; a complex entity constructed of many parts\\nn. the manner of construction of something and the arrangement of its parts\\nn. the complex composition of knowledge as elements and their combinations\\nn. a particular complex anatomical part of a living thing",
+              "pos": "",
+              "exchange": "s:structures/d:structured/i:structuring/3:structures/p:structured",
+              "tag": "cet4 cet6 ky"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c4-r19",
+      "headword": "struggle",
+      "matches": [
+        {
+          "form": "struggle",
+          "records": [
+            {
+              "word": "struggle",
+              "phonetic": "'strʌgl",
+              "translation": "n. 斗争, 努力, 奋斗\\nvi. 努力, 奋斗, 挣扎",
+              "definition": "n. an energetic attempt to achieve something\\nn. strenuous effort\\nv. to exert strenuous effort against opposition",
+              "pos": "",
+              "exchange": "i:struggling/p:struggled/s:struggles/d:struggled/3:struggles",
+              "tag": "gk cet4 cet6 ky toefl"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c4-r20",
+      "headword": "super",
+      "matches": [
+        {
+          "form": "super",
+          "records": [
+            {
+              "word": "super",
+              "phonetic": "'sju:pә",
+              "translation": "n. 跑龙套角色, 冗员, 特级品, 特大号, 管理人\\na. 上等的, 特大的, 超级的, 极好的, 十分的, 过分的\\nadv. 非常",
+              "definition": "s. including more than a specified category\\ns. extremely large",
+              "pos": "",
+              "exchange": "s:supers",
+              "tag": "gk cet4 cet6 ky"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c4-r21",
+      "headword": "sweat",
+      "matches": [
+        {
+          "form": "sweat",
+          "records": [
+            {
+              "word": "sweat",
+              "phonetic": "swet",
+              "translation": "n. 汗, 汗水, 水珠, 焦急\\nvi. 出汗, 渗出, 冒出水气, 结水珠, 烦恼, 懊恼\\nvt. 使出汗, 流出, 榨出, 使汗流浃背",
+              "definition": "n. condensation of moisture on a cold surface\\nv. excrete perspiration through the pores in the skin",
+              "pos": "",
+              "exchange": "i:sweating/p:sweated/s:sweats/d:sweated/3:sweats",
+              "tag": "gk cet4 cet6 ky toefl"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c4-r22",
+      "headword": "system",
+      "matches": [
+        {
+          "form": "system",
+          "records": [
+            {
+              "word": "system",
+              "phonetic": "'sistәm",
+              "translation": "n. 系统, 体系, 制度, 方式, 秩序, 分类原则\\n[计] 系统; 体制; 体系",
+              "definition": "n. instrumentality that combines interrelated interacting artifacts designed to work as a coherent entity\\nn. a group of independent but interrelated elements comprising a unified whole\\nn. (physical chemistry) a sample of matter in which substances in different phases are in equilibrium\\nn. a complex of methods or rules governing behavior",
+              "pos": "",
+              "exchange": "s:systems",
+              "tag": "gk cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c4-r23",
+      "headword": "tear",
+      "matches": [
+        {
+          "form": "tear",
+          "records": [
+            {
+              "word": "tear",
+              "phonetic": "tiә. tєә",
+              "translation": "n. 泪滴, 眼泪, 撕, 扯, 裂缝, 激怒, 飞奔\\nvi. 流泪, 撕破, 赶快, 飞奔, 被撕破\\nvt. 撕裂, 戳破, 拉掉, 撕掉, 使分裂, 使精神不安, 折磨",
+              "definition": "n. a drop of the clear salty saline solution secreted by the lacrimal glands\\nn. the act of tearing\\nv. separate or cause to separate abruptly\\nv. to separate or be separated by force",
+              "pos": "",
+              "exchange": "s:tears/d:torn/p:tore/i:tearing/3:tears",
+              "tag": "gk cet4 cet6 ky toefl ielts gre"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c4-r24",
+      "headword": "theme",
+      "matches": [
+        {
+          "form": "theme",
+          "records": [
+            {
+              "word": "theme",
+              "phonetic": "θi:m",
+              "translation": "n. 主题, 话题, 题目",
+              "definition": "n. a unifying idea that is a recurrent element in literary or artistic work\\nn. (music) melodic subject of a musical composition\\nv. provide with a particular theme or motive",
+              "pos": "",
+              "exchange": "s:themes",
+              "tag": "gk cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c4-r25",
+      "headword": "theory",
+      "matches": [
+        {
+          "form": "theory",
+          "records": [
+            {
+              "word": "theory",
+              "phonetic": "'θiәri",
+              "translation": "n. 理论, 学说, 原理, 意见, 推测\\n[化] 理论",
+              "definition": "n. a well-substantiated explanation of some aspect of the natural world; an organized system of accepted knowledge that applies in a variety of circumstances to explain a specific set of phenomena\\nn. a belief that can guide behavior",
+              "pos": "",
+              "exchange": "s:theories",
+              "tag": "gk cet4 cet6 ky ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c4-r26",
+      "headword": "throughout",
+      "matches": [
+        {
+          "form": "throughout",
+          "records": [
+            {
+              "word": "throughout",
+              "phonetic": "θru:'aut",
+              "translation": "adv. 到处, 贯穿全部地, 自始至终\\nprep. 遍及, 在各处\\n[计] 吞吐量",
+              "definition": "r. from first to last",
+              "pos": "",
+              "exchange": "",
+              "tag": "gk cet4 cet6 ky ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c4-r27",
+      "headword": "tip",
+      "matches": [
+        {
+          "form": "tip",
+          "records": [
+            {
+              "word": "tip",
+              "phonetic": "tip",
+              "translation": "n. 顶, 尖端, 梢, 末端, 倾斜, 垃圾场, 小费, 轻击, 指点, 秘密消息\\nvt. 装顶端, 使倾斜, 使翻倒, 泄露, 告诫, 暗示, 给...小费, 轻击\\nvi. 倾斜, 翻倒, 倾覆, 踮脚走, 给小费\\n[计] 终端接口处理器, 提示, 技巧",
+              "definition": "n. the extreme end of something; especially something pointed\\nn. an indication of potential opportunity\\nv. cause to tilt\\nv. mark with a tip",
+              "pos": "",
+              "exchange": "s:tips/d:tipped/p:tipped/i:tipping/3:tips",
+              "tag": "gk cet4 cet6 ky toefl"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c4-r28",
+      "headword": "title",
+      "matches": [
+        {
+          "form": "title",
+          "records": [
+            {
+              "word": "title",
+              "phonetic": "'taitl",
+              "translation": "n. 头衔, 名称, 标题, 书名, 扉页, 权利, 资格, 冠军, 字幕\\nvt. 授予头衔, 加标题于\\n[计] 标题",
+              "definition": "n. a heading that names a statute or legislative bill; may give a brief summary of the matters it deals with\\nn. the name of a work of art or literary composition etc.\\nn. a general or descriptive heading for a section of a written work\\nn. an identifying appellation signifying status or function: e.g. `Mr.' or `General'",
+              "pos": "",
+              "exchange": "s:titles/d:titled/i:titling/p:titled/3:titles",
+              "tag": "gk cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c4-r29",
+      "headword": "topic",
+      "matches": [
+        {
+          "form": "topic",
+          "records": [
+            {
+              "word": "topic",
+              "phonetic": "'tɒpik",
+              "translation": "n. 主题, 论题, 话题",
+              "definition": "n. some situation or event that is thought about",
+              "pos": "",
+              "exchange": "s:topics",
+              "tag": "gk cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c4-r30",
+      "headword": "track",
+      "matches": [
+        {
+          "form": "track",
+          "records": [
+            {
+              "word": "track",
+              "phonetic": "træk",
+              "translation": "n. 轨迹, 足迹, 径迹, 小道, 轨道, 磁轨, 途径\\nvt. 循路而行, 追踪, 通过, 用纤拉\\nvi. 追踪, 留下足迹, 沿轨道运行\\n[计] 跟踪",
+              "definition": "n. a pair of parallel rails providing a runway for wheels\\nn. an endless metal belt on which tracked vehicles move over the ground\\nn. (computer science) one of the circular magnetic paths on a magnetic disk that serve as a guide for writing and reading data\\nn. a groove on a phonograph recording",
+              "pos": "",
+              "exchange": "s:tracks/d:tracked/p:tracked/i:tracking/3:tracks",
+              "tag": "gk cet4 cet6 ky toefl ielts gre"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c5-r1",
+      "headword": "transport",
+      "matches": [
+        {
+          "form": "transport",
+          "records": [
+            {
+              "word": "transport",
+              "phonetic": "træns'pɒ:t",
+              "translation": "n. 运输, 运输工具, 激动, 狂喜, 流放犯\\nvt. 传送, 运输, 流放\\n[计] 传送",
+              "definition": "n. an exchange of molecules (and their kinetic energy and momentum) across the boundary between adjacent layers of a fluid or across cell membranes\\nv. move something or somebody around; usually over long distances\\nv. move while supporting, either in a vehicle or in one's hands or on one's body\\nv. transport commercially",
+              "pos": "",
+              "exchange": "d:transported/i:transporting/p:transported/3:transports/s:transports",
+              "tag": "gk cet4 cet6 ky ielts gre"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c5-r2",
+      "headword": "trick",
+      "matches": [
+        {
+          "form": "trick",
+          "records": [
+            {
+              "word": "trick",
+              "phonetic": "trik",
+              "translation": "n. 诡计, 欺诈, 谋略, 恶作剧, 习惯, 决窍\\nvt. 愚弄, 欺骗, 装饰\\nvi. 哄骗, 戏弄\\na. 有决窍的, 特技的, 欺诈的, 漂亮的, 靠不住的",
+              "definition": "n. a cunning or deceitful action or device\\nn. a period of work or duty\\nn. an attempt to get you to do something foolish or imprudent\\nn. (card games) in a single round, the sequence of cards played by all the players; the high card is the winner",
+              "pos": "",
+              "exchange": "s:tricks/d:tricked/p:tricked/3:tricks/i:tricking",
+              "tag": "gk cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c5-r3",
+      "headword": "type",
+      "matches": [
+        {
+          "form": "type",
+          "records": [
+            {
+              "word": "type",
+              "phonetic": "taip",
+              "translation": "n. 类型, 样式, 典型, 榜样, 标志, 符号, 型, 式\\nvi. 打字\\nvt. 作为代表, 测定类型, 用打字机打\\n[计] 类型; 键入; DOS内部命令:在屏幕上显示指定文件的内容",
+              "definition": "n. a subdivision of a particular kind of thing\\nn. (biology) the taxonomic group whose characteristics are used to define the next higher taxon\\nn. printed characters\\nn. all of the tokens of the same symbol",
+              "pos": "",
+              "exchange": "s:types/d:typed/i:typing/p:typed/3:types",
+              "tag": "gk cet4 cet6 ky ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c5-r4",
+      "headword": "typhoon",
+      "matches": [
+        {
+          "form": "typhoon",
+          "records": [
+            {
+              "word": "typhoon",
+              "phonetic": "tai'fu:n",
+              "translation": "n. 台风",
+              "definition": "n. a tropical cyclone occurring in the western Pacific or Indian oceans",
+              "pos": "",
+              "exchange": "s:typhoons",
+              "tag": "gk cet4 cet6 ky ielts gre"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c5-r5",
+      "headword": "unique",
+      "matches": [
+        {
+          "form": "unique",
+          "records": [
+            {
+              "word": "unique",
+              "phonetic": "ju:'ni:k",
+              "translation": "a. 独一无二的, 独特的, 稀罕的",
+              "definition": "s. (followed by `to') applying exclusively to a given category or condition or locality\\ns. highly unusual or rare but not the single instance",
+              "pos": "",
+              "exchange": "",
+              "tag": "gk cet4 cet6 ky toefl ielts gre"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c5-r6",
+      "headword": "update",
+      "matches": [
+        {
+          "form": "update",
+          "records": [
+            {
+              "word": "update",
+              "phonetic": "ʌp'deit",
+              "translation": "vt. 更新, 使现代化\\nn. 更新\\n[计] 更新",
+              "definition": "n. news that updates your information\\nv. modernize or bring up to date\\nv. bring up to date; supply with recent information\\nv. bring to the latest state of technology",
+              "pos": "",
+              "exchange": "d:updated/i:updating/s:updates/p:updated/3:updates",
+              "tag": "cet6 ky ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c5-r7",
+      "headword": "variety",
+      "matches": [
+        {
+          "form": "variety",
+          "records": [
+            {
+              "word": "variety",
+              "phonetic": "vә'raiәti",
+              "translation": "n. 多样, 种类, 变种, 杂耍\\n[化] 变种",
+              "definition": "n. (biology) a taxonomic category consisting of members of a species that differ from others of the same species in minor but heritable characteristics\\nn. a difference that is usually pleasant",
+              "pos": "",
+              "exchange": "s:varieties",
+              "tag": "gk cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c5-r8",
+      "headword": "various",
+      "matches": [
+        {
+          "form": "various",
+          "records": [
+            {
+              "word": "various",
+              "phonetic": "'vєәriәs",
+              "translation": "a. 不同的, 各种的, 多方面的, 许多的, 个别的, 杂色的\\n[法] 不同的, 种种的, 各式各样的",
+              "definition": "s of many different kinds purposefully arranged but lacking any uniformity\\ns considered individually\\ns distinctly dissimilar or unlike\\ns having great diversity or variety",
+              "pos": "",
+              "exchange": "",
+              "tag": "gk cet4 cet6 ky toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c5-r9",
+      "headword": "vehicle",
+      "matches": [
+        {
+          "form": "vehicle",
+          "records": [
+            {
+              "word": "vehicle",
+              "phonetic": "'vi:ikl",
+              "translation": "n. 交通工具, 车辆, 传播媒介\\n[化] 载体; 运载体; 漆料",
+              "definition": "n. a conveyance that transports people or objects\\nn. a medium for the expression or achievement of something\\nn. any substance that facilitates the use of a drug or pigment or other material that is mixed with it",
+              "pos": "",
+              "exchange": "s:vehicles",
+              "tag": "zk gk cet4 cet6 ky toefl ielts gre"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "repost-2027-c5-r10",
+      "headword": "web",
+      "matches": [
+        {
+          "form": "web",
+          "records": [
+            {
+              "word": "web",
+              "phonetic": "web",
+              "translation": "n. 网, 蛛丝, 蹼, 织物, 圈套, 卷筒纸\\nvi. 结网, 形成网\\nvt. 织蜘蛛网于, 使落入圈套",
+              "definition": "n. an intricate network suggesting something that was formed by weaving or interweaving\\nn. an intricate trap that entangles or ensnares its victim\\nn. a fabric (especially a fabric in the process of being woven)\\nn. membrane connecting the toes of some aquatic birds and mammals",
+              "pos": "",
+              "exchange": "s:webs/i:webbing/p:webbed/3:webs/d:webbed",
+              "tag": "gk cet6 ky ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "voices": [
+    {
+      "id": "current",
+      "name": "当前声音",
+      "note": "现有学习音频",
+      "samples": [
+        {
+          "kind": "word",
+          "text": "mother",
+          "src": "/audio/voicebox-preview/current-word.m4a"
+        },
+        {
+          "kind": "sentence",
+          "text": "My mother is a teacher.",
+          "src": "/audio/voicebox-preview/current-sentence.m4a"
+        }
+      ]
+    },
+    {
+      "id": "heart",
+      "name": "女声试听",
+      "note": "Voicebox · Heart",
+      "samples": [
+        {
+          "kind": "word",
+          "text": "mother",
+          "src": "/audio/voicebox-preview/heart-word.m4a"
+        },
+        {
+          "kind": "sentence",
+          "text": "My mother is a teacher.",
+          "src": "/audio/voicebox-preview/heart-sentence.m4a"
+        }
+      ]
+    },
+    {
+      "id": "aiden",
+      "name": "男声试听",
+      "note": "Voicebox · Aiden",
+      "samples": [
+        {
+          "kind": "word",
+          "text": "mother",
+          "src": "/audio/voicebox-preview/aiden-word.m4a"
+        },
+        {
+          "kind": "sentence",
+          "text": "My mother is a teacher.",
+          "src": "/audio/voicebox-preview/aiden-sentence.m4a"
+        }
+      ]
+    }
+  ]
+}

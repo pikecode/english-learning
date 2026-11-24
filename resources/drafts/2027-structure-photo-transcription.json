@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "status": "third-party-photo-unverified",
+  "source": {
+    "originPage": "https://www.sjds.net/a/516104.html",
+    "image": "resources/reference/unverified/2027-structure-repost.webp",
+    "originalPublisherVerified": false
+  },
+  "title": "2027年初中学业水平考试英语试卷结构",
+  "written": {
+    "questionCount": 74,
+    "points": 140,
+    "parts": [
+      {
+        "name": "听力理解",
+        "questionCount": 20,
+        "points": 30,
+        "types": [
+          "听句子选图片",
+          "听短对话选择",
+          "听短文/长对话选择",
+          "听短文/长对话填空"
+        ]
+      },
+      {
+        "name": "语法和词汇",
+        "questionCount": 25,
+        "points": 30,
+        "types": [
+          "语法",
+          "词汇",
+          "情境填空"
+        ]
+      },
+      {
+        "name": "读写",
+        "questionCount": 28,
+        "points": 60,
+        "types": [
+          "阅读选择A",
+          "阅读选择B",
+          "完形填空",
+          "阅读简答"
+        ]
+      },
+      {
+        "name": "作文",
+        "questionCount": 1,
+        "points": 20
+      }
+    ]
+  },
+  "oral": {
+    "questionCount": 10,
+    "points": 10,
+    "parts": [
+      {
+        "name": "朗读句子",
+        "questionCount": 3,
+        "points": 2.5
+      },
+      {
+        "name": "交际应答",
+        "questionCount": 5,
+        "points": 2.5
+      },
+      {
+        "name": "复述",
+        "questionCount": 1,
+        "points": 2.5
+      },
+      {
+        "name": "表达",
+        "questionCount": 1,
+        "points": 2.5
+      }
+    ]
+  },
+  "interpretationNotes": [
+    "Photo says 阅读简答; it does not state 读后续写.",
+    "The photographed table does not itself establish detailed task formats, marking rules or duration.",
+    "Not used as the application exam configuration."
+  ]
+}

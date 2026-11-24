@@ -1,0 +1,3636 @@
+{
+  "version": 1,
+  "status": "authoring-candidates-not-student-content",
+  "scopeStatus": "national-supplementary-index-transcribed",
+  "sourceIndex": "resources/reviewed/supplementary-lexical-index.json",
+  "sourceIndexSha256": "80466393296669de6d15bf84e3034519d3f9543c93775857a8e6fd014c2d0cae",
+  "dictionary": {
+    "repository": "https://github.com/skywind3000/ECDICT",
+    "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+    "sha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+    "upstreamDeclaredLicense": "MIT",
+    "licenseFile": "resources/reference/ecdict/LICENSE"
+  },
+  "entryCount": 161,
+  "matchedEntryCount": 145,
+  "entriesWithChineseTranslation": 145,
+  "entriesWithPhonetic": 124,
+  "missingChineseTranslation": [
+    "The Atlantic Ocean",
+    "The Pacific Ocean",
+    "Children’s Day",
+    "Double Ninth Festival",
+    "PLA Day",
+    "Women’s Day",
+    "Mount Huangshan",
+    "Mount Qomolangma",
+    "Mount Taishan",
+    "The Changjiang River",
+    "The Great Wall",
+    "The Palace Museum",
+    "The Yellow River",
+    "Tian’anmen Square",
+    "Beijing roast duck",
+    "Spring Festival couplets"
+  ],
+  "unmatchedHeadwords": [
+    "The Atlantic Ocean",
+    "The Pacific Ocean",
+    "Children’s Day",
+    "Double Ninth Festival",
+    "PLA Day",
+    "Women’s Day",
+    "Mount Huangshan",
+    "Mount Qomolangma",
+    "Mount Taishan",
+    "The Changjiang River",
+    "The Great Wall",
+    "The Palace Museum",
+    "The Yellow River",
+    "Tian’anmen Square",
+    "Beijing roast duck",
+    "Spring Festival couplets"
+  ],
+  "notes": [
+    "Dictionary translations, phonetics and morphology require contextual and teaching review.",
+    "Upstream exam tags do not establish Shanghai target-year requirements.",
+    "Matching an entry is not a learning or mastery record."
+  ],
+  "entries": [
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p135-r1-cardinal",
+      "headword": "one",
+      "matches": [
+        {
+          "form": "one",
+          "records": [
+            {
+              "word": "one",
+              "phonetic": "wʌn",
+              "translation": "n. 一(个)\\npron. 一, 任何人\\nnum. 一, 一个\\na. 一致的, 完整的",
+              "definition": "n. the smallest whole number or a numeral representing this number\\nn. a single person or thing\\ns. used of a single unit or thing; not two or more\\ns. having the indivisible character of a unit",
+              "pos": "",
+              "exchange": "s:ones",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p135-r1-ordinal",
+      "headword": "first",
+      "matches": [
+        {
+          "form": "first",
+          "records": [
+            {
+              "word": "first",
+              "phonetic": "fә:st",
+              "translation": "adv. 首先, 第一, 优先\\na. 第一的\\nnum. 第一\\nn. 开始, 第一",
+              "definition": "n. the first or highest in an ordering or series\\nn. the first element in a countable series\\nn. an honours degree of the highest class\\na. preceding all others in time or space or degree",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p135-r2-cardinal",
+      "headword": "two",
+      "matches": [
+        {
+          "form": "two",
+          "records": [
+            {
+              "word": "two",
+              "phonetic": "tu:",
+              "translation": "num. 二, 二个",
+              "definition": "n. the cardinal number that is the sum of one and one or a numeral representing this number\\ns. being one more than one",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p135-r2-ordinal",
+      "headword": "second",
+      "matches": [
+        {
+          "form": "second",
+          "records": [
+            {
+              "word": "second",
+              "phonetic": "'sekәnd",
+              "translation": "n. 秒, 瞬间, 第二名, 支持者, 助手\\na. 第二的, 其次的, 次要的, 附加的, 辅助的\\nnum. 第二\\nvt. 当...助手, 支持",
+              "definition": "n. 1/60 of a minute; the basic unit of time adopted under the Systeme International d'Unites\\nn. following the first in an ordering or series\\nn. a 60th part of a minute of arc\\nn. the official attendant of a contestant in a duel or boxing match",
+              "pos": "",
+              "exchange": "s:seconds/d:seconded/p:seconded/i:seconding/3:seconds",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p135-r3-cardinal",
+      "headword": "three",
+      "matches": [
+        {
+          "form": "three",
+          "records": [
+            {
+              "word": "three",
+              "phonetic": "θri:",
+              "translation": "num. 三, 三个",
+              "definition": "n. the cardinal number that is the sum of one and one and one\\ns. being one more than two",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p135-r3-ordinal",
+      "headword": "third",
+      "matches": [
+        {
+          "form": "third",
+          "records": [
+            {
+              "word": "third",
+              "phonetic": "θә:d",
+              "translation": "num. 第三, 三分之一\\n[机] 第三; 第三的",
+              "definition": "n. following the second position in an ordering or series\\nn. the musical interval between one note and another three notes away from it\\ns. coming next after the second and just before the fourth in position\\nr. in the third place",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p135-r4-cardinal",
+      "headword": "four",
+      "matches": [
+        {
+          "form": "four",
+          "records": [
+            {
+              "word": "four",
+              "phonetic": "fɒ:",
+              "translation": "num. 四, 四个\\n[机] 四冲程循环",
+              "definition": "n. the cardinal number that is the sum of three and one\\ns. being one more than three",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p135-r4-ordinal",
+      "headword": "fourth",
+      "matches": [
+        {
+          "form": "fourth",
+          "records": [
+            {
+              "word": "fourth",
+              "phonetic": "fɒ:θ",
+              "translation": "num. 第四, 四分之一",
+              "definition": "n. following the third position; number four in a countable series\\nn. the musical interval between one note and another four notes away from it\\ns. coming next after the third and just before the fifth in position or time or degree or magnitude",
+              "pos": "",
+              "exchange": "s:fourths",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p135-r5-cardinal",
+      "headword": "five",
+      "matches": [
+        {
+          "form": "five",
+          "records": [
+            {
+              "word": "five",
+              "phonetic": "faiv",
+              "translation": "num. 五, 五个",
+              "definition": "n. the cardinal number that is the sum of four and one\\ns. being one more than four",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p135-r5-ordinal",
+      "headword": "fifth",
+      "matches": [
+        {
+          "form": "fifth",
+          "records": [
+            {
+              "word": "fifth",
+              "phonetic": "fifθ",
+              "translation": "num. 第五, 五分之一",
+              "definition": "n. a quantity of liquor equal to one fifth of a United States gallon\\nn. position five in a countable series of things\\nn. the musical interval between one note and another five notes away from it\\ns. coming next after the fourth and just before the sixth in position",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p135-r6-cardinal",
+      "headword": "six",
+      "matches": [
+        {
+          "form": "six",
+          "records": [
+            {
+              "word": "six",
+              "phonetic": "siks",
+              "translation": "num. 六, 六个",
+              "definition": "n. the cardinal number that is the sum of five and one\\ns. denoting a quantity consisting of six items or units",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p135-r6-ordinal",
+      "headword": "sixth",
+      "matches": [
+        {
+          "form": "sixth",
+          "records": [
+            {
+              "word": "sixth",
+              "phonetic": "siksθ",
+              "translation": "num. 第六, 六分之一",
+              "definition": "n. position six in a countable series of things\\nn. the musical interval between one note and another six notes away from it\\ns. coming next after the fifth and just before the seventh in position",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p135-r7-cardinal",
+      "headword": "seven",
+      "matches": [
+        {
+          "form": "seven",
+          "records": [
+            {
+              "word": "seven",
+              "phonetic": "'sevn",
+              "translation": "num. 七, 七个",
+              "definition": "n. the cardinal number that is the sum of six and one\\ns. being one more than six",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p135-r7-ordinal",
+      "headword": "seventh",
+      "matches": [
+        {
+          "form": "seventh",
+          "records": [
+            {
+              "word": "seventh",
+              "phonetic": "'sevnθ",
+              "translation": "num. 第七, 七分之一",
+              "definition": "n. position seven in a countable series of things\\nn. the musical interval between one note and another seven notes away from it\\ns. coming next after the sixth and just before the eighth in position",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p135-r8-cardinal",
+      "headword": "eight",
+      "matches": [
+        {
+          "form": "eight",
+          "records": [
+            {
+              "word": "eight",
+              "phonetic": "eit",
+              "translation": "num. 八, 八个",
+              "definition": "n. the cardinal number that is the sum of seven and one\\ns. being one more than seven",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p135-r8-ordinal",
+      "headword": "eighth",
+      "matches": [
+        {
+          "form": "eighth",
+          "records": [
+            {
+              "word": "eighth",
+              "phonetic": "eitθ",
+              "translation": "num. 第八, 八分之一",
+              "definition": "n. position eight in a countable series of things\\ns. coming next after the seventh and just before the ninth in position",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p135-r9-cardinal",
+      "headword": "nine",
+      "matches": [
+        {
+          "form": "nine",
+          "records": [
+            {
+              "word": "nine",
+              "phonetic": "nain",
+              "translation": "num. 九, 九个",
+              "definition": "n. the cardinal number that is the sum of eight and one\\ns. denoting a quantity consisting of one more than eight and one less than ten",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p135-r9-ordinal",
+      "headword": "ninth",
+      "matches": [
+        {
+          "form": "ninth",
+          "records": [
+            {
+              "word": "ninth",
+              "phonetic": "nainθ",
+              "translation": "num. 第九, 九分之一",
+              "definition": "n. position nine in a countable series of things\\ns. coming next after the eighth and just before the tenth in position",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p135-r10-cardinal",
+      "headword": "ten",
+      "matches": [
+        {
+          "form": "ten",
+          "records": [
+            {
+              "word": "ten",
+              "phonetic": "ten",
+              "translation": "num. 十, 十个",
+              "definition": "n. the cardinal number that is the sum of nine and one; the base of the decimal system\\ns. being one more than nine",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p135-r10-ordinal",
+      "headword": "tenth",
+      "matches": [
+        {
+          "form": "tenth",
+          "records": [
+            {
+              "word": "tenth",
+              "phonetic": "tenθ",
+              "translation": "num. 第十, 十分之一",
+              "definition": "n. position ten in a countable series of things\\ns. coming next after the ninth and just before the eleventh in position",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r1-cardinal",
+      "headword": "eleven",
+      "matches": [
+        {
+          "form": "eleven",
+          "records": [
+            {
+              "word": "eleven",
+              "phonetic": "i'levn",
+              "translation": "num. 十一, 十一个",
+              "definition": "n. the cardinal number that is the sum of ten and one\\ns. being one more than ten",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r1-ordinal",
+      "headword": "eleventh",
+      "matches": [
+        {
+          "form": "eleventh",
+          "records": [
+            {
+              "word": "eleventh",
+              "phonetic": "i'levnθ",
+              "translation": "num. 第十一, 十一分之一",
+              "definition": "n. position 11 in a countable series of things\\ns. coming next after the tenth and just before the twelfth in position",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r2-cardinal",
+      "headword": "twelve",
+      "matches": [
+        {
+          "form": "twelve",
+          "records": [
+            {
+              "word": "twelve",
+              "phonetic": "twelv",
+              "translation": "num. 十二, 十二个",
+              "definition": "n. the cardinal number that is the sum of eleven and one\\ns. denoting a quantity consisting of 12 items or units",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r2-ordinal",
+      "headword": "twelfth",
+      "matches": [
+        {
+          "form": "twelfth",
+          "records": [
+            {
+              "word": "twelfth",
+              "phonetic": "twelfθ",
+              "translation": "num. 第十二, 十二分之一",
+              "definition": "n. position 12 in a countable series of things\\ns. coming next after the eleventh and just before the thirteenth in position",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r3-cardinal",
+      "headword": "thirteen",
+      "matches": [
+        {
+          "form": "thirteen",
+          "records": [
+            {
+              "word": "thirteen",
+              "phonetic": "'θә:'ti:n",
+              "translation": "num. 十三, 十三个",
+              "definition": "n. the cardinal number that is the sum of twelve and one\\ns. being one more than twelve",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r3-ordinal",
+      "headword": "thirteenth",
+      "matches": [
+        {
+          "form": "thirteenth",
+          "records": [
+            {
+              "word": "thirteenth",
+              "phonetic": "'θә:ti:nθ",
+              "translation": "num. 第十三, 十三分之一",
+              "definition": "n. position 13 in a countable series of things\\ns. coming next after the twelfth in position",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r4-cardinal",
+      "headword": "fourteen",
+      "matches": [
+        {
+          "form": "fourteen",
+          "records": [
+            {
+              "word": "fourteen",
+              "phonetic": "'fɒ:'ti:n",
+              "translation": "num. 十四, 十四个",
+              "definition": "n. the cardinal number that is the sum of thirteen and one\\ns. being one more than thirteen",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r4-ordinal",
+      "headword": "fourteenth",
+      "matches": [
+        {
+          "form": "fourteenth",
+          "records": [
+            {
+              "word": "fourteenth",
+              "phonetic": "'fɒ:'ti:nθ",
+              "translation": "num. 第十四, 十四分之一",
+              "definition": "n. position 14 in a countable series of things\\ns. coming next after the thirteenth in position",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r5-cardinal",
+      "headword": "fifteen",
+      "matches": [
+        {
+          "form": "fifteen",
+          "records": [
+            {
+              "word": "fifteen",
+              "phonetic": "'fif'ti:n",
+              "translation": "num. 十五, 十五个",
+              "definition": "n. the cardinal number that is the sum of fourteen and one\\ns. being one more than fourteen",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r5-ordinal",
+      "headword": "fifteenth",
+      "matches": [
+        {
+          "form": "fifteenth",
+          "records": [
+            {
+              "word": "fifteenth",
+              "phonetic": "'fif'ti:nθ",
+              "translation": "num. 第十五, 十五分之一",
+              "definition": "n. position 15 in a countable series of things\\ns. coming next after the fourteenth and just before the sixteenth in position",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r6-cardinal",
+      "headword": "sixteen",
+      "matches": [
+        {
+          "form": "sixteen",
+          "records": [
+            {
+              "word": "sixteen",
+              "phonetic": "'siks'ti:n",
+              "translation": "num. 十六, 十六个",
+              "definition": "n. the cardinal number that is the sum of fifteen and one\\ns. being one more than fifteen",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r6-ordinal",
+      "headword": "sixteenth",
+      "matches": [
+        {
+          "form": "sixteenth",
+          "records": [
+            {
+              "word": "sixteenth",
+              "phonetic": "'siks'ti:nθ",
+              "translation": "num. 第十六, 十六分之一",
+              "definition": "n. position 16 in a countable series of things\\ns. coming next after the fifteenth in position",
+              "pos": "",
+              "exchange": "",
+              "tag": "gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r7-cardinal",
+      "headword": "seventeen",
+      "matches": [
+        {
+          "form": "seventeen",
+          "records": [
+            {
+              "word": "seventeen",
+              "phonetic": "sevn'ti:n",
+              "translation": "num. 十七, 十七个",
+              "definition": "n. the cardinal number that is the sum of sixteen and one\\ns. being one more than sixteen",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk cet4 cet6"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r7-ordinal",
+      "headword": "seventeenth",
+      "matches": [
+        {
+          "form": "seventeenth",
+          "records": [
+            {
+              "word": "seventeenth",
+              "phonetic": "sevn'ti:nθ",
+              "translation": "num. 第十七, 十七分之一",
+              "definition": "n. position 17 in a countable series of things\\ns. coming next after the sixteenth in position",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r8-cardinal",
+      "headword": "eighteen",
+      "matches": [
+        {
+          "form": "eighteen",
+          "records": [
+            {
+              "word": "eighteen",
+              "phonetic": "'ei'ti:n",
+              "translation": "num. 十八, 十八个",
+              "definition": "n. the cardinal number that is the sum of seventeen and one\\ns. being one more than seventeen",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk cet4 ky"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r8-ordinal",
+      "headword": "eighteenth",
+      "matches": [
+        {
+          "form": "eighteenth",
+          "records": [
+            {
+              "word": "eighteenth",
+              "phonetic": "ei'ti:nθ",
+              "translation": "num. 第十八, 十八分之一",
+              "definition": "n. position 18 in a countable series of things\\ns. coming next after the seventeenth in position",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r9-cardinal",
+      "headword": "nineteen",
+      "matches": [
+        {
+          "form": "nineteen",
+          "records": [
+            {
+              "word": "nineteen",
+              "phonetic": ".nain'ti:n",
+              "translation": "num. 十九, 十九个",
+              "definition": "n. the cardinal number that is the sum of eighteen and one\\ns. being one more than eighteen",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk cet4 ky"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r9-ordinal",
+      "headword": "nineteenth",
+      "matches": [
+        {
+          "form": "nineteenth",
+          "records": [
+            {
+              "word": "nineteenth",
+              "phonetic": ".nain'ti:nθ",
+              "translation": "num. 第十九, 十九分之一",
+              "definition": "n. position 19 in a countable series of things\\ns. coming next after the eighteenth in position",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r10-cardinal",
+      "headword": "twenty",
+      "matches": [
+        {
+          "form": "twenty",
+          "records": [
+            {
+              "word": "twenty",
+              "phonetic": "'twenti",
+              "translation": "num. 二十, 二十个",
+              "definition": "n. the cardinal number that is the sum of nineteen and one\\ns. denoting a quantity consisting of 20 items or units",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r10-ordinal",
+      "headword": "twentieth",
+      "matches": [
+        {
+          "form": "twentieth",
+          "records": [
+            {
+              "word": "twentieth",
+              "phonetic": "'twentiiθ",
+              "translation": "num. 第二十, 二十分之一",
+              "definition": "n. position 20 in a countable series of things\\ns. coming next after the nineteenth in position",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r11-cardinal",
+      "headword": "thirty",
+      "matches": [
+        {
+          "form": "thirty",
+          "records": [
+            {
+              "word": "thirty",
+              "phonetic": "'θә:ti",
+              "translation": "num. 三十, 三十个",
+              "definition": "n. the cardinal number that is the product of ten and three\\ns. being ten more than twenty",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r11-ordinal",
+      "headword": "thirtieth",
+      "matches": [
+        {
+          "form": "thirtieth",
+          "records": [
+            {
+              "word": "thirtieth",
+              "phonetic": "'θә:tiiθ",
+              "translation": "num. 第三十, 三十分之一",
+              "definition": "n. position 30 in a countable series of things\\ns. coming next after the twenty-ninth in position",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r12-cardinal",
+      "headword": "forty",
+      "matches": [
+        {
+          "form": "forty",
+          "records": [
+            {
+              "word": "forty",
+              "phonetic": "'fɒ:ti",
+              "translation": "num. 四十, 四十个",
+              "definition": "n. the cardinal number that is the product of ten and four\\ns. being ten more than thirty",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r12-ordinal",
+      "headword": "fortieth",
+      "matches": [
+        {
+          "form": "fortieth",
+          "records": [
+            {
+              "word": "fortieth",
+              "phonetic": "'fɒ:tiiθ",
+              "translation": "num. 第四十, 四十分之一",
+              "definition": "n. position 40 in a countable series of things\\ns. the ordinal number of forty in counting order",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r13-cardinal",
+      "headword": "fifty",
+      "matches": [
+        {
+          "form": "fifty",
+          "records": [
+            {
+              "word": "fifty",
+              "phonetic": "'fifti",
+              "translation": "num. 五十, 五十个",
+              "definition": "n. the cardinal number that is the product of ten and five\\ns. being ten more than forty",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r13-ordinal",
+      "headword": "fiftieth",
+      "matches": [
+        {
+          "form": "fiftieth",
+          "records": [
+            {
+              "word": "fiftieth",
+              "phonetic": "'fiftiiθ",
+              "translation": "num. 第五十, 五十分之一",
+              "definition": "n. position 50 in a countable series of things\\ns. the ordinal number of fifty in counting order",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r14-cardinal",
+      "headword": "sixty",
+      "matches": [
+        {
+          "form": "sixty",
+          "records": [
+            {
+              "word": "sixty",
+              "phonetic": "'siksti",
+              "translation": "num. 六十, 六十个",
+              "definition": "n. the cardinal number that is the product of ten and six\\ns. being ten more than fifty",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk cet4 cet6"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r14-ordinal",
+      "headword": "sixtieth",
+      "matches": [
+        {
+          "form": "sixtieth",
+          "records": [
+            {
+              "word": "sixtieth",
+              "phonetic": "'sikstiiθ",
+              "translation": "num. 第六十, 六十分之一",
+              "definition": "n. position 60 in a countable series of things\\ns. the ordinal number of sixty in counting order",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r15-cardinal",
+      "headword": "seventy",
+      "matches": [
+        {
+          "form": "seventy",
+          "records": [
+            {
+              "word": "seventy",
+              "phonetic": "'sevnti",
+              "translation": "num. 七十, 七十个",
+              "definition": "n. the cardinal number that is the product of ten and seven\\ns. being ten more than sixty",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk cet4 cet6"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r15-ordinal",
+      "headword": "seventieth",
+      "matches": [
+        {
+          "form": "seventieth",
+          "records": [
+            {
+              "word": "seventieth",
+              "phonetic": "'sevntiiθ",
+              "translation": "num. 第七十, 七十分之一",
+              "definition": "n. position 70 in a countable series of things\\ns. the ordinal number of seventy in counting order",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r16-cardinal",
+      "headword": "eighty",
+      "matches": [
+        {
+          "form": "eighty",
+          "records": [
+            {
+              "word": "eighty",
+              "phonetic": "'eiti",
+              "translation": "num. 八十, 八十个",
+              "definition": "n. the cardinal number that is the product of ten and eight\\ns. being ten more than seventy",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk cet4 ky"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r16-ordinal",
+      "headword": "eightieth",
+      "matches": [
+        {
+          "form": "eightieth",
+          "records": [
+            {
+              "word": "eightieth",
+              "phonetic": "'eitiiθ",
+              "translation": "num. 第八十, 八十分之一",
+              "definition": "n. position 80 in a countable series of things\\ns. the ordinal number of eighty in counting order",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r17-cardinal",
+      "headword": "ninety",
+      "matches": [
+        {
+          "form": "ninety",
+          "records": [
+            {
+              "word": "ninety",
+              "phonetic": "'nainti",
+              "translation": "num. 九十, 九十个",
+              "definition": "n. the cardinal number that is the product of ten and nine\\ns. being ten more than eighty",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r17-ordinal",
+      "headword": "ninetieth",
+      "matches": [
+        {
+          "form": "ninetieth",
+          "records": [
+            {
+              "word": "ninetieth",
+              "phonetic": "'naintiiθ",
+              "translation": "num. 第九十, 九十分之一",
+              "definition": "n. position 90 in a countable series of things\\ns. the ordinal number of ninety in counting order",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r18-cardinal",
+      "headword": "hundred",
+      "matches": [
+        {
+          "form": "hundred",
+          "records": [
+            {
+              "word": "hundred",
+              "phonetic": "'hʌndrәd",
+              "translation": "n. 百, 百个东西\\nnum. 百, 百个\\na. 一百的, 许多的",
+              "definition": "n. ten 10s\\ns. being ten more than ninety",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r18-ordinal",
+      "headword": "hundredth",
+      "matches": [
+        {
+          "form": "hundredth",
+          "records": [
+            {
+              "word": "hundredth",
+              "phonetic": "'hʌndrәdθ",
+              "translation": "a. 第一百的",
+              "definition": "n. position 100 in a countable series of things\\ns. the ordinal number of one hundred in counting order",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r19-cardinal",
+      "headword": "thousand",
+      "matches": [
+        {
+          "form": "thousand",
+          "records": [
+            {
+              "word": "thousand",
+              "phonetic": "'θauznd",
+              "translation": "num. 千\\na. 成千的, 许多的\\nn. 许许多多",
+              "definition": "n. the cardinal number that is the product of 10 and 100\\ns. denoting a quantity consisting of 1,000 items or units",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-numeral-p136-r20-cardinal",
+      "headword": "million",
+      "matches": [
+        {
+          "form": "million",
+          "records": [
+            {
+              "word": "million",
+              "phonetic": "'miljәn",
+              "translation": "n. 百万, 无数\\nnum. 百万",
+              "definition": "n. the number that is represented as a one followed by 6 zeros\\nn. a very large indefinite number (usually hyperbole)\\ns. (in Roman numerals, M written with a macron over it) denoting a quantity consisting of 1,000,000 items or units",
+              "pos": "",
+              "exchange": "",
+              "tag": "gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-month-1",
+      "headword": "January",
+      "matches": [
+        {
+          "form": "January",
+          "records": [
+            {
+              "word": "January",
+              "phonetic": "'dʒænjuәri",
+              "translation": "n. 一月",
+              "definition": "n. the first month of the year; begins 10 days after the winter solstice",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-month-2",
+      "headword": "February",
+      "matches": [
+        {
+          "form": "February",
+          "records": [
+            {
+              "word": "February",
+              "phonetic": "'februәri",
+              "translation": "n. 二月",
+              "definition": "n. the month following January and preceding March",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-month-3",
+      "headword": "March",
+      "matches": [
+        {
+          "form": "March",
+          "records": [
+            {
+              "word": "march",
+              "phonetic": "mɑ:tʃ",
+              "translation": "n. 三月, 进行, 行军, 步伐, 长途跋涉, 进行曲, 边界\\nvi. 进军, 前进, 交界\\nvt. 使行军, 使行进",
+              "definition": "n. the month following February and preceding April\\nn. the act of marching; walking with regular steps (especially in a procession of some kind)\\nn. a steady advance\\nn. a procession of people walking together",
+              "pos": "",
+              "exchange": "p:marched/s:marches/i:marching/d:marched/3:marches",
+              "tag": "zk gk toefl ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-month-4",
+      "headword": "April",
+      "matches": [
+        {
+          "form": "April",
+          "records": [
+            {
+              "word": "April",
+              "phonetic": "'eiprәl",
+              "translation": "n. 四月",
+              "definition": "n. the month following March and preceding May",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-month-5",
+      "headword": "May",
+      "matches": [
+        {
+          "form": "May",
+          "records": [
+            {
+              "word": "may",
+              "phonetic": "mei",
+              "translation": "n. 五月\\naux. 愿能, 可以, 愿意",
+              "definition": "n. the month following April and preceding June",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-month-6",
+      "headword": "June",
+      "matches": [
+        {
+          "form": "June",
+          "records": [
+            {
+              "word": "June",
+              "phonetic": "dʒu:n",
+              "translation": "n. 六月",
+              "definition": "n. the month following May and preceding July",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-month-7",
+      "headword": "July",
+      "matches": [
+        {
+          "form": "July",
+          "records": [
+            {
+              "word": "July",
+              "phonetic": "dʒu:'lai",
+              "translation": "n. 七月",
+              "definition": "n. the month following June and preceding August",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-month-8",
+      "headword": "August",
+      "matches": [
+        {
+          "form": "August",
+          "records": [
+            {
+              "word": "august",
+              "phonetic": "ɒ:'gʌst. 'ɒ:gәst",
+              "translation": "n. 八月\\na. 威严的, 令人敬畏的",
+              "definition": "n. the month following July and preceding September\\ns. of or befitting a lord\\ns. profoundly honored",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk ielts gre"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-month-9",
+      "headword": "September",
+      "matches": [
+        {
+          "form": "September",
+          "records": [
+            {
+              "word": "September",
+              "phonetic": "sep'tembә",
+              "translation": "n. 九月",
+              "definition": "n. the month following August and preceding October",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-month-10",
+      "headword": "October",
+      "matches": [
+        {
+          "form": "October",
+          "records": [
+            {
+              "word": "October",
+              "phonetic": "ɒk'tәubә",
+              "translation": "n. 十月",
+              "definition": "n. the month following September and preceding November",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-month-11",
+      "headword": "November",
+      "matches": [
+        {
+          "form": "November",
+          "records": [
+            {
+              "word": "November",
+              "phonetic": "nәu'vembә",
+              "translation": "n. 十一月",
+              "definition": "n. the month following October and preceding December",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-month-12",
+      "headword": "December",
+      "matches": [
+        {
+          "form": "December",
+          "records": [
+            {
+              "word": "December",
+              "phonetic": "di'sembә",
+              "translation": "n. 十二月",
+              "definition": "n. the last (12th) month of the year",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-weekday-1",
+      "headword": "Monday",
+      "matches": [
+        {
+          "form": "Monday",
+          "records": [
+            {
+              "word": "Monday",
+              "phonetic": "'mʌndi",
+              "translation": "n. 星期一",
+              "definition": "n. the second day of the week; the first working day",
+              "pos": "",
+              "exchange": "s:mondays",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-weekday-2",
+      "headword": "Tuesday",
+      "matches": [
+        {
+          "form": "Tuesday",
+          "records": [
+            {
+              "word": "Tuesday",
+              "phonetic": "'tju:zdi",
+              "translation": "n. 星期二",
+              "definition": "n. the third day of the week; the second working day",
+              "pos": "",
+              "exchange": "s:tuesdays",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-weekday-3",
+      "headword": "Wednesday",
+      "matches": [
+        {
+          "form": "Wednesday",
+          "records": [
+            {
+              "word": "Wednesday",
+              "phonetic": "'wenzdi",
+              "translation": "n. 星期三",
+              "definition": "n. the fourth day of the week; the third working day",
+              "pos": "",
+              "exchange": "s:wednesdays",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-weekday-4",
+      "headword": "Thursday",
+      "matches": [
+        {
+          "form": "Thursday",
+          "records": [
+            {
+              "word": "Thursday",
+              "phonetic": "'θә:zdi",
+              "translation": "n. 星期四",
+              "definition": "n. the fifth day of the week; the fourth working day",
+              "pos": "",
+              "exchange": "s:thursdays",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-weekday-5",
+      "headword": "Friday",
+      "matches": [
+        {
+          "form": "Friday",
+          "records": [
+            {
+              "word": "Friday",
+              "phonetic": "'fraidi",
+              "translation": "n. 星期五",
+              "definition": "n. the sixth day of the week; the fifth working day",
+              "pos": "",
+              "exchange": "s:fridays",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-weekday-6",
+      "headword": "Saturday",
+      "matches": [
+        {
+          "form": "Saturday",
+          "records": [
+            {
+              "word": "Saturday",
+              "phonetic": "'sætәdi",
+              "translation": "n. 星期六",
+              "definition": "n. the seventh and last day of the week; observed as the Sabbath by Jews and some Christians",
+              "pos": "",
+              "exchange": "s:saturdays",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-weekday-7",
+      "headword": "Sunday",
+      "matches": [
+        {
+          "form": "Sunday",
+          "records": [
+            {
+              "word": "Sunday",
+              "phonetic": "'sʌndi",
+              "translation": "n. 星期日\\na. 星期日的, 业余的\\nvi. 度星期日",
+              "definition": "n. first day of the week; observed as a day of rest and worship by most Christians\\nn. United States evangelist (1862-1935)",
+              "pos": "",
+              "exchange": "s:sundays/f:Sundays",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p137-r1-place",
+      "headword": "Africa",
+      "matches": [
+        {
+          "form": "Africa",
+          "records": [
+            {
+              "word": "Africa",
+              "phonetic": "'æfrikә",
+              "translation": "n. 非洲",
+              "definition": "n. the second largest continent; located to the south of Europe and bordered to the west by the South Atlantic and to the east by the Indian Ocean",
+              "pos": "",
+              "exchange": "",
+              "tag": "gk cet4 ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p137-r1-related",
+      "headword": "African",
+      "matches": [
+        {
+          "form": "African",
+          "records": [
+            {
+              "word": "African",
+              "phonetic": "'æfrikәn",
+              "translation": "n. 非洲人\\na. 非洲的, 非洲人的",
+              "definition": "n. a native or inhabitant of Africa\\na. of or relating to the nations of Africa or their peoples",
+              "pos": "",
+              "exchange": "s:africans",
+              "tag": "gk cet4 ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p137-r2-place",
+      "headword": "America",
+      "matches": [
+        {
+          "form": "America",
+          "records": [
+            {
+              "word": "America",
+              "phonetic": "ә'merikә",
+              "translation": "n. 美洲, 美国",
+              "definition": "n. North America and South America and Central America",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p137-r2-related",
+      "headword": "American",
+      "matches": [
+        {
+          "form": "American",
+          "records": [
+            {
+              "word": "American",
+              "phonetic": "ә'merikәn",
+              "translation": "n. 美国人\\na. 美国的, 美洲的",
+              "definition": "n. a native or inhabitant of the United States\\nn. a native or inhabitant of a North American or Central American or South American country\\na. of or relating to the United States of America or its people or language or culture",
+              "pos": "",
+              "exchange": "s:americans",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p137-r3-place",
+      "headword": "Antarctica",
+      "matches": [
+        {
+          "form": "Antarctica",
+          "records": [
+            {
+              "word": "Antarctica",
+              "phonetic": "ænt'ɑ:ktikә",
+              "translation": "n. 南极洲",
+              "definition": "n. an extremely cold continent at the south pole almost entirely below the Antarctic Circle; covered by an ice cap up to 13,000 feet deep",
+              "pos": "",
+              "exchange": "",
+              "tag": "gk toefl"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p137-r4-place",
+      "headword": "Asia",
+      "matches": [
+        {
+          "form": "Asia",
+          "records": [
+            {
+              "word": "Asia",
+              "phonetic": "'eiʒә",
+              "translation": "n. 亚洲",
+              "definition": "n. the largest continent with 60% of the earth's population; it is joined to Europe on the west to form Eurasia; it is the site of some of the world's earliest civilizations\\nn. the nations of the Asian continent collectively",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p137-r4-related",
+      "headword": "Asian",
+      "matches": [
+        {
+          "form": "Asian",
+          "records": [
+            {
+              "word": "Asian",
+              "phonetic": "'eiʃәn",
+              "translation": "n. 亚洲人\\na. 亚洲的, 亚洲人的",
+              "definition": "n. a native or inhabitant of Asia\\na. of or relating to or characteristic of Asia or the peoples of Asia or their languages or culture",
+              "pos": "",
+              "exchange": "s:asians",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p137-r5-place",
+      "headword": "Australia",
+      "matches": [
+        {
+          "form": "Australia",
+          "records": [
+            {
+              "word": "Australia",
+              "phonetic": "ɒ'streiljә",
+              "translation": "n. 澳洲, 澳大利亚",
+              "definition": "n. a nation occupying the whole of the Australian continent; Aboriginal tribes are thought to have migrated from southeastern Asia 20,000 years ago; first Europeans were British convicts sent there as a penal colony\\nn. the smallest continent; between the South Pacific and the Indian Ocean",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p137-r5-related",
+      "headword": "Australian",
+      "matches": [
+        {
+          "form": "Australian",
+          "records": [
+            {
+              "word": "Australian",
+              "phonetic": "ɒ'streiljәn",
+              "translation": "n. 澳大利亚人\\na. 澳大利亚的, 澳洲的, 澳洲人的",
+              "definition": "n. a native or inhabitant of Australia\\nn. the Austronesian languages spoken by Australian aborigines\\na. of or relating to or characteristic of Australia or its inhabitants or its languages",
+              "pos": "",
+              "exchange": "s:australians",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r1-place",
+      "headword": "Britain",
+      "matches": [
+        {
+          "form": "Britain",
+          "records": [
+            {
+              "word": "Britain",
+              "phonetic": "'britәn",
+              "translation": "n. 英国",
+              "definition": "n a monarchy in northwestern Europe occupying most of the British Isles; divided into England and Scotland and Wales and Northern Ireland; `Great Britain' is often used loosely to refer to the United Kingdom",
+              "pos": "",
+              "exchange": "",
+              "tag": "gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r1-related",
+      "headword": "British",
+      "matches": [
+        {
+          "form": "British",
+          "records": [
+            {
+              "word": "British",
+              "phonetic": "'britiʃ",
+              "translation": "a. 英国的\\nn. 英国人, 英国英语",
+              "definition": "n. the people of Great Britain\\na. of or relating to or characteristic of Great Britain or its people or culture",
+              "pos": "",
+              "exchange": "",
+              "tag": "gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r2-place",
+      "headword": "Canada",
+      "matches": [
+        {
+          "form": "Canada",
+          "records": [
+            {
+              "word": "Canada",
+              "phonetic": "'kænәdә",
+              "translation": "n. 加拿大",
+              "definition": "n. a nation in northern North America; the French were the first Europeans to settle in mainland Canada",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r2-related",
+      "headword": "Canadian",
+      "matches": [
+        {
+          "form": "Canadian",
+          "records": [
+            {
+              "word": "Canadian",
+              "phonetic": "kә'neidiәn",
+              "translation": "a. 加拿大的",
+              "definition": "n. a native or inhabitant of Canada\\nn. a river rising in northeastern New Mexico and flowing eastward across the Texas panhandle to become a tributary of the Arkansas River in Oklahoma\\na. of or relating to Canada or its people",
+              "pos": "",
+              "exchange": "s:canadians",
+              "tag": "gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r3-place",
+      "headword": "China",
+      "matches": [
+        {
+          "form": "China",
+          "records": [
+            {
+              "word": "China",
+              "phonetic": "'tʃainә",
+              "translation": "n. 中国, 瓷器\\na. 中国的",
+              "definition": "n. a communist nation that covers a vast territory in eastern Asia; the most populous country in the world\\nn. high quality porcelain originally made only in China",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r3-related",
+      "headword": "Chinese",
+      "matches": [
+        {
+          "form": "Chinese",
+          "records": [
+            {
+              "word": "Chinese",
+              "phonetic": "tʃai'ni:z",
+              "translation": "n. 中文, 中国话, 中国人\\na. 中国的, 中国话的",
+              "definition": "n. any of the Sino-Tibetan languages spoken in China; regarded as dialects of a single language (even though they are mutually unintelligible) because they share an ideographic writing system\\nn. a native or inhabitant of Communist China or of Nationalist China\\na. of or pertaining to China or its peoples or cultures",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r4-place",
+      "headword": "England",
+      "matches": [
+        {
+          "form": "England",
+          "records": [
+            {
+              "word": "England",
+              "phonetic": "'iŋglәnd",
+              "translation": "n. 英格兰\\n[法] 英格兰, 英国",
+              "definition": "n. a division of the United Kingdom",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r4-related",
+      "headword": "English",
+      "matches": [
+        {
+          "form": "English",
+          "records": [
+            {
+              "word": "English",
+              "phonetic": "'iŋgliʃ",
+              "translation": "n. 英语\\na. 英文的, 英国人的",
+              "definition": "n. an Indo-European language belonging to the West Germanic branch; the official language of Britain and the United States and most of the commonwealth countries\\nn. the people of England\\nn. the discipline that studies the English language and literature",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r5-place",
+      "headword": "Europe",
+      "matches": [
+        {
+          "form": "Europe",
+          "records": [
+            {
+              "word": "Europe",
+              "phonetic": "'juәrәp",
+              "translation": "n. 欧洲",
+              "definition": "n. the 2nd smallest continent (actually a vast peninsula of Eurasia); the British use `Europe' to refer to all of the continent except the British Isles\\nn. the nations of the European continent collectively",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r5-related",
+      "headword": "European",
+      "matches": [
+        {
+          "form": "European",
+          "records": [
+            {
+              "word": "European",
+              "phonetic": ".juәrә'pi:әn",
+              "translation": "n. 欧洲人\\na. 欧洲的, 欧洲人的",
+              "definition": "n. a native or inhabitant of Europe\\na. of or relating to or characteristic of Europe or the people of Europe",
+              "pos": "",
+              "exchange": "s:europeans",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r6-place",
+      "headword": "France",
+      "matches": [
+        {
+          "form": "France",
+          "records": [
+            {
+              "word": "France",
+              "phonetic": "frɑ:ns",
+              "translation": "n. 法国",
+              "definition": "n. a republic in western Europe; the largest country wholly in Europe\\nn. French writer of sophisticated novels and short stories (1844-1924)",
+              "pos": "",
+              "exchange": "",
+              "tag": "cet4 cet6 ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r6-related",
+      "headword": "French",
+      "matches": [
+        {
+          "form": "French",
+          "records": [
+            {
+              "word": "French",
+              "phonetic": "frentʃ",
+              "translation": "n. 法国人, 法文, 法式\\na. 法国的, 法国人的, 法语的",
+              "definition": "n. the Romance language spoken in France and in countries colonized by France\\nn. the people of France\\nn. United States sculptor who created the seated marble figure of Abraham Lincoln in the Lincoln Memorial in Washington D.C. (1850-1931)",
+              "pos": "",
+              "exchange": "s:Frenches",
+              "tag": "gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r7-place",
+      "headword": "Germany",
+      "matches": [
+        {
+          "form": "Germany",
+          "records": [
+            {
+              "word": "Germany",
+              "phonetic": "'dʒә:mәni",
+              "translation": "n. 德国",
+              "definition": "n. a republic in central Europe; split into East Germany and West Germany after World War II and reunited in 1990",
+              "pos": "",
+              "exchange": "",
+              "tag": "gk cet4 cet6 ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r7-related",
+      "headword": "German",
+      "matches": [
+        {
+          "form": "German",
+          "records": [
+            {
+              "word": "German",
+              "phonetic": "'dʒә:mәn",
+              "translation": "n. 德国人, 德语\\na. 德国的, 德国人的, 德国语的, 同父母的",
+              "definition": "n. a person of German nationality\\nn. the standard German language; developed historically from West Germanic\\na. of or pertaining to or characteristic of Germany or its people or language",
+              "pos": "",
+              "exchange": "s:germans",
+              "tag": "gk cet4 cet6 ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r8-place",
+      "headword": "India",
+      "matches": [
+        {
+          "form": "India",
+          "records": [
+            {
+              "word": "India",
+              "phonetic": "'indjә",
+              "translation": "n. 印度",
+              "definition": "n. a republic in the Asian subcontinent in southern Asia; second most populous country in the world; achieved independence from the United Kingdom in 1947",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk cet4 cet6"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r8-related",
+      "headword": "Indian",
+      "matches": [
+        {
+          "form": "Indian",
+          "records": [
+            {
+              "word": "Indian",
+              "phonetic": "'indiәn",
+              "translation": "n. 印度人, 印第安人, 印第安语\\na. 印度的, 印度群岛的, 印第安语的",
+              "definition": "n. a member of the race of people living in America when Europeans arrived\\nn. a native or inhabitant of India\\na. of or relating to or characteristic of India or the East Indies or their peoples or languages or cultures",
+              "pos": "",
+              "exchange": "s:indians",
+              "tag": "zk gk cet4 cet6 ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r9-place",
+      "headword": "Italy",
+      "matches": [
+        {
+          "form": "Italy",
+          "records": [
+            {
+              "word": "Italy",
+              "phonetic": "'itәli",
+              "translation": "n. 意大利",
+              "definition": "n. a republic in southern Europe on the Italian Peninsula; was the core of the Roman Republic and the Roman Empire between the 4th century BC and the 5th century AD",
+              "pos": "",
+              "exchange": "",
+              "tag": "gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r9-related",
+      "headword": "Italian",
+      "matches": [
+        {
+          "form": "Italian",
+          "records": [
+            {
+              "word": "Italian",
+              "phonetic": "i'tæljәn",
+              "translation": "n. 意大利人, 意大利语\\na. 意大利的, 意大利语的",
+              "definition": "n. a native or inhabitant of Italy\\nn. the Romance language spoken in Italy\\na. of or pertaining to or characteristic of Italy or its people or culture or language",
+              "pos": "",
+              "exchange": "s:italians",
+              "tag": "gk cet4 cet6"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r10-place",
+      "headword": "Japan",
+      "matches": [
+        {
+          "form": "Japan",
+          "records": [
+            {
+              "word": "Japan",
+              "phonetic": "dʒә'pæn",
+              "translation": "n. 日本\\n[化] 天然漆; 大漆; 漆器",
+              "definition": "n. a string of more than 3,000 islands to the east of Asia extending 1,300 miles between the Sea of Japan and the western Pacific Ocean\\nn. a constitutional monarchy occupying the Japanese Archipelago; a world leader in electronics and automobile manufacture and ship building\\nn. lacquerware decorated and varnished in the Japanese manner with a glossy durable black lacquer",
+              "pos": "",
+              "exchange": "i:japanning/p:japanned/3:japans/d:japanned",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r10-related",
+      "headword": "Japanese",
+      "matches": [
+        {
+          "form": "Japanese",
+          "records": [
+            {
+              "word": "Japanese",
+              "phonetic": ".dʒæpә'ni:z",
+              "translation": "n. 日本人, 日语\\na. 日本的, 日语的",
+              "definition": "n. a native or inhabitant of Japan\\nn. the language (usually considered to be Altaic) spoken by the Japanese\\na. of or relating to or characteristic of Japan or its people or their culture or language",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r11-place",
+      "headword": "London",
+      "matches": [
+        {
+          "form": "London",
+          "records": [
+            {
+              "word": "London",
+              "phonetic": "'lʌndәn",
+              "translation": "n. 伦敦",
+              "definition": "n. the capital and largest city of England; located on the Thames in southeastern England; financial and industrial and cultural center\\nn. United States writer of novels based on experiences in the Klondike gold rush (1876-1916)",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r12-place",
+      "headword": "New York",
+      "matches": [
+        {
+          "form": "New York",
+          "records": [
+            {
+              "word": "New York",
+              "phonetic": "'nju: 'jɔ:k",
+              "translation": "纽约",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r13-place",
+      "headword": "New Zealand",
+      "matches": [
+        {
+          "form": "New Zealand",
+          "records": [
+            {
+              "word": "New Zealand",
+              "phonetic": "nju: 'zi:lәnd",
+              "translation": "新西兰",
+              "definition": " A group of islands in the South Pacific Ocean.",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r13-related",
+      "headword": "New Zealander",
+      "matches": [
+        {
+          "form": "New Zealander",
+          "records": [
+            {
+              "word": "New Zealander",
+              "phonetic": ",nju: 'zi:lәndә(r)",
+              "translation": "n. 新西兰人",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r14-place",
+      "headword": "Paris",
+      "matches": [
+        {
+          "form": "Paris",
+          "records": [
+            {
+              "word": "Paris",
+              "phonetic": "'pæris",
+              "translation": "n. 巴黎\\n[医] 重楼属",
+              "definition": "n. the capital and largest city of France; and international center of culture and commerce\\nn. sometimes placed in subfamily Trilliaceae\\nn. (Greek mythology) the prince of Troy who abducted Helen from her husband Menelaus and provoked the Trojan War",
+              "pos": "",
+              "exchange": "",
+              "tag": "gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r15-place",
+      "headword": "Russia",
+      "matches": [
+        {
+          "form": "Russia",
+          "records": [
+            {
+              "word": "Russia",
+              "phonetic": "'rʌʃә",
+              "translation": "n. 俄国, 俄罗斯\\n[法] 俄罗斯, 苏联",
+              "definition": "n. a former empire in eastern Europe and northern Asia created in the 14th century with Moscow as the capital; powerful in the 17th and 18th centuries under Peter the Great and Catherine the Great when Saint Petersburg was the capital; overthrown by revolution in 1917\\nn. a federation in northeastern Europe and northern Asia; formerly Soviet Russia; since 1991 an independent state",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk ielts"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r15-related",
+      "headword": "Russian",
+      "matches": [
+        {
+          "form": "Russian",
+          "records": [
+            {
+              "word": "Russian",
+              "phonetic": "'rʌʃәn",
+              "translation": "n. 俄国人, 俄语\\na. 俄国的, 俄语的",
+              "definition": "n. a native or inhabitant of Russia\\nn. the Slavic language that is the official language of Russia\\na. of or pertaining to or characteristic of Russia or its people or culture or language",
+              "pos": "",
+              "exchange": "s:russians",
+              "tag": "zk gk"
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r16-place",
+      "headword": "Singapore",
+      "matches": [
+        {
+          "form": "Singapore",
+          "records": [
+            {
+              "word": "Singapore",
+              "phonetic": ".siŋgә'pɒ:",
+              "translation": "n. 新加坡",
+              "definition": "n. the capital of Singapore; one of the world's biggest ports\\nn. a country in southeastern Asia on the island of Singapore; achieved independence from Malaysia in 1965\\nn. an island to the south of the Malay Peninsula",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r16-related",
+      "headword": "Singaporean",
+      "matches": [
+        {
+          "form": "Singaporean",
+          "records": [
+            {
+              "word": "singaporean",
+              "phonetic": ",siŋ^ә'pɔ:riәn",
+              "translation": "n. 新加坡人",
+              "definition": "n. an inhabitant of Singapore\\na. of or relating to the island nation of Singapore and its people\\na. of or relating to the city of Singapore",
+              "pos": "",
+              "exchange": "s:singaporeans",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-geo-p138-r17-place",
+      "headword": "South Africa",
+      "matches": [
+        {
+          "form": "South Africa",
+          "records": [
+            {
+              "word": "South Africa",
+              "phonetic": "",
+              "translation": "南非",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-geo-p138-r17-related",
+      "headword": "South African",
+      "matches": [
+        {
+          "form": "South African",
+          "records": [
+            {
+              "word": "south african",
+              "phonetic": "",
+              "translation": "a. 南非的, 南非人的",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": false,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-geo-p138-r18-place",
+      "headword": "The Atlantic Ocean",
+      "matches": [],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-geo-p138-r19-place",
+      "headword": "The Indian Ocean",
+      "matches": [
+        {
+          "form": "The Indian Ocean",
+          "records": [
+            {
+              "word": "the Indian Ocean",
+              "phonetic": "",
+              "translation": "印度洋",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": false,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-geo-p138-r20-place",
+      "headword": "The Pacific Ocean",
+      "matches": [],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r21-place",
+      "headword": "The United Kingdom",
+      "matches": [
+        {
+          "form": "The United Kingdom",
+          "records": [
+            {
+              "word": "the united kingdom",
+              "phonetic": "",
+              "translation": " [法]联合王国",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        },
+        {
+          "form": "UK",
+          "records": [
+            {
+              "word": "UK",
+              "phonetic": "ju: 'kei",
+              "translation": "n. 联合王国",
+              "definition": "n a monarchy in northwestern Europe occupying most of the British Isles; divided into England and Scotland and Wales and Northern Ireland; `Great Britain' is often used loosely to refer to the United Kingdom",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-geo-p138-r22-place",
+      "headword": "The United States of America",
+      "matches": [
+        {
+          "form": "The United States of America",
+          "records": [
+            {
+              "word": "the United States of America",
+              "phonetic": "",
+              "translation": "美国, 美利坚合众国",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        },
+        {
+          "form": "USA",
+          "records": [
+            {
+              "word": "USA",
+              "phonetic": "ju: es 'ei",
+              "translation": "美国, 美利坚合众国, 美国陆军",
+              "definition": "n North American republic containing 50 states - 48 conterminous states in North America plus Alaska in northwest North America and the Hawaiian Islands in the Pacific Ocean; achieved independence in 1776\\nn the army of the United States of America; the agency that organizes and trains soldiers for land warfare",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-organization-1",
+      "headword": "CPC",
+      "matches": [
+        {
+          "form": "CPC",
+          "records": [
+            {
+              "word": "cpc",
+              "phonetic": "",
+              "translation": "abbr. 卡片编程计算器（Card Programmed Calculator）；中国共产党（Communist Party of China）",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-organization-2",
+      "headword": "PLA",
+      "matches": [
+        {
+          "form": "PLA",
+          "records": [
+            {
+              "word": "PLA",
+              "phonetic": "",
+              "translation": "中国人民解放军\\n[计] 可编程序逻辑阵列",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        },
+        {
+          "form": "People’s Liberation Army",
+          "records": [
+            {
+              "word": "People's Liberation Army",
+              "phonetic": "",
+              "translation": "中国人民解放军",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-organization-3",
+      "headword": "PRC",
+      "matches": [
+        {
+          "form": "PRC",
+          "records": [
+            {
+              "word": "PRC",
+              "phonetic": "",
+              "translation": "中华人民共和国\\n[计] 程序使用赁证",
+              "definition": "n a communist nation that covers a vast territory in eastern Asia; the most populous country in the world",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        },
+        {
+          "form": "People’s Republic of China",
+          "records": [
+            {
+              "word": "People's Republic of China",
+              "phonetic": "",
+              "translation": "中华人民共和国",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-organization-4",
+      "headword": "UN",
+      "matches": [
+        {
+          "form": "UN",
+          "records": [
+            {
+              "word": "UN",
+              "phonetic": "ʌn",
+              "translation": "pron. 家伙, 东西\\n[经] 联合国",
+              "definition": "n an organization of independent states formed in 1945 to promote international peace and security",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        },
+        {
+          "form": "United Nations",
+          "records": [
+            {
+              "word": "United Nations",
+              "phonetic": "",
+              "translation": "联合国\\n[经] 联合国",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-organization-5",
+      "headword": "UNESCO",
+      "matches": [
+        {
+          "form": "UNESCO",
+          "records": [
+            {
+              "word": "UNESCO",
+              "phonetic": "ju:'neskәj",
+              "translation": "联合国教育科学及文化组织, 联合国教科文组织",
+              "definition": "n an agency of the United Nations that promotes education and communication and the arts",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-organization-6",
+      "headword": "WHO",
+      "matches": [
+        {
+          "form": "WHO",
+          "records": [
+            {
+              "word": "who",
+              "phonetic": "hu:",
+              "translation": "pron. 谁",
+              "definition": "n a United Nations agency to coordinate international health activities and to help governments improve health services",
+              "pos": "",
+              "exchange": "",
+              "tag": "zk gk"
+            }
+          ]
+        },
+        {
+          "form": "World Health Organization",
+          "records": [
+            {
+              "word": "World Health Organization",
+              "phonetic": "",
+              "translation": "(联合国)世界卫生组织\\n[医] 世界卫生组织",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-organization-7",
+      "headword": "WTO",
+      "matches": [
+        {
+          "form": "WTO",
+          "records": [
+            {
+              "word": "WTO",
+              "phonetic": "",
+              "translation": "[计] 给操作员送信息",
+              "definition": "n an international organization based in Geneva that monitors and enforces rules governing global trade",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        },
+        {
+          "form": "World Trade Organization",
+          "records": [
+            {
+              "word": "World Trade Organization",
+              "phonetic": "",
+              "translation": "[网络] 世界贸易组织；世贸组织；我国加入世界贸易组织",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": false,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-festival-1",
+      "headword": "Children’s Day",
+      "matches": [],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": false,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-festival-2",
+      "headword": "Double Ninth Festival",
+      "matches": [],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-festival-3",
+      "headword": "Dragon Boat Festival",
+      "matches": [
+        {
+          "form": "Dragon Boat Festival",
+          "records": [
+            {
+              "word": "dragon boat festival",
+              "phonetic": "",
+              "translation": "端午节",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-festival-4",
+      "headword": "Labour Day",
+      "matches": [
+        {
+          "form": "Labour Day",
+          "records": [
+            {
+              "word": "labour day",
+              "phonetic": "",
+              "translation": "[经] 劳动节",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-festival-5",
+      "headword": "Lantern Festival",
+      "matches": [
+        {
+          "form": "Lantern Festival",
+          "records": [
+            {
+              "word": "Lantern Festival",
+              "phonetic": "",
+              "translation": "元宵节, 灯节",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-festival-6",
+      "headword": "Mid-Autumn Festival",
+      "matches": [
+        {
+          "form": "Mid-Autumn Festival",
+          "records": [
+            {
+              "word": "mid-autumn festival",
+              "phonetic": "",
+              "translation": "中秋节",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-festival-7",
+      "headword": "National Day",
+      "matches": [
+        {
+          "form": "National Day",
+          "records": [
+            {
+              "word": "national day",
+              "phonetic": "ˈnæʃənəl dei",
+              "translation": " 国庆日，国庆节；国定纪念日",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-festival-8",
+      "headword": "New Year’s Day",
+      "matches": [
+        {
+          "form": "New Year’s Day",
+          "records": [
+            {
+              "word": "New Year's day",
+              "phonetic": "",
+              "translation": "元旦",
+              "definition": " the first day of a calendar year; the first day of\\n   January. Often colloquially abbreviated to New year's or new year.",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": false,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-festival-9",
+      "headword": "PLA Day",
+      "matches": [],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-festival-10",
+      "headword": "Spring Festival",
+      "matches": [
+        {
+          "form": "Spring Festival",
+          "records": [
+            {
+              "word": "spring festival",
+              "phonetic": "",
+              "translation": "n. 春节（中国农历正月初一）",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-festival-11",
+      "headword": "Teachers’ Day",
+      "matches": [
+        {
+          "form": "Teachers’ Day",
+          "records": [
+            {
+              "word": "teachers' day",
+              "phonetic": "",
+              "translation": "教师节",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-festival-12",
+      "headword": "Tomb-sweeping Day",
+      "matches": [
+        {
+          "form": "Tomb-sweeping Day",
+          "records": [
+            {
+              "word": "Tomb-sweeping Day",
+              "phonetic": "",
+              "translation": "清明节",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": false,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-festival-13",
+      "headword": "Women’s Day",
+      "matches": [],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": false,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-landmark-1",
+      "headword": "Mount Huangshan",
+      "matches": [],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": false,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-landmark-2",
+      "headword": "Mount Qomolangma",
+      "matches": [],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": false,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-landmark-3",
+      "headword": "Mount Taishan",
+      "matches": [],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": false,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-landmark-4",
+      "headword": "The Changjiang River",
+      "matches": [],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": false,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-landmark-5",
+      "headword": "The Great Wall",
+      "matches": [],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": false,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-landmark-6",
+      "headword": "The Palace Museum",
+      "matches": [],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": false,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-landmark-7",
+      "headword": "The Yellow River",
+      "matches": [],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": false,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-landmark-8",
+      "headword": "Tian’anmen Square",
+      "matches": [],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-cultural-term-1",
+      "headword": "Beijing opera",
+      "matches": [
+        {
+          "form": "Peking opera",
+          "records": [
+            {
+              "word": "peking opera",
+              "phonetic": "",
+              "translation": " 京剧",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": false,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-cultural-term-2",
+      "headword": "Beijing roast duck",
+      "matches": [],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-cultural-term-3",
+      "headword": "hot pot",
+      "matches": [
+        {
+          "form": "hot pot",
+          "records": [
+            {
+              "word": "hot pot",
+              "phonetic": "hɔt pɔt",
+              "translation": "n. 火锅",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-cultural-term-4",
+      "headword": "lunar calendar",
+      "matches": [
+        {
+          "form": "lunar calendar",
+          "records": [
+            {
+              "word": "lunar calendar",
+              "phonetic": "",
+              "translation": "阴历",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-cultural-term-5",
+      "headword": "mooncake",
+      "matches": [
+        {
+          "form": "mooncake",
+          "records": [
+            {
+              "word": "mooncake",
+              "phonetic": "",
+              "translation": "n. 月饼",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-cultural-term-6",
+      "headword": "paper-cut",
+      "matches": [
+        {
+          "form": "paper-cut",
+          "records": [
+            {
+              "word": "paper-cut",
+              "phonetic": "",
+              "translation": "n. 剪纸",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-cultural-term-7",
+      "headword": "qipao",
+      "matches": [
+        {
+          "form": "qipao",
+          "records": [
+            {
+              "word": "qipao",
+              "phonetic": "",
+              "translation": "[网络] 女士旗袍；娆洪獥；旗袍裤",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": false,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-cultural-term-8",
+      "headword": "Spring Festival couplets",
+      "matches": [],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-cultural-term-9",
+      "headword": "spring roll",
+      "matches": [
+        {
+          "form": "spring roll",
+          "records": [
+            {
+              "word": "spring roll",
+              "phonetic": "spriŋ rəul",
+              "translation": "n. （中国的）春卷",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": false,
+      "sourceEntryId": "ce2022-cultural-term-10",
+      "headword": "The Silk Road",
+      "matches": [
+        {
+          "form": "The Silk Road",
+          "records": [
+            {
+              "word": "the Silk Road",
+              "phonetic": "",
+              "translation": "丝绸之路",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    },
+    {
+      "hasChineseTranslation": true,
+      "hasPhonetic": true,
+      "sourceEntryId": "ce2022-cultural-term-11",
+      "headword": "Traditional Chinese Medicine",
+      "matches": [
+        {
+          "form": "Traditional Chinese Medicine",
+          "records": [
+            {
+              "word": "traditional chinese medicine",
+              "phonetic": "trəˈdɪʃənəl tʃaɪˈni:z ˈmedisin",
+              "translation": " 中药; 国药",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        },
+        {
+          "form": "TCM",
+          "records": [
+            {
+              "word": "TCM",
+              "phonetic": "",
+              "translation": "[计] 网络编码调制",
+              "definition": "",
+              "pos": "",
+              "exchange": "",
+              "tag": ""
+            }
+          ]
+        }
+      ],
+      "reviewStatus": "unreviewed-dictionary-candidate"
+    }
+  ]
+}
