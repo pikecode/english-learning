@@ -1,0 +1,23 @@
+{
+  "release": "20261126-focus",
+  "sourceCommit": "2b8dc99",
+  "status": "locally-validated-not-deployed",
+  "imageConfigId": "sha256:5606f547ae244c0549f5cf15b8025b80e7e2765909d175532f537502f590092b",
+  "blockers": [
+    "NAS SSH connection refused",
+    "Git remote not configured"
+  ],
+  "checks": [
+    "typecheck",
+    "learning rules",
+    "content",
+    "ARM64 build",
+    "student journey Chrome/WebKit 320/390/1440",
+    "prototype states",
+    "notice time course",
+    "account entry",
+    "5135 audio hashes",
+    "performance resource budget"
+  ],
+  "fullBrowserSuite": false
+}
