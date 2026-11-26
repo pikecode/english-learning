@@ -1,0 +1,12 @@
+{
+  "release": "20261126-focus-v1",
+  "status": "activated",
+  "previousRelease": "20261125-campus",
+  "imageConfigId": "sha256:5606f547ae244c0549f5cf15b8025b80e7e2765909d175532f537502f590092b",
+  "backupDump": "before-20261126-focus-v1-20261126-153423.dump",
+  "backupBytes": 31093,
+  "previousCompose": "compose-before-20261126-focus-v1-20261126-153423.yaml",
+  "audioFilesVerified": 5141,
+  "health": true,
+  "at": "2026-11-26T15:34:41+08:00"
+}

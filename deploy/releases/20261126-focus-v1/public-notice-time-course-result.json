@@ -1,0 +1,36 @@
+{
+  "at": "2026-11-26T07:36:38.737Z",
+  "base": "https://english.ompeak.com",
+  "results": [
+    {
+      "engine": "chromium",
+      "guidedAlwaysAssisted": true,
+      "actualAudioCompletion": true,
+      "transferSameGoalDifferentNotice": true,
+      "stableFailedRetry": true,
+      "oneRecordPerAnswer": true,
+      "noFabricatedOtherAnswers": true,
+      "checkUnassisted": true,
+      "helpPersists": true,
+      "noLocksFallback": true,
+      "restoreProtected": true,
+      "refresh": true,
+      "mobile320": true
+    },
+    {
+      "engine": "webkit",
+      "guidedAlwaysAssisted": true,
+      "actualAudioCompletion": true,
+      "transferSameGoalDifferentNotice": true,
+      "stableFailedRetry": true,
+      "oneRecordPerAnswer": true,
+      "noFabricatedOtherAnswers": true,
+      "checkUnassisted": true,
+      "helpPersists": true,
+      "noLocksFallback": true,
+      "restoreProtected": true,
+      "refresh": true,
+      "mobile320": true
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "release": "20261126-focus-v1",
+  "baseRelease": "20261125-campus",
+  "status": "deployed-public-verified",
+  "deployed": true,
+  "sqlMigration": false,
+  "image": {
+    "tag": "english-learning:20261126-focus-v1",
+    "archiveConfigId": "sha256:5606f547ae244c0549f5cf15b8025b80e7e2765909d175532f537502f590092b",
+    "architecture": "arm64"
+  },
+  "archive": {
+    "file": "english-learning-image.tar.gz",
+    "sha256": "bc5a784036437f059c9a5b9a90fb3016e1b621f4a1a92ff48f0c0ce920a73064",
+    "bytes": 342430403
+  },
+  "audioFiles": 5141,
+  "sourceHashesFile": "source-hashes.json",
+  "localChecks": [
+    "types",
+    "learning",
+    "content",
+    "build",
+    "four browser modules Chrome/WebKit",
+    "actual accounts backup isolation 409 restore Range206",
+    "5141 audio hashes",
+    "resource budget"
+  ],
+  "fullBrowserSuite": false,
+  "activation": {
+    "release": "20261126-focus-v1",
+    "status": "activated",
+    "previousRelease": "20261125-campus",
+    "imageConfigId": "sha256:5606f547ae244c0549f5cf15b8025b80e7e2765909d175532f537502f590092b",
+    "backupDump": "before-20261126-focus-v1-20261126-153423.dump",
+    "backupBytes": 31093,
+    "previousCompose": "compose-before-20261126-focus-v1-20261126-153423.yaml",
+    "audioFilesVerified": 5141,
+    "health": true,
+    "at": "2026-11-26T15:34:41+08:00"
+  },
+  "publicChecks": [
+    "student journey Chrome/WebKit 320/390/1440",
+    "notice course real audio save failure identity restore",
+    "actual accounts backup A/B isolation scope409 fresh-storage restore audio Range206"
+  ],
+  "performance": {
+    "transferBytes": 506882,
+    "decodedBytes": 2089885,
+    "limited390ReadyMs": 3127,
+    "limited320ReadyMs": 3130,
+    "source": "current ARM64 image on localhost:3131",
+    "physicalDevice": false
+  }
+}

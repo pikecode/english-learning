@@ -1,0 +1,13 @@
+{
+  "base": "http://localhost:3131",
+  "at": "2026-11-26T07:32:18.941Z",
+  "syntheticAccounts": true,
+  "status": "passed",
+  "actualBackup": true,
+  "assistancePreserved": true,
+  "accountIsolation": true,
+  "crossScopeRefused": true,
+  "freshStorageRestore": true,
+  "collectionRestored": true,
+  "audioRange206": true
+}
