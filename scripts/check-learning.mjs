@@ -42,7 +42,10 @@ try {
     "writing",
     "oral-response",
     "growth",
+    "overall-route",
     "learning-goals",
+    "notice-time-course",
+    "learning-route",
     "daily-plan",
     "daily-preference",
     "skill-content",
@@ -166,6 +169,12 @@ try {
   }
   {
     const { dailyPlan } = await load("daily-plan");
+    const { checkLearningRoute } = await import("./lib/check-learning-route.mjs");
+    await checkLearningRoute(load);
+    const { checkOverallRoute } = await import("./lib/check-overall-route.mjs");
+    await checkOverallRoute(load);
+    const { checkNoticeTimeCourse } = await import("./lib/check-notice-time-course.mjs");
+    await checkNoticeTimeCourse(load);
     const { wordBankEntries, emptyWordBank, learnBankWord, wordBankKey } = await load("word-bank");
     const { lessons } = await load("content");
     const { readingTasks, listeningTasks } = await load("skill-content");

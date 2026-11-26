@@ -14,19 +14,32 @@ export const diagnosticLessons = diagnosticLessonIds.map((id) =>
 export const curriculumDomains = [
   ...new Set(lessons.map((lesson) => lesson.domain ?? "其他")),
 ];
-export function prerequisiteLesson(target: Lesson, state: State): Lesson {
+export function prerequisiteLesson(target: Lesson, state: State, provisionallyKnown: ReadonlySet<string> = new Set()): Lesson {
   let current = target;
   const visited = new Set<string>();
   while (!visited.has(current.id)) {
     visited.add(current.id);
     const missingId = current.prerequisites?.find(
-      (id) => (state.progress[id]?.level ?? 0) < 1,
+      (id) => (state.progress[id]?.level ?? 0) < 1 && !provisionallyKnown.has(id),
     );
     const missing = lessons.find((lesson) => lesson.id === missingId);
     if (!missing) return current;
     current = missing;
   }
   return current;
+}
+export function provisionalGrammarKnowledge(state: State, now: number): ReadonlySet<string> {
+  const latestDiagnosis = new Map<string, { at: number; passed: boolean }>();
+  for (const attempt of state.attempts) {
+    if (attempt.mode !== "diagnostic" || !diagnosticLessonIds.includes(attempt.lessonId)) continue;
+    const at = Date.parse(attempt.at);
+    if (!Number.isFinite(at) || at > now) continue;
+    const passed = attempt.correct === attempt.total && !attempt.hinted;
+    const previous = latestDiagnosis.get(attempt.lessonId);
+    if (!previous || at > previous.at) latestDiagnosis.set(attempt.lessonId, { at, passed });
+    else if (at === previous.at && !passed) latestDiagnosis.set(attempt.lessonId, { at, passed: false });
+  }
+  return new Set([...latestDiagnosis].filter(([id, value]) => value.passed && lessons.some(lesson => lesson.id === id) && !state.attempts.some(attempt => attempt.lessonId === id && attempt.mode !== "diagnostic" && Date.parse(attempt.at) >= value.at && Date.parse(attempt.at) <= now && (attempt.correct !== attempt.total || attempt.hinted))).map(([id]) => id));
 }
 export function recommendedLesson(state: State, now: number): Lesson {
   const due = lessons
@@ -56,11 +69,12 @@ export function recommendedLesson(state: State, now: number): Lesson {
       latestDiagnosis.get(lesson.id)?.passed === false &&
       (state.progress[lesson.id]?.level ?? 0) < 1,
   );
+  const provisionallyKnown = provisionalGrammarKnowledge(state, now);
   const target =
     weak ??
-    lessons.find((lesson) => (state.progress[lesson.id]?.level ?? 0) < 1) ??
+    lessons.find((lesson) => (state.progress[lesson.id]?.level ?? 0) < 1 && !provisionallyKnown.has(lesson.id)) ??
     lessons[0];
-  return prerequisiteLesson(target, state);
+  return prerequisiteLesson(target, state, provisionallyKnown);
 }
 
 export function lessonQuestions(

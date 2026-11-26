@@ -1,5 +1,29 @@
 # NAS与云服务器部署方案
 
+## 校园挑战已上线：20261125-campus（2026-11-25）
+
+默认首页校园海报、任务选择、小林对话、活动卡、累计点数及原学习计划/整体路线已上线：https://english.ompeak.com 。组合练习会展开原计划。无需用户执行脚本，NAS激活由本地忽略凭据经stdin完成。
+
+7项ARM64生产定向回归、真实A/B隔离/跨范围拒绝/空本机恢复及资源预算通过；公网校园首页/收藏、情境积分、通知真实播放/保存、实际账号同步/恢复及音频Range206通过，含Chrome/WebKit手机桌面。非完整套件或真实学生效果验证。源文件摘要与生产回归一致。
+
+数据库备份before-campus-20261125-143700.dump（30313字节）、配置compose-before-campus-20261125-143700.yaml（2013字节），pg_restore列表检查通过；镜像配置摘要045ef6e4dbc7f29acb1859e399ddef1608536abb8bd345eb7194dfacbacf86d0、健康及5135音频校验通过。仅更新app，无SQL迁移，数据库和隧道保持运行。SFTP传输不支持NAS绝对路径，改用传统SCP成功，凭据未上传。
+
+证据deploy/releases/20261125-campus/release-evidence.json、tmp/browser/campus-release-status.json及*-public-result.json。以下待SSH/未部署记录为历史。
+
+## 引导练习按钮：已修复上线（2026-11-24）
+
+20261124-course-fix已激活并通过Chrome/WebKit公网复现检查：引导步输入4:30即可提交，不再重复要求完整播放，始终按辅助记录；独立检查保留完整播放/文字帮助条件，并在按钮旁说明未满足的条件。3模块ARM64生产回归、类型/规则/构建通过，非96模块全套重跑。数据库已备份before-course-fix-20261124-175953.dump（29592字节），原配置compose-before-course-fix-20261124-175953.yaml（2005字节），健康及5135音频检查通过，无SQL迁移。证据tmp/browser/course-button-release-status.json和course-button-public-result.json。无需用户执行脚本，密码仅从本地忽略文件经stdin使用。以下此前状态为历史。
+
+## 能力课与个人路线：已上线（2026-11-24）
+
+20261124-course已激活，入口 https://english.ompeak.com 。包含薄弱方向选择、具体语法点、首个通知时间能力课、专注布局、已保存引导续学和同段到期复测。已有偏好保留；通过学习重点可切换通知时间课。无SQL迁移，沿用原学习事实、同步和成长规则，Heart音频复用。
+
+上线前13模块Linux ARM64生产定向回归及实际能力课服务端保存/A-B隔离检查通过。上线后16项公网定向验收通过，含Chrome/WebKit手机、真实账号恢复/隔离/课程阶段标记、同题离线成长点合并3而非5、Secure/HttpOnly会话、新能力课真实播放/帮助标记/续学/同段复测、旧每日/目标/写作/成长/同步与43段音频摘要和Range206。并未重跑全部96模块。
+
+NAS版本标记、运行镜像95465b1029135f8c5ab4eea42d8691261a074b2f6b702ce90d790b7f483377da及健康已核对，目标容器5135段音频校验通过。升级前数据库备份before-course-20261124-173039.dump（26740字节）及compose-before-course-20261124-173039.yaml（2007字节），pg_restore列表可读性通过；数据库和隧道未重启。用户授权读取本地忽略的.env，通过stdin执行sudo，密码未写入命令参数、发布包或证据。无需重复激活。
+
+证据tmp/browser/course-release-status.json、course-nas-activation-result.json、course-public-result.json和course-public-*-result.json。首次公网运行因临时检查脚本路径错误停在音频检查前，原日志保留；修正路径后续跑剩余检查完成，未改应用或放宽校验。实体手机、教学/实际效果、其余目标课程化和定期异地备份恢复仍待分别验证。以下本地或待激活状态为历史。
+
 ## 界面与Heart女声：已上线，公网验收通过（2026-11-24）
 
 新版20261124-heart已可通过 https://english.ompeak.com 使用：首页突出今日主线，手机单列、电脑双列，页头成长点与完成回执更明显，学习默认Heart女声。无积分规则、学习记录格式或SQL迁移变更。
@@ -253,3 +277,9 @@ Chrome/WebKit 320px通过整句入口、原语篇词汇首屏、实际作答保�
 ## 登录入口与积分反馈新版：已上传待激活
 
 用户已要求部署20261123-entry。329302387字节镜像已上传NAS，目标侧SHA-256及脚本语法通过；当前仍为20261123-stage1且服务健康。sudo要求交互密码，待用户在本机执行发布目录README中的激活命令。尚未标为上线；激活后运行tmp/entry-public-check.mjs验证新入口、真实账号关联/载入、积分回执、账号隔离/离线合并、原有学习流程及音频。证据见tmp/browser/entry-release-status.json。
+
+## 20261125-campus：就绪，待开启SSH
+
+校园挑战发布包已完成linux/arm64构建，7项相关生产回归、真实A/B账号隔离/跨范围拒绝/空本机恢复、活动卡恢复、音频Range206与5135文件摘要通过。当前镜像预算检查通过，源文件摘要与回归一致。非完整套件，无SQL迁移。发布包deploy/releases/20261125-campus，证据release-evidence.json。
+
+NAS 192.168.31.48:22拒绝连接，尚未上传、激活或备份生产库；公网仍旧版本。用户开启SSH后续传发布归档、SHA、compose、激活和音频核验脚本，使用既有本地忽略凭据经stdin激活，再查公网。无需用户执行脚本。

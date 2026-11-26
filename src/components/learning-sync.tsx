@@ -172,7 +172,7 @@ export default function LearningSync({
     };
   }, [userId]);
   return userId ? (
-    <div className="sync-status">
+    <div className={`sync-status${!needsReview && (message === "学习进度已自动同步" || message === "本机已保存，正在同步…") ? " quiet-status" : ""}`}>
       <p role="status">{message}</p>
       {needsReview && <button type="button" className="secondary" disabled={busy} onClick={onReview}>{busy ? "结束本次练习后核对备份" : "查看学习备份"}</button>}
     </div>

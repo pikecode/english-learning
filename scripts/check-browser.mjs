@@ -141,3 +141,21 @@ await import("./browser/sync-wakeup.mjs");
 
 await import("./browser/visual-refresh.mjs");
 await import("./browser/voice-preview.mjs");
+
+await import("./browser/personal-learning-route.mjs");
+
+await import("./browser/notice-time-course.mjs");
+
+await import("./browser/course-continuity.mjs");
+
+await import("./browser/minimal-learning.mjs");
+
+await import("./browser/overall-route.mjs");
+
+await import("./browser/completed-plan-entry.mjs");
+
+await import("./browser/focus-home.mjs");
+
+await import("./browser/notice-mission.mjs");
+
+await import("./browser/campus-adventure.mjs");

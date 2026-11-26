@@ -1,0 +1,45 @@
+{
+  "release": "20261125-campus",
+  "status": "deployed-public-verified",
+  "deployed": true,
+  "image": {
+    "tag": "english-learning:20261125-campus",
+    "archiveConfigId": "sha256:045ef6e4dbc7f29acb1859e399ddef1608536abb8bd345eb7194dfacbacf86d0",
+    "architecture": "arm64"
+  },
+  "archive": {
+    "file": "english-learning-campus-image.tar.gz",
+    "bytes": 342326529,
+    "sha256": "02107843e42d57be4a8372ec13846e2b1e39d788c2b0c6cdfa3764ca1edb2528"
+  },
+  "sourceHashesFile": "source-hashes.json",
+  "regression": "tmp/browser/campus-release-targeted-result.json",
+  "scope": "7 targeted ARM64 production modules plus actual account isolation, not full suite",
+  "productionRegression": "passed",
+  "accountIsolationAndRestore": "passed",
+  "audioFilesVerified": 5135,
+  "resourceBudget": "passed",
+  "imagePerformance": "tmp/browser/campus-image-performance-result.json",
+  "accountEvidence": "tmp/browser/campus-account-production-result.json",
+  "sqlMigration": false,
+  "activation": {
+    "release": "20261125-campus",
+    "status": "activated",
+    "previousRelease": "20261124-course-fix",
+    "imageConfigId": "sha256:045ef6e4dbc7f29acb1859e399ddef1608536abb8bd345eb7194dfacbacf86d0",
+    "backupDump": "before-campus-20261125-143700.dump",
+    "backupBytes": 30313,
+    "previousCompose": "compose-before-campus-20261125-143700.yaml",
+    "audioFilesVerified": 5135,
+    "health": true,
+    "at": "2026-11-25T14:37:15+08:00"
+  },
+  "publicUrl": "https://english.ompeak.com",
+  "publicEvidence": {
+    "campus-adventure-result.json": "tmp/browser/campus-adventure-public-result.json",
+    "notice-mission-result.json": "tmp/browser/notice-mission-public-result.json",
+    "notice-time-course-result.json": "tmp/browser/notice-time-course-public-result.json",
+    "campus-account-production-result.json": "tmp/browser/campus-account-production-public-result.json"
+  },
+  "sourceUnchanged": true
+}

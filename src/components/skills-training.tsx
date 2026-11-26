@@ -47,9 +47,11 @@ const names = {
   "oral-response": "口头回应练习",
 };
 export default function SkillsTraining({
-  onActiveChange,
+  onActiveChange, entryRequest, onDailyClose,
 }: {
   onActiveChange: (active: boolean) => void;
+  entryRequest?: { kind: SkillKind; id: number } | null;
+  onDailyClose?: () => void;
 }) {
   const [sentenceMode, setSentenceMode] = useState(false);
   const [records, setRecords] = useState<SkillRecord[]>([]);
@@ -110,6 +112,12 @@ export default function SkillsTraining({
     window.addEventListener("english-learning-change", refresh);
     return () => { window.removeEventListener("storage", refresh); window.removeEventListener("english-learning-change", refresh); };
   }, [active]);
+  const consumedEntry = useRef<number | null>(null);
+  useEffect(() => {
+    if (!entryRequest || consumedEntry.current === entryRequest.id || !recordsReady || recordsError) return;
+    consumedEntry.current = entryRequest.id;
+    begin(entryRequest.kind);
+  }, [entryRequest, recordsReady, recordsError]);
   function exportRawRecords() {
     try {
       const raw = localStorage.getItem(storageKey);
@@ -430,9 +438,10 @@ export default function SkillsTraining({
               pendingSingle.current = null; pendingWriting.current = null;
               stopAudio();
               setActive(null);
+              if (entryRequest) onDailyClose?.();
             }}
           >
-            回到能力训练
+            {entryRequest ? "返回今日学习" : "回到能力训练"}
           </button>
           <p className="eyebrow">
             {

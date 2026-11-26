@@ -46,9 +46,10 @@ const key = "english-passages-v1";
 const stages = ["听懂句子", "逐句跟读", "遮词回忆", "独立背诵", "换词表达"];
 export default function PassageLearning({
   view,
-  onActiveChange,
+  onActiveChange, entryRequest,
 }: {
   view: "learn" | "progress";
+  entryRequest?: number;
   onActiveChange: (active: boolean) => void;
 }) {
   const [bank, setBank] = useState<WordBankState | null>(null);
@@ -614,6 +615,13 @@ export default function PassageLearning({
     } else setStage(4);
   }
   const recommendation = recommendPassage(saved, vocabulary, cursor?.passageId, bank, Date.now());
+  const consumedEntry = useRef(0);
+  useEffect(() => {
+    if (!entryRequest || entryRequest === consumedEntry.current || !ready || progressError || vocabularyError) return;
+    if (localOwner() !== owner.current) return;
+    consumedEntry.current = entryRequest;
+    begin(recommendation.id);
+  }, [entryRequest, ready, progressError, vocabularyError]);
   const linkedWords = linkedWordCount(recommendation.id, bank);
   const check = passage
     ? passageChecks[passage.id as keyof typeof passageChecks]

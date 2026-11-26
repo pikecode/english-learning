@@ -10,7 +10,7 @@ function GoalCard({ goal }: { goal: GoalRow }) {
     <small>{goal.note}</small>
   </article>;
 }
-export default function LearningGoals({ active, onContinue }: { active: boolean; onContinue: () => void }) {
+export default function LearningGoals({ active, onContinue, simple = false }: { active: boolean; onContinue: () => void; simple?: boolean }) {
   const [value,setValue]=useState<ReturnType<typeof learningGoals>|null>(null),[failed,setFailed]=useState(false);
   useEffect(()=>{
     if(!active){setValue(null);setFailed(false);return;}
@@ -20,6 +20,16 @@ export default function LearningGoals({ active, onContinue }: { active: boolean;
     return()=>{clearInterval(timer);window.removeEventListener("storage",refresh);window.removeEventListener("english-learning-change",refresh);window.removeEventListener("focus",refresh);};
   },[active]);
   if(!active)return null;
+  if(simple) return <section className="goal-panel learning-goals progress-summary" aria-label="当前课程目标"><h2>学习记录</h2>
+    {failed ? <p role="alert">进度暂不可读取，原记录保留。请在账号的数据与备份中核对。</p> : !value ? <p role="status">正在读取学习记录…</p> : <>
+      <p className="progress-today">今天练过 <strong>{value.completedToday}</strong> / {value.totalToday} 项</p>
+      {value.rows.some(row=>row.attempted>0) ? <ul className="progress-domain-list">{value.rows.filter(row=>row.attempted>0).map(row=><li key={row.id}><div><strong>{row.label}</strong><span>练过 {row.attempted} / {row.total}</span></div><progress value={row.attempted} max={row.total} aria-label={`${row.label}练习覆盖`} /><p>独立通过 {row.independent} · 借助帮助 {row.assisted} · 待巩固 {row.pending}</p></li>)}</ul> : <p>完成一次练习后，这里会显示你的变化。</p>}
+      <small>练过和独立通过分开记录；长期掌握还需要复测。</small>
+      <button onClick={onContinue}>继续今天的学习</button>
+      {value.preferenceNotice && <p role="status">{value.preferenceNotice}</p>}
+      <details><summary>查看完整范围与证据</summary><p>当前练习库不等于完整考试范围，不合成全科掌握率。</p><div className="learning-goals-grid">{value.rows.map(goal=><GoalCard key={goal.id} goal={goal} />)}</div><ul>{value.participation.map(item=><li key={item.id}>{item.label}：{item.count} / {item.total}。{item.note}</li>)}</ul></details>
+    </>}
+  </section>;
   return <section className="goal-panel learning-goals" aria-label="当前课程目标">
     <h2>我走到哪一步了</h2>
     <p>已练、借助帮助和未看帮助通过，分别记录。</p>

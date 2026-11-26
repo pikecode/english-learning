@@ -21,6 +21,9 @@ export default function GrowthProgress({ compact=false, receipt=false, chip=fals
   if (chip) return <section className="growth-chip" aria-label="我的成长记录" title="成长点记录努力，不代表掌握程度">
     {failed ? <span role="alert" className="chip-state">暂不可核对</span> : !value ? <span role="status" className="chip-state">正在核对已保存的成长记录…</span> : <p className="growth-total"><span aria-hidden="true" className="growth-star">✦</span><strong>{value.total}</strong><small>成长点</small></p>}
   </section>;
+  if (receipt && compact) return <aside className="growth-receipt growth-receipt-brief" aria-label="本组成长记录">
+    {failed ? <p>回答已保存，成长点暂不可核对。</p> : !value ? <p role="status">正在核对成长点…</p> : <><p>✦ 累计 <strong>{value.total}</strong> 成长点</p><details><summary>奖励说明</summary><small>这是累计点数，不是本次新增。相同目标同日尝试2点、核对通过最多3点；重复不叠加，求助不扣点。成长点不代表掌握。</small></details></>}
+  </aside>;
   if (receipt) return <aside className="growth-receipt" aria-label="本组成长记录">
     {failed ? <p>本组练习已保存，成长点暂时无法核对；原记录保留。</p> : !value ? <p role="status">本组已保存，正在核对成长点…</p> : <><span className="reward-seal" aria-hidden="true">✓</span><p className="reward-title">这一小步，留下来了</p><p className="reward-points">累计 <strong>{value.total}</strong> 成长点</p><small>本组已保存。本专项同日尝试2点，全部核对通过最多3点；累计点数不代表本次新增，重复不叠加，求助不扣点。</small></>}
   </aside>;

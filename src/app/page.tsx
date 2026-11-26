@@ -17,11 +17,16 @@ import {
   lessonQuestions,
 } from "../modules/learning/curriculum";
 import LearningOverview from "../components/learning-overview";
-import LearningGoals from "../components/learning-goals";
+import StudentNavigation from "../components/student-navigation";
+import CampusCollection from "../components/campus-collection";
 import GrowthProgress from "../components/growth-progress";
 import { appendReviewConfidence, type ReviewConfidence } from "../modules/learning/grammar-confidence";
 import GrammarHistory from "../components/grammar-history";
+import NoticeTimeCourse from "../components/notice-time-course";
+import dynamic from "next/dynamic";
+import { learningRouteKey, type LearningFocus } from "../modules/learning/learning-route";
 import DailyPlan from "../components/daily-plan";
+import type { SkillKind } from "../modules/learning/skills";
 import SkillsTraining from "../components/skills-training";
 import SentenceExpressionTraining from "../components/sentence-expression-training";
 import LearningBackup from "../components/learning-backup";
@@ -47,10 +52,22 @@ import {
   type GrammarSession,
 } from "../modules/learning/grammar-session";
 const cursorKey = "english-grammar-session-v1";
+const LearningGoals = dynamic(() => import("../components/learning-goals"), { loading: () => <p role="status">正在读取学习进度…</p> });
+const OverallLearningRoute = dynamic(() => import("../components/overall-learning-route"), { loading: () => <p role="status">正在准备学习路线…</p> });
 export default function Home() {
-  const [view, setView] = useState<"learn" | "progress" | "skills">("learn");
+  const [view, setView] = useState<"learn" | "progress" | "collection" | "skills" | "roadmap">("learn");
   const [dailySentence, setDailySentence] = useState(false);
+  const [dailyGrammar, setDailyGrammar] = useState(false);
+  const [abilityCourse, setAbilityCourse] = useState<{ direct: boolean; review: boolean } | null>(null);
+  const [skillEntry, setSkillEntry] = useState<{ kind: SkillKind; id: number } | null>(null);
+  const [passageEntry, setPassageEntry] = useState(0);
   const [explore, setExplore] = useState(false);
+  const [toolsOpen, setToolsOpen] = useState(false);
+  const [planSettingsOpen, setPlanSettingsOpen] = useState(false);
+  function openPlannedPractice(focus: LearningFocus) {
+    try { localStorage.setItem(learningRouteKey(localOwner()), JSON.stringify({version:1,focus,lessonId:null})); setView("learn"); setToolsOpen(false); setDataVersion(value=>value+1); requestAnimationFrame(() => document.querySelector(".daily-plan")?.scrollIntoView({block:"start"})); }
+    catch { setNotice("学习方向暂时无法保存，原进度未修改，请稍后重试。"); }
+  }
   const [serverBackupReady, setServerBackupReady] = useState(false);
   const [accountId, setAccountId] = useState<string | null>(null);
   const [dataVersion, setDataVersion] = useState(0);
@@ -65,6 +82,7 @@ export default function Home() {
   const [inWordBank, setInWordBank] = useState(false);
   const wordBankStart = useRef<WordBankStart | null>(null);
   const [inCourse, setInCourse] = useState(false);
+  const courseActiveChange = useCallback((active: boolean) => { setInCourse(active); if (!active) setPassageEntry(0); }, []);
   const [state, setState] = useState<State>(emptyState);
   const [dataError, setDataError] = useState(false);
   const [saving, setSaving] = useState(false);
@@ -237,6 +255,7 @@ export default function Home() {
       })();
     }
     setSession(null);
+    if (dailyGrammar) { setView("learn"); setDailyGrammar(false); window.scrollTo({top:0}); }
   }
   async function writeGrammar(change: (latest: State) => State): Promise<boolean> {
     const run = generation.current, expectedOwner = owner.current;
@@ -419,47 +438,32 @@ export default function Home() {
     },
   ];
   return (
-    <div className="shell">
-      <LearningEntrance footer={<footer>原创样例课程，待教学审核 · 本机保存，关联账号后自动同步 · 当前提供 {lessons.length} 个专项微课</footer>} accountVisible={view === "progress" && !inWordBank && !inCourse && !inTraining && !session} busy={inWordBank || inCourse || inTraining || session !== null} onServerReady={setServerBackupReady} onIdentityChange={setAccountId} onOpenAccount={() => { setView("progress"); requestAnimationFrame(() => document.getElementById("learning-account")?.scrollIntoView({block:"start"})); }}>
+    <div className={`shell student-app${inWordBank || inCourse || inTraining || (session && !finished) ? " focus-session" : ""}`}>
+      <LearningEntrance footer={view === "progress" ? <footer><details><summary>学习与记录说明</summary><p>原创样例课程仍待教学审核。进度保存在本机，关联账号后自动同步；成长点记录努力，不代表掌握程度。</p></details></footer> : null} accountVisible={view === "progress" && !inWordBank && !inCourse && !inTraining && !session} busy={inWordBank || inCourse || inTraining || session !== null} onServerReady={setServerBackupReady} onIdentityChange={setAccountId} onOpenAccount={() => { setView("progress"); setToolsOpen(false); requestAnimationFrame(() => document.getElementById("learning-account")?.scrollIntoView({block:"start"})); }}>
       <LearningSync
         userId={accountId}
         busy={inWordBank || inCourse || inTraining || session !== null}
         onApplied={applySynced}
         onReview={() => {
           if (inWordBank || inCourse || inTraining || session) return;
-          setView("progress");
+          setView("progress"); setToolsOpen(false);
           requestAnimationFrame(() => {
+            const drawer = document.querySelector(".progress-drawer");
+            if (drawer instanceof HTMLDetailsElement) drawer.open = true;
             const target = document.getElementById("learning-backup");
             if (target instanceof HTMLDetailsElement) { target.open = true; target.scrollIntoView({ block: "start" }); target.focus({ preventScroll: true }); }
           });
         }}
       />
-      <header>
-        <a className="brand" href="/">
-          <span className="brand-mark" aria-hidden="true">
-            知
-          </span>
-          知英语
-        </a>
-        <span className="header-note">上海中考英语</span>
-        {view !== "progress" && <GrowthProgress key={`growth-chip-${dataVersion}`} chip />}
-        {!inWordBank && !inCourse && !inTraining && !session && (
-          <button
-            className="header-account text-button"
-            onClick={() => {
-              setView("progress");
-              requestAnimationFrame(() =>
-                document
-                  .getElementById("learning-account")
-                  ?.scrollIntoView({ block: "start" }),
-              );
-            }}
-          >
-            学习账号
-          </button>
-        )}
-      </header>
       <main>
+        {view === "learn" && !inWordBank && !inCourse && !inTraining && !session && <div className="home-growth"><GrowthProgress key={`home-growth-${dataVersion}`} chip /></div>}
+        {!inWordBank && !inCourse && !inTraining && !session && <StudentNavigation active={view === "collection" ? "collection" : view === "progress" || view === "roadmap" ? "progress" : "learn"} onSelect={tab => { setView(tab); setExplore(false); setPlanSettingsOpen(false); setToolsOpen(false); window.scrollTo({top:0}); }} />}
+        <details className="learning-tools" hidden={inWordBank || inCourse || inTraining || session !== null} open={toolsOpen} onToggle={event => { setToolsOpen(event.currentTarget.open); }}>
+          <summary>学习设置</summary>
+          <button className="text-button" onClick={() => { setView("learn"); setPlanSettingsOpen(true); setToolsOpen(false); window.scrollTo({top:0}); }}>调整时间与重点</button>
+          <button className="text-button" onClick={() => { setView("skills"); setToolsOpen(false); window.scrollTo({top:0}); }}>选择专项练习</button>
+          <button className="text-button" onClick={() => { setView("learn"); setExplore(true); setToolsOpen(false); requestAnimationFrame(() => document.querySelector(".home-explore")?.scrollIntoView({block:"start"})); }}>自己选词卡或短文</button>
+        </details>
         {cursorIssue && <div role="alert" className="feedback"><p>{cursorIssue}</p>{session && !/另一页|账号/.test(cursorIssue) && <button disabled={saving} onClick={() => { setCursorIssue(null); setCursorSaveVersion(value => value + 1); }}>重试保存断点</button>}</div>}
         {dataError && <p role="alert" className="feedback">专项记录暂时无法读取，原有数据未覆盖。请先导出备份核对，修复后再继续。</p>}
         {saving && <p role="status">正在保存专项记录…</p>}
@@ -468,85 +472,63 @@ export default function Home() {
             {notice}
           </p>
         )}
-        {!session ? (
+        {abilityCourse ? <NoticeTimeCourse direct={abilityCourse.direct} review={abilityCourse.review} onClose={() => { setAbilityCourse(null); setInTraining(false); setView("learn"); window.scrollTo({top:0}); }} /> : !session ? (
           <>
-            {!inWordBank && !inCourse && !inTraining && (
-              <nav className="main-tabs" aria-label="主导航">
-                <button
-                  aria-current={view === "learn" ? "page" : undefined}
-                  onClick={() => {
-                    setView("learn");
-                    window.scrollTo({ top: 0 });
-                  }}
-                >
-                  今日学习
-                </button>
-                <button
-                  aria-current={view === "progress" ? "page" : undefined}
-                  onClick={() => {
-                    setView("progress");
-                    window.scrollTo({ top: 0 });
-                  }}
-                >
-                  我的进步
-                </button>
-                <button
-                  aria-current={view === "skills" ? "page" : undefined}
-                  onClick={() => {
-                    setView("skills");
-                    window.scrollTo({ top: 0 });
-                  }}
-                >
-                  能力训练
-                </button>
-              </nav>
-            )}
-            {view === "learn" && !inWordBank && !inCourse && (
-              <section className="home-intro home-intro-learn">
-                <p className="eyebrow">一点点积累，一步步掌握</p>
-                <h1>今天，学会几句英语。</h1>
-                <p>听懂一句，读出一句，再试着自己说出来。</p>
-              </section>
-            )}
-            <DailyPlan revision={dataVersion} active={view === "learn" && !inWordBank && !inCourse && !inTraining} onNavigate={(destination, taskId) => {
+            <DailyPlan settingsOpen={planSettingsOpen} onCloseSettings={() => { setPlanSettingsOpen(false); }} onRoadmap={() => { setView("roadmap"); setToolsOpen(false); window.scrollTo({top:0}); }} onDiagnostic={() => { setDailyGrammar(true); start(lessons[0], "diagnostic"); }} revision={dataVersion} active={view === "learn" && !inWordBank && !inCourse && !inTraining} onNavigate={(destination, taskId, direct) => {
+              setPlanSettingsOpen(false);
+              if (destination === "course") { setAbilityCourse({ direct: taskId.endsWith(":check") || taskId.endsWith(":review"), review: taskId.endsWith(":review") }); setInTraining(true); window.scrollTo({top:0}); return; }
               if (destination === "sentences") { setDailySentence(true); setInTraining(true); setView("skills"); window.scrollTo({ top: 0 }); return; }
-              if (destination === "grammar") { startRecommendedGrammar(); return; }
+              if (destination === "grammar") {
+                setDailyGrammar(true);
+                const chosen = lessons.find(lesson => lesson.id === taskId);
+                if (chosen) { const latest = canEnter(); if (latest) { const due = latest.progress[chosen.id]?.due; start(chosen, due && Date.parse(due) <= Date.now() ? "review" : "practice"); } }
+                else startRecommendedGrammar();
+                return;
+              }
               if (destination === "words" || destination === "passages") setExplore(true);
               if (destination === "words") wordBankStart.current?.start();
-              if (destination === "skills") setView("skills");
+              if (direct && destination === "passages") setPassageEntry(value => value + 1);
+              if (destination === "skills") {
+                const kind = taskId === "application" ? "reading" : taskId === "oral" ? "oral-response" : taskId;
+                if (direct && ["reading", "listening", "writing", "cloze", "word-form", "oral-response", "short-answer"].includes(kind)) setSkillEntry({ kind: kind as SkillKind, id: Date.now() });
+                setView("skills");
+              }
               requestAnimationFrame(() => {
                 const target = document.getElementById(destination === "skills" ? `skill-${taskId === "application" ? "reading" : taskId === "oral" ? "oral-response" : taskId}` : destination === "words" ? "daily-words" : "daily-passages");
                 target?.scrollIntoView({ block: "start" });
                 target?.focus({ preventScroll: true });
               });
             }} />
+            {view === "roadmap" && <OverallLearningRoute onStart={openPlannedPractice} onDiagnostic={() => { setToolsOpen(false); setDailyGrammar(true); start(lessons[0], "diagnostic"); }} />}
             {view === "progress" && !inCourse && !inWordBank && <>
-              <section className="home-intro"><p className="eyebrow">每一步，都有迹可循</p><h1>我的学习进步</h1><p>看看当前课程练到了哪里，下一步再前进一点。</p></section>
-              <LearningGoals key={`goals-${dataVersion}`} active onContinue={() => { setView("learn"); window.scrollTo({ top: 0 }); }} />
-              <GrowthProgress key={`growth-progress-${dataVersion}`} />
+              <section className="home-intro"><h1>我的进步</h1><p>练过什么，哪些还需要帮助。</p></section>
+              <LearningGoals key={`goals-${dataVersion}`} simple active onContinue={() => { setView("learn"); setToolsOpen(false); window.scrollTo({ top: 0 }); }} />
+              <GrowthProgress key={`growth-progress-${dataVersion}`} compact />
+              <button className="text-button" onClick={() => { setView("roadmap"); window.scrollTo({top:0}); }}>调整学习计划</button>
             </>}
-            <details className="home-explore" hidden={view === "skills"} open={view === "progress" || inCourse || inWordBank || explore} onToggle={event => { if (view === "learn" && !inCourse && !inWordBank) setExplore(event.currentTarget.open); }}>
+            {view === "collection" && <><section className="home-intro"><h1>我的收藏</h1><p>每次参与，都会留下自己的记录。</p></section><CampusCollection key={`collection-${accountId}-${dataVersion}`} /></>}
+            <details className="home-explore" hidden={view !== "learn" || (!inCourse && !inWordBank && !explore)} open={inCourse || inWordBank || explore} onToggle={event => { if (view === "learn" && !inCourse && !inWordBank) setExplore(event.currentTarget.open); }}>
               <summary hidden={view !== "learn" || inCourse || inWordBank}><span>自己选内容</span><small>短文、词卡和复习</small></summary>
             <div id="daily-passages" tabIndex={-1} hidden={view === "skills" || inWordBank}>
-              <PassageLearning
+              <PassageLearning entryRequest={passageEntry}
                 key={dataVersion}
                 view={view === "progress" ? "progress" : "learn"}
-                onActiveChange={setInCourse}
+                onActiveChange={courseActiveChange}
               />
             </div>
             {view === "learn" && !inCourse && <div id="daily-words" tabIndex={-1}><WordBankLearning key={`words-${dataVersion}`} startRef={wordBankStart} onActiveChange={setInWordBank} /></div>}
             </details>
             {view === "skills" && dailySentence && <SentenceExpressionTraining key={`daily-sentence-${dataVersion}`} daily onClose={() => { setDailySentence(false); setInTraining(false); setView("learn"); window.scrollTo({ top: 0 }); }} />}
             {view === "skills" && !dailySentence && (
-              <SkillsTraining
+              <SkillsTraining entryRequest={skillEntry} onDailyClose={() => { setSkillEntry(null); setInTraining(false); setView("learn"); window.scrollTo({top:0}); }}
                 key={dataVersion}
                 onActiveChange={setInTraining}
               />
             )}
-            <div
+            <details
               className="progress-drawer"
               hidden={view !== "progress" || inCourse}
-            >
+            ><summary>查看专项记录与复习</summary>
               {!dataError && <LearningOverview
                 key={dataVersion}
                 active={view === "progress" && !inCourse}
@@ -675,12 +657,12 @@ export default function Home() {
                 )}
               </section>
               <LearningBackup allowServer={serverBackupReady} />
-            </div>
+            </details>
           </>
         ) : (
           <section className="workspace">
             <button className="text-button" onClick={closeGrammar}>
-              返回学习地图
+              {dailyGrammar ? "返回今日学习" : "返回学习地图"}
             </button>
             {finished ? (
               <div className="result">
@@ -710,7 +692,7 @@ export default function Home() {
                   className={diagnostic ? "secondary" : undefined}
                   onClick={closeGrammar}
                 >
-                  回到学习地图
+                  {dailyGrammar ? "回到今日学习" : "回到学习地图"}
                 </button>
               </div>
             ) : (

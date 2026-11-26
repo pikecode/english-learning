@@ -1,22 +1,19 @@
 import { chromium, webkit, firefox } from 'playwright';
-// Existing learning-flow tests represent a student who already chose experience.
-// Account-entry tests run independently without this precondition.
+// Legacy domain-flow checks deliberately start with the comprehensive route and
+// navigation/course tools expanded. Raw interface tests verify the quiet default.
 for (const type of [chromium, webkit, firefox]) {
- const launch = type.launch.bind(type);
- type.launch = async (...args) => {
-  const browser = await launch(...args), newContext = browser.newContext.bind(browser);
-  browser.newContext = async (...options) => {
-   const context = await newContext(...options);
-   if (process.env.LEARNING_TEST_EXPERIENCE !== 'off') await context.addInitScript(() => {
+ const launch=type.launch.bind(type);
+ type.launch=async(...args)=>{const browser=await launch(...args),newContext=browser.newContext.bind(browser);
+  browser.newContext=async(...options)=>{const context=await newContext(...options);
+   if(process.env.LEARNING_TEST_EXPERIENCE!=='off')await context.addInitScript(({legacy})=>{
     sessionStorage.setItem('english-entry-experience-v1','yes');
-    // Legacy learning tests explicitly start in free-selection mode. A separate
-    // default-interface test verifies that real visits keep this folded.
-    const open = () => { const panel=document.querySelector('details.home-explore');if(panel&&!panel.open)panel.open=true; };
-    new MutationObserver(open).observe(document,{childList:true,subtree:true,attributes:true,attributeFilter:['open']});
-    document.addEventListener('DOMContentLoaded',open);
-   });
+    if(!legacy)return;
+    if(localStorage.getItem('english-learning-route-v1:guest')===null)localStorage.setItem('english-learning-route-v1:guest',JSON.stringify({version:1,focus:'balanced',lessonId:null}));
+    let selected=false;
+    const open=()=>{const tools=document.querySelector('details.learning-tools');if(tools&&!tools.hidden){if(!tools.open)tools.open=true;if(!selected){const button=[...tools.querySelectorAll('button')].find(b=>b.textContent==='自选短文和词卡');if(button){selected=true;button.click();}}}const panel=document.querySelector('details.home-explore');if(panel&&!panel.hidden&&!panel.open)panel.open=true;};
+    new MutationObserver(open).observe(document,{childList:true,subtree:true,attributes:true,attributeFilter:['open','hidden']});document.addEventListener('DOMContentLoaded',open);
+   },{legacy:process.env.LEARNING_TEST_COURSE_DEFAULT!=='1'});
    return context;
-  };
-  return browser;
+  };return browser;
  };
 }
