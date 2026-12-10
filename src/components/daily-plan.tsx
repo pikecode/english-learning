@@ -101,7 +101,16 @@ export default function DailyPlan({ active, revision, onNavigate, onDiagnostic, 
     {next && <p className="today-purpose">{next.due||next.resumeCourse?"只找一个信息：最终时间。":"小林还以为是四点，帮他确认一下。"}</p>}
     {next && !next.due && !next.resumeCourse && <div className="notice-slip" aria-label="待确认的社团通知"><span>原定</span><strong>4:00</strong><span aria-hidden="true">→</span><span className="notice-unknown">几点？</span></div>}
     {routeNotice && <p role="status">{routeNotice}</p>}
-    {next ? <><button className="course-primary" onClick={() => navigate()}>{next.due ? "开始到期复测" : next.resumeCourse ? "继续学习" : "听通知，找时间"}</button></> : onRoadmap && <button className="course-primary" onClick={onRoadmap}>安排接下来的学习</button>}
+    {next ? <><button className="course-primary" onClick={() => navigate()}>{next.due ? "开始到期复测" : next.resumeCourse ? "继续学习" : "听通知，找时间"}</button></> : <div className="daily-plan-finished">
+      {onRoadmap && <button className="course-primary" onClick={onRoadmap}>安排接下来的学习</button>}
+      <div className="today-quick-continue" aria-label="顺手再练一组">
+        <small>意犹未尽？顺手再练 3 分钟：</small>
+        <div>
+          <button type="button" className="secondary" onClick={() => onNavigate("words", "words", true)}>补 5 个词卡</button>
+          <button type="button" className="secondary" onClick={() => onNavigate("passages", "passages", true)}>听读一篇短文</button>
+        </div>
+      </div>
+    </div>}
     <details className="course-home-settings" hidden={!settingsOpen} open={settingsOpen}><summary>学习设置</summary><button className="text-button" onClick={onCloseSettings}>返回学习</button>{routeControls}
     {plan.tasks[0].nextReviewAt !== undefined && <p className="course-review-time">{plan.tasks[0].due ? "本次复测已到期" : "下次检查"}：<time dateTime={new Date(plan.tasks[0].nextReviewAt).toISOString()}>{new Date(plan.tasks[0].nextReviewAt).toLocaleString("zh-CN",{timeZone:"Asia/Shanghai",month:"long",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false})}</time>（上海时间）</p>}
     <details className="course-outline"><summary>查看学习安排</summary><ol className="course-route"><li><span>1</span><div><strong>看懂怎么判断</strong><small>3个关键表达 + 一个示范</small></div></li><li><span>2</span><div><strong>跟着练一次</strong><small>有帮助也可以完成</small></div></li><li><span>3</span><div><strong>换段通知，自己听</strong><small>检查能否用上刚才的方法</small></div></li></ol></details>

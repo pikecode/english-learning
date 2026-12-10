@@ -32,11 +32,15 @@ import { writeLearningItem } from "../modules/storage/learning-store";
 import { localOwner } from "../modules/storage/identity";
 import { runWithOwnerLock } from "../modules/client/locked-storage";
 import { readAudioSpeed } from "../modules/client/audio-player";
+import {
+  readInstantChoice,
+  subscribeInstantChoice,
+  writeInstantChoice,
+} from "../modules/client/preferences";
 import AudioSpeedToggle from "./audio-speed-toggle";
 
 type Mode = "learn" | "meaning" | "spelling";
 const preferenceKey = "english-wordbank-auto-audio-v1";
-const instantChoiceKey = "english-wordbank-instant-choice-v1";
 
 function modeFor(state: WordBankState, id: string): Mode {
   const evidence = state.entries[id];
@@ -106,7 +110,7 @@ export default function WordBankLearning({
     alive.current = true;
     try {
       setAutomatic(localStorage.getItem(preferenceKey) !== "off");
-      setInstantChoice(localStorage.getItem(instantChoiceKey) === "on");
+      setInstantChoice(readInstantChoice());
     } catch {
       /* Device preference is optional. */
     }
@@ -124,10 +128,12 @@ export default function WordBankLearning({
       setNotice("词卡记录读取失败，请先在我的进步中检查备份。");
     }
     const unsubscribe = listenForOtherAudio("wordbank", stopAudio);
+    const unlistenInstant = subscribeInstantChoice(setInstantChoice);
     return () => {
       alive.current = false;
       session.current++;
       unsubscribe();
+      unlistenInstant();
       stopAudio();
       audio.current?.removeAttribute("src");
       audio.current?.load();
@@ -407,11 +413,7 @@ export default function WordBankLearning({
 
   function changeInstantChoice(checked: boolean) {
     setInstantChoice(checked);
-    try {
-      localStorage.setItem(instantChoiceKey, checked ? "on" : "off");
-    } catch {
-      /* Optional device preference. */
-    }
+    writeInstantChoice(checked);
   }
 
   const upcoming = nextWordRoundMeta(state, Date.now());

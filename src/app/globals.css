@@ -1812,6 +1812,19 @@ button:hover:not(:disabled) { background: #14594f; box-shadow: 0 5px 14px #17695
 .word-session-controls, .audio-control-row { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
 .audio-speed-toggle { min-height:36px; padding:6px 12px; font-size:13px; font-weight:600; border-radius:999px; white-space:nowrap; }
 .audio-speed-toggle.is-slow { background:#eaf4ee; border-color:#17695f; color:#15584a; }
+.grammar-choice-bar { display:flex; justify-content:flex-end; margin:4px 0 8px; }
+.grammar-rule-recall { margin:10px 0 14px; border:1px solid #dce6df; border-radius:12px; background:#f5f9f6; padding:10px 14px; }
+.grammar-rule-recall summary { font-size:13px; font-weight:600; color:#2b5344; cursor:pointer; }
+.grammar-rule-recall .grammar-lesson-card { border:0; padding:10px 0 0; margin:6px 0 0; background:transparent; }
+.grammar-result-actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
+.passage-stepper { list-style:none; padding:0; margin:8px 0 12px; display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:6px; }
+.passage-stepper li { text-align:center; font-size:12px; padding:6px 4px; border-radius:999px; border:1px solid #dce6df; color:#697e70; background:#f8fbf9; white-space:nowrap; }
+.passage-stepper li.is-done { background:#eaf4ee; border-color:#b9d8c9; color:#1b5a4a; }
+.passage-stepper li.is-current { background:#17695f; border-color:#17695f; color:#fff; font-weight:600; }
+.today-quick-continue { margin-top:14px; padding-top:14px; border-top:1px dashed #d7e2db; display:grid; gap:8px; }
+.today-quick-continue small { font-size:12px; color:#5e7467; }
+.today-quick-continue > div { display:flex; flex-wrap:wrap; gap:8px; }
+.today-quick-continue button { flex:1 1 120px; min-height:42px; font-size:14px; }
 .focus-session .sticky-action-bar { position:sticky; bottom:10px; z-index:20; padding:8px 0 4px; background:linear-gradient(to bottom, transparent, #fffefa 28%); }
 @supports(padding-bottom:env(safe-area-inset-bottom)) { .focus-session .sticky-action-bar { bottom:max(10px, env(safe-area-inset-bottom)); } }
 @media(max-width:600px) { .student-app .passage-workspace { padding:18px; } }

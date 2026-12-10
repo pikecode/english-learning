@@ -7,6 +7,12 @@ import {
   writeLearningItem,
   removeLearningItem,
 } from "../modules/storage/learning-store";
+import { runWithOwnerLock } from "../modules/client/locked-storage";
+import {
+  readInstantChoice,
+  subscribeInstantChoice,
+  writeInstantChoice,
+} from "../modules/client/preferences";
 import QuestionUnderstanding from "./question-understanding";
 import GrowthProgress from "./growth-progress";
 import {
@@ -102,6 +108,12 @@ export default function GrammarWorkspace({
     elapsed: number | null;
   } | null>(null);
   const [now, setNow] = useState(0);
+  const [instantChoice, setInstantChoice] = useState(false);
+
+  useEffect(() => {
+    setInstantChoice(readInstantChoice());
+    return subscribeInstantChoice(setInstantChoice);
+  }, []);
 
   function foregroundAt() {
     const at = performance.now();
@@ -368,13 +380,11 @@ export default function GrammarWorkspace({
     };
     void (async () => {
       try {
-        if (navigator.locks)
-          await navigator.locks.request(
-            `english-grammar-cursor:${expectedOwner}`,
-            { signal: controller.signal },
-            write,
-          );
-        else write();
+        await runWithOwnerLock(
+          `english-grammar-cursor:${expectedOwner}`,
+          write,
+          { controller },
+        );
       } catch (error) {
         if (
           alive.current &&
@@ -440,13 +450,10 @@ export default function GrammarWorkspace({
       };
       void (async () => {
         try {
-          if (navigator.locks)
-            await navigator.locks.request(
-              `english-grammar-cursor:${expectedOwner}`,
-              { signal: AbortSignal.timeout(5000) },
-              remove,
-            );
-          else remove();
+          await runWithOwnerLock(
+            `english-grammar-cursor:${expectedOwner}`,
+            remove,
+          );
         } catch {
           if (alive.current)
             setCursorIssue("已保存的学习结果不受影响，专项断点尚未清理。");
@@ -474,13 +481,11 @@ export default function GrammarWorkspace({
     try {
       const write = () =>
         commitGrammar(expectedOwner, change, active, controller.signal);
-      const next = navigator.locks
-        ? await navigator.locks.request(
-            `english-grammar:${expectedOwner}`,
-            { signal: controller.signal },
-            write,
-          )
-        : await write();
+      const next = await runWithOwnerLock(
+        `english-grammar:${expectedOwner}`,
+        write,
+        { controller },
+      );
       if (!active()) return false;
       setState(next);
       setDataError(false);
@@ -522,10 +527,11 @@ export default function GrammarWorkspace({
     beginSession(task.lesson, task.mode, latest);
   }
 
-  async function answer(skipped = false) {
+  async function answer(skipped = false, overrideChoice?: number) {
+    const picked = overrideChoice !== undefined ? overrideChoice : choice;
     if (
       !session ||
-      (choice === null && !skipped) ||
+      (picked === null && !skipped) ||
       submitted ||
       savingRef.current
     )
@@ -559,12 +565,12 @@ export default function GrammarWorkspace({
           document.querySelector(".workspace .question-understanding[open]"),
         );
       const helped = explicitHelp || currentHelp === null;
-      const correct = !skipped && choice === session.questions[index].answer;
+      const correct = !skipped && picked === session.questions[index].answer;
       const nextScore = score + Number(correct);
       const timeSignature = JSON.stringify([
         session.id,
         index,
-        skipped ? null : choice,
+        skipped ? null : picked,
         helped,
       ]);
       if (pendingQuestionTime.current?.signature !== timeSignature)
@@ -574,7 +580,7 @@ export default function GrammarWorkspace({
         };
       const draft: QuestionDraft = [
         index,
-        skipped ? null : choice,
+        skipped ? null : picked,
         helped ? 1 : 0,
         pendingQuestionTime.current.elapsed,
       ];
@@ -691,6 +697,43 @@ export default function GrammarWorkspace({
   const question = session?.questions[index];
   const diagnostic = session?.mode === "diagnostic";
 
+  useEffect(() => {
+    if (!session || finished || saving || !question) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.ctrlKey || event.metaKey || event.altKey) return;
+      const target = event.target as HTMLElement | null;
+      const tag = target?.tagName;
+      if (
+        tag === "INPUT" ||
+        tag === "TEXTAREA" ||
+        tag === "SELECT" ||
+        tag === "BUTTON" ||
+        target?.isContentEditable
+      )
+        return;
+      if (!submitted && /^[1-4]$/.test(event.key)) {
+        const picked = Number(event.key) - 1;
+        if (picked < question.choices.length) {
+          event.preventDefault();
+          setChoice(picked);
+          if (instantChoice) void answer(false, picked);
+        }
+        return;
+      }
+      if (event.key === "Enter") {
+        if (submitted) {
+          event.preventDefault();
+          next();
+        } else if (choice !== null) {
+          event.preventDefault();
+          void answer();
+        }
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  });
+
   return (
     <section className="workspace grammar-workspace">
       <button className="text-button" onClick={closeGrammar}>
@@ -744,17 +787,25 @@ export default function GrammarWorkspace({
                 : "学习结果已记录，下一次复习时间可以在学习地图查看。"}
           </p>
           {!diagnostic && <GrowthProgress receipt />}
-          {diagnostic && (
-            <button className="course-primary" onClick={startRecommendedGrammar}>
-              开始补习 · {recommended.title}
+          <div className="grammar-result-actions">
+            {diagnostic ? (
+              <button className="course-primary" onClick={startRecommendedGrammar}>
+                开始补习 · {recommended.title}
+              </button>
+            ) : (
+              <button className="secondary" onClick={startRecommendedGrammar}>
+                {recommended.id !== session.lesson.id
+                  ? `继续下一课 · ${recommended.title}`
+                  : "再练一次巩固"}
+              </button>
+            )}
+            <button
+              className={diagnostic ? "secondary" : "course-primary"}
+              onClick={closeGrammar}
+            >
+              {launch.daily ? "回到今日学习" : "回到学习地图"}
             </button>
-          )}
-          <button
-            className={diagnostic ? "secondary" : "course-primary"}
-            onClick={closeGrammar}
-          >
-            {launch.daily ? "回到今日学习" : "回到学习地图"}
-          </button>
+          </div>
         </div>
       ) : (
         <>
@@ -773,21 +824,38 @@ export default function GrammarWorkspace({
                 )?.title
               : session.lesson.title}
           </h1>
-          {session.mode === "practice" && (
-            <div className="lesson grammar-lesson-card">
-              <h2>{session.lesson.goal}</h2>
-              <p>{session.lesson.explanation}</p>
-              <p className="example" lang="en">
-                {session.lesson.example}
-              </p>
-              {session.lesson.exampleTranslation && (
-                <p className="lesson-example-translation">
-                  {session.lesson.exampleTranslation}
+          {session.mode === "practice" &&
+            (index === 0 ? (
+              <div className="lesson grammar-lesson-card">
+                <h2>{session.lesson.goal}</h2>
+                <p>{session.lesson.explanation}</p>
+                <p className="example" lang="en">
+                  {session.lesson.example}
                 </p>
-              )}
-              <small>{session.lesson.warning}</small>
-            </div>
-          )}
+                {session.lesson.exampleTranslation && (
+                  <p className="lesson-example-translation">
+                    {session.lesson.exampleTranslation}
+                  </p>
+                )}
+                <small>{session.lesson.warning}</small>
+              </div>
+            ) : (
+              <details className="grammar-rule-recall">
+                <summary>回看本课规则：{session.lesson.goal}</summary>
+                <div className="lesson grammar-lesson-card">
+                  <p>{session.lesson.explanation}</p>
+                  <p className="example" lang="en">
+                    {session.lesson.example}
+                  </p>
+                  {session.lesson.exampleTranslation && (
+                    <p className="lesson-example-translation">
+                      {session.lesson.exampleTranslation}
+                    </p>
+                  )}
+                  <small>{session.lesson.warning}</small>
+                </div>
+              </details>
+            ))}
           {question?.translation &&
             (session.mode === "practice" || hint || submitted) && (
               <p className="question-translation">{question.translation}</p>
@@ -810,6 +878,20 @@ export default function GrammarWorkspace({
             )}
           <fieldset className="grammar-choices" disabled={submitted || saving}>
             <legend lang="en">{question?.prompt}</legend>
+            <div className="grammar-choice-bar">
+              <label className="instant-choice-toggle">
+                <input
+                  type="checkbox"
+                  checked={instantChoice}
+                  onChange={(e) => {
+                    const nextValue = e.currentTarget.checked;
+                    setInstantChoice(nextValue);
+                    writeInstantChoice(nextValue);
+                  }}
+                />
+                点选即提交
+              </label>
+            </div>
             {question &&
               !saving &&
               (session.mode === "practice" || hint || submitted) && (
@@ -833,7 +915,10 @@ export default function GrammarWorkspace({
                   type="radio"
                   name="answer"
                   checked={choice === i}
-                  onChange={() => setChoice(i)}
+                  onChange={() => {
+                    setChoice(i);
+                    if (instantChoice) void answer(false, i);
+                  }}
                 />
                 <span lang="en">{c}</span>
               </label>

@@ -1,6 +1,12 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { claimLearningAudio, listenForOtherAudio } from "../modules/learning/audio-control";
+import {
+  readAudioSpeed,
+  subscribeAudioSpeed,
+  writeAudioSpeed,
+} from "../modules/client/audio-player";
+import { runWithOwnerLock } from "../modules/client/locked-storage";
 import { newLearningId } from "../modules/learning/id";
 import { localOwner } from "../modules/storage/identity";
 import {
@@ -93,6 +99,16 @@ export default function PassageLearning({
   const [speaking, setSpeaking] = useState(false);
   const [listenedAwaitingSave, setListenedAwaitingSave] = useState(false);
   const [slow, setSlow] = useState(false);
+
+  useEffect(() => {
+    setSlow(readAudioSpeed() === 0.8);
+    return subscribeAudioSpeed((speed) => setSlow(speed === 0.8));
+  }, []);
+
+  function changeSlow(nextSlow: boolean) {
+    setSlow(nextSlow);
+    writeAudioSpeed(nextSlow ? 0.8 : 1);
+  }
   const [notice, setNotice] = useState("");
   const [answer, setAnswer] = useState("");
   const [answerResult, setAnswerResult] = useState<boolean | null>(null);
@@ -271,13 +287,10 @@ export default function PassageLearning({
         }
         return { next, checks };
       };
-      const result = navigator.locks
-        ? await navigator.locks.request(
-            `english-passages:${expectedOwner}`,
-            { signal: AbortSignal.timeout(5000) },
-            write,
-          )
-        : write();
+      const result = await runWithOwnerLock(
+        `english-passages:${expectedOwner}`,
+        write,
+      );
       if (
         !alive.current ||
         selectedRef.current !== passageId ||
@@ -525,13 +538,11 @@ export default function PassageLearning({
         writeLearningItem("english-vocabulary-v1", JSON.stringify(next));
         return next;
       };
-      const next = navigator.locks
-        ? await navigator.locks.request(
-            `english-vocabulary:${expectedOwner}`,
-            { signal: controller.signal },
-            write,
-          )
-        : write();
+      const next = await runWithOwnerLock(
+        `english-vocabulary:${expectedOwner}`,
+        write,
+        { controller },
+      );
       if (!active()) return false;
       setVocabulary(next);
       setVocabularyError(false);
@@ -822,6 +833,32 @@ export default function PassageLearning({
               结束本次学习
             </button>
             <h3>{passage.title}</h3>
+            <ol className="passage-stepper" aria-label="短文学习步骤">
+              {[
+                { label: "1 认词", step: 0 },
+                { label: "2 听读", step: 1 },
+                { label: "3 换词", step: 2 },
+                { label: "4 理解", step: 3 },
+              ].map((item) => {
+                const currentStep =
+                  stage === -1 ? 0 : stage < 4 ? 1 : stage === 4 ? 2 : 3;
+                return (
+                  <li
+                    key={item.label}
+                    className={
+                      item.step < currentStep
+                        ? "is-done"
+                        : item.step === currentStep
+                          ? "is-current"
+                          : ""
+                    }
+                    aria-current={item.step === currentStep ? "step" : undefined}
+                  >
+                    {item.label}
+                  </li>
+                );
+              })}
+            </ol>
             <p className="eyebrow">
               {stage === -1
                 ? "先补齐这一句的词"
@@ -924,12 +961,12 @@ export default function PassageLearning({
                 onNeedHelp={() => {
                   setHelp(true);
                   setRevealed(true);
-                  setSlow(true);
+                  changeSlow(true);
                   stopPlayback();
                 }}
                 onSpeak={speak}
                 onStopPlayback={stopPlayback}
-                onToggleSlow={setSlow}
+                onToggleSlow={changeSlow}
                 onReveal={() => setRevealed(true)}
                 onFirstWord={() => setFirstWord(true)}
                 onToggleRecord={() =>

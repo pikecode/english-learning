@@ -83,12 +83,19 @@ try {
   await grammarBtn.waitFor();
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
 
-  // 3. Jump directly from WeakReviewHub into that weak grammar lesson
+  // 3. Jump directly from WeakReviewHub into that weak grammar lesson & verify instant-choice + Q2 rule collapse
   await grammarBtn.click();
-  await page.locator(".grammar-workspace input[type=radio]").first().waitFor();
+  const grammar = page.locator(".grammar-workspace");
+  await grammar.locator("input[type=radio]").first().waitFor();
+  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
+  await grammar.getByLabel("点选即提交", { exact: true }).check();
+  await grammar.locator("input[type=radio]").first().click();
+  await grammar.getByRole("button", { name: "继续下一题", exact: true }).waitFor();
+  await grammar.getByRole("button", { name: "继续下一题", exact: true }).click();
+  await grammar.locator(".lesson-position").filter({ hasText: /2 \// }).waitFor();
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
 
-  // 4. Test due word-bank review + instant-choice one-tap toggle
+  // 4. Test due word-bank review + verify instant-choice synced across modules
   await page.getByRole("button", { name: "返回学习地图", exact: true }).click();
   await page.evaluate(() => {
     const bank = JSON.parse(localStorage.getItem("english-wordbank-v1"));
@@ -98,7 +105,7 @@ try {
     window.dispatchEvent(new Event("english-learning-change"));
   });
   await hub.getByRole("button", { name: /词卡巩固/ }).click();
-  await wordCard.getByLabel("点选即提交", { exact: true }).check();
+  assert.equal(await wordCard.getByLabel("点选即提交", { exact: true }).isChecked(), true, "instant-choice should sync from grammar to word-bank");
   await wordCard.locator(".word-choice-list input[type=radio]").first().click();
   await wordCard.getByRole("button", { name: /继续下一个|完成这一轮/ }).waitFor();
   await wordCard.getByRole("button", { name: "返回今日学习", exact: true }).click();
