@@ -1,5 +1,11 @@
 # 技术架构
 
+## 2026-12-10 第四轮高频学习流与跨模块偏好体验升级（本地 ARM64 容器已验收，待上线 `20261210-opt-v4`）
+
+- **跨模块共享「点选即提交」与语法移动端优化**：抽出 `src/modules/client/preferences.ts`（`english-instant-choice-v1`）供词卡与语法双向同步；`src/components/grammar-workspace.tsx` 支持一触即提交、安全键盘快捷键（`1–4` / `Enter`）、第 2 题起自动折叠规则卡（`.grammar-rule-recall`）以释放手机答题视口，并在完课页提供「继续下一课 / 再练一次巩固」明确下一步；3 处断点与作答锁统一收敛至 `runWithOwnerLock`。
+- **短文听读与进度可视化升级**：`src/components/passage-learning.tsx` 将慢速开关与全站 `0.8× / 1.0×` 音频语速双向同步，顶部新增 `1 认词 · 2 听读 · 3 换词 · 4 理解` 四步进度条（`.passage-stepper`），并统一收敛 2 处客户端 Web Locks。
+- **首页完成态防断头**：`src/components/daily-plan.tsx` 在通知时间课程完成后直接提供「补 5 个词卡 / 听读一篇短文」顺手再练入口。
+
 ## 2026-12-10 第三轮客户端清零与听读体验优化（已随 `20261210-opt-v3` 上线）
 
 - **彻底清零 1.0 MB 词库客户端包**：将 `src/components/word-bank-progress.tsx` 改用轻量 `word-bank-meta.ts`（`nearbyWordGoalMeta`、`wordStageDistributionMeta`、`bankProgressMeta`、`bankStageTextMeta`）与展开全词列表时按需拉取的静态 `public/data/word-bank/catalog.json`（106 KB 原始 / ~28 KB gzip）。`word-bank-content.json`（1.7 MB）现已从全站所有客户端 JS 分块彻底移除，`.next/static/chunks/` 最大分块由 1.0 MB 降至 **224 KB**，ARM64 镜像归档缩小约 2 MB。

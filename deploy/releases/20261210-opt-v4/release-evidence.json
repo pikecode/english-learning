@@ -1,0 +1,42 @@
+{
+  "release": "20261210-opt-v4",
+  "baseRelease": "20261210-opt-v3",
+  "status": "prepared-local-verified",
+  "deployed": false,
+  "sqlMigration": false,
+  "image": {
+    "tag": "english-learning:20261210-opt-v4",
+    "archiveConfigId": "sha256:3766f3663ac2564581e050a9b0f1729ef4ad184bb95d1224dfd8c63d07733f2a",
+    "architecture": "arm64"
+  },
+  "archive": {
+    "file": "english-learning-image.tar.gz",
+    "sha256": "c5433dbc79f2a231e92943b1c0a5766f5a6f129c23152e3f0927a919008879fd",
+    "bytes": 341613248
+  },
+  "audioFiles": 5141,
+  "sourceHashesFile": "source-hashes.json",
+  "localChecks": [
+    "types",
+    "learning",
+    "content",
+    "wordbank-shards-and-catalog",
+    "audio-integrity",
+    "build",
+    "unified check:e2e (5 suites Chrome/WebKit including grammar/wordbank synced instant-choice)",
+    "five browser modules Chrome/WebKit on localhost:3131",
+    "actual accounts backup isolation 409 fresh-restore Range206 shard200",
+    "5141 audio hashes inside ARM64 container",
+    "resource budget on ARM64 container"
+  ],
+  "fullBrowserSuite": false,
+  "performance": {
+    "transferBytes": 273333,
+    "decodedBytes": 905674,
+    "limited390ReadyMs": 1947,
+    "limited320ReadyMs": 1959,
+    "source": "current ARM64 image on http://localhost:3131",
+    "physicalDevice": false
+  },
+  "blockedReason": "NAS SSH (192.168.31.46:22) returned Connection refused; awaiting user to enable NAS SSH before upload and activation."
+}
