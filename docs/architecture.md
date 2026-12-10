@@ -1,5 +1,11 @@
 # 技术架构
 
+## 2026-12-10 第三轮客户端清零与听读体验优化（已随 `20261210-opt-v3` 上线）
+
+- **彻底清零 1.0 MB 词库客户端包**：将 `src/components/word-bank-progress.tsx` 改用轻量 `word-bank-meta.ts`（`nearbyWordGoalMeta`、`wordStageDistributionMeta`、`bankProgressMeta`、`bankStageTextMeta`）与展开全词列表时按需拉取的静态 `public/data/word-bank/catalog.json`（106 KB 原始 / ~28 KB gzip）。`word-bank-content.json`（1.7 MB）现已从全站所有客户端 JS 分块彻底移除，`.next/static/chunks/` 最大分块由 1.0 MB 降至 **224 KB**，ARM64 镜像归档缩小约 2 MB。
+- **全站持久化音频语速切换**：在 `src/modules/client/audio-player.ts` 与 `src/components/audio-speed-toggle.tsx` 中实现 `0.8× 慢速 / 1.0× 常速` 切换与跨组件状态同步（`english-audio-speed-v1`），已接入通知时间能力课、词卡学习与听记专项训练。
+- **统一客户端并发锁与快捷键**：将 `notice-time-course.tsx`、`sentence-expression-training.tsx`、`progress-details-drawer.tsx` 统一收敛到 `runWithOwnerLock`；词卡复测新增 `1-4` 选义与 `R` 重播快捷键（输入框聚焦时自动忽略）。
+
 ## 2026-12-10 第二轮深化优化（已随 `20261210-opt-v2` 上线）
 
 - **首页目录元数据全面轻量抽离**：新增生成脚本 `scripts/generate-indexes.mjs` 与 12.5 KB 元数据 `src/modules/learning/catalog-meta.json` / `src/modules/learning/catalog-meta.ts` 及纯状态模块 `src/modules/learning/passage-state.ts`，使 `daily-plan.ts`、`growth.ts`、`components/daily-plan.tsx` 不再在首页静态导入 `grammar-lessons.json`（142 KB）、`passage-expansion.json`（76 KB）及阅读/完形/词形/简答/听记题库；`scripts/check-content.mjs` 强制校验 `catalog-meta.json` 与全量源数据一致。

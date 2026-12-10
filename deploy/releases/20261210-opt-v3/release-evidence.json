@@ -1,0 +1,60 @@
+{
+  "release": "20261210-opt-v3",
+  "baseRelease": "20261210-opt-v2",
+  "status": "deployed-public-verified",
+  "deployed": true,
+  "sqlMigration": false,
+  "image": {
+    "tag": "english-learning:20261210-opt-v3",
+    "archiveConfigId": "sha256:c9fcc21c52e3dd7ed675d5e185167356c769ded9d0ec1c23b57d3a7fda20ae4b",
+    "architecture": "arm64"
+  },
+  "archive": {
+    "file": "english-learning-image.tar.gz",
+    "sha256": "969d421efd6822dff9b8dc17f943e93dcc6759e42e3a1b20241cfd47ef5adba0",
+    "bytes": 341530305
+  },
+  "audioFiles": 5141,
+  "sourceHashesFile": "source-hashes.json",
+  "localChecks": [
+    "types",
+    "learning",
+    "content",
+    "wordbank-shards-and-catalog",
+    "audio-integrity",
+    "build (zero >250KB client chunks; 1.0MB word-bank chunk eliminated)",
+    "unified check:e2e (5 suites Chrome/WebKit including lazy catalog.json and 0.8x speed toggle)",
+    "five browser modules Chrome/WebKit on localhost:3131",
+    "actual accounts backup isolation 409 fresh-restore Range206 shard200 catalog200",
+    "5141 audio hashes inside ARM64 container",
+    "resource budget on ARM64 container"
+  ],
+  "fullBrowserSuite": false,
+  "performance": {
+    "transferBytes": 273008,
+    "decodedBytes": 903933,
+    "limited390ReadyMs": 1955,
+    "limited320ReadyMs": 1960,
+    "largestClientChunkKB": 224,
+    "source": "current ARM64 image on http://localhost:3131",
+    "physicalDevice": false
+  },
+  "activation": {
+    "release": "20261210-opt-v3",
+    "status": "activated",
+    "previousRelease": "20261210-opt-v2",
+    "imageConfigId": "sha256:c9fcc21c52e3dd7ed675d5e185167356c769ded9d0ec1c23b57d3a7fda20ae4b",
+    "backupDump": "before-20261210-opt-v3-20261210-215408.dump",
+    "backupBytes": 34572,
+    "previousCompose": "compose-before-20261210-opt-v3-20261210-215408.yaml",
+    "audioFilesVerified": 5141,
+    "health": true,
+    "at": "2026-12-10T21:54:22+08:00"
+  },
+  "publicChecks": [
+    "student journey Chrome/WebKit 320/390/1440",
+    "notice course real audio save failure identity restore Chrome/WebKit 320",
+    "weak-review hub, sharded word-bank (single shard loaded), lazy catalog.json, 0.8x audio speed persistence, instant-choice submit, 320px zero overflow",
+    "actual accounts backup A/B isolation scope409 fresh-storage restore audio Range206 word-bank shard 200 catalog 200"
+  ]
+}
