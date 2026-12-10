@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "base": "http://localhost:3131",
+  "at": "2026-12-10T11:12:08.760Z",
+  "accountBackupRevision": 1,
+  "accountIsolation": true,
+  "crossScopeStatus": 409,
+  "freshContextRestore": true,
+  "audioRange206": true,
+  "audioChecked": "/audio/listening-notices/art-club-change.m4a",
+  "performance": {
+    "transferBytes": 288421,
+    "decodedBytes": 960526,
+    "limited390ReadyMs": 1956,
+    "limited320ReadyMs": 1962,
+    "source": "current ARM64 image on localhost:3131",
+    "physicalDevice": false
+  }
+}

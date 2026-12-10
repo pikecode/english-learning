@@ -1,3 +1,7 @@
+# 2026-12-10 发布更新：20261210-opt-v1
+
+已上线 https://english.ompeak.com （NAS 当前地址 `192.168.31.46`，`HostKeyAlias=192.168.31.48`）。包含词库轻量索引拆离、`page.tsx` / `passage-learning.tsx` / `skills-training.tsx` 模块化拆分与按需懒加载、高频学习路径视觉统一及 31 个废弃 CSS 类清理；本地 ARM64 容器首屏传输降至 288,421 B（-43.1%）、解压降至 960,526 B（-54.0%）、弱网 390/320px 就绪 1,956/1,962 ms。本地四项定向浏览器回归、真实账号隔离与恢复、5,141 段音频摘要，以及公网完整主线、通知课程、实际账号同步/Secure+HttpOnly/409/空本机恢复与 Range 206 均通过。激活前已备份数据库 `before-20261210-opt-v1-20261210-200122.dump`（31,959 字节）与原配置，无 SQL 迁移，仅更新 app，数据库与隧道保持运行。发布证据：`deploy/releases/20261210-opt-v1/release-evidence.json`。以下旧版本状态为历史。
+
 # 2026-11-26 发布更新：20261126-focus-v1
 
 已上线 https://english.ompeak.com 。新ARM64镜像、本地四项定向浏览器回归、真实账号隔离与恢复、5141段音频和性能预算通过；公网完整主线、通知课程、实际账号同步/隔离/空本机恢复及Range206通过。非全套浏览器回归。数据库及配置已备份，无SQL迁移，仅更新app。发布证据：deploy/releases/20261126-focus-v1/release-evidence.json。以下旧版本状态为历史。

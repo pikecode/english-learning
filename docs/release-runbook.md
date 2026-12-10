@@ -17,7 +17,7 @@
 | 项目根目录 | `/Users/ompeak/work/peak/worknas/english-learning` |
 | 本地开发 | `http://localhost:3100` |
 | 本地Docker生产检查 | `http://localhost:3131`，Compose项目`english-release-check` |
-| NAS SSH | `peak@192.168.31.48`，密钥`~/.ssh/ugreen_peak_ed25519` |
+| NAS SSH | `peak@192.168.31.46`（旧地址 `192.168.31.48` 作 `HostKeyAlias` 严格主机密钥校验），密钥`~/.ssh/ugreen_peak_ed25519` |
 | NAS架构 | `aarch64`，构建目标`linux/arm64` |
 | NAS项目目录 | `/volume1/docker/english-learning` |
 | NAS app端口 | `127.0.0.1:3130` |

@@ -1,5 +1,12 @@
 # 技术架构
 
+## 2026-12-10 架构拆分与首屏优化（已随 `20261210-opt-v1` 上线）
+
+- **词库索引拆离**：新增 53 KB 轻量索引 `src/modules/learning/word-bank-index.json` 与 `src/modules/learning/word-bank-meta.ts`，供 `daily-plan.ts`、`growth.ts`、`learning-goals.ts`、`summary.ts`、`backup.ts` 等模块做校验与计数，将 1.7 MB 的 `word-bank-content.json` 彻底移出首屏。`scripts/check-word-bank.mjs` 强制校验索引与全量词库一致。
+- **页面单体拆分与按需加载**：从 `src/app/page.tsx`（原 827 行）拆出独立组件 `src/components/grammar-workspace.tsx`（语法专项与诊断状态机、前台计时器与断点锁）和 `src/components/progress-details-drawer.tsx`（进步详情抽屉）；将 `src/components/passage-learning.tsx`（原 1,339 行）拆分为协调层 + 5 个阶段/视图组件（`passage-selector.tsx`、`passage-word-stage.tsx`、`passage-sentence-stage.tsx`、`passage-transfer-check.tsx`、`passage-goal-panel.tsx`）；将 `src/components/skills-training.tsx`（原 658 行）拆分为协调层 + `skills-overview.tsx` / `skills-listening-stage.tsx` / `skills-reading-stage.tsx` / `skills-writing-stage.tsx`，并将全部 8 类综合训练子视图改为 `next/dynamic` 按需加载。首页非首屏组件同样采用 `next/dynamic` 按需加载。
+- **样式与死代码清理**：移除未引用的历史组件 `src/components/learning-steps.tsx`，清理 `src/app/globals.css` 中 31 个已废弃历史类及重复覆盖规则（源码中零未引用类名），并将首页、词卡、语法、短文、综合能力训练统一到同一套专注卡片视觉语言。
+- **实测首屏性能改善**（本地生产构建，`npm run check:performance`）：首屏传输由 506,882 字节降至 **288,421 字节（-43.1%）**，解压由 2,089,885 字节降至 **960,526 字节（-54.0%）**，390/320 模拟弱网就绪由 3,120/3,112 ms 降至 **1,937/1,939 ms（-37.9%）**。
+
 ## F2当前交付状态
 
 2026-11-23：F2整句改写4类8题的开发与验收完成，83项完整浏览器回归在同一进程通过，源码摘要一致。最终Linux ARM64生产镜像通过学习、并发恢复、双设备同步、原有账号/音频及首屏检查。20261123-f2已在NAS激活并通过公网定向验收，入口 https://english.ompeak.com 。Chrome/WebKit 320px整句保存、刷新进度、实际第9键备份、原首屏入口均通过；真实账号隔离/同步、独立登录会话及音频Range通过。

@@ -1,0 +1,73 @@
+{
+  "status": "passed",
+  "at": "2026-12-10T11:05:50.087Z",
+  "base": "http://localhost:3131",
+  "results": [
+    {
+      "engine": "chromium",
+      "width": 320,
+      "threeDestinations": true,
+      "personalTask": true,
+      "helpReachable": true,
+      "correctionPreserved": true,
+      "realAudio": true,
+      "assistanceAccurate": true,
+      "collectionAfterRefresh": true
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "threeDestinations": true,
+      "personalTask": true,
+      "helpReachable": true,
+      "correctionPreserved": true,
+      "realAudio": false,
+      "assistanceAccurate": true,
+      "collectionAfterRefresh": true
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "threeDestinations": true,
+      "personalTask": true,
+      "helpReachable": true,
+      "correctionPreserved": true,
+      "realAudio": false,
+      "assistanceAccurate": true,
+      "collectionAfterRefresh": true
+    },
+    {
+      "engine": "webkit",
+      "width": 320,
+      "threeDestinations": true,
+      "personalTask": true,
+      "helpReachable": true,
+      "correctionPreserved": true,
+      "realAudio": true,
+      "assistanceAccurate": true,
+      "collectionAfterRefresh": true
+    },
+    {
+      "engine": "webkit",
+      "width": 390,
+      "threeDestinations": true,
+      "personalTask": true,
+      "helpReachable": true,
+      "correctionPreserved": true,
+      "realAudio": false,
+      "assistanceAccurate": true,
+      "collectionAfterRefresh": true
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "threeDestinations": true,
+      "personalTask": true,
+      "helpReachable": true,
+      "correctionPreserved": true,
+      "realAudio": false,
+      "assistanceAccurate": true,
+      "collectionAfterRefresh": true
+    }
+  ]
+}

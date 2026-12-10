@@ -36,14 +36,17 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--release', required=True, help='Release folder, e.g. 20261124-course')
     parser.add_argument('--secret-file', type=Path, default=ROOT / '.env')
+    parser.add_argument('--host', default='192.168.31.46', help='NAS host IP')
+    parser.add_argument('--host-key-alias', default='192.168.31.48', help='Pinned known_hosts alias for strict host key verification')
     args = parser.parse_args()
     if not re.fullmatch(r'[0-9]{8}-[a-z0-9]+(?:-[a-z0-9]+)*', args.release):
         parser.error('Invalid release folder name')
     secret = read_secret(args.secret_file)
     command = [
-        'ssh', '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=8',
+        'ssh', '-o', 'IdentitiesOnly=yes', '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=10',
+        '-o', 'StrictHostKeyChecking=yes', '-o', f'HostKeyAlias={args.host_key_alias}',
         '-i', str(Path.home() / '.ssh/ugreen_peak_ed25519'),
-        'peak@192.168.31.48',
+        f'peak@{args.host}',
         f'sudo -S -p "" bash /volume1/docker/english-learning/releases/{args.release}/activate-update.sh',
     ]
     result = subprocess.run(command, input=secret + '\n', text=True,

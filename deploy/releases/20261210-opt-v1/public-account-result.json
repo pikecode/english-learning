@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "base": "https://english.ompeak.com",
+  "at": "2026-12-10T12:04:28.071Z",
+  "accountBackupRevision": 1,
+  "sessionCookieSecureHttpOnly": true,
+  "accountIsolation": true,
+  "crossScopeStatus": 409,
+  "freshContextRestore": true,
+  "audioRange206": true,
+  "audioChecked": "/audio/listening-notices/art-club-change.m4a"
+}

@@ -1,8 +1,8 @@
 # 对话承接文档：上海中考英语学习应用
 
-更新时间：2026-11-26。用途：迁移到本项目的新对话窗口，承接产品背景、用户反馈、代码状态和部署上下文。
+更新时间：2026-12-10。用途：迁移到本项目的新对话窗口，承接产品背景、用户反馈、代码状态和部署上下文。
 
-**先读结论：线上已部署20261126-focus-v1，主线与通知直接开练原型已上线；本次本地生产及公网定向验证通过。用户对交互和吸引力仍不满意，最新本地方案没有获得产品认可。技术检查通过不代表产品已经定稿。**
+**先读结论：线上已部署 `20261210-opt-v1`（架构拆分、词库索引拆离、首屏瘦身、高频路径视觉统一与死样式清理）；本地生产容器与公网 HTTPS 定向验证全部通过。技术与性能检查通过不代表所有学习路径已获真实学生试学验证。**
 
 ## 1. 新窗口如何开始
 
@@ -26,8 +26,8 @@
 | 原工作区父目录 | `/Users/ompeak/work/peak/worknas` |
 | 本地开发预览 | http://localhost:3100 ，此前持续运行；换窗口后先检查是否仍在运行 |
 | 线上地址 | https://english.ompeak.com |
-| 最新线上版本 | `20261126-focus-v1`，已激活并完成公网定向验证 |
-| 最新本地版本 | 主线重构与“时间问题直接开练”原型，与本次发布源码摘要一致 |
+| 最新线上版本 | `20261210-opt-v1`，已激活并完成公网定向验证 |
+| 最新本地版本 | 与 `20261210-opt-v1` 一致（架构拆分、首屏瘦身、高频路径交互统一与死样式清理） |
 | Git | 最后已知提交 `b5be8e7`；截至本次核对约60项已修改/未跟踪文件，包含多轮开发与部署文档 |
 
 **未提交文件是本项目的真实工作成果。不要执行reset/clean或覆盖还原来“整理环境”。** 用户历史上要求过commit，但之后多轮修改尚未提交；不要误认为工作区只包含最近一轮。
@@ -159,7 +159,12 @@ Next.js 16 App Router、React、TypeScript、Better Auth、PostgreSQL；浏览�
 
 | 文件 | 作用 |
 | --- | --- |
-| `src/app/page.tsx` | 主页面状态、三导航、学习入口/返回、账号与同步协调 |
+| `src/app/page.tsx` | 精简后的主页面协调层（三导航、按需懒加载各学习视图、账号与同步协调） |
+| `src/components/grammar-workspace.tsx` | 从 `page.tsx` 拆出的独立语法专项练习与诊断工作区（含前台计时、断点锁与事务保存） |
+| `src/components/progress-details-drawer.tsx` | 从 `page.tsx` 拆出的按需加载进步详情抽屉（含总览、词卡进度、知识地图、历史回顾与备份） |
+| `src/components/passage-learning.tsx` | 精简后的短文课程协调层，配合 `passage-selector` / `passage-word-stage` / `passage-sentence-stage` / `passage-transfer-check` / `passage-goal-panel` 五个子组件 |
+| `src/components/skills-training.tsx` | 精简后的综合能力训练协调层，配合 `skills-overview` / `skills-listening-stage` / `skills-reading-stage` / `skills-writing-stage` 并按需懒加载各类训练视图 |
+| `src/modules/learning/word-bank-meta.ts` | 轻量词库索引与严格校验模块（依赖 53KB `word-bank-index.json`，避免首页打入 1.7MB 完整词库） |
 | `src/app/globals.css` | 多轮样式叠加，需谨慎处理优先级；最新原型样式在尾部 |
 | `src/components/student-navigation.tsx` | 三入口固定导航 |
 | `src/components/daily-plan.tsx` | 当天任务、时长/重点、通知状态与进入动作 |
@@ -206,10 +211,11 @@ node scripts/browser/account-entry.mjs
 
 最新相关证据：`tmp/focus-challenge-*.log`、`tmp/browser/student-journey-result.json`、`tmp/browser/student-prototype-states-result.json`、`tmp/browser/student-prototype-status.json`。
 
-性能：最新本地构建的首屏传输506882字节、解压2089885字节；390/320模拟弱网就绪3120/3112ms。预算512KiB传输/2MiB解压；这是模拟，不是实体手机实测。当前原型专用性能入口为：
+性能：2026-12-10 本地架构拆包与死样式清理后（词库索引拆离 + 非首屏组件 `next/dynamic` 按需加载 + 清理 31 个废弃 CSS 类），正式脚本 `npm run check:performance` 已适配当前入口并通过：首屏传输降至 **288,421 字节**（原 506,882 字节，-43.1%）、解压降至 **960,526 字节**（原 2,089,885 字节，-54.0%）；390/320 模拟弱网就绪降至 **1,937 / 1,939 ms**（能力课）与 **1,937 / 1,941 ms**（词卡），远低于 512 KiB / 2 MiB 预算。仍是模拟，非实体手机实测。正式命令：
 
 ```sh
-LEARNING_TEST_COURSE_DEFAULT=1 node --import ./scripts/browser/lib/experience-fixture.mjs tmp/student-performance.mjs
+LEARNING_TEST_COURSE_DEFAULT=1 npm run check:performance
+npm run check:performance
 ```
 
 **注意测试债务：**
@@ -229,7 +235,7 @@ LEARNING_TEST_COURSE_DEFAULT=1 node --import ./scripts/browser/lib/experience-fi
 
 | 项目 | 记录 |
 | --- | --- |
-| NAS | `192.168.31.48`，用户`peak`，ARM64/aarch64 |
+| NAS | `192.168.31.46`（旧地址 `192.168.31.48` 作为严格主机校验 `HostKeyAlias`），用户`peak`，ARM64/aarch64 |
 | SSH密钥 | `~/.ssh/ugreen_peak_ed25519` |
 | NAS目录 | `/volume1/docker/english-learning` |
 | 当前release标记 | NAS根目录的`current-release` |
