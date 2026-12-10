@@ -1,8 +1,8 @@
 {
   "release": "20261210-opt-v4",
   "baseRelease": "20261210-opt-v3",
-  "status": "prepared-local-verified",
-  "deployed": false,
+  "status": "deployed-public-verified",
+  "deployed": true,
   "sqlMigration": false,
   "image": {
     "tag": "english-learning:20261210-opt-v4",
@@ -38,5 +38,22 @@
     "source": "current ARM64 image on http://localhost:3131",
     "physicalDevice": false
   },
-  "blockedReason": "NAS SSH (192.168.31.46:22) returned Connection refused; awaiting user to enable NAS SSH before upload and activation."
+  "activation": {
+    "release": "20261210-opt-v4",
+    "status": "activated",
+    "previousRelease": "20261210-opt-v3",
+    "imageConfigId": "sha256:3766f3663ac2564581e050a9b0f1729ef4ad184bb95d1224dfd8c63d07733f2a",
+    "backupDump": "before-20261210-opt-v4-20261210-225032.dump",
+    "backupBytes": 35409,
+    "previousCompose": "compose-before-20261210-opt-v4-20261210-225032.yaml",
+    "audioFilesVerified": 5141,
+    "health": true,
+    "at": "2026-12-10T22:50:46+08:00"
+  },
+  "publicChecks": [
+    "student journey Chrome/WebKit 320/390/1440",
+    "notice course real audio save failure identity restore Chrome/WebKit 320",
+    "weak-review hub, grammar/wordbank synced instant-choice, sharded word-bank (single shard), lazy catalog.json, 0.8x audio speed persistence, 320px zero overflow",
+    "actual accounts backup A/B isolation scope409 fresh-storage restore audio Range206 word-bank shard 200"
+  ]
 }

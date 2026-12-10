@@ -1,6 +1,6 @@
 # 技术架构
 
-## 2026-12-10 第四轮高频学习流与跨模块偏好体验升级（本地 ARM64 容器已验收，待上线 `20261210-opt-v4`）
+## 2026-12-10 第四轮高频学习流与跨模块偏好体验升级（已随 `20261210-opt-v4` 上线）
 
 - **跨模块共享「点选即提交」与语法移动端优化**：抽出 `src/modules/client/preferences.ts`（`english-instant-choice-v1`）供词卡与语法双向同步；`src/components/grammar-workspace.tsx` 支持一触即提交、安全键盘快捷键（`1–4` / `Enter`）、第 2 题起自动折叠规则卡（`.grammar-rule-recall`）以释放手机答题视口，并在完课页提供「继续下一课 / 再练一次巩固」明确下一步；3 处断点与作答锁统一收敛至 `runWithOwnerLock`。
 - **短文听读与进度可视化升级**：`src/components/passage-learning.tsx` 将慢速开关与全站 `0.8× / 1.0×` 音频语速双向同步，顶部新增 `1 认词 · 2 听读 · 3 换词 · 4 理解` 四步进度条（`.passage-stepper`），并统一收敛 2 处客户端 Web Locks。
