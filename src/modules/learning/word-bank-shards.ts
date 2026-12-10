@@ -1,4 +1,81 @@
-import { wordChunkId } from "./word-bank-meta";
+import { wordChunkId, type WordBankFilter, type WordBankState } from "./word-bank-meta";
+
+export interface WordBankCatalogItem {
+  id: string;
+  term: string;
+  meaning: string;
+  group: string;
+}
+
+export interface WordBankCatalog {
+  groups: string[];
+  entries: WordBankCatalogItem[];
+}
+
+let catalogCache: WordBankCatalog | null = null;
+let catalogInflight: Promise<WordBankCatalog> | null = null;
+
+export async function loadWordBankCatalog(): Promise<WordBankCatalog> {
+  if (catalogCache) return catalogCache;
+  if (!catalogInflight) {
+    catalogInflight = fetch("/data/word-bank/catalog.json")
+      .then((response) => {
+        if (!response.ok) throw new Error(`词卡目录加载失败（${response.status}）`);
+        return response.json() as Promise<{
+          groups: string[];
+          entries: [string, string, string, string][];
+        }>;
+      })
+      .then((raw) => {
+        const parsed: WordBankCatalog = {
+          groups: raw.groups,
+          entries: raw.entries.map(([id, term, meaning, group]) => ({
+            id,
+            term,
+            meaning,
+            group,
+          })),
+        };
+        catalogCache = parsed;
+        catalogInflight = null;
+        return parsed;
+      })
+      .catch((error) => {
+        catalogInflight = null;
+        throw error;
+      });
+  }
+  return catalogInflight;
+}
+
+export function filterCatalogEntries(
+  catalog: WordBankCatalog,
+  state: WordBankState,
+  now: number,
+  filter: WordBankFilter,
+  group = "",
+  query = "",
+): WordBankCatalogItem[] {
+  const search = query.trim().toLowerCase();
+  return catalog.entries.filter((entry) => {
+    const evidence = state.entries[entry.id];
+    if (group && entry.group !== group) return false;
+    if (search && !`${entry.term} ${entry.meaning}`.toLowerCase().includes(search))
+      return false;
+    switch (filter) {
+      case "unseen":
+        return !evidence;
+      case "working":
+        return Boolean(evidence && evidence[2] < 3);
+      case "consolidated":
+        return evidence?.[2] === 3;
+      case "due":
+        return Boolean(evidence && evidence[1] <= now);
+      default:
+        return true;
+    }
+  });
+}
 
 export interface WordBankSentence {
   en: string;

@@ -1,18 +1,22 @@
 "use client";
 import { useEffect, useState } from "react";
 import {
-  bankProgress,
   bankFoundationProgress,
-  bankStageText,
+  bankProgressMeta,
+  bankStageTextMeta,
   emptyWordBank,
-  filterBankEntries,
+  nearbyWordGoalMeta,
   readWordBank,
-  wordBankGroups,
   wordBankKey,
+  wordStageDistributionMeta,
   type WordBankFilter,
   type WordBankState,
-} from "../modules/learning/word-bank";
-import { nearbyWordGoal, wordStageDistribution } from "../modules/learning/word-bank-feedback";
+} from "../modules/learning/word-bank-meta";
+import {
+  filterCatalogEntries,
+  loadWordBankCatalog,
+  type WordBankCatalog,
+} from "../modules/learning/word-bank-shards";
 import { learningChangeEvent } from "../modules/storage/learning-store";
 const dateLabel = (at: number) => new Date(at).toLocaleDateString("zh-CN", { timeZone: "Asia/Shanghai" });
 export default function WordBankProgress({ active }: { active: boolean }) {
@@ -24,6 +28,9 @@ export default function WordBankProgress({ active }: { active: boolean }) {
   const [group, setGroup] = useState("");
   const [query, setQuery] = useState("");
   const [expanded, setExpanded] = useState(false);
+  const [catalog, setCatalog] = useState<WordBankCatalog | null>(null);
+  const [catalogError, setCatalogError] = useState(false);
+
   useEffect(() => {
     if (!active) { setReady(false); setExpanded(false); return; }
     const load = () => {
@@ -46,11 +53,22 @@ export default function WordBankProgress({ active }: { active: boolean }) {
       window.removeEventListener("focus", load);
     };
   }, [active]);
-  const nearby = nearbyWordGoal(state);
-  const distribution = wordStageDistribution(state, now);
+
+  useEffect(() => {
+    if (!active || !expanded || catalog) return;
+    let cancelled = false;
+    setCatalogError(false);
+    void loadWordBankCatalog()
+      .then((loaded) => { if (!cancelled) setCatalog(loaded); })
+      .catch(() => { if (!cancelled) setCatalogError(true); });
+    return () => { cancelled = true; };
+  }, [active, expanded, catalog]);
+
+  const nearby = nearbyWordGoalMeta(state);
+  const distribution = wordStageDistributionMeta(state, now);
   const foundation = bankFoundationProgress(state);
-  const stats = bankProgress(state, now);
-  const entries = active && expanded ? filterBankEntries(state, now, filter, group, query) : [];
+  const stats = bankProgressMeta(state, now);
+  const entries = active && expanded && catalog ? filterCatalogEntries(catalog, state, now, filter, group, query) : [];
   return <section className="workspace word-bank" aria-label="词卡学习进度">
     <h2>词卡学习进度</h2>
     {!ready ? <p>正在读取词卡进度…</p> : failed ? <p role="status">词卡进度暂时无法读取，请先在学习数据与备份中检查记录。</p> : <>
@@ -73,28 +91,32 @@ export default function WordBankProgress({ active }: { active: boolean }) {
       {stats.due > 0 ? <p>今天有 {stats.due} 个到期词，今日学习中的词卡会优先安排它们。</p> : stats.nextDue && <p>下次词卡复习：{dateLabel(stats.nextDue)}（上海时间）。</p>}
       <details open={expanded} onToggle={event => setExpanded(event.currentTarget.open)}>
         <summary>看看每个词到了哪一步</summary>
-        {active && expanded && <>
-        <div className="word-bank-filters">
-          <label>学习状态<select aria-label="学习状态" value={filter} onChange={event => setFilter(event.target.value as WordBankFilter)}>
-            <option value="all">全部词卡</option><option value="unseen">尚未学习</option><option value="working">正在巩固</option><option value="consolidated">阶段复测通过</option><option value="due">今天到期</option>
-          </select></label>
-          <label>词卡主题<select aria-label="词卡主题" value={group} onChange={event => setGroup(event.target.value)}>
-            <option value="">全部主题</option>{wordBankGroups.map(item => <option value={item} key={item}>{item}</option>)}
-          </select></label>
-          <label>查找单词或词义<input type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder="如 red 或 红色" /></label>
-        </div>
-        <p role="status">显示 {entries.length} / {stats.total} 个词卡</p>
-        {entries.length === 0 ? <p>没有符合当前条件的词卡，可以调整状态、主题或搜索内容。</p> : <ul className="word-bank-progress-list">
-          {entries.map(entry => {
-            const evidence = state.entries[entry.id];
-            return <li key={entry.id} data-word-id={entry.id}>
-              <div><strong lang="en">{entry.term}</strong><span>{entry.meaning}</span><small>{entry.group}</small></div>
-              <p>{bankStageText(evidence)}</p>
-              {evidence && <small>阶段 {evidence[2]} / 3 · {evidence[1] <= now ? "今天可以复习" : `下次 ${dateLabel(evidence[1])}`}</small>}
-            </li>;
-          })}
-        </ul>}
-        </>}
+        {active && expanded && (
+          catalogError ? <p role="status">词卡目录加载失败，请稍后重试。</p>
+          : !catalog ? <p role="status">正在加载词卡目录…</p>
+          : <>
+            <div className="word-bank-filters">
+              <label>学习状态<select aria-label="学习状态" value={filter} onChange={event => setFilter(event.target.value as WordBankFilter)}>
+                <option value="all">全部词卡</option><option value="unseen">尚未学习</option><option value="working">正在巩固</option><option value="consolidated">阶段复测通过</option><option value="due">今天到期</option>
+              </select></label>
+              <label>词卡主题<select aria-label="词卡主题" value={group} onChange={event => setGroup(event.target.value)}>
+                <option value="">全部主题</option>{catalog.groups.map(item => <option value={item} key={item}>{item}</option>)}
+              </select></label>
+              <label>查找单词或词义<input type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder="如 red 或 红色" /></label>
+            </div>
+            <p role="status">显示 {entries.length} / {stats.total} 个词卡</p>
+            {entries.length === 0 ? <p>没有符合当前条件的词卡，可以调整状态、主题或搜索内容。</p> : <ul className="word-bank-progress-list">
+              {entries.map(entry => {
+                const evidence = state.entries[entry.id];
+                return <li key={entry.id} data-word-id={entry.id}>
+                  <div><strong lang="en">{entry.term}</strong><span>{entry.meaning}</span><small>{entry.group}</small></div>
+                  <p>{bankStageTextMeta(evidence)}</p>
+                  {evidence && <small>阶段 {evidence[2]} / 3 · {evidence[1] <= now ? "今天可以复习" : `下次 ${dateLabel(evidence[1])}`}</small>}
+                </li>;
+              })}
+            </ul>}
+          </>
+        )}
       </details>
     </>}
   </section>;

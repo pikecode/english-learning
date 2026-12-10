@@ -68,4 +68,11 @@ for (let i = 0; i < content.entries.length; i++) {
  assert.equal(reconstructed[i].id, content.entries[i].id, `word-bank shard mismatch at ${i}`);
  assert.equal(reconstructed[i].term, content.entries[i].term, `word-bank shard term mismatch at ${i}`);
 }
+const catalog = load('public/data/word-bank/catalog.json');
+assert.deepEqual(catalog.groups, [...new Set(content.entries.map(e => e.group))], 'word-bank catalog groups mismatch');
+assert.deepEqual(
+ catalog.entries,
+ content.entries.map(e => [e.id, e.term, e.meaning, e.group]),
+ 'word-bank catalog entries mismatch'
+);
 console.log(`词卡资源检查通过：${content.entries.length}词、双句例句、分块完整、音频内容与文件指纹。`);

@@ -79,3 +79,46 @@ export function wordChunkId(id: string): number {
   const position = wordIndexPos.get(id);
   return position === undefined ? -1 : Math.floor(position / wordBankChunkSize);
 }
+export type WordBankFilter = "all" | "unseen" | "working" | "consolidated" | "due";
+export function bankProgressMeta(state: WordBankState, now: number) {
+  const entries = Object.values(state.entries);
+  return {
+    total: wordBankTotal,
+    started: entries.length,
+    unseen: wordBankTotal - entries.length,
+    working: entries.filter(item => item[2] < 3).length,
+    consolidated: entries.filter(item => item[2] === 3).length,
+    due: entries.filter(item => item[1] <= now).length,
+    nextDue: entries.filter(item => item[1] > now).reduce<number | null>((earliest, item) => earliest === null ? item[1] : Math.min(earliest, item[1]), null),
+  };
+}
+export function bankStageTextMeta(evidence: BankEvidence | undefined) {
+  if (!evidence) return "尚未学习";
+  if (evidence[2] === 3) return "已通过三阶段检查，继续间隔复习";
+  if (evidence[2] === 2) return "已通过拼写检查，下一次再认词义";
+  if (evidence[2] === 1) return "已通过词义检查，下一次练拼写";
+  return evidence[3] ? "已独立答对，继续巩固" : "已学，等待独立检查";
+}
+export function nearbyWordGoalMeta(state: WordBankState) {
+  const foundation = bankFoundationProgress(state);
+  const phase = foundation.started < foundation.total ? "learn" : "review";
+  const count = phase === "learn" ? foundation.started : foundation.consolidated;
+  const complete = foundation.consolidated === foundation.total;
+  const start = Math.floor(Math.max(0, count - Number(complete)) / 5) * 5;
+  const target = complete ? foundation.total : Math.min(foundation.total, start + 5);
+  return { phase, complete, count, total: foundation.total, value: count - start, size: target - start, remaining: target - count, target };
+}
+export function wordStageDistributionMeta(state: WordBankState, now: number) {
+  const stages = [0, 0, 0, 0];
+  let latestHelp = 0, due = 0;
+  for (const [id] of wordBankIndex) {
+    const evidence = state.entries[id];
+    if (!evidence) continue;
+    stages[evidence[2]]++;
+    const past = evidence[4].filter(review => review[1] <= now);
+    const latestAt = Math.max(...past.map(review => review[1]));
+    if (past.some(review => review[1] === latestAt && review[4] === 1)) latestHelp++;
+    if (evidence[1] <= now) due++;
+  }
+  return { unseen: wordBankTotal - stages.reduce((sum, count) => sum + count, 0), waiting: stages[0], meaning: stages[1], spelling: stages[2], consolidated: stages[3], latestHelp, due };
+}

@@ -1,5 +1,6 @@
 "use client";
 import NoticeListening from "./notice-listening";
+import AudioSpeedToggle from "./audio-speed-toggle";
 import { matchesEnglishAnswer } from "../modules/learning/answers";
 import type { SkillRecord } from "../modules/learning/skills";
 import type { listeningTasks } from "../modules/learning/skill-content";
@@ -47,22 +48,25 @@ export default function SkillsListeningStage({
         {reason}
       </p>
       {!task.noticeId && <p>听句子，补全表示动作的关键词。</p>}
-      <button
-        className={`course-listen-button word-listen-button${busy ? " is-playing" : ""}`}
-        disabled={saving || busy || result !== null}
-        onClick={onPlay}
-      >
-        <svg
-          aria-hidden="true"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="1.7"
+      <div className="audio-control-row">
+        <button
+          className={`course-listen-button word-listen-button${busy ? " is-playing" : ""}`}
+          disabled={saving || busy || result !== null}
+          onClick={onPlay}
         >
-          <path d="m4 9 5-4v14l-5-4H1V9Zm9-1a6 6 0 0 1 0 8m4-12a11 11 0 0 1 0 16" />
-        </svg>
-        {busy ? "正在播放…" : task.noticeId ? "播放通知" : "播放句子"}
-      </button>
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.7"
+          >
+            <path d="m4 9 5-4v14l-5-4H1V9Zm9-1a6 6 0 0 1 0 8m4-12a11 11 0 0 1 0 16" />
+          </svg>
+          {busy ? "正在播放…" : task.noticeId ? "播放通知" : "播放句子"}
+        </button>
+        <AudioSpeedToggle disabled={saving || busy || result !== null} />
+      </div>
       <p className="scope-note">
         已请求播放 {plays} 次 ·{" "}
         {heard

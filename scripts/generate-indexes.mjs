@@ -126,6 +126,13 @@ try {
     fs.writeFileSync(path.join(shardDir, filename), JSON.stringify(chunk));
     chunkCount++;
   }
+  const groups = [...new Set(bankContent.entries.map((e) => e.group))];
+  const wordCatalog = {
+    groups,
+    entries: bankContent.entries.map((e) => [e.id, e.term, e.meaning, e.group]),
+  };
+  const wordCatalogPath = path.join(shardDir, "catalog.json");
+  fs.writeFileSync(wordCatalogPath, JSON.stringify(wordCatalog));
 
   console.log(
     JSON.stringify({
@@ -133,6 +140,7 @@ try {
       wordBankIndexBytes: fs.statSync(
         path.join(root, "src/modules/learning/word-bank-index.json"),
       ).size,
+      wordBankCatalogBytes: fs.statSync(wordCatalogPath).size,
       wordBankShards: chunkCount,
       chunkSize,
     }),

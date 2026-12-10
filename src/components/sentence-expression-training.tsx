@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState, type RefObject } from "react";
 import { localOwner } from "../modules/storage/identity";
+import { runWithOwnerLock } from "../modules/client/locked-storage";
 import { sentenceTransaction } from "../modules/storage/sentence-store";
 import { learningChangeEvent } from "../modules/storage/learning-store";
 import { newLearningId } from "../modules/learning/id";
@@ -92,17 +93,16 @@ export default function SentenceExpressionTraining({ onClose, daily = false }: {
     if (busy.current || !records.ready || records.error) return null;
     busy.current = true; setSaving(true); setNotice("");
     const current = generation.current, owner = records.owner.current, abort = new AbortController(); controller.current = abort;
-    const timeout = setTimeout(() => abort.abort(), 5000);
     const active = () => records.alive.current && generation.current === current && localOwner() === owner;
     try {
       const run = () => sentenceTransaction(owner, change, active, abort.signal);
-      const next = navigator.locks ? await navigator.locks.request(`english-sentences:${owner}`, { signal: abort.signal }, run) : await run();
+      const next = await runWithOwnerLock(`english-sentences:${owner}`, run, { controller: abort });
       if (!active()) { records.setError("账号已变化，请返回能力训练后重新进入。"); return null; }
       records.setState(next); return next;
     } catch (error) {
       if (records.alive.current && generation.current === current) { setNotice("本次句子记录尚未保存，请重试；当前输入仍保留。"); if (localOwner() !== owner) records.setError("账号已变化，请返回能力训练后重新进入。"); else if (error instanceof Error && /格式|冲突/.test(error.message)) records.setError("句子记录格式或事实需要核对，原始数据已保留。"); }
       return null;
-    } finally { clearTimeout(timeout); busy.current = false; if (controller.current === abort) controller.current = null; if (records.alive.current) setSaving(false); }
+    } finally { busy.current = false; if (controller.current === abort) controller.current = null; if (records.alive.current) setSaving(false); }
   }
   async function showHelp(kind: "words" | "sentence" = "sentence") {
     if (kind === "sentence" && helpOpen) { setHelpOpen(false); return; }

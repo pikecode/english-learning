@@ -10,6 +10,9 @@ import { newLearningId } from "../modules/learning/id";
 import { localOwner } from "../modules/storage/identity";
 import { writeLearningItem } from "../modules/storage/learning-store";
 import { claimLearningAudio, listenForOtherAudio } from "../modules/learning/audio-control";
+import { readAudioSpeed } from "../modules/client/audio-player";
+import { runWithOwnerLock } from "../modules/client/locked-storage";
+import AudioSpeedToggle from "./audio-speed-toggle";
 const key="english-skills-v1",epochKey="english-grammar-restore-epoch-v1";
 type Phase="guided"|"check"|"result";
 export default function NoticeTimeCourse({direct=false,review=false,onClose}:{direct?:boolean;review?:boolean;onClose:()=>void}) {
@@ -32,7 +35,7 @@ export default function NoticeTimeCourse({direct=false,review=false,onClose}:{di
   },[direct,review]);
   function move(next:Phase){if(busy.current)return;stop();generation.current++;setPhase(next);setCalendarFixed(false);setAnswer("");setHelp(false);setAssisted(false);setHeard(false);setSaved(null);pending.current=null;setNotice("");window.scrollTo({top:0});}
   async function play(){
-    if(!player.current||playing||saving||error)return;stop();const current=++token.current;setHeard(false);setPlaying(true);setNotice("");claimLearningAudio("skills");player.current.currentTime=0;
+    if(!player.current||playing||saving||error)return;stop();const current=++token.current;setHeard(false);setPlaying(true);setNotice("");claimLearningAudio("skills");player.current.currentTime=0;player.current.playbackRate=readAudioSpeed();
     timer.current=setTimeout(()=>{if(current===token.current){stop();setNotice("播放未完成，可以重试，或查看文字稿辅助学习。");}},60000);
     try{await player.current.play();}catch{if(current===token.current){stop();setNotice("浏览器未能播放音频，可以重试，或查看文字稿辅助学习。");}}
   }
@@ -41,16 +44,16 @@ export default function NoticeTimeCourse({direct=false,review=false,onClose}:{di
   function chooseGuided(value:string){if(busy.current||saved)return;pending.current=null;setAnswer(value);void submit(value);}
   async function submit(selected=answer){
     if(busy.current||!ready||error||saved||!selected.trim()||phase==="result"||listeningRequired)return;
-    busy.current=true;setSaving(true);setNotice("");const run=generation.current,controller=new AbortController();abort.current=controller;const timeout=setTimeout(()=>controller.abort(),5000);
+    busy.current=true;setSaving(true);setNotice("");const run=generation.current,controller=new AbortController();abort.current=controller;
     const helped=stage==="guided"||assisted||help;
     pending.current??={id:newLearningId(),roundId:`${noticeTimeCourse.id}:${stage}:${newLearningId()}`,kind:"listening",taskId:material.question.id,at:new Date().toISOString(),correct:matchesEnglishAnswer(selected,material.question.answers),assisted:helped,text:selected.trim()};const event=pending.current;
     const active=()=>alive.current&&!controller.signal.aborted&&run===generation.current&&localOwner()===owner.current&&localStorage.getItem(epochKey)===epoch.current;
     try{
       const write=()=>{if(!active())throw Error();const next=appendSkillRecord(localStorage.getItem(key),event);writeLearningItem(key,JSON.stringify(next));return next;};
-      const next=navigator.locks?await navigator.locks.request(`english-skills:${owner.current}`,{signal:controller.signal},write):write();
+      const next=await runWithOwnerLock(`english-skills:${owner.current}`,write,{controller});
       if(!active())throw Error();setRecords(next);setSaved(event);if(stage==="guided")setRoundGuided(event);else setRoundCheck(event);stop();
     }catch{if(alive.current&&run===generation.current)setNotice("本次回答尚未保存，请重试；当前答案仍在本页。");}
-    finally{clearTimeout(timeout);busy.current=false;if(alive.current)setSaving(false);}
+    finally{busy.current=false;if(alive.current)setSaving(false);}
   }
   const top=<button className="text-button" disabled={saving} onClick={()=>{if(!busy.current){stop();onClose();}}}>返回今日学习</button>;
   if(!ready)return <section className="workspace ability-course">{top}<p role="status">正在准备你的能力课…</p></section>;
@@ -63,7 +66,7 @@ export default function NoticeTimeCourse({direct=false,review=false,onClose}:{di
       {saved && <NoticeMissionScene park={phase==="check"} time={saved?.correct||calendarFixed?missionTime:undefined} resolved={!!saved?.correct||calendarFixed} />}
       {!saved && <div className="campus-message"><span className="campus-avatar" aria-hidden="true">林</span><p><strong>小林{review?" · 同段复测":""}</strong>{phase==="guided"?"我记得是四点，通知好像改了。帮我听一下？":review?"这段通知我们听过，再试试还记不记得集合时间。":"周末一起做志愿者吧！先确认一下集合时间。"}</p></div>}
       {resumed && phase === "check" && <p className="course-resume">接着上次，换段试试。</p>}
-      <button className={`course-listen-button${playing?" is-playing":""}`} onClick={()=>void play()} disabled={playing||saving}><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7"><path d="m4 9 5-4v14l-5-4H1V9Zm9-1a6 6 0 0 1 0 8m4-12a11 11 0 0 1 0 16" /></svg>{playing?"正在播放通知…":heard?"再听一遍通知":"播放通知"}</button>
+      <div className="audio-control-row"><button className={`course-listen-button${playing?" is-playing":""}`} onClick={()=>void play()} disabled={playing||saving}><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7"><path d="m4 9 5-4v14l-5-4H1V9Zm9-1a6 6 0 0 1 0 8m4-12a11 11 0 0 1 0 16" /></svg>{playing?"正在播放通知…":heard?"再听一遍通知":"播放通知"}</button><AudioSpeedToggle disabled={playing||saving} /></div>
 
       {!saved&&<button className="text-button" disabled={saving||help} onClick={showHelp}>{help?"本轮已使用文字帮助":"听不清，查看文字稿"}</button>}
       {help&&!saved&&<div className="course-help"><p className="course-lead">{review?"这是上次练过的志愿者通知。这次只检验隔一段时间后还能否听准；同段复测不等于新材料检验。":phase==="guided"?"先看看意思，再找出最终时间。一起练会按辅助记录。":"换一段志愿者通知。只记最终集合时间，注意否定的时间可能在前面，也可能在后面。"}</p><p lang="en">{material.notice.sentence}</p><p>{material.notice.translation}</p><small>本轮会记录为借助帮助，之后可以再独立练。</small></div>}

@@ -31,6 +31,8 @@ import {
 import { writeLearningItem } from "../modules/storage/learning-store";
 import { localOwner } from "../modules/storage/identity";
 import { runWithOwnerLock } from "../modules/client/locked-storage";
+import { readAudioSpeed } from "../modules/client/audio-player";
+import AudioSpeedToggle from "./audio-speed-toggle";
 
 type Mode = "learn" | "meaning" | "spelling";
 const preferenceKey = "english-wordbank-auto-audio-v1";
@@ -194,7 +196,7 @@ export default function WordBankLearning({
         ),
       );
       speech.lang = "en-GB";
-      speech.rate = 0.8;
+      speech.rate = readAudioSpeed() === 0.8 ? 0.72 : 0.85;
       speech.onstart = () => {
         if (alive.current && fallbackRun === audioRun.current) setPlaying(true);
       };
@@ -219,6 +221,7 @@ export default function WordBankLearning({
         window.location.href,
       ).href;
       clip.src = url;
+      clip.playbackRate = readAudioSpeed();
       audioTimer.current = setTimeout(() => failed(), 15000);
       clip.onended = () => {
         if (current() && clip.src === url && clip.ended) play(position + 1);
@@ -424,6 +427,30 @@ export default function WordBankLearning({
         : [],
     [entry, reviewing, spelling, result, pool],
   );
+
+  useEffect(() => {
+    if (!active || complete || !entry || saving) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.ctrlKey || event.metaKey || event.altKey) return;
+      const target = event.target as HTMLElement | null;
+      const tag = target?.tagName;
+      if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || target?.isContentEditable) return;
+      if ((event.key === "r" || event.key === "R") && !playing) {
+        event.preventDefault();
+        listen(entry);
+        return;
+      }
+      if (reviewing && !spelling && !result && choices.length > 0 && /^[1-4]$/.test(event.key)) {
+        const picked = choices[Number(event.key) - 1];
+        if (!picked) return;
+        event.preventDefault();
+        setAnswer(picked);
+        if (instantChoice) void commit(picked);
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  });
   const audioPreference = (
     <label className="word-audio-preference">
       <input
@@ -489,7 +516,10 @@ export default function WordBankLearning({
               <button className="text-button" onClick={close}>
                 返回今日学习
               </button>
-              {audioPreference}
+              <div className="word-session-controls">
+                <AudioSpeedToggle disabled={playing} />
+                {audioPreference}
+              </div>
             </div>
           )}
           {complete ? (

@@ -1809,6 +1809,9 @@ button:hover:not(:disabled) { background: #14594f; box-shadow: 0 5px 14px #17695
 .word-review-header .word-review-prompt { margin:0; }
 .instant-choice-toggle { display:inline-flex; align-items:center; gap:6px; font-size:12px; color:#587063; cursor:pointer; }
 .instant-choice-toggle input { accent-color:#17695f; width:16px; height:16px; }
+.word-session-controls, .audio-control-row { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+.audio-speed-toggle { min-height:36px; padding:6px 12px; font-size:13px; font-weight:600; border-radius:999px; white-space:nowrap; }
+.audio-speed-toggle.is-slow { background:#eaf4ee; border-color:#17695f; color:#15584a; }
 .focus-session .sticky-action-bar { position:sticky; bottom:10px; z-index:20; padding:8px 0 4px; background:linear-gradient(to bottom, transparent, #fffefa 28%); }
 @supports(padding-bottom:env(safe-area-inset-bottom)) { .focus-session .sticky-action-bar { bottom:max(10px, env(safe-area-inset-bottom)); } }
 @media(max-width:600px) { .student-app .passage-workspace { padding:18px; } }

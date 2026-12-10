@@ -30,12 +30,16 @@ try {
   await home.getByRole("heading", { name: "认读与复习单词", exact: true }).waitFor();
   assert.equal(shardRequests.length, 0, "Homepage must not fetch word-bank shards before starting");
 
-  // 1. Start sharded WordBankLearning via DailyPlan CTA
+  // 1. Start sharded WordBankLearning via DailyPlan CTA & verify audio speed toggle
   await home.getByRole("button", { name: "开始学习", exact: true }).click();
   const wordCard = page.getByRole("region", { name: "先补单词", exact: true });
   await wordCard.getByRole("button", { name: "读一遍，继续", exact: true }).waitFor();
   assert.ok(shardRequests.length >= 1 && shardRequests.length <= 2, `Expected 1-2 shards, got ${shardRequests.length}`);
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
+  const speedBtn = wordCard.getByRole("button", { name: /当前常速/ });
+  await speedBtn.click();
+  await wordCard.getByRole("button", { name: /当前慢速 0\.8 倍/ }).waitFor();
+  assert.equal(await page.evaluate(() => localStorage.getItem("english-audio-speed-v1")), "0.8");
 
   for (let i = 0; i < 5; i++) {
     await wordCard.getByRole("button", { name: "读一遍，继续", exact: true }).click();
@@ -97,6 +101,21 @@ try {
   await wordCard.getByLabel("点选即提交", { exact: true }).check();
   await wordCard.locator(".word-choice-list input[type=radio]").first().click();
   await wordCard.getByRole("button", { name: /继续下一个|完成这一轮/ }).waitFor();
+  await wordCard.getByRole("button", { name: "返回今日学习", exact: true }).click();
+
+  // 5. Verify WordBankProgress loads catalog.json on demand only when expanded
+  await page
+    .getByRole("navigation", { name: "学习主导航" })
+    .getByRole("button", { name: "我的进步", exact: true })
+    .click();
+  await page.getByText("查看专项记录与复习", { exact: true }).click();
+  const progressSection = page.getByRole("region", { name: "词卡学习进度", exact: true });
+  await progressSection.waitFor();
+  assert.equal(shardRequests.includes("/data/word-bank/catalog.json"), false, "catalog.json should not load before expanding word list");
+  await progressSection.getByText("看看每个词到了哪一步", { exact: true }).click();
+  await progressSection.getByRole("status").filter({ hasText: /显示 \d+ \/ 1619 个词卡/ }).waitFor();
+  assert.equal(shardRequests.includes("/data/word-bank/catalog.json"), true, "catalog.json should load on demand when expanding word list");
+  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
 
   assert.deepEqual(errors, []);
   fs.mkdirSync("tmp/browser", { recursive: true });
@@ -108,6 +127,8 @@ try {
         base,
         at: new Date().toISOString(),
         shardsLoaded: shardRequests,
+        audioSpeedTogglePersisted: true,
+        catalogLoadedOnDemand: true,
         weakHubLaunch: true,
         instantChoiceSubmit: true,
         mobile320NoOverflow: true,
@@ -117,7 +138,7 @@ try {
     ),
   );
   console.log(
-    `分片词卡与薄弱项巩固通过：仅加载 ${shardRequests.length} 个分片、一触即提交、薄弱项一键直达重练、320px 无横向溢出。`,
+    `分片词卡与薄弱项巩固通过：仅加载 ${shardRequests.filter((p) => p.includes("chunk-")).length} 个分片、目录按需加载、慢速 0.8× 持久化、一触即提交、薄弱项一键直达重练、320px 无横向溢出。`,
   );
   await context.close();
 } finally {

@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 import { commitGrammar } from "../modules/storage/grammar-store";
 import { localOwner } from "../modules/storage/identity";
+import { runWithOwnerLock } from "../modules/client/locked-storage";
 import { lessons, type Lesson } from "../modules/learning/content";
 import {
   appendReviewConfidence,
@@ -119,7 +120,6 @@ export default function ProgressDetailsDrawer({
     const expectedOwner = owner.current;
     const controller = new AbortController();
     lockAbort.current = controller;
-    const timeout = setTimeout(() => controller.abort(), 5000);
     setSaving(true);
     setNotice("");
     const isActive = () => alive.current && localOwner() === expectedOwner;
@@ -131,13 +131,11 @@ export default function ProgressDetailsDrawer({
           isActive,
           controller.signal,
         );
-      const next = navigator.locks
-        ? await navigator.locks.request(
-            `english-grammar:${expectedOwner}`,
-            { signal: controller.signal },
-            write,
-          )
-        : await write();
+      const next = await runWithOwnerLock(
+        `english-grammar:${expectedOwner}`,
+        write,
+        { controller },
+      );
       if (!isActive()) return false;
       setState(next);
       setDataError(false);
@@ -156,7 +154,6 @@ export default function ProgressDetailsDrawer({
       }
       return false;
     } finally {
-      clearTimeout(timeout);
       if (lockAbort.current === controller) lockAbort.current = null;
       savingRef.current = false;
       if (alive.current) setSaving(false);
