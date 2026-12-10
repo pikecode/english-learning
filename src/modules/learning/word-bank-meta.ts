@@ -38,3 +38,44 @@ export function bankQueueIds(state: WordBankState, now: number, limit = 5): stri
   const fresh = wordBankIndex.filter(([id]) => !state.entries[id]).sort((a, b) => b[2] - a[2]);
   return [...due, ...fresh].slice(0, limit).map(([id]) => id);
 }
+const dayMs = 86400000;
+function saveMetaEntry(state: WordBankState, id: string, evidence: BankEvidence): WordBankState {
+  const day = new Date(evidence[0] + 8 * 3600000).toISOString().slice(0, 10);
+  return { version: 1, entries: { ...state.entries, [id]: evidence }, days: [...new Set([...state.days, day])].sort().slice(-4000) };
+}
+export function learnBankWord(state: WordBankState, id: string, at: number): WordBankState {
+  if (!knownWordIds.has(id) || !timestamp(at)) return state;
+  const old = state.entries[id];
+  if (old && at <= old[0]) return state;
+  return saveMetaEntry(state, id, old ? [at, old[1], old[2], old[3], old[4]] : [at, at + dayMs, 0, 0, []]);
+}
+export function bankReviewKind(evidence: BankEvidence): 0 | 1 {
+  return evidence[2] === 1 ? 1 : evidence[2] === 3 ? (evidence[4].at(-1)?.[2] === 0 ? 1 : 0) : 0;
+}
+export function reviewBankWord(state: WordBankState, id: string, review: BankReview): WordBankState {
+  const old = state.entries[id];
+  if (!old || review[1] <= old[0] || old[4].some(item => item[0] === review[0])) return state;
+  const pass = review[3] === 1 && review[4] === 0;
+  const eligible = review[1] >= old[1] && review[2] === bankReviewKind(old);
+  const stage = !pass ? 0 : eligible ? Math.min(3, old[2] + 1) : old[2];
+  const due = !pass ? review[1] + dayMs : eligible ? review[1] + [1, 1, 3, 7][stage] * dayMs : old[1];
+  return saveMetaEntry(state, id, [review[1], due, stage, pass ? 1 : 0, [...old[4], review].slice(-2)]);
+}
+const foundationMetaIds = new Set(wordBankIndex.filter(([, , foundation]) => foundation === 1).map(([id]) => id));
+export function bankFoundationProgress(state: WordBankState) {
+  const records = Object.entries(state.entries).filter(([id]) => foundationMetaIds.has(id));
+  return { total: foundationMetaIds.size, started: records.length, consolidated: records.filter(([, evidence]) => evidence[2] === 3).length };
+}
+export function nextWordRoundMeta(state: WordBankState, now: number) {
+  const queue = bankQueueIds(state, now);
+  const fresh = queue.filter(id => !state.entries[id]).length;
+  const review = queue.length - fresh;
+  const parts = [review ? `复习 ${review} 个词` : "", fresh ? `认识 ${fresh} 个新词` : ""].filter(Boolean);
+  return { total: queue.length, fresh, review, description: parts.join("，再") };
+}
+export const wordBankChunkSize = 100;
+const wordIndexPos = new Map<string, number>(wordBankIndex.map(([id], position) => [id, position]));
+export function wordChunkId(id: string): number {
+  const position = wordIndexPos.get(id);
+  return position === undefined ? -1 : Math.floor(position / wordBankChunkSize);
+}

@@ -1,13 +1,11 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import dynamic from "next/dynamic";
-import {
-  claimLearningAudio,
-  listenForOtherAudio,
-} from "../modules/learning/audio-control";
 import { newLearningId } from "../modules/learning/id";
 import { localOwner } from "../modules/storage/identity";
 import { writeLearningItem } from "../modules/storage/learning-store";
+import { runWithOwnerLock } from "../modules/client/locked-storage";
+import { ManagedAudioClip } from "../modules/client/audio-player";
 import SkillsOverview, { skillNames } from "./skills-overview";
 import { wordFormTasks, nextWordFormTask } from "../modules/learning/word-form";
 import { clozeTasks, clozeRecommendation } from "../modules/learning/cloze";
@@ -115,12 +113,13 @@ export default function SkillsTraining({
   const [writing, setWriting] = useState("");
   const [covered, setCovered] = useState<boolean[]>([false, false, false]);
   const [draftRestored, setDraftRestored] = useState(false);
-  const audio = useRef<HTMLAudioElement | null>(null);
-  const playbackId = useRef(0);
-  const playbackTimeout = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const audioClip = useRef<ManagedAudioClip | null>(null);
 
   useEffect(() => {
     alive.current = true;
+    audioClip.current = new ManagedAudioClip("skills", (playing) => {
+      if (alive.current) setBusy(playing);
+    });
     try {
       owner.current = localOwner();
     } catch {
@@ -130,9 +129,8 @@ export default function SkillsTraining({
       alive.current = false;
       generation.current++;
       lockAbort.current?.abort();
-      playbackId.current++;
-      audio.current?.pause();
-      if (playbackTimeout.current) clearTimeout(playbackTimeout.current);
+      audioClip.current?.dispose();
+      audioClip.current = null;
     };
   }, []);
 
@@ -210,13 +208,8 @@ export default function SkillsTraining({
     return () => onActiveChange(false);
   }, [active, sentenceMode, onActiveChange]);
 
-  useEffect(() => listenForOtherAudio("skills", stopAudio), []);
-
   function stopAudio() {
-    playbackId.current++;
-    audio.current?.pause();
-    if (playbackTimeout.current) clearTimeout(playbackTimeout.current);
-    setBusy(false);
+    audioClip.current?.stop();
   }
 
   function begin(kind: SkillKind, repeat = false) {
@@ -338,7 +331,6 @@ export default function SkillsTraining({
     savingRef.current = true;
     setSaving(true);
     setNotice("");
-    const timeout = setTimeout(() => controller.abort(), 5000);
     try {
       const batch = readSkillRecordsStrict(JSON.stringify(additions));
       const write = () => {
@@ -363,13 +355,11 @@ export default function SkillsTraining({
         writeLearningItem(storageKey, JSON.stringify(next));
         return next;
       };
-      const next = navigator.locks
-        ? await navigator.locks.request(
-            `english-skills:${expectedOwner}`,
-            { signal: controller.signal },
-            write,
-          )
-        : write();
+      const next = await runWithOwnerLock(
+        `english-skills:${expectedOwner}`,
+        write,
+        { controller, timeoutMs: 5000 },
+      );
       if (
         !alive.current ||
         generation.current !== run ||
@@ -385,7 +375,6 @@ export default function SkillsTraining({
         setNotice("本次记录尚未保存，请重试；当前输入仍在本页。");
       return false;
     } finally {
-      clearTimeout(timeout);
       if (lockAbort.current === controller) lockAbort.current = null;
       savingRef.current = false;
       if (alive.current) setSaving(false);
@@ -430,32 +419,17 @@ export default function SkillsTraining({
   }
 
   function play() {
-    claimLearningAudio("skills");
-    stopAudio();
     setNotice("");
-    setBusy(true);
-    const token = playbackId.current;
-    const player = new Audio(listeningTask.audio);
-    audio.current = player;
-    const failed = () => {
-      if (token !== playbackId.current) return;
-      stopAudio();
-      setNotice("音频播放未完成，请重试或查看文字稿学习。");
-    };
-    player.onended = () => {
-      if (token === playbackId.current) {
-        if (playbackTimeout.current) clearTimeout(playbackTimeout.current);
-        setBusy(false);
-        setHeard(true);
-      }
-    };
-    player.onerror = failed;
-    playbackTimeout.current = setTimeout(
-      failed,
-      listeningTask.noticeId ? 60000 : 20000,
-    );
-    setPlays(plays + 1);
-    void player.play().catch(failed);
+    setPlays((value) => value + 1);
+    audioClip.current?.play(listeningTask.audio, {
+      timeoutMs: listeningTask.noticeId ? 60000 : 20000,
+      onEnded: () => {
+        if (alive.current) setHeard(true);
+      },
+      onError: () => {
+        if (alive.current) setNotice("音频播放未完成，请重试或查看文字稿学习。");
+      },
+    });
   }
 
   const wordCount = writingWordCount(writing);

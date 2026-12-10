@@ -50,6 +50,10 @@ const ProgressDetailsDrawer = dynamic(
   () => import("../components/progress-details-drawer"),
   { loading: () => <p role="status">正在读取专项详情…</p> },
 );
+const WeakReviewHub = dynamic(
+  () => import("../components/weak-review-hub"),
+  { loading: () => null },
+);
 
 export default function Home() {
   const [view, setView] = useState<
@@ -367,6 +371,30 @@ export default function Home() {
                     <h1>我的进步</h1>
                     <p>练过什么，哪些还需要帮助。</p>
                   </section>
+                  <WeakReviewHub
+                    active
+                    revision={dataVersion}
+                    onStartWords={() => {
+                      setView("learn");
+                      setExplore(true);
+                      setWordEntry((value) => value + 1);
+                      window.scrollTo({ top: 0 });
+                    }}
+                    onStartGrammar={(lessonId) =>
+                      startGrammar({ kind: "lesson", lessonId, daily: false })
+                    }
+                    onStartSkill={(kind) => {
+                      setSkillEntry({ kind, id: Date.now() });
+                      setView("skills");
+                      window.scrollTo({ top: 0 });
+                    }}
+                    onStartSentences={() => {
+                      setDailySentence(true);
+                      setInTraining(true);
+                      setView("skills");
+                      window.scrollTo({ top: 0 });
+                    }}
+                  />
                   <LearningGoals
                     key={`goals-${dataVersion}`}
                     simple

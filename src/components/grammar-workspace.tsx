@@ -872,20 +872,24 @@ export default function GrammarWorkspace({
                 {choice === question?.answer ? "答对了" : "再看一下这里"}
               </h3>
               <p>{question?.explanation}</p>
-              <button className="course-primary" onClick={next}>
-                {index === session.questions.length - 1
-                  ? "查看学习结果"
-                  : "继续下一题"}
-              </button>
+              <div className="sticky-action-bar">
+                <button className="course-primary" onClick={next}>
+                  {index === session.questions.length - 1
+                    ? "查看学习结果"
+                    : "继续下一题"}
+                </button>
+              </div>
             </div>
           ) : (
-            <button
-              className="course-primary"
-              disabled={saving || choice === null}
-              onClick={() => answer()}
-            >
-              确认答案
-            </button>
+            <div className="sticky-action-bar">
+              <button
+                className="course-primary"
+                disabled={saving || choice === null}
+                onClick={() => answer()}
+              >
+                确认答案
+              </button>
+            </div>
           )}
         </>
       )}

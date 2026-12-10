@@ -10,6 +10,8 @@ let inventory;
 const temporary = fs.mkdtempSync(path.join(os.tmpdir(), "english-content-"));
 try {
   for (const name of [
+    "catalog-meta",
+    "passage-state",
     "sentence-expression",
     "sentence-expression-evidence",
     "passages",
@@ -35,10 +37,8 @@ try {
       ),
     );
   }
-  fs.copyFileSync(
-    new URL("../src/modules/learning/grammar-lessons.json", import.meta.url),
-    path.join(temporary, "grammar-lessons.json"),
-  );
+  fs.copyFileSync(new URL("../src/modules/learning/catalog-meta.json", import.meta.url), path.join(temporary, "catalog-meta.json"));
+  fs.copyFileSync(new URL("../src/modules/learning/grammar-lessons.json", import.meta.url), path.join(temporary, "grammar-lessons.json"));
   fs.copyFileSync(
     new URL("../src/modules/learning/additional-review.json", import.meta.url),
     path.join(temporary, "additional-review.json"),
@@ -274,6 +274,34 @@ try {
     )
       errors.push(`写作任务无效 ${task.id}`);
   if (errors.length) throw new Error(errors.join("\n"));
+  const catalogMeta = JSON.parse(
+    fs.readFileSync(new URL("../src/modules/learning/catalog-meta.json", import.meta.url), "utf8"),
+  );
+  const expectedLessons = lessons.map((lesson) => ({
+    id: lesson.id,
+    title: lesson.title,
+    goal: lesson.goal,
+    prerequisites: lesson.prerequisites ?? [],
+  }));
+  if (JSON.stringify(catalogMeta.lessons) !== JSON.stringify(expectedLessons)) {
+    throw new Error("catalog-meta.json 专项微课元数据与源数据不一致，请运行 npm run generate:indexes");
+  }
+  const expectedPassages = passages.map((passage) => ({
+    id: passage.id,
+    sentenceCount: passage.sentences.length,
+  }));
+  if (JSON.stringify(catalogMeta.passages) !== JSON.stringify(expectedPassages)) {
+    throw new Error("catalog-meta.json 短文元数据与源数据不一致，请运行 npm run generate:indexes");
+  }
+  if (
+    JSON.stringify(catalogMeta.listeningTaskIds) !== JSON.stringify(listeningTasks.map((t) => t.id)) ||
+    JSON.stringify(catalogMeta.readingTaskIds) !== JSON.stringify(readingTasks.map((t) => t.id)) ||
+    JSON.stringify(catalogMeta.writingTaskIds) !== JSON.stringify(writingTasks.map((t) => t.id)) ||
+    JSON.stringify(catalogMeta.clozeTexts.flatMap((t) => t.blankIds)) !== JSON.stringify(clozeTasks.map((t) => t.id)) ||
+    JSON.stringify(catalogMeta.sentenceTasks) !== JSON.stringify(sentenceTasks.map((t) => ({ id: t.id, goalLabel: t.goalLabel })))
+  ) {
+    throw new Error("catalog-meta.json 技能/整句任务元数据与源数据不一致，请运行 npm run generate:indexes");
+  }
   checkGrammarSourceMap(lessons, fileURLToPath(new URL("../", import.meta.url)));
   inventory = contentInventory({passages,lessons,listeningTasks,readingTasks,writingTasks});
   console.log(

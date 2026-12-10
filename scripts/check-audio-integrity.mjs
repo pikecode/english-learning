@@ -12,6 +12,7 @@ try {
   for (const relative of [
     "src/modules/learning",
     "public/audio",
+    "public/data",
     "resources/generated",
     "scripts/lib",
     "resources/reviewed",

@@ -1795,5 +1795,21 @@ button:hover:not(:disabled) { background: #14594f; box-shadow: 0 5px 14px #17695
 .skills-writing-label { display:block; font-size:14px; font-weight:600; color:#334b40; margin:12px 0 6px; }
 .skills-writing-checklist { display:grid; gap:8px; margin:14px 0; }
 .skills-writing-checklist label { display:flex; align-items:flex-start; gap:10px; padding:10px 12px; border:1px solid #dce6df; border-radius:10px; background:#f8fbf9; cursor:pointer; }
+/* Weak-item review hub & mobile thumb-reach action bar. */
+.weak-review-hub { max-width:620px; margin:0 auto 20px; background:#fffdf7; border:1px solid #e7dec6; }
+.weak-review-hub h2 { font-size:20px; margin:6px 0 8px; color:#2b3f35; }
+.weak-review-actions { display:grid; gap:10px; margin-top:14px; }
+.weak-review-item { display:flex; align-items:center; justify-content:space-between; gap:12px; width:100%; padding:14px 16px; min-height:58px; border:1px solid #dce6df; border-radius:14px; background:#fff; color:#1d3b30; text-align:left; box-shadow:none; }
+.weak-review-item:hover:not(:disabled) { background:#f0f6f2; border-color:#17695f; color:#154b3e; box-shadow:none; }
+.weak-review-item > span:first-child { display:grid; gap:3px; min-width:0; }
+.weak-review-item strong { font-size:15px; }
+.weak-review-item small { font-size:12px; color:#5e7467; }
+.weak-review-go { flex-shrink:0; font-size:13px; font-weight:700; color:#17695f; }
+.word-review-header { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 12px; margin-bottom:10px; }
+.word-review-header .word-review-prompt { margin:0; }
+.instant-choice-toggle { display:inline-flex; align-items:center; gap:6px; font-size:12px; color:#587063; cursor:pointer; }
+.instant-choice-toggle input { accent-color:#17695f; width:16px; height:16px; }
+.focus-session .sticky-action-bar { position:sticky; bottom:10px; z-index:20; padding:8px 0 4px; background:linear-gradient(to bottom, transparent, #fffefa 28%); }
+@supports(padding-bottom:env(safe-area-inset-bottom)) { .focus-session .sticky-action-bar { bottom:max(10px, env(safe-area-inset-bottom)); } }
 @media(max-width:600px) { .student-app .passage-workspace { padding:18px; } }
 @media(prefers-reduced-motion:reduce) { .today-step-dots span, .word-choice-list label { transition:none; } }

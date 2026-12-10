@@ -1,20 +1,25 @@
 import { knownWordIds, readWordBank, wordBankIndex, wordBankKey, type WordBankState } from "./word-bank-meta";
 import { readStateStrict } from "./progress";
-import { lessons } from "./content";
-import { passages, readPassageStateStrict } from "./passages";
+import { readPassageStateStrict } from "./passage-state";
 import { readSkillRecordsStrict } from "./skills";
-import { readingTasks, listeningTasks, writingTasks } from "./skill-content";
-import { clozeTasks } from "./cloze";
-import { wordFormTasks } from "./word-form";
-import { shortAnswerTasks } from "./short-answer";
-import { oralResponseTasks } from "./oral-response";
-import { sentenceTasks } from "./sentence-expression";
+import {
+  clozeTaskMeta,
+  lessonMeta,
+  listeningTaskMeta,
+  oralResponseTaskMeta,
+  passageMeta,
+  readingTaskMeta,
+  sentenceTaskMeta,
+  shortAnswerTaskMeta,
+  wordFormTaskMeta,
+  writingTaskMeta,
+} from "./catalog-meta";
 import { readSentenceStateStrict, sentenceExpressionKey, sentenceMirrorOwnerKey, type SentenceState } from "./sentence-expression-evidence";
 export const growthRuleVersion = "growth-v1";
 export const growthDay = (at: number) => new Date(at + 8 * 3600000).toISOString().slice(0,10);
 const key = (...parts: string[]) => JSON.stringify(parts);
 const knownWords = knownWordIds;
-const knownSentences = new Set(sentenceTasks.map(task=>task.id));
+const knownSentences = new Set(sentenceTaskMeta.map(task=>task.id));
 export function wordGrowthPoints(state: WordBankState, ids: readonly string[], now: number) {
   return [...new Set(ids)].reduce((sum,id)=>{const entry=state.entries[id];return sum+(!knownWords.has(id)||!entry||entry[0]>now?0:2+Number(entry[4].some(review=>review[1]<=now)));},0);
 }
@@ -37,15 +42,15 @@ export function learningGrowth(storage: Pick<Storage,"getItem">, now: number) {
   const facts:Fact[]=[], units=new Set<string>();
   let wordPoints=0,passagePoints=0,wordReview=false;
   for(const [id] of wordBankIndex){const value=bank.entries[id];if(!value||value[0]>now)continue;wordPoints+=wordGrowthPoints(bank,[id],now);units.add(key("word",id));if(value[4].some(review=>review[1]<=now))wordReview=true;}
-  for(const passage of passages){const value=courses[passage.id];if(!value||Date.parse(value.updatedAt)>now)continue;
-    for(let index=0;index<passage.sentences.length;index++)for(const [phase,exists]of[["listen",value.listened.includes(index)],["follow",value.followed.includes(index)],["recall",Object.hasOwn(value.recalled,String(index))]] as const){if(exists){passagePoints+=2;units.add(key("passage",passage.id,String(index),phase));}}
+  for(const passage of passageMeta){const value=courses[passage.id];if(!value||Date.parse(value.updatedAt)>now)continue;
+    for(let index=0;index<passage.sentenceCount;index++)for(const [phase,exists]of[["listen",value.listened.includes(index)],["follow",value.followed.includes(index)],["recall",Object.hasOwn(value.recalled,String(index))]] as const){if(exists){passagePoints+=2;units.add(key("passage",passage.id,String(index),phase));}}
     if(value.transfer){passagePoints+=2;units.add(key("passage",passage.id,"transfer"));}
   }
-  for(const event of new Map(grammar.attempts.map(event=>[event.id,event])).values())if(event.mode!=="diagnostic" && lessons.some(lesson=>lesson.id===event.lessonId))facts.push({id:key("grammar",event.id),target:key("grammar",event.lessonId),version:key("grammar",event.lessonId),at:Date.parse(event.at),passed:event.correct===event.total,assisted:event.hinted,scored:true,review:event.mode==="review",context:false,canCorrect:false});
-  const catalogs={reading:readingTasks,listening:listeningTasks,writing:writingTasks,cloze:clozeTasks,"word-form":wordFormTasks,"oral-response":oralResponseTasks,"short-answer":shortAnswerTasks};
+  for(const event of new Map(grammar.attempts.map(event=>[event.id,event])).values())if(event.mode!=="diagnostic" && lessonMeta.some(lesson=>lesson.id===event.lessonId))facts.push({id:key("grammar",event.id),target:key("grammar",event.lessonId),version:key("grammar",event.lessonId),at:Date.parse(event.at),passed:event.correct===event.total,assisted:event.hinted,scored:true,review:event.mode==="review",context:false,canCorrect:false});
+  const catalogs={reading:readingTaskMeta,listening:listeningTaskMeta,writing:writingTaskMeta,cloze:clozeTaskMeta,"word-form":wordFormTaskMeta,"oral-response":oralResponseTaskMeta,"short-answer":shortAnswerTaskMeta};
   for(const event of new Map(skills.map(event=>[event.id,event])).values()){
     if(!catalogs[event.kind].some(task=>task.id===event.taskId))continue;
-    if(event.kind==="short-answer"&&!shortAnswerTasks.some(task=>task.id===event.taskId&&task.questions.some(question=>question.id===event.questionId)))continue;
+    if(event.kind==="short-answer"&&!shortAnswerTaskMeta.some(task=>task.id===event.taskId&&task.questionIds.includes(event.questionId!)))continue;
     if(event.kind==="writing"&&!event.text?.trim())continue;
     const target=key("skill",event.kind,event.taskId!,...(event.kind==="short-answer"?[event.questionId!]:[])),scored=event.kind!=="writing"&&event.kind!=="oral-response";
     facts.push({id:key("skill",event.id),target,version:target,at:Date.parse(event.at),passed:scored&&event.correct===true,assisted:event.assisted,scored,review:false,context:false,canCorrect:false});

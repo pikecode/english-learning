@@ -51,13 +51,15 @@ export default function SkillsReadingStage({
           </label>
         ))}
       </fieldset>
-      <button
-        className="course-primary"
-        disabled={saving || choice === null || result !== null}
-        onClick={() => onSubmit(choice === task.answer)}
-      >
-        检查阅读
-      </button>
+      <div className="sticky-action-bar">
+        <button
+          className="course-primary"
+          disabled={saving || choice === null || result !== null}
+          onClick={() => onSubmit(choice === task.answer)}
+        >
+          检查阅读
+        </button>
+      </div>
       {result !== null && (
         <div className="feedback">
           <h3>

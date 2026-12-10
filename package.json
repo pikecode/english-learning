@@ -12,6 +12,8 @@
     "check:learning": "node scripts/check-learning.mjs",
     "setup": "node scripts/setup.mjs",
     "check:browser": "node scripts/check-browser.mjs",
+    "check:e2e": "node scripts/check-e2e.mjs",
+    "generate:indexes": "node scripts/generate-indexes.mjs",
     "check:sync": "node --import ./scripts/browser/lib/experience-fixture.mjs scripts/browser/auto-sync.mjs",
     "check:performance": "node --import ./scripts/browser/lib/experience-fixture.mjs scripts/check-performance.mjs",
     "check:question-evidence": "node scripts/check-question-evidence.mjs",

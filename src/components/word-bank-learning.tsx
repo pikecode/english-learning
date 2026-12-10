@@ -1,24 +1,61 @@
 "use client";
 import { wordGrowthPoints } from "../modules/learning/growth";
 import { newLearningId } from "../modules/learning/id";
-import { useEffect, useImperativeHandle, useRef, useState, type Ref } from "react";
+import { useEffect, useImperativeHandle, useMemo, useRef, useState, type Ref } from "react";
 import { claimLearningAudio, listenForOtherAudio } from "../modules/learning/audio-control";
-import { bankQueue, bankReviewKind, bankSpelling, bankSpellingContext, bankSpellingHint, bankMeaningChoices, bankFoundationProgress, bankSpellingInstruction, emptyWordBank, learnBankWord, readWordBank, reviewBankWord, wordBankEntries, wordBankScope, wordBankKey, type WordBankState } from "../modules/learning/word-bank";
+import {
+  bankFoundationProgress,
+  bankQueueIds,
+  bankReviewKind,
+  emptyWordBank,
+  learnBankWord,
+  nextWordRoundMeta,
+  readWordBank,
+  reviewBankWord,
+  wordBankKey,
+  wordBankScope,
+  wordBankTotal,
+  type WordBankState,
+} from "../modules/learning/word-bank-meta";
+import {
+  loadShardedWordEntries,
+  shardMeaningChoices,
+  shardRoundFeedback,
+  shardSpelling,
+  shardSpellingContext,
+  shardSpellingHint,
+  shardSpellingInstruction,
+  type SavedWordStep,
+  type WordBankEntry,
+} from "../modules/learning/word-bank-shards";
 import { writeLearningItem } from "../modules/storage/learning-store";
 import { localOwner } from "../modules/storage/identity";
-import { nextWordRound, wordRoundFeedback, type SavedWordStep } from "../modules/learning/word-bank-feedback";
+import { runWithOwnerLock } from "../modules/client/locked-storage";
 
-type Entry = (typeof wordBankEntries)[number];
 type Mode = "learn" | "meaning" | "spelling";
 const preferenceKey = "english-wordbank-auto-audio-v1";
+const instantChoiceKey = "english-wordbank-instant-choice-v1";
+
 function modeFor(state: WordBankState, id: string): Mode {
   const evidence = state.entries[id];
   return !evidence ? "learn" : bankReviewKind(evidence) === 1 ? "spelling" : "meaning";
 }
+
 export type WordBankStart = { start: () => boolean };
-export default function WordBankLearning({ onActiveChange, startRef, entryRequest = 0 }: { onActiveChange: (active: boolean) => void; startRef?: Ref<WordBankStart>; entryRequest?: number }) {
+
+export default function WordBankLearning({
+  onActiveChange,
+  startRef,
+  entryRequest = 0,
+}: {
+  onActiveChange: (active: boolean) => void;
+  startRef?: Ref<WordBankStart>;
+  entryRequest?: number;
+}) {
   const [state, setState] = useState<WordBankState>(emptyWordBank);
-  const [queue, setQueue] = useState<typeof wordBankEntries>([]);
+  const [queue, setQueue] = useState<WordBankEntry[]>([]);
+  const [pool, setPool] = useState<WordBankEntry[]>([]);
+  const [loadingShard, setLoadingShard] = useState(false);
   const [index, setIndex] = useState(0);
   const [mode, setMode] = useState<Mode>("learn");
   const [answer, setAnswer] = useState("");
@@ -28,10 +65,15 @@ export default function WordBankLearning({ onActiveChange, startRef, entryReques
   const [saving, setSaving] = useState(false);
   const [ready, setReady] = useState(false);
   const [automatic, setAutomatic] = useState(true);
+  const [instantChoice, setInstantChoice] = useState(false);
   const [playing, setPlaying] = useState(false);
   const [complete, setComplete] = useState(false);
   const [savedSteps, setSavedSteps] = useState<SavedWordStep[]>([]);
-  const feedback = wordRoundFeedback(savedSteps);
+  const entriesById = useMemo(
+    () => new Map(queue.map((item) => [item.id, item])),
+    [queue],
+  );
+  const feedback = shardRoundFeedback(savedSteps, entriesById);
   const round = feedback.counts;
   const lastStep = feedback.cards.at(-1);
   const cardTop = useRef<HTMLElement | null>(null);
@@ -48,197 +90,682 @@ export default function WordBankLearning({ onActiveChange, startRef, entryReques
   const reviewing = mode !== "learn";
   const spelling = mode === "spelling";
   const active = queue.length > 0;
-  const spellingContext = entry && bankSpellingContext(entry);
-  useImperativeHandle(startRef, () => ({ start: () => {
-    if (!ready || active || pending.current) return false;
-    return start();
-  } }));
+  const spellingContext = entry && shardSpellingContext(entry);
+
+  useImperativeHandle(startRef, () => ({
+    start: () => {
+      if (!ready || active || pending.current || loadingShard) return false;
+      void start();
+      return true;
+    },
+  }));
 
   useEffect(() => {
     alive.current = true;
-    try { setAutomatic(localStorage.getItem(preferenceKey) !== "off"); } catch { /* Device preference is optional. */ }
-    if (!("switch" in HTMLInputElement.prototype)) void import("input-switch-polyfill").catch(() => { /* The labelled checkbox remains usable. */ });
+    try {
+      setAutomatic(localStorage.getItem(preferenceKey) !== "off");
+      setInstantChoice(localStorage.getItem(instantChoiceKey) === "on");
+    } catch {
+      /* Device preference is optional. */
+    }
+    if (!("switch" in HTMLInputElement.prototype))
+      void import("input-switch-polyfill").catch(() => {
+        /* The labelled checkbox remains usable. */
+      });
     try {
       owner.current = localOwner();
       const loaded = readWordBank(localStorage.getItem(wordBankKey));
       if (!loaded) throw Error();
-      setState(loaded); setReady(true);
-    } catch { setNotice("词卡记录读取失败，请先在我的进步中检查备份。"); }
+      setState(loaded);
+      setReady(true);
+    } catch {
+      setNotice("词卡记录读取失败，请先在我的进步中检查备份。");
+    }
     const unsubscribe = listenForOtherAudio("wordbank", stopAudio);
     return () => {
-      alive.current = false; session.current++; unsubscribe(); stopAudio();
-      audio.current?.removeAttribute("src"); audio.current?.load(); audio.current = null;
+      alive.current = false;
+      session.current++;
+      unsubscribe();
+      stopAudio();
+      audio.current?.removeAttribute("src");
+      audio.current?.load();
+      audio.current = null;
     };
   }, []);
 
-  useEffect(() => { if (active) cardTop.current?.scrollIntoView({ block: "start" }); }, [active, index, complete]);
   useEffect(() => {
-    if (!entryRequest || entryRequest === handledEntry.current || !ready || active || pending.current) return;
+    if (active) cardTop.current?.scrollIntoView({ block: "start" });
+  }, [active, index, complete]);
+
+  useEffect(() => {
+    if (
+      !entryRequest ||
+      entryRequest === handledEntry.current ||
+      !ready ||
+      active ||
+      pending.current ||
+      loadingShard
+    )
+      return;
     handledEntry.current = entryRequest;
-    start();
-  }, [entryRequest, ready, active]);
+    void start();
+  }, [entryRequest, ready, active, loadingShard]);
 
   function stopAudio() {
     audioRun.current++;
     if (audioTimer.current) clearTimeout(audioTimer.current);
     audioTimer.current = null;
-    if (audio.current) { audio.current.onended = null; audio.current.onerror = null; audio.current.pause(); }
+    if (audio.current) {
+      audio.current.onended = null;
+      audio.current.onerror = null;
+      audio.current.pause();
+    }
     window.speechSynthesis?.cancel();
     if (alive.current) setPlaying(false);
   }
-  function listen(target: Entry = entry) {
+
+  function listen(target: WordBankEntry = entry) {
     if (!target || !alive.current) return;
-    claimLearningAudio("wordbank"); stopAudio();
+    claimLearningAudio("wordbank");
+    stopAudio();
     const run = audioRun.current;
-    const clip = audio.current ?? new Audio(); audio.current = clip;
+    const clip = audio.current ?? new Audio();
+    audio.current = clip;
     const current = () => alive.current && run === audioRun.current;
-    const files = ["word.m4a", ...target.sentences.map((_, position) => `sentence-${position}.m4a`)];
+    const files = [
+      "word.m4a",
+      ...target.sentences.map((_, position) => `sentence-${position}.m4a`),
+    ];
     function failed(error?: unknown) {
       if (!current()) return;
       stopAudio();
       if (error instanceof DOMException && error.name === "NotAllowedError") {
-        setNotice("浏览器暂未允许自动朗读，可以点“听词和例句”重听，也可以继续看例句学习。");
+        setNotice(
+          "浏览器暂未允许自动朗读，可以点“听词和例句”重听，也可以继续看例句学习。",
+        );
         return;
       }
       setNotice("本地音频暂时无法播放，尝试设备朗读；也可以继续看例句学习。");
       if (!window.speechSynthesis) return;
       const fallbackRun = audioRun.current;
-      const speech = new SpeechSynthesisUtterance([target.term, ...target.sentences.map(sentence => sentence.en)].join(". "));
-      speech.lang = "en-GB"; speech.rate = 0.8;
-      speech.onstart = () => { if (alive.current && fallbackRun === audioRun.current) setPlaying(true); };
-      const finish = () => { if (alive.current && fallbackRun === audioRun.current) stopAudio(); };
-      speech.onend = finish; speech.onerror = finish;
+      const speech = new SpeechSynthesisUtterance(
+        [target.term, ...target.sentences.map((sentence) => sentence.en)].join(
+          ". ",
+        ),
+      );
+      speech.lang = "en-GB";
+      speech.rate = 0.8;
+      speech.onstart = () => {
+        if (alive.current && fallbackRun === audioRun.current) setPlaying(true);
+      };
+      const finish = () => {
+        if (alive.current && fallbackRun === audioRun.current) stopAudio();
+      };
+      speech.onend = finish;
+      speech.onerror = finish;
       audioTimer.current = setTimeout(finish, 20000);
       window.speechSynthesis.speak(speech);
     }
     function play(position: number) {
       if (!current()) return;
       if (audioTimer.current) clearTimeout(audioTimer.current);
-      if (position === files.length) { setPlaying(false); audioTimer.current = null; return; }
-      const url = new URL(`/audio/word-bank/${target.id}/${files[position]}`, window.location.href).href;
+      if (position === files.length) {
+        setPlaying(false);
+        audioTimer.current = null;
+        return;
+      }
+      const url = new URL(
+        `/audio/word-bank/${target.id}/${files[position]}`,
+        window.location.href,
+      ).href;
       clip.src = url;
       audioTimer.current = setTimeout(() => failed(), 15000);
-      clip.onended = () => { if (current() && clip.src === url && clip.ended) play(position + 1); };
-      clip.onerror = () => { if (current() && clip.src === url && clip.error) failed(); };
-      void clip.play().then(() => { if (current() && !clip.paused) setPlaying(true); }).catch(failed);
+      clip.onended = () => {
+        if (current() && clip.src === url && clip.ended) play(position + 1);
+      };
+      clip.onerror = () => {
+        if (current() && clip.src === url && clip.error) failed();
+      };
+      void clip
+        .play()
+        .then(() => {
+          if (current() && !clip.paused) setPlaying(true);
+        })
+        .catch(failed);
     }
     play(0);
   }
-  function start() {
-    if (pending.current) return false;
+
+  async function start() {
+    if (pending.current || loadingShard) return false;
     try {
       if (owner.current !== localOwner()) throw Error();
-      const latest = readWordBank(localStorage.getItem(wordBankKey)); if (!latest) throw Error();
-      setState(latest); const next = bankQueue(latest, Date.now());
-      if (!next.length) { setNotice("今天的词卡已完成，到期后再来复习。已学习的词卡仍保留记录。"); return false; }
-      stopAudio(); session.current++;
+      const latest = readWordBank(localStorage.getItem(wordBankKey));
+      if (!latest) throw Error();
+      setState(latest);
+      const nextIds = bankQueueIds(latest, Date.now());
+      if (!nextIds.length) {
+        setNotice("今天的词卡已完成，到期后再来复习。已学习的词卡仍保留记录。");
+        return false;
+      }
+      stopAudio();
+      const loadSession = ++session.current;
+      setLoadingShard(true);
+      setNotice("");
+      const { entries: next, pool: loadedPool } =
+        await loadShardedWordEntries(nextIds);
+      if (!alive.current || session.current !== loadSession) return false;
+      if (!next.length) throw Error();
       const nextMode = modeFor(latest, next[0].id);
-      setMode(nextMode); setQueue(next); setIndex(0); setAnswer(""); setHelp(false); setResult(null);
-      setComplete(false); setSavedSteps([]); setNotice(""); event.current = null; onActiveChange(true);
+      setPool(loadedPool);
+      setMode(nextMode);
+      setQueue(next);
+      setIndex(0);
+      setAnswer("");
+      setHelp(false);
+      setResult(null);
+      setComplete(false);
+      setSavedSteps([]);
+      setNotice("");
+      event.current = null;
+      onActiveChange(true);
       if (automatic && nextMode === "learn") listen(next[0]);
       return true;
-    } catch { setNotice("无法读取词卡记录，请检查浏览器存储。"); return false; }
+    } catch {
+      if (alive.current)
+        setNotice("无法读取词卡内容或记录，请检查网络或浏览器存储后重试。");
+      return false;
+    } finally {
+      if (alive.current) setLoadingShard(false);
+    }
   }
-  function close() { session.current++; stopAudio(); setQueue([]); setComplete(false); onActiveChange(false); }
+
+  function close() {
+    session.current++;
+    stopAudio();
+    setQueue([]);
+    setComplete(false);
+    onActiveChange(false);
+  }
+
   function advance(nextState = state) {
-    stopAudio(); setAnswer(""); setHelp(false); setResult(null); event.current = null;
-    if (index + 1 === queue.length) { setNotice(""); setComplete(true); return; }
-    const nextEntry = queue[index + 1]; const nextMode = modeFor(nextState, nextEntry.id);
-    setMode(nextMode); setIndex(index + 1);
+    stopAudio();
+    setAnswer("");
+    setHelp(false);
+    setResult(null);
+    event.current = null;
+    if (index + 1 === queue.length) {
+      setNotice("");
+      setComplete(true);
+      return;
+    }
+    const nextEntry = queue[index + 1];
+    const nextMode = modeFor(nextState, nextEntry.id);
+    setMode(nextMode);
+    setIndex(index + 1);
     if (automatic && nextMode === "learn") listen(nextEntry);
   }
-  async function commit() {
+
+  async function commit(overrideAnswer?: string) {
+    const selectedAnswer = overrideAnswer ?? answer;
     if (!entry || pending.current || result || complete) return;
-    pending.current = true; setSaving(true); setNotice("");
+    if (reviewing && !selectedAnswer.trim()) return;
+    pending.current = true;
+    setSaving(true);
+    setNotice("");
     const currentSession = session.current;
-    const stillActive = () => alive.current && session.current === currentSession;
+    const stillActive = () =>
+      alive.current && session.current === currentSession;
     try {
       event.current ??= { id: newLearningId(), at: Date.now() };
       const currentEvent = event.current;
       const write = () => {
         if (!stillActive() || owner.current !== localOwner()) throw Error();
-        const latest = readWordBank(localStorage.getItem(wordBankKey)); if (!latest) throw Error();
-        const correct = spelling ? bankSpelling(entry, answer) : answer === entry.meaning;
-        const next = reviewing ? reviewBankWord(latest, entry.id, [currentEvent.id, currentEvent.at, spelling ? 1 : 0, correct ? 1 : 0, help ? 1 : 0]) : learnBankWord(latest, entry.id, currentEvent.at);
-        if (next === latest) { event.current = null; throw new Error("stale-word-card"); }
+        const latest = readWordBank(localStorage.getItem(wordBankKey));
+        if (!latest) throw Error();
+        const correct = spelling
+          ? shardSpelling(entry, selectedAnswer)
+          : selectedAnswer === entry.meaning;
+        const next = reviewing
+          ? reviewBankWord(latest, entry.id, [
+              currentEvent.id,
+              currentEvent.at,
+              spelling ? 1 : 0,
+              correct ? 1 : 0,
+              help ? 1 : 0,
+            ])
+          : learnBankWord(latest, entry.id, currentEvent.at);
+        if (next === latest) {
+          event.current = null;
+          throw new Error("stale-word-card");
+        }
         writeLearningItem(wordBankKey, JSON.stringify(next));
         return { next, correct };
       };
-      const outcome = navigator.locks ? await navigator.locks.request(`english-wordbank:${owner.current}`, { signal: AbortSignal.timeout(5000) }, write) : write();
+      const outcome = await runWithOwnerLock(
+        `english-wordbank:${owner.current}`,
+        write,
+        { timeoutMs: 5000 },
+      );
       if (!stillActive()) return;
       setState(outcome.next);
-      const category = !reviewing ? "learned" : !outcome.correct ? "needsPractice" : help ? "assisted" : "independent";
-      setSavedSteps(previous => previous.some(step => step.eventId === currentEvent.id) ? previous : [...previous, { eventId: currentEvent.id, wordId: entry.id, outcome: category, mode }]);
+      const category = !reviewing
+        ? "learned"
+        : !outcome.correct
+          ? "needsPractice"
+          : help
+            ? "assisted"
+            : "independent";
+      setSavedSteps((previous) =>
+        previous.some((step) => step.eventId === currentEvent.id)
+          ? previous
+          : [
+              ...previous,
+              {
+                eventId: currentEvent.id,
+                wordId: entry.id,
+                outcome: category,
+                mode,
+              },
+            ],
+      );
       if (!reviewing) {
-        setNotice("已记录学过。隔天再独立检查，不急着记牢。"); advance(outcome.next);
+        setNotice("已记录学过。隔天再独立检查，不急着记牢。");
+        advance(outcome.next);
       } else {
         stopAudio();
-        setResult(!outcome.correct ? `再记一次：${entry.term} · ${entry.meaning}。下次继续巩固。` : help ? "借助帮助完成，已记录学习，稍后再独立试试。" : "独立答对了，下次复习时间已记录。");
+        setResult(
+          !outcome.correct
+            ? `再记一次：${entry.term} · ${entry.meaning}。下次继续巩固。`
+            : help
+              ? "借助帮助完成，已记录学习，稍后再独立试试。"
+              : "独立答对了，下次复习时间已记录。",
+        );
       }
-    } catch { if (stillActive()) setNotice("本次记录尚未保存，请重试；页面会保留当前答案。"); }
-    finally { pending.current = false; if (alive.current) setSaving(false); }
+    } catch {
+      if (stillActive())
+        setNotice("本次记录尚未保存，请重试；页面会保留当前答案。");
+    } finally {
+      pending.current = false;
+      if (alive.current) setSaving(false);
+    }
   }
+
   function changeAutomatic(checked: boolean) {
     setAutomatic(checked);
-    try { localStorage.setItem(preferenceKey, checked ? "on" : "off"); } catch { setNotice("朗读设置本次有效，浏览器暂未保存此偏好。"); }
-    if (!checked) stopAudio(); else if (active && !reviewing && !complete) listen(entry);
+    try {
+      localStorage.setItem(preferenceKey, checked ? "on" : "off");
+    } catch {
+      setNotice("朗读设置本次有效，浏览器暂未保存此偏好。");
+    }
+    if (!checked) stopAudio();
+    else if (active && !reviewing && !complete) listen(entry);
   }
-  const upcoming = nextWordRound(state, Date.now());
+
+  function changeInstantChoice(checked: boolean) {
+    setInstantChoice(checked);
+    try {
+      localStorage.setItem(instantChoiceKey, checked ? "on" : "off");
+    } catch {
+      /* Optional device preference. */
+    }
+  }
+
+  const upcoming = nextWordRoundMeta(state, Date.now());
   const foundation = bankFoundationProgress(state);
   const started = Object.keys(state.entries).length;
-  const consolidated = Object.values(state.entries).filter(item => item[2] === 3).length;
-  const choices = entry && reviewing && !spelling && !result ? bankMeaningChoices(entry) : [];
-  const audioPreference = <label className="word-audio-preference"><input {...{ switch: "" }} type="checkbox" role="switch" disabled={!ready} checked={automatic} onChange={e => changeAutomatic(e.currentTarget.checked)} />新词自动朗读</label>;
-  return <section ref={cardTop} className="workspace word-bank" aria-label="先补单词">
-    {!active ? <>
-      <p className="eyebrow">词卡学习</p><h2>先补单词，再读句子</h2>
-      {ready && upcoming.total > 0 ? <div className="word-mini-mission"><strong>这一小轮：{upcoming.description}</strong><small>每轮最多5个，先听音看例句，隔天再独立检查。</small></div> : <p>每轮最多 5 个，到期先复习，新词先打基础。先学词义和例句，隔天再检查词义与拼写。</p>}
-      <div className="word-overview-stats">
-        <span>已学习 <strong>{started}</strong> / {wordBankEntries.length}</span>
-        <span>阶段复测通过 <strong>{consolidated}</strong></span>
-        <span>基础路径 <strong>{foundation.started}</strong> / {foundation.total}（通过 {foundation.consolidated}）</span>
-      </div>
-      {audioPreference}
-      <button className="course-primary" disabled={!ready || saving} onClick={start}>开始词卡学习</button>
-      <details className="word-scope-details"><summary>课程范围说明</summary><p className="scope-note">当前课程：{wordBankScope}，共 {wordBankEntries.length} 词。例句与用法持续完善，进度仅表示当前课程学习情况。</p></details>
-    </> : <>
-      {!complete && <div className="word-session-bar"><button className="text-button" onClick={close}>返回今日学习</button>{audioPreference}</div>}
-      {complete ? <div className="word-round-summary">
-        <p className="eyebrow">词卡 · 本轮完成 {feedback.cards.length} 个</p><h1>这一轮完成了</h1>
-        <p className="word-recognition">{feedback.recognition}</p>
-        <ul className="word-round-totals"><li><span>认读新词 </span><strong>{round.learned} 个</strong></li><li><span>复习独立答对 </span><strong>{round.independent} 个</strong></li><li><span>借助帮助完成 </span><strong>{round.assisted} 个</strong></li><li><span>还需巩固 </span><strong>{round.needsPractice} 个</strong></li></ul>
-        <button className="course-primary word-round-finish" onClick={close}>今天先到这里</button>
-        <p className="growth-receipt" aria-label="本轮词卡成长记录">本轮这些词的起步与首次检查已记 {wordGrowthPoints(state,feedback.cards.map(card=>card.wordId),Date.now())} 成长点（含以往），重复不叠加。</p>
-        <ul className="word-round-cards" aria-label="本轮具体成果">{feedback.cards.map(card => <li key={card.eventId}><div><strong lang="en">{card.term}</strong><span>{card.meaning}</span></div><small data-outcome={card.outcome}>{card.label}</small></li>)}</ul>
-        <p className="scope-note">认读表示已经学过；隔天的独立复测，才能进一步确认掌握情况。</p>
-        <div className="word-next-preview"><strong>{upcoming.total > 0 ? "下一轮预告" : "接下来可以休息了"}</strong><p>{upcoming.total > 0 ? upcoming.description : "到期后再复习，已完成的记录会保留。"}</p><small>按当前记录预告，开始时更新安排；今天先结束，已有成果也会保留。</small></div>
-        {bankQueue(state, Date.now()).length > 0 && <button className="secondary" disabled={saving} onClick={start}>继续下一轮</button>}
-      </div> : <>
-        <p className="lesson-position">词卡 · {index + 1} / {queue.length} · 本轮已完成 {feedback.cards.length} / {queue.length}</p>
-        <progress aria-label="本轮词卡进度" value={index + Number(Boolean(result))} max={queue.length} />
-        {lastStep && !result && <p className="word-saved-step" role="status">✓ 刚刚完成：<span lang="en">{lastStep.term}</span> · {lastStep.label}</p>}
-        <h1 className="word-term-heading">{reviewing && spelling ? `写出“${entry.meaning}”的英语` : entry.term}</h1>
-        {!reviewing || help || result ? <div className="lesson word-card-surface">
-          <div className="word-meaning-header"><strong lang="en">{entry.term}</strong><span>{entry.meaning}</span></div>
-          <div className="word-audio-row">
-            <button className={`course-listen-button word-listen-button${playing ? " is-playing" : ""}`} onClick={() => listen()}><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7"><path d="m4 9 5-4v14l-5-4H1V9Zm9-1a6 6 0 0 1 0 8m4-12a11 11 0 0 1 0 16" /></svg>{playing ? "正在朗读…" : "听词和例句"}</button>
-            {playing && <button className="text-button" onClick={stopAudio}>停止朗读</button>}
+  const consolidated = Object.values(state.entries).filter(
+    (item) => item[2] === 3,
+  ).length;
+  const choices = useMemo(
+    () =>
+      entry && reviewing && !spelling && !result
+        ? shardMeaningChoices(entry, pool)
+        : [],
+    [entry, reviewing, spelling, result, pool],
+  );
+  const audioPreference = (
+    <label className="word-audio-preference">
+      <input
+        {...{ switch: "" }}
+        type="checkbox"
+        role="switch"
+        disabled={!ready}
+        checked={automatic}
+        onChange={(e) => changeAutomatic(e.currentTarget.checked)}
+      />
+      新词自动朗读
+    </label>
+  );
+
+  return (
+    <section ref={cardTop} className="workspace word-bank" aria-label="先补单词">
+      {!active ? (
+        <>
+          <p className="eyebrow">词卡学习</p>
+          <h2>先补单词，再读句子</h2>
+          {ready && upcoming.total > 0 ? (
+            <div className="word-mini-mission">
+              <strong>这一小轮：{upcoming.description}</strong>
+              <small>每轮最多5个，先听音看例句，隔天再独立检查。</small>
+            </div>
+          ) : (
+            <p>
+              每轮最多 5 个，到期先复习，新词先打基础。先学词义和例句，隔天再检查词义与拼写。
+            </p>
+          )}
+          <div className="word-overview-stats">
+            <span>
+              已学习 <strong>{started}</strong> / {wordBankTotal}
+            </span>
+            <span>
+              阶段复测通过 <strong>{consolidated}</strong>
+            </span>
+            <span>
+              基础路径 <strong>{foundation.started}</strong> /{" "}
+              {foundation.total}（通过 {foundation.consolidated}）
+            </span>
           </div>
-          {entry.usageNote && <p className="word-note">{entry.usageNote}</p>}
-          {entry.capitalizationNote && <p className="word-note">{entry.capitalizationNote}</p>}
-          {entry.acceptedSpellings.length > 1 && <p className="word-note">也可写作：<span lang="en">{entry.acceptedSpellings.filter(value => value !== entry.term).join(" / ")}</span></p>}
-          <div className="word-sentences">{entry.sentences.map(sentence => <div key={sentence.en} className="word-sentence-item"><p lang="en">{sentence.en}</p><p>{sentence.zh}</p>{sentence.chunks.length > 1 && <details><summary>分块看懂</summary>{sentence.chunks.map(chunk => <p key={chunk.en}>{chunk.en} · {chunk.zh}</p>)}</details>}</div>)}</div>
-        </div> : null}
-        {reviewing && !result && <form className="word-review-form" onSubmit={e => { e.preventDefault(); if (!saving && answer.trim()) void commit(); }}>
-          <p className="word-review-prompt">{spelling ? bankSpellingInstruction(entry) : "选出这张词卡最恰当的词义。"}</p>
-          {spelling && spellingContext && <div className="word-spelling-context"><p lang="en">{spellingContext.en}</p><p>{spellingContext.zh}</p><small>{bankSpellingHint(entry)}</small></div>}
-          {spelling ? <label className="word-spelling-label">英语拼写<input className="skill-input" autoComplete="off" autoCapitalize="off" spellCheck={false} value={answer} onChange={e => setAnswer(e.target.value)} /></label> : <fieldset className="word-choice-list"><legend>词义检查</legend>{choices.map(meaning => <label key={meaning} className={answer === meaning ? "selected" : ""}><input type="radio" name="word-meaning" checked={answer === meaning} onChange={() => setAnswer(meaning)} /><span>{meaning}</span></label>)}</fieldset>}
-          <button type="button" className="text-button" onClick={() => setHelp(true)}>还不认识，先看帮助</button>
-          <button type="submit" className="course-primary" disabled={saving || !answer.trim()}>{saving ? "正在保存…" : "确认答案"}</button>
-        </form>}
-        {result ? <div className="course-feedback" role="status"><p>{result}</p><button className="course-primary" onClick={() => advance()}>{index + 1 === queue.length ? "完成这一轮" : "继续下一个"}</button></div> : !reviewing && <button className="course-primary" disabled={saving} onClick={commit}>{saving ? "正在保存…" : "读一遍，继续"}</button>}
-      </>}
-    </>}
-    {notice && <p role="status">{notice}</p>}
-  </section>;
+          {audioPreference}
+          <button
+            className="course-primary"
+            disabled={!ready || saving || loadingShard}
+            onClick={() => void start()}
+          >
+            {loadingShard ? "正在准备词卡…" : "开始词卡学习"}
+          </button>
+          <details className="word-scope-details">
+            <summary>课程范围说明</summary>
+            <p className="scope-note">
+              当前课程：{wordBankScope}，共 {wordBankTotal}{" "}
+              词。例句与用法持续完善，进度仅表示当前课程学习情况。
+            </p>
+          </details>
+        </>
+      ) : (
+        <>
+          {!complete && (
+            <div className="word-session-bar">
+              <button className="text-button" onClick={close}>
+                返回今日学习
+              </button>
+              {audioPreference}
+            </div>
+          )}
+          {complete ? (
+            <div className="word-round-summary">
+              <p className="eyebrow">词卡 · 本轮完成 {feedback.cards.length} 个</p>
+              <h1>这一轮完成了</h1>
+              <p className="word-recognition">{feedback.recognition}</p>
+              <ul className="word-round-totals">
+                <li>
+                  <span>认读新词 </span>
+                  <strong>{round.learned} 个</strong>
+                </li>
+                <li>
+                  <span>复习独立答对 </span>
+                  <strong>{round.independent} 个</strong>
+                </li>
+                <li>
+                  <span>借助帮助完成 </span>
+                  <strong>{round.assisted} 个</strong>
+                </li>
+                <li>
+                  <span>还需巩固 </span>
+                  <strong>{round.needsPractice} 个</strong>
+                </li>
+              </ul>
+              <button className="course-primary word-round-finish" onClick={close}>
+                今天先到这里
+              </button>
+              <p className="growth-receipt" aria-label="本轮词卡成长记录">
+                本轮这些词的起步与首次检查已记{" "}
+                {wordGrowthPoints(
+                  state,
+                  feedback.cards.map((card) => card.wordId),
+                  Date.now(),
+                )}{" "}
+                成长点（含以往），重复不叠加。
+              </p>
+              <ul className="word-round-cards" aria-label="本轮具体成果">
+                {feedback.cards.map((card) => (
+                  <li key={card.eventId}>
+                    <div>
+                      <strong lang="en">{card.term}</strong>
+                      <span>{card.meaning}</span>
+                    </div>
+                    <small data-outcome={card.outcome}>{card.label}</small>
+                  </li>
+                ))}
+              </ul>
+              <p className="scope-note">
+                认读表示已经学过；隔天的独立复测，才能进一步确认掌握情况。
+              </p>
+              <div className="word-next-preview">
+                <strong>
+                  {upcoming.total > 0 ? "下一轮预告" : "接下来可以休息了"}
+                </strong>
+                <p>
+                  {upcoming.total > 0
+                    ? upcoming.description
+                    : "到期后再复习，已完成的记录会保留。"}
+                </p>
+                <small>
+                  按当前记录预告，开始时更新安排；今天先结束，已有成果也会保留。
+                </small>
+              </div>
+              {bankQueueIds(state, Date.now()).length > 0 && (
+                <button
+                  className="secondary"
+                  disabled={saving || loadingShard}
+                  onClick={() => void start()}
+                >
+                  {loadingShard ? "正在准备下一轮…" : "继续下一轮"}
+                </button>
+              )}
+            </div>
+          ) : (
+            <>
+              <p className="lesson-position">
+                词卡 · {index + 1} / {queue.length} · 本轮已完成{" "}
+                {feedback.cards.length} / {queue.length}
+              </p>
+              <progress
+                aria-label="本轮词卡进度"
+                value={index + Number(Boolean(result))}
+                max={queue.length}
+              />
+              {lastStep && !result && (
+                <p className="word-saved-step" role="status">
+                  ✓ 刚刚完成：<span lang="en">{lastStep.term}</span> ·{" "}
+                  {lastStep.label}
+                </p>
+              )}
+              <h1 className="word-term-heading">
+                {reviewing && spelling
+                  ? `写出“${entry.meaning}”的英语`
+                  : entry.term}
+              </h1>
+              {!reviewing || help || result ? (
+                <div className="lesson word-card-surface">
+                  <div className="word-meaning-header">
+                    <strong lang="en">{entry.term}</strong>
+                    <span>{entry.meaning}</span>
+                  </div>
+                  <div className="word-audio-row">
+                    <button
+                      className={`course-listen-button word-listen-button${playing ? " is-playing" : ""}`}
+                      onClick={() => listen()}
+                    >
+                      <svg
+                        aria-hidden="true"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="1.7"
+                      >
+                        <path d="m4 9 5-4v14l-5-4H1V9Zm9-1a6 6 0 0 1 0 8m4-12a11 11 0 0 1 0 16" />
+                      </svg>
+                      {playing ? "正在朗读…" : "听词和例句"}
+                    </button>
+                    {playing && (
+                      <button className="text-button" onClick={stopAudio}>
+                        停止朗读
+                      </button>
+                    )}
+                  </div>
+                  {entry.usageNote && (
+                    <p className="word-note">{entry.usageNote}</p>
+                  )}
+                  {entry.capitalizationNote && (
+                    <p className="word-note">{entry.capitalizationNote}</p>
+                  )}
+                  {entry.acceptedSpellings.length > 1 && (
+                    <p className="word-note">
+                      也可写作：
+                      <span lang="en">
+                        {entry.acceptedSpellings
+                          .filter((value) => value !== entry.term)
+                          .join(" / ")}
+                      </span>
+                    </p>
+                  )}
+                  <div className="word-sentences">
+                    {entry.sentences.map((sentence) => (
+                      <div key={sentence.en} className="word-sentence-item">
+                        <p lang="en">{sentence.en}</p>
+                        <p>{sentence.zh}</p>
+                        {sentence.chunks.length > 1 && (
+                          <details>
+                            <summary>分块看懂</summary>
+                            {sentence.chunks.map((chunk) => (
+                              <p key={chunk.en}>
+                                {chunk.en} · {chunk.zh}
+                              </p>
+                            ))}
+                          </details>
+                        )}
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              ) : null}
+              {reviewing && !result && (
+                <form
+                  className="word-review-form"
+                  onSubmit={(e) => {
+                    e.preventDefault();
+                    if (!saving && answer.trim()) void commit();
+                  }}
+                >
+                  <div className="word-review-header">
+                    <p className="word-review-prompt">
+                      {spelling
+                        ? shardSpellingInstruction(entry)
+                        : "选出这张词卡最恰当的词义。"}
+                    </p>
+                    {!spelling && (
+                      <label className="instant-choice-toggle">
+                        <input
+                          type="checkbox"
+                          checked={instantChoice}
+                          onChange={(e) =>
+                            changeInstantChoice(e.currentTarget.checked)
+                          }
+                        />
+                        点选即提交
+                      </label>
+                    )}
+                  </div>
+                  {spelling && spellingContext && (
+                    <div className="word-spelling-context">
+                      <p lang="en">{spellingContext.en}</p>
+                      <p>{spellingContext.zh}</p>
+                      <small>{shardSpellingHint(entry)}</small>
+                    </div>
+                  )}
+                  {spelling ? (
+                    <label className="word-spelling-label">
+                      英语拼写
+                      <input
+                        className="skill-input"
+                        autoComplete="off"
+                        autoCapitalize="off"
+                        spellCheck={false}
+                        value={answer}
+                        onChange={(e) => setAnswer(e.target.value)}
+                      />
+                    </label>
+                  ) : (
+                    <fieldset className="word-choice-list">
+                      <legend>词义检查</legend>
+                      {choices.map((meaning) => (
+                        <label
+                          key={meaning}
+                          className={answer === meaning ? "selected" : ""}
+                        >
+                          <input
+                            type="radio"
+                            name="word-meaning"
+                            checked={answer === meaning}
+                            onChange={() => {
+                              setAnswer(meaning);
+                              if (instantChoice) void commit(meaning);
+                            }}
+                          />
+                          <span>{meaning}</span>
+                        </label>
+                      ))}
+                    </fieldset>
+                  )}
+                  <button
+                    type="button"
+                    className="text-button"
+                    onClick={() => setHelp(true)}
+                  >
+                    还不认识，先看帮助
+                  </button>
+                  <div className="sticky-action-bar">
+                    <button
+                      type="submit"
+                      className="course-primary"
+                      disabled={saving || !answer.trim()}
+                    >
+                      {saving ? "正在保存…" : "确认答案"}
+                    </button>
+                  </div>
+                </form>
+              )}
+              {result ? (
+                <div className="course-feedback" role="status">
+                  <p>{result}</p>
+                  <div className="sticky-action-bar">
+                    <button
+                      className="course-primary"
+                      onClick={() => advance()}
+                    >
+                      {index + 1 === queue.length ? "完成这一轮" : "继续下一个"}
+                    </button>
+                  </div>
+                </div>
+              ) : (
+                !reviewing && (
+                  <div className="sticky-action-bar">
+                    <button
+                      className="course-primary"
+                      disabled={saving}
+                      onClick={() => void commit()}
+                    >
+                      {saving ? "正在保存…" : "读一遍，继续"}
+                    </button>
+                  </div>
+                )
+              )}
+            </>
+          )}
+        </>
+      )}
+      {notice && <p role="status">{notice}</p>}
+    </section>
+  );
 }

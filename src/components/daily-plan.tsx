@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 import { dailyPlan, type DailyBudget, type DailyTask } from "../modules/learning/daily-plan";
 import { dailyBudgetPreferenceKey, readDailyBudgetPreference } from "../modules/learning/daily-preference";
-import { lessons } from "../modules/learning/content";
+import { lessonMeta as lessons } from "../modules/learning/catalog-meta";
 import { defaultLearningRoute, learningRoutes, learningRouteKey, readLearningRoute, type LearningRoute } from "../modules/learning/learning-route";
 import { noticeTimeCourse } from "../modules/learning/notice-time-course";
 import { localOwner } from "../modules/storage/identity";

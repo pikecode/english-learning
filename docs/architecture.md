@@ -1,5 +1,15 @@
 # 技术架构
 
+## 2026-12-10 第二轮深化优化（本地已验证，尚未发布到线上）
+
+- **首页目录元数据全面轻量抽离**：新增生成脚本 `scripts/generate-indexes.mjs` 与 12.5 KB 元数据 `src/modules/learning/catalog-meta.json` / `src/modules/learning/catalog-meta.ts` 及纯状态模块 `src/modules/learning/passage-state.ts`，使 `daily-plan.ts`、`growth.ts`、`components/daily-plan.tsx` 不再在首页静态导入 `grammar-lessons.json`（142 KB）、`passage-expansion.json`（76 KB）及阅读/完形/词形/简答/听记题库；`scripts/check-content.mjs` 强制校验 `catalog-meta.json` 与全量源数据一致。
+- **词库静态分片按需加载**：`scripts/generate-indexes.mjs` 将 1.7 MB 词库按每 100 词拆分为 17 个静态分片 `public/data/word-bank/chunk-00.json`..`chunk-16.json`（单分片 ~58 KB 原始 / ~14 KB gzip），新增 `src/modules/learning/word-bank-shards.ts`（带内存缓存与并发请求去重），`src/components/word-bank-learning.tsx` 不再静态导入 `word-bank-content.json`，首次进入仅按需加载当前轮次所需的 1 个分片；`scripts/check-word-bank.mjs` 逐词校验分片完整性。
+- **薄弱项一键巩固与手机拇指区体验**：新增只读薄弱项聚合器 `src/modules/learning/weak-review.ts` 与按需加载组件 `src/components/weak-review-hub.tsx`（置于“我的进步”页），支持基于既有真实作答证据一键直达薄弱词卡、待复习/薄弱专项微课、听读写综合任务或整句改写；词卡新增持久化可选开关“点选即提交”；专注学习会话底部在移动端（`<= 720px`）支持 `.sticky-action-bar` 吸底主操作。
+- **客户端共用基础能力与统一 E2E 入口**：抽出 `src/modules/client/locked-storage.ts`（统一 Web Locks 排队、超时与取消）与 `src/modules/client/audio-player.ts`（`ManagedAudioClip` 单路播放协调与超时控制），新增 `scripts/check-e2e.mjs`（`npm run check:e2e`）串联 5 项核心浏览器回归（含新增 `scripts/browser/weak-review-and-shards.mjs`），清理 `deploy/releases/20261126-focus/` 残留的 327 MB 历史未上线镜像包。
+- **实测性能提升**（本地生产构建，`npm run check:performance`）：
+  - 首屏传输由 `opt-v1` 的 288,421 B 进一步降至 **269,563 B（较优化前 506,882 B 下降 46.8%）**，解压由 960,526 B 降至 **894,936 B（较优化前 2,089,885 B 下降 57.2%）**。
+  - 模拟弱网手机进入词卡学习（`word-round` `learningEntryMs`）由 `opt-v1` 的 1,383 / 1,376 ms 降至 **860 / 862 ms（-37.8% / -37.4%）**，且首次进入仅请求 1 个词库分片。
+
 ## 2026-12-10 架构拆分与首屏优化（已随 `20261210-opt-v1` 上线）
 
 - **词库索引拆离**：新增 53 KB 轻量索引 `src/modules/learning/word-bank-index.json` 与 `src/modules/learning/word-bank-meta.ts`，供 `daily-plan.ts`、`growth.ts`、`learning-goals.ts`、`summary.ts`、`backup.ts` 等模块做校验与计数，将 1.7 MB 的 `word-bank-content.json` 彻底移出首屏。`scripts/check-word-bank.mjs` 强制校验索引与全量词库一致。

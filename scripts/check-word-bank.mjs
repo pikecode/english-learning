@@ -56,4 +56,16 @@ assert.deepEqual(
  content.entries.map(entry => [entry.id, entry.term, entry.foundation ? 1 : 0]),
  'word-bank-index entries out of sync with word-bank-content.json'
 );
+const chunkSize = 100;
+const expectedChunks = Math.ceil(content.entries.length / chunkSize);
+const reconstructed = [];
+for (let i = 0; i < expectedChunks; i++) {
+ const shard = load(`public/data/word-bank/chunk-${String(i).padStart(2, '0')}.json`);
+ reconstructed.push(...shard);
+}
+assert.equal(reconstructed.length, content.entries.length, 'word-bank shards length mismatch');
+for (let i = 0; i < content.entries.length; i++) {
+ assert.equal(reconstructed[i].id, content.entries[i].id, `word-bank shard mismatch at ${i}`);
+ assert.equal(reconstructed[i].term, content.entries[i].term, `word-bank shard term mismatch at ${i}`);
+}
 console.log(`词卡资源检查通过：${content.entries.length}词、双句例句、分块完整、音频内容与文件指纹。`);
