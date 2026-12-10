@@ -1,6 +1,6 @@
 # 技术架构
 
-## 2026-12-10 第二轮深化优化（本地已验证，尚未发布到线上）
+## 2026-12-10 第二轮深化优化（已随 `20261210-opt-v2` 上线）
 
 - **首页目录元数据全面轻量抽离**：新增生成脚本 `scripts/generate-indexes.mjs` 与 12.5 KB 元数据 `src/modules/learning/catalog-meta.json` / `src/modules/learning/catalog-meta.ts` 及纯状态模块 `src/modules/learning/passage-state.ts`，使 `daily-plan.ts`、`growth.ts`、`components/daily-plan.tsx` 不再在首页静态导入 `grammar-lessons.json`（142 KB）、`passage-expansion.json`（76 KB）及阅读/完形/词形/简答/听记题库；`scripts/check-content.mjs` 强制校验 `catalog-meta.json` 与全量源数据一致。
 - **词库静态分片按需加载**：`scripts/generate-indexes.mjs` 将 1.7 MB 词库按每 100 词拆分为 17 个静态分片 `public/data/word-bank/chunk-00.json`..`chunk-16.json`（单分片 ~58 KB 原始 / ~14 KB gzip），新增 `src/modules/learning/word-bank-shards.ts`（带内存缓存与并发请求去重），`src/components/word-bank-learning.tsx` 不再静态导入 `word-bank-content.json`，首次进入仅按需加载当前轮次所需的 1 个分片；`scripts/check-word-bank.mjs` 逐词校验分片完整性。

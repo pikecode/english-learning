@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "base": "http://localhost:3131",
+  "at": "2026-12-10T13:02:51.743Z",
+  "shardsLoaded": [
+    "/data/word-bank/chunk-00.json"
+  ],
+  "weakHubLaunch": true,
+  "instantChoiceSubmit": true,
+  "mobile320NoOverflow": true
+}

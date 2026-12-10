@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "base": "https://english.ompeak.com",
+  "at": "2026-12-10T13:11:31.899Z",
+  "shardsLoaded": [
+    "/data/word-bank/chunk-00.json"
+  ],
+  "weakHubLaunch": true,
+  "instantChoiceSubmit": true,
+  "mobile320NoOverflow": true
+}

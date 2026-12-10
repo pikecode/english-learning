@@ -1,0 +1,61 @@
+{
+  "release": "20261210-opt-v2",
+  "baseRelease": "20261210-opt-v1",
+  "status": "deployed-public-verified",
+  "deployed": true,
+  "sqlMigration": false,
+  "image": {
+    "tag": "english-learning:20261210-opt-v2",
+    "archiveConfigId": "sha256:b5748467b55aaba167e2550a2ec244eb3c4c2a415bc19c83baec90cbbb70e6c5",
+    "architecture": "arm64"
+  },
+  "archive": {
+    "file": "english-learning-image.tar.gz",
+    "sha256": "6c0956df2c2670d1aef491b1eab59c8130a99e2daba82f40ea9e5f810473051b",
+    "bytes": 343534162
+  },
+  "audioFiles": 5141,
+  "sourceHashesFile": "source-hashes.json",
+  "localChecks": [
+    "types",
+    "learning",
+    "content",
+    "wordbank-shards",
+    "audio-integrity",
+    "build",
+    "unified check:e2e (5 suites Chrome/WebKit including weak-review-and-shards)",
+    "five browser modules Chrome/WebKit on localhost:3131",
+    "actual accounts backup isolation 409 fresh-restore Range206 shard200",
+    "5141 audio hashes inside ARM64 container",
+    "resource budget on ARM64 container"
+  ],
+  "fullBrowserSuite": false,
+  "performance": {
+    "transferBytes": 272403,
+    "decodedBytes": 902457,
+    "limited390ReadyMs": 1951,
+    "limited320ReadyMs": 1945,
+    "wordRoundLocal390EntryMs": 860,
+    "wordRoundLocal320EntryMs": 862,
+    "source": "current ARM64 image on http://localhost:3131",
+    "physicalDevice": false
+  },
+  "activation": {
+    "release": "20261210-opt-v2",
+    "status": "activated",
+    "previousRelease": "20261210-opt-v1",
+    "imageConfigId": "sha256:b5748467b55aaba167e2550a2ec244eb3c4c2a415bc19c83baec90cbbb70e6c5",
+    "backupDump": "before-20261210-opt-v2-20261210-210904.dump",
+    "backupBytes": 33726,
+    "previousCompose": "compose-before-20261210-opt-v2-20261210-210904.yaml",
+    "audioFilesVerified": 5141,
+    "health": true,
+    "at": "2026-12-10T21:09:19+08:00"
+  },
+  "publicChecks": [
+    "student journey Chrome/WebKit 320/390/1440",
+    "notice course real audio save failure identity restore Chrome/WebKit 320",
+    "weak-review hub and sharded word-bank (single shard loaded, instant-choice submit, 320px zero overflow)",
+    "actual accounts backup A/B isolation scope409 fresh-storage restore audio Range206 word-bank shard 200"
+  ]
+}

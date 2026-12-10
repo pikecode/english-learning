@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "base": "http://localhost:3131",
+  "at": "2026-12-10T13:07:51.628Z",
+  "accountBackupRevision": 1,
+  "accountIsolation": true,
+  "crossScopeStatus": 409,
+  "freshContextRestore": true,
+  "audioRange206": true,
+  "audioChecked": "/audio/listening-notices/art-club-change.m4a",
+  "wordBankShard200": true,
+  "wordBankShardChecked": "/data/word-bank/chunk-00.json",
+  "wordBankShardEntries": 100,
+  "performance": {
+    "transferBytes": 272403,
+    "decodedBytes": 902457,
+    "limited390ReadyMs": 1951,
+    "limited320ReadyMs": 1945,
+    "source": "current ARM64 image on http://localhost:3131",
+    "physicalDevice": false
+  }
+}
