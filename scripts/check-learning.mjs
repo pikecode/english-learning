@@ -24,6 +24,7 @@ try {
     "short-answer",
     "sentence-expression",
     "sentence-expression-evidence",
+    "word-bank-meta",
     "word-bank",
     "word-bank-feedback",
     "passage-recommendation",
@@ -98,6 +99,7 @@ try {
     new URL("../src/modules/learning/passage-expansion.json", import.meta.url),
     path.join(temporary, "passage-expansion.json"),
   );
+  fs.copyFileSync(new URL("../src/modules/learning/word-bank-index.json", import.meta.url), path.join(temporary, "word-bank-index.json"));
   fs.copyFileSync(new URL("../src/modules/learning/word-bank-content.json", import.meta.url), path.join(temporary, "word-bank-content.json"));
   fs.copyFileSync(new URL("../src/modules/learning/short-answer-content.json", import.meta.url), path.join(temporary, "short-answer-content.json"));
   fs.copyFileSync(new URL("../src/modules/learning/reading-text-content.json", import.meta.url), path.join(temporary, "reading-text-content.json"));

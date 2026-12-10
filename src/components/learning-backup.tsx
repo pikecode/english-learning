@@ -1,5 +1,5 @@
 "use client";
-import { readWordBank, wordBankKey } from "../modules/learning/word-bank";
+import { readWordBank, wordBankKey } from "../modules/learning/word-bank-meta";
 import { useEffect, useState } from "react";
 import {
   captureSnapshot,

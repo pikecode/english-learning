@@ -2,7 +2,7 @@ import { readSentenceStateStrict, sentenceExpressionKey, sentenceMirrorOwnerKey 
 import { newLearningId } from "../learning/id";
 import { commitGrammar, grammarRestoreEpochKey } from "./grammar-store";
 import { readVocabularyProfileStrict } from "../learning/vocabulary-profile";
-import { readWordBank } from "../learning/word-bank";
+import { readWordBank } from "../learning/word-bank-meta";
 import { readStateStrict } from "../learning/progress";
 import { readCursor, readPassageState } from "../learning/passages";
 import { readGrammarCursorStrict } from "../learning/grammar-session";

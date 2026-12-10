@@ -16,7 +16,7 @@ function modeFor(state: WordBankState, id: string): Mode {
   return !evidence ? "learn" : bankReviewKind(evidence) === 1 ? "spelling" : "meaning";
 }
 export type WordBankStart = { start: () => boolean };
-export default function WordBankLearning({ onActiveChange, startRef }: { onActiveChange: (active: boolean) => void; startRef?: Ref<WordBankStart> }) {
+export default function WordBankLearning({ onActiveChange, startRef, entryRequest = 0 }: { onActiveChange: (active: boolean) => void; startRef?: Ref<WordBankStart>; entryRequest?: number }) {
   const [state, setState] = useState<WordBankState>(emptyWordBank);
   const [queue, setQueue] = useState<typeof wordBankEntries>([]);
   const [index, setIndex] = useState(0);
@@ -42,6 +42,7 @@ export default function WordBankLearning({ onActiveChange, startRef }: { onActiv
   const alive = useRef(true);
   const session = useRef(0);
   const pending = useRef(false);
+  const handledEntry = useRef(0);
   const event = useRef<{ id: string; at: number } | null>(null);
   const entry = queue[index];
   const reviewing = mode !== "learn";
@@ -71,6 +72,11 @@ export default function WordBankLearning({ onActiveChange, startRef }: { onActiv
   }, []);
 
   useEffect(() => { if (active) cardTop.current?.scrollIntoView({ block: "start" }); }, [active, index, complete]);
+  useEffect(() => {
+    if (!entryRequest || entryRequest === handledEntry.current || !ready || active || pending.current) return;
+    handledEntry.current = entryRequest;
+    start();
+  }, [entryRequest, ready, active]);
 
   function stopAudio() {
     audioRun.current++;
@@ -185,45 +191,52 @@ export default function WordBankLearning({ onActiveChange, startRef }: { onActiv
   const audioPreference = <label className="word-audio-preference"><input {...{ switch: "" }} type="checkbox" role="switch" disabled={!ready} checked={automatic} onChange={e => changeAutomatic(e.currentTarget.checked)} />新词自动朗读</label>;
   return <section ref={cardTop} className="workspace word-bank" aria-label="先补单词">
     {!active ? <>
-      <p className="eyebrow">单词不认识，也可以从这里开始</p><h2>先补单词，再读句子</h2>
-      {ready && upcoming.total > 0 ? <div className="word-mini-mission"><strong>这一小轮：{upcoming.description}</strong><small>每轮最多5个，先看词义和例句，隔天再独立检查。</small></div> : <p>每轮最多 5 个，到期先复习，新词先打基础。先学词义和例句，隔天再检查词义与拼写。</p>}
-      <p>已学习 {started} / {wordBankEntries.length} · 通过阶段复测 {consolidated}</p>
-      <p>基础路径已学 {foundation.started} / {foundation.total} · 阶段复测通过 {foundation.consolidated}</p>
-      <p className="scope-note">当前课程：{wordBankScope}，共 {wordBankEntries.length} 词。例句与用法持续完善，进度仅表示当前课程学习情况。</p>
-      {audioPreference}<button disabled={!ready || saving} onClick={start}>开始词卡学习</button>
+      <p className="eyebrow">词卡学习</p><h2>先补单词，再读句子</h2>
+      {ready && upcoming.total > 0 ? <div className="word-mini-mission"><strong>这一小轮：{upcoming.description}</strong><small>每轮最多5个，先听音看例句，隔天再独立检查。</small></div> : <p>每轮最多 5 个，到期先复习，新词先打基础。先学词义和例句，隔天再检查词义与拼写。</p>}
+      <div className="word-overview-stats">
+        <span>已学习 <strong>{started}</strong> / {wordBankEntries.length}</span>
+        <span>阶段复测通过 <strong>{consolidated}</strong></span>
+        <span>基础路径 <strong>{foundation.started}</strong> / {foundation.total}（通过 {foundation.consolidated}）</span>
+      </div>
+      {audioPreference}
+      <button className="course-primary" disabled={!ready || saving} onClick={start}>开始词卡学习</button>
+      <details className="word-scope-details"><summary>课程范围说明</summary><p className="scope-note">当前课程：{wordBankScope}，共 {wordBankEntries.length} 词。例句与用法持续完善，进度仅表示当前课程学习情况。</p></details>
     </> : <>
-      {!complete && <button className="text-button" onClick={close}>返回今日学习</button>}
+      {!complete && <div className="word-session-bar"><button className="text-button" onClick={close}>返回今日学习</button>{audioPreference}</div>}
       {complete ? <div className="word-round-summary">
         <p className="eyebrow">词卡 · 本轮完成 {feedback.cards.length} 个</p><h1>这一轮完成了</h1>
         <p className="word-recognition">{feedback.recognition}</p>
         <ul className="word-round-totals"><li><span>认读新词 </span><strong>{round.learned} 个</strong></li><li><span>复习独立答对 </span><strong>{round.independent} 个</strong></li><li><span>借助帮助完成 </span><strong>{round.assisted} 个</strong></li><li><span>还需巩固 </span><strong>{round.needsPractice} 个</strong></li></ul>
-        <button className="word-round-finish" onClick={close}>今天先到这里</button>
+        <button className="course-primary word-round-finish" onClick={close}>今天先到这里</button>
         <p className="growth-receipt" aria-label="本轮词卡成长记录">本轮这些词的起步与首次检查已记 {wordGrowthPoints(state,feedback.cards.map(card=>card.wordId),Date.now())} 成长点（含以往），重复不叠加。</p>
         <ul className="word-round-cards" aria-label="本轮具体成果">{feedback.cards.map(card => <li key={card.eventId}><div><strong lang="en">{card.term}</strong><span>{card.meaning}</span></div><small data-outcome={card.outcome}>{card.label}</small></li>)}</ul>
         <p className="scope-note">认读表示已经学过；隔天的独立复测，才能进一步确认掌握情况。</p>
         <div className="word-next-preview"><strong>{upcoming.total > 0 ? "下一轮预告" : "接下来可以休息了"}</strong><p>{upcoming.total > 0 ? upcoming.description : "到期后再复习，已完成的记录会保留。"}</p><small>按当前记录预告，开始时更新安排；今天先结束，已有成果也会保留。</small></div>
         {bankQueue(state, Date.now()).length > 0 && <button className="secondary" disabled={saving} onClick={start}>继续下一轮</button>}
       </div> : <>
-        <p className="eyebrow">词卡 · {index + 1} / {queue.length}</p>
-        <p className="word-mini-count">这一小轮已完成 <strong>{feedback.cards.length} / {queue.length}</strong> 个</p>
+        <p className="lesson-position">词卡 · {index + 1} / {queue.length} · 本轮已完成 {feedback.cards.length} / {queue.length}</p>
         <progress aria-label="本轮词卡进度" value={index + Number(Boolean(result))} max={queue.length} />
         {lastStep && !result && <p className="word-saved-step" role="status">✓ 刚刚完成：<span lang="en">{lastStep.term}</span> · {lastStep.label}</p>}
-        {audioPreference}
-        <h1>{reviewing && spelling ? `写出“${entry.meaning}”的英语` : entry.term}</h1>
-        {!reviewing || help || result ? <div className="lesson">
-          <strong>{entry.term} · {entry.meaning}</strong>{entry.usageNote && <p>{entry.usageNote}</p>}{entry.capitalizationNote && <p>{entry.capitalizationNote}</p>}
-          {entry.acceptedSpellings.length > 1 && <p>也可写作：<span lang="en">{entry.acceptedSpellings.filter(value => value !== entry.term).join(" / ")}</span></p>}
-          {entry.sentences.map(sentence => <div key={sentence.en}><p lang="en">{sentence.en}</p><p>{sentence.zh}</p>{sentence.chunks.length > 1 && <details><summary>分块看懂</summary>{sentence.chunks.map(chunk => <p key={chunk.en}>{chunk.en} · {chunk.zh}</p>)}</details>}</div>)}
-          <button className="secondary" onClick={() => listen()}>听词和例句</button>
-          {playing && <button className="text-button" onClick={stopAudio}>停止朗读</button>}
+        <h1 className="word-term-heading">{reviewing && spelling ? `写出“${entry.meaning}”的英语` : entry.term}</h1>
+        {!reviewing || help || result ? <div className="lesson word-card-surface">
+          <div className="word-meaning-header"><strong lang="en">{entry.term}</strong><span>{entry.meaning}</span></div>
+          <div className="word-audio-row">
+            <button className={`course-listen-button word-listen-button${playing ? " is-playing" : ""}`} onClick={() => listen()}><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7"><path d="m4 9 5-4v14l-5-4H1V9Zm9-1a6 6 0 0 1 0 8m4-12a11 11 0 0 1 0 16" /></svg>{playing ? "正在朗读…" : "听词和例句"}</button>
+            {playing && <button className="text-button" onClick={stopAudio}>停止朗读</button>}
+          </div>
+          {entry.usageNote && <p className="word-note">{entry.usageNote}</p>}
+          {entry.capitalizationNote && <p className="word-note">{entry.capitalizationNote}</p>}
+          {entry.acceptedSpellings.length > 1 && <p className="word-note">也可写作：<span lang="en">{entry.acceptedSpellings.filter(value => value !== entry.term).join(" / ")}</span></p>}
+          <div className="word-sentences">{entry.sentences.map(sentence => <div key={sentence.en} className="word-sentence-item"><p lang="en">{sentence.en}</p><p>{sentence.zh}</p>{sentence.chunks.length > 1 && <details><summary>分块看懂</summary>{sentence.chunks.map(chunk => <p key={chunk.en}>{chunk.en} · {chunk.zh}</p>)}</details>}</div>)}</div>
         </div> : null}
-        {reviewing && !result && <>
-          <p>{spelling ? bankSpellingInstruction(entry) : "选出这张词卡最恰当的词义。"}</p>
+        {reviewing && !result && <form className="word-review-form" onSubmit={e => { e.preventDefault(); if (!saving && answer.trim()) void commit(); }}>
+          <p className="word-review-prompt">{spelling ? bankSpellingInstruction(entry) : "选出这张词卡最恰当的词义。"}</p>
           {spelling && spellingContext && <div className="word-spelling-context"><p lang="en">{spellingContext.en}</p><p>{spellingContext.zh}</p><small>{bankSpellingHint(entry)}</small></div>}
-          {spelling ? <label>英语拼写<input autoComplete="off" autoCapitalize="off" spellCheck={false} value={answer} onChange={e => setAnswer(e.target.value)} /></label> : <fieldset><legend>词义检查</legend>{choices.map(meaning => <label key={meaning}><input type="radio" name="word-meaning" checked={answer === meaning} onChange={() => setAnswer(meaning)} />{meaning}</label>)}</fieldset>}
-          <button className="text-button" onClick={() => setHelp(true)}>还不认识，先看帮助</button>
-        </>}
-        {result ? <div role="status"><p>{result}</p><button onClick={() => advance()}>{index + 1 === queue.length ? "完成这一轮" : "继续下一个"}</button></div> : <button disabled={saving || (reviewing && !answer.trim())} onClick={commit}>{saving ? "正在保存…" : reviewing ? "确认答案" : "读一遍，继续"}</button>}
+          {spelling ? <label className="word-spelling-label">英语拼写<input className="skill-input" autoComplete="off" autoCapitalize="off" spellCheck={false} value={answer} onChange={e => setAnswer(e.target.value)} /></label> : <fieldset className="word-choice-list"><legend>词义检查</legend>{choices.map(meaning => <label key={meaning} className={answer === meaning ? "selected" : ""}><input type="radio" name="word-meaning" checked={answer === meaning} onChange={() => setAnswer(meaning)} /><span>{meaning}</span></label>)}</fieldset>}
+          <button type="button" className="text-button" onClick={() => setHelp(true)}>还不认识，先看帮助</button>
+          <button type="submit" className="course-primary" disabled={saving || !answer.trim()}>{saving ? "正在保存…" : "确认答案"}</button>
+        </form>}
+        {result ? <div className="course-feedback" role="status"><p>{result}</p><button className="course-primary" onClick={() => advance()}>{index + 1 === queue.length ? "完成这一轮" : "继续下一个"}</button></div> : !reviewing && <button className="course-primary" disabled={saving} onClick={commit}>{saving ? "正在保存…" : "读一遍，继续"}</button>}
       </>}
     </>}
     {notice && <p role="status">{notice}</p>}

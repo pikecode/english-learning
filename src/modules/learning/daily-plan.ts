@@ -1,6 +1,6 @@
 import { noticeTimeCourse, noticeTimeProgress } from "./notice-time-course";
 import { defaultLearningRoute, type LearningRoute } from "./learning-route";
-import { readWordBank, wordBankKey, bankQueue, wordBankEntries } from "./word-bank";
+import { readWordBank, wordBankKey, bankQueueIds, wordBankTotal } from "./word-bank-meta";
 import { readStateStrict } from "./progress";
 import { readPassageStateStrict, passages as passageContent } from "./passages";
 import { readSkillRecordsStrict, latestSkillRecords, type SkillKind } from "./skills";
@@ -61,7 +61,7 @@ export function dailyPlan(storage: Pick<Storage, "getItem">, now: number, budget
   // is completed. Do not demand five words when only one or two are available.
   const wordTarget = Math.min(5, new Set([
     ...Object.entries(bank.entries).filter(([, item]) => isToday(item[0])).map(([id]) => id),
-    ...bankQueue(bank, now, wordBankEntries.length).map(entry => entry.id),
+    ...bankQueueIds(bank, now, wordBankTotal),
   ]).size);
   const known: Record<SkillKind, readonly { id: string }[]> = { listening: listeningTasks, reading: readingTasks, writing: writingTasks, "short-answer": shortAnswerTasks, cloze: clozeTasks, "word-form": wordFormTasks, "oral-response": oralResponseTasks };
   const knownRecords = skills.filter(record => known[record.kind].some(task => task.id === record.taskId) && (record.kind !== "short-answer" || shortAnswerTasks.some(task => task.id === record.taskId && task.questions.some(question => question.id === record.questionId))));

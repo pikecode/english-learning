@@ -6,6 +6,7 @@ import {spawn} from 'node:child_process';
 import {chromium} from 'playwright';
 
 const courseMode=process.env.LEARNING_TEST_COURSE_DEFAULT==='1';
+process.env.LEARNING_TEST_KEEP_CLOSED='1';
 const buildId=fs.readFileSync('.next/BUILD_ID','utf8').trim();
 assert.ok(buildId,'Run npm run build before measuring production performance');
 fs.mkdirSync('tmp/performance',{recursive:true});
@@ -37,15 +38,14 @@ try {
   const cdp=await context.newCDPSession(page);await cdp.send('Network.enable');await cdp.send('Network.setCacheDisabled',{cacheDisabled:true});
   if(limited){await cdp.send('Network.emulateNetworkConditions',{offline:false,latency:150,downloadThroughput:1600000/8,uploadThroughput:750000/8});await cdp.send('Emulation.setCPUThrottlingRate',{rate:4});}
   await page.goto(base);
-  if(!courseMode)await page.locator('.original-plan > summary').click();
-  const primary=courseMode?page.getByRole('region',{name:'校园挑战入口',exact:true}).getByRole('button',{name:'进入校园挑战',exact:true}):page.getByRole('region',{name:'每日安排',exact:true}).getByRole('button',{name:'开始学习',exact:true});await primary.waitFor();
+  const primary=courseMode?page.getByRole('region',{name:'每日安排',exact:true}).getByRole('button',{name:'听通知，找时间',exact:true}):page.getByRole('region',{name:'每日安排',exact:true}).getByRole('button',{name:'开始学习',exact:true});await primary.waitFor();
   const readyMs=await page.evaluate(()=>Math.round(performance.now()));
   await page.waitForLoadState('networkidle');
   const initial=await page.evaluate(()=>{
    const resources=performance.getEntriesByType('resource');
    return {...window.mobilePerf,resources:resources.filter(entry=>entry.name.includes('/_next/')&&/\.(js|css)(\?|$)/.test(entry.name)).map(entry=>({file:new URL(entry.name).pathname,transfer:entry.transferSize,decoded:entry.decodedBodySize})),audioRequests:resources.filter(entry=>new URL(entry.name).pathname.startsWith('/audio/')).length};
   });
-  const start=await page.evaluate(()=>performance.now());await primary.click();if(courseMode)await page.getByRole('region',{name:'通知时间能力课',exact:true}).getByRole('button',{name:/一起练 · 有提示/}).waitFor();else await page.locator('#daily-words').getByRole('button',{name:'读一遍，继续',exact:true}).waitFor();
+  const start=await page.evaluate(()=>performance.now());await primary.click();if(courseMode)await page.getByRole('region',{name:'通知时间能力课',exact:true}).getByRole('button',{name:'播放通知',exact:true}).waitFor();else await page.locator('#daily-words').getByRole('button',{name:'读一遍，继续',exact:true}).waitFor();
   const wordEntryMs=Math.round(await page.evaluate(()=>performance.now())-start);
   assert.equal(await page.evaluate(key=>localStorage.getItem(key),courseMode?'english-skills-v1':'english-wordbank-v1'),null,'Opening learning must not write learning evidence');
   assert.equal(initial.audioRequests,0,'Homepage must not fetch audio before the student starts');

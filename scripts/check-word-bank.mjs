@@ -48,4 +48,12 @@ for (const link of expansion.wordBankLinks) {
   assert.ok(passage.words.some(word => word.word === entry.term));
  }
 }
+const index=load('src/modules/learning/word-bank-index.json');
+assert.equal(index.scope, content.scope, 'word-bank-index scope mismatch');
+assert.equal(index.entryCount, content.entryCount, 'word-bank-index count mismatch');
+assert.deepEqual(
+ index.entries,
+ content.entries.map(entry => [entry.id, entry.term, entry.foundation ? 1 : 0]),
+ 'word-bank-index entries out of sync with word-bank-content.json'
+);
 console.log(`词卡资源检查通过：${content.entries.length}词、双句例句、分块完整、音频内容与文件指纹。`);

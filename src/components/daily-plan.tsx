@@ -107,12 +107,23 @@ export default function DailyPlan({ active, revision, onNavigate, onDiagnostic, 
     <details className="course-outline"><summary>查看学习安排</summary><ol className="course-route"><li><span>1</span><div><strong>看懂怎么判断</strong><small>3个关键表达 + 一个示范</small></div></li><li><span>2</span><div><strong>跟着练一次</strong><small>有帮助也可以完成</small></div></li><li><span>3</span><div><strong>换段通知，自己听</strong><small>检查能否用上刚才的方法</small></div></li></ol></details>
     </details>
   </section>;
-  return <section className="goal-panel daily-plan" aria-label="每日安排">
+  const taskCategory = (task: DailyTask) => ({ words: "词卡", passages: "短文", grammar: "语法", sentences: "整句", skills: "综合", course: "听力" }[task.destination] ?? "练习");
+  const taskPurpose = (task: DailyTask) => {
+    if (task.destination === "words") return task.due ? "先复习到期词，再认读本轮新词。" : "每轮最多5个词，先听音看例句。";
+    if (task.destination === "passages") return "听读一句、跟读练熟，再试着遮词回忆。";
+    if (task.destination === "grammar") return "先看懂核心规则，再做几道小练习。";
+    if (task.destination === "sentences") return "把原句按要求改写，保存自己的表达。";
+    return task.evidence;
+  };
+  const activeTasks = plan.tasks.filter(task => task.available !== false);
+  return <section className="goal-panel daily-plan focused-home" aria-label="每日安排">
     <p className="today-label">今天学</p><h1>{next ? ({words:"认读与复习单词",passages:"读一篇短文"}[next.id] ?? next.title) : "今日完成"}</h1>
-    <p className="task-meta">{next ? `约${next.minutes}分钟` : "今天的安排已完成"}</p>
+    <p className="course-plan-meta task-meta">{next ? `${taskCategory(next)} · 约${next.minutes}分钟${next.due ? " · 到期复习" : ""}${plan.total > 1 ? ` · 第 ${Math.min(plan.completed + 1, plan.total)} / ${plan.total} 步` : ""}` : `今天的 ${plan.total} 项安排都已有记录`}</p>
+    {next && <p className="today-purpose">{taskPurpose(next)}</p>}
+    {activeTasks.length > 1 && <div className="today-step-dots" aria-hidden="true">{activeTasks.map(task => <span key={task.id} className={task.done ? "is-done" : task.id === next?.id ? "is-current" : ""} />)}</div>}
     {routeNotice && <p role="status">{routeNotice}</p>}
     {preferenceNotice && <p role="status">{preferenceNotice}</p>}
-    {next ? <div className="visual-task-action"><button onClick={() => navigate()}>{next.due ? "开始复习" : "开始学习"}</button></div> : <div className="daily-plan-finished"><button onClick={() => navigate(false, true)}>再学一组</button></div>}
+    {next ? <div className="visual-task-action"><button className="course-primary" onClick={() => navigate()}>{next.due ? "开始复习" : "开始学习"}</button></div> : <div className="daily-plan-finished"><button className="course-primary" onClick={() => navigate(false, true)}>再学一组</button>{onRoadmap && <button className="text-button" onClick={onRoadmap}>安排接下来的学习</button>}</div>}
     <details className="daily-adjust" hidden={!settingsOpen} open={settingsOpen}><summary>学习设置</summary><button className="text-button" onClick={onCloseSettings}>返回学习</button>
     {routeControls}
     <div className="daily-plan-budget"><label htmlFor="daily-budget">今天可用时间</label><select id="daily-budget" value={budget} onChange={event => changeBudget(Number(event.target.value) as DailyBudget)}><option value={20}>约20分钟</option><option value={30}>约30分钟</option><option value={45}>约45分钟</option></select></div>

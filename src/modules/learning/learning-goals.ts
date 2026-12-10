@@ -1,4 +1,4 @@
-import { readWordBank, wordBankKey, wordBankEntries } from "./word-bank";
+import { readWordBank, wordBankKey, wordBankIndex, wordBankTotal } from "./word-bank-meta";
 import { lessons } from "./content";
 import { readStateStrict } from "./progress";
 import { latestSkillRecords, readSkillRecordsStrict, type SkillKind } from "./skills";
@@ -35,8 +35,8 @@ export function learningGoals(storage: Pick<Storage,"getItem">, now: number) {
   catch { preferenceNotice = "时长设置暂不可读取，下一步先按20分钟安排；原设置未修改。"; }
   const plan = dailyPlan(storage, now, budget), next = plan.tasks.find(task => task.available !== false && !task.done);
   let wordIndependent=0, wordAssisted=0, wordPending=0, wordDue=0;
-  for (const entry of wordBankEntries) {
-    const value=bank.entries[entry.id]; if (!value || value[0] > now) continue;
+  for (const [id] of wordBankIndex) {
+    const value=bank.entries[id]; if (!value || value[0] > now) continue;
     const latest=[...value[4]].filter(event=>event[1]<=now).sort((a,b)=>b[1]-a[1] || (a[3]===1 ? a[4]===1 ? 1:2 : 0)-(b[3]===1 ? b[4]===1 ? 1:2 : 0) || b[0].localeCompare(a[0]))[0];
     if (latest?.[3]===1) { if(latest[4]===1)wordAssisted++;else wordIndependent++; } else wordPending++;
     if(value[1]<=now)wordDue++;
@@ -63,7 +63,7 @@ export function learningGoals(storage: Pick<Storage,"getItem">, now: number) {
     row("sentences","整句表达",sentence.total,sentence.unassistedMatched,sentence.assistedMatched,sentence.pending,sentenceDue,"按当前4类8题最近参考核对；未命中参考保留待核对，不一律判错。"),
     simple("listening","听记",listeningTasks,"按当前信息项最近作答；不代表听力总体评分。"),
     simple("reading","图表与短文阅读",readingTasks,"按当前阅读题最近作答，还需用新文章检验。"),
-    row("words","词卡检查",wordBankEntries.length,wordIndependent,wordAssisted,wordPending,wordDue,"未看帮助通过只指近期一次独立检查；认读或缺少检查明细的旧记录列为待巩固。词卡阶段见下方。"),
+    row("words","词卡检查",wordBankTotal,wordIndependent,wordAssisted,wordPending,wordDue,"未看帮助通过只指近期一次独立检查；认读或缺少检查明细的旧记录列为待巩固。词卡阶段见下方。"),
     simple("cloze","语篇词汇",clozeTasks,"按每空最近作答，复习仍按整篇安排。"),
     simple("word-form","词形应用",wordFormTasks,"原句与换情境题分别计数，不代表所有新语境都能应用。"),
     row("short-answer","阅读简答",short.total,short.independent,short.assisted,short.pending,0,"参考事实吻合不等于语法评分；待核对项可在能力训练中回看。"),

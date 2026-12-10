@@ -1,4 +1,4 @@
-import { readWordBank, wordBankEntries, wordBankKey, type WordBankState } from "./word-bank";
+import { knownWordIds, readWordBank, wordBankIndex, wordBankKey, type WordBankState } from "./word-bank-meta";
 import { readStateStrict } from "./progress";
 import { lessons } from "./content";
 import { passages, readPassageStateStrict } from "./passages";
@@ -13,7 +13,7 @@ import { readSentenceStateStrict, sentenceExpressionKey, sentenceMirrorOwnerKey,
 export const growthRuleVersion = "growth-v1";
 export const growthDay = (at: number) => new Date(at + 8 * 3600000).toISOString().slice(0,10);
 const key = (...parts: string[]) => JSON.stringify(parts);
-const knownWords = new Set(wordBankEntries.map(entry=>entry.id));
+const knownWords = knownWordIds;
 const knownSentences = new Set(sentenceTasks.map(task=>task.id));
 export function wordGrowthPoints(state: WordBankState, ids: readonly string[], now: number) {
   return [...new Set(ids)].reduce((sum,id)=>{const entry=state.entries[id];return sum+(!knownWords.has(id)||!entry||entry[0]>now?0:2+Number(entry[4].some(review=>review[1]<=now)));},0);
@@ -36,7 +36,7 @@ export function learningGrowth(storage: Pick<Storage,"getItem">, now: number) {
   const sentences=readSentenceStateStrict(storage.getItem(sentenceMirrorOwnerKey)===owner?storage.getItem(sentenceExpressionKey):null);
   const facts:Fact[]=[], units=new Set<string>();
   let wordPoints=0,passagePoints=0,wordReview=false;
-  for(const entry of wordBankEntries){const value=bank.entries[entry.id];if(!value||value[0]>now)continue;wordPoints+=wordGrowthPoints(bank,[entry.id],now);units.add(key("word",entry.id));if(value[4].some(review=>review[1]<=now))wordReview=true;}
+  for(const [id] of wordBankIndex){const value=bank.entries[id];if(!value||value[0]>now)continue;wordPoints+=wordGrowthPoints(bank,[id],now);units.add(key("word",id));if(value[4].some(review=>review[1]<=now))wordReview=true;}
   for(const passage of passages){const value=courses[passage.id];if(!value||Date.parse(value.updatedAt)>now)continue;
     for(let index=0;index<passage.sentences.length;index++)for(const [phase,exists]of[["listen",value.listened.includes(index)],["follow",value.followed.includes(index)],["recall",Object.hasOwn(value.recalled,String(index))]] as const){if(exists){passagePoints+=2;units.add(key("passage",passage.id,String(index),phase));}}
     if(value.transfer){passagePoints+=2;units.add(key("passage",passage.id,"transfer"));}

@@ -1,5 +1,5 @@
 import { readSentenceStateStrict, sentenceExpressionKey, sentenceMirrorOwnerKey } from "./sentence-expression-evidence";
-import { readWordBank, wordBankEntries, wordBankKey } from "./word-bank";
+import { readWordBank, wordBankTermById, wordBankKey } from "./word-bank-meta";
 import { readStateStrict } from "./progress";
 import { readVocabularyProfileStrict } from "./vocabulary-profile";
 import { readPassageStateStrict, passages } from "./passages";
@@ -35,7 +35,7 @@ export function learningSummary(
   }));
   for (const event of new Map(sentences.attempts.filter(attempt => Date.parse(attempt.at) <= now).map(attempt => [attempt.id, attempt])).values()) events.push({ id: `sentence-${event.id}`, title: `整句改写 · ${sentences.versions[event.versionId].goalLabel}`, detail: `${event.check === "matched" ? "参考吻合" : "表达待核对"}${event.assisted ? " · 借助帮助" : " · 未额外看提示"}`, at: event.at, questions: 0 });
   for (const [id, evidence] of Object.entries(bank?.entries ?? {})) {
-    const term = wordBankEntries.find(entry => entry.id === id)?.term ?? "单词";
+    const term = wordBankTermById.get(id) ?? "单词";
     const reviews = evidence[4];
     if (!reviews.some(review => review[1] === evidence[0])) events.push({
       id: `word-bank-learn-${id}`, title: `学习词卡 ${term}`,
