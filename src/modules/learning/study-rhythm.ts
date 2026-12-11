@@ -27,7 +27,9 @@ export type StudyDestination =
   | "passages"
   | "grammar"
   | "skills"
+  | "word-form"
   | "sentences"
+  | "mini-mock"
   | "course";
 
 export interface StudyWeekDay {
@@ -36,6 +38,24 @@ export interface StudyWeekDay {
   isToday: boolean;
   active: boolean;
   future: boolean;
+}
+
+export interface DailyQuestItem {
+  id: "quest-words" | "quest-core" | "quest-sense";
+  step: number;
+  title: string;
+  detail: string;
+  done: boolean;
+  destination: StudyDestination;
+}
+
+export interface StageLadderItem {
+  id: "grade7" | "grade8" | "grade9";
+  label: string;
+  bestScore: number | null;
+  total: number;
+  stars: 0 | 1 | 2 | 3;
+  cleared: boolean;
 }
 
 export interface StudyCard {
@@ -61,6 +81,10 @@ export interface StudyRhythmSummary {
   weekTarget: number;
   totalActiveDays: number;
   currentStreak: number;
+  dailyQuests: DailyQuestItem[];
+  dailyQuestsCompleted: number;
+  dailyQuestsTotal: number;
+  stageLadder: StageLadderItem[];
   cards: StudyCard[];
   unlockedCount: number;
   totalCards: number;
@@ -109,16 +133,22 @@ export function computeStudyRhythm(
   // 1. Word bank days & stats
   let wordsStarted = 0;
   let wordIndependentReview = false;
+  let todayWordsDone = false;
+  let todayCoreDone = false;
+  let todaySenseDone = false;
   for (const day of bank.days) {
     if (day <= today) activeDays.add(day);
+    if (day === today) todayWordsDone = true;
   }
   for (const [id, evidence] of Object.entries(bank.entries)) {
     if (!knownWordIds.has(id) || evidence[0] > now) continue;
     wordsStarted++;
     addTimestamp(evidence[0]);
+    if (shanghaiDay(evidence[0]) === today) todayWordsDone = true;
     for (const review of evidence[4]) {
       if (review[1] <= now) {
         addTimestamp(review[1]);
+        if (shanghaiDay(review[1]) === today) todayWordsDone = true;
         if (review[3] === 1 && review[4] === 0) wordIndependentReview = true;
       }
     }
@@ -136,7 +166,10 @@ export function computeStudyRhythm(
       progress.listened.length +
       progress.followed.length +
       Object.keys(progress.recalled).length;
-    if (sentenceSteps > 0 || progress.transfer) addTimestamp(updatedAt);
+    if (sentenceSteps > 0 || progress.transfer) {
+      addTimestamp(updatedAt);
+      if (shanghaiDay(updatedAt) === today) todaySenseDone = true;
+    }
     passageSteps += sentenceSteps;
     if (progress.transfer) passageTransfers++;
   }
@@ -155,6 +188,7 @@ export function computeStudyRhythm(
     )
       continue;
     addTimestamp(at);
+    if (shanghaiDay(at) === today) todayCoreDone = true;
     grammarAnyAttempt = true;
     if (attempt.correct === attempt.total && !attempt.hinted) {
       grammarIndependentPerfect = true;
@@ -167,6 +201,10 @@ export function computeStudyRhythm(
     const at = Date.parse(record.at);
     if (!Number.isFinite(at) || at > now) continue;
     addTimestamp(at);
+    if (shanghaiDay(at) === today) {
+      if (record.kind === "word-form") todayCoreDone = true;
+      else todaySenseDone = true;
+    }
     skillKinds.add(record.kind);
   }
   const noticeCheck = noticeTimeProgress(skills, now).check;
@@ -181,11 +219,75 @@ export function computeStudyRhythm(
     if (!version || !knownSentenceIds.has(version.taskId) || !Number.isFinite(at) || at > now)
       continue;
     addTimestamp(at);
+    if (shanghaiDay(at) === today) todayCoreDone = true;
     sentenceAttempts++;
     if (attempt.check === "matched" && !attempt.assisted) {
       sentenceIndependentMatch = true;
     }
   }
+
+  // 6. Optional mini-mock stage ladder (read-only, non-fatal if absent)
+  const bestByLevel: Record<"grade7" | "grade8" | "grade9", number | null> = {
+    grade7: null,
+    grade8: null,
+    grade9: null,
+  };
+  try {
+    const rawMock = storage.getItem(`english-mini-mock-v1:${owner}`);
+    if (rawMock) {
+      const parsed = JSON.parse(rawMock);
+      if (Array.isArray(parsed)) {
+        for (const item of parsed) {
+          if (
+            item &&
+            (item.levelId === "grade7" || item.levelId === "grade8" || item.levelId === "grade9") &&
+            typeof item.score === "number"
+          ) {
+            const key = item.levelId as "grade7" | "grade8" | "grade9";
+            bestByLevel[key] =
+              bestByLevel[key] === null ? item.score : Math.max(bestByLevel[key]!, item.score);
+          }
+        }
+      }
+    }
+  } catch {
+    /* Non-critical local mock history; ignore malformed cache. */
+  }
+  const starsFor = (score: number | null): 0 | 1 | 2 | 3 =>
+    score === null || score < 5 ? 0 : score >= 8 ? 3 : score >= 7 ? 2 : 1;
+  const stageLadder: StageLadderItem[] = [
+    { id: "grade7", label: "初一打底", bestScore: bestByLevel.grade7, total: 10, stars: starsFor(bestByLevel.grade7), cleared: (bestByLevel.grade7 ?? 0) >= 8 },
+    { id: "grade8", label: "初二提分", bestScore: bestByLevel.grade8, total: 10, stars: starsFor(bestByLevel.grade8), cleared: (bestByLevel.grade8 ?? 0) >= 8 },
+    { id: "grade9", label: "初三保底", bestScore: bestByLevel.grade9, total: 10, stars: starsFor(bestByLevel.grade9), cleared: (bestByLevel.grade9 ?? 0) >= 8 },
+  ];
+
+  const dailyQuests: DailyQuestItem[] = [
+    {
+      id: "quest-words",
+      step: 1,
+      title: "词汇热身",
+      detail: "认读或复习 1 轮词卡（5 词）",
+      done: todayWordsDone,
+      destination: "words",
+    },
+    {
+      id: "quest-core",
+      step: 2,
+      title: "必拿分套路",
+      detail: "练 1 题词形转换、整句改写或语法",
+      done: todayCoreDone,
+      destination: "word-form",
+    },
+    {
+      id: "quest-sense",
+      step: 3,
+      title: "听读语感",
+      detail: "完成 1 步短文听读或听力/阅读",
+      done: todaySenseDone,
+      destination: "passages",
+    },
+  ];
+  const dailyQuestsCompleted = dailyQuests.filter((q) => q.done).length;
 
   // Compute Monday..Sunday of current Shanghai week
   const todayUtc = Date.parse(`${today}T00:00:00Z`);
@@ -423,6 +525,10 @@ export function computeStudyRhythm(
     weekTarget: 5,
     totalActiveDays,
     currentStreak,
+    dailyQuests,
+    dailyQuestsCompleted,
+    dailyQuestsTotal: dailyQuests.length,
+    stageLadder,
     cards,
     unlockedCount,
     totalCards: cards.length,

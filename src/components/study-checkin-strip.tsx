@@ -12,10 +12,12 @@ const quickModules: {
   meta: string;
   tag: string;
 }[] = [
-  { destination: "words", title: "背 5 个词卡", meta: "1,619 词 · 例句跟读", tag: "词汇" },
-  { destination: "passages", title: "听读一篇短文", meta: "36 篇 · 听读背诵换词", tag: "短文" },
+  { destination: "words", title: "背 5 个词卡", meta: "1,619 词 · 524 基础词优先", tag: "词汇" },
+  { destination: "word-form", title: "词形转换", meta: "100 题 · 中考高频送分", tag: "提分" },
+  { destination: "sentences", title: "整句改写", meta: "40 题 · 20 类必考句型", tag: "提分" },
   { destination: "grammar", title: "练 1 节语法课", meta: "51 课 · 规则 + 刷题", tag: "语法" },
-  { destination: "skills", title: "听读写综合", meta: "阅读 · 完形 · 词形 · 写作", tag: "综合" },
+  { destination: "passages", title: "听读一篇短文", meta: "36 篇 · 听读跟读换词", tag: "短文" },
+  { destination: "mini-mock", title: "15 分钟小模考", meta: "初一→初三三档闯关", tag: "测验" },
 ];
 
 export default function StudyCheckinStrip({
@@ -99,6 +101,69 @@ export default function StudyCheckinStrip({
             本周已学 <strong>{summary.weekActiveCount} / {summary.weekTarget}</strong> 天 · 累计{" "}
             <strong>{summary.totalActiveDays}</strong> 天（漏一天不清零累计）
           </p>
+          <div className="daily-quest-box" aria-label="今日三步闯关任务">
+            <div className="daily-quest-head">
+              <strong>
+                {summary.dailyQuestsCompleted === summary.dailyQuestsTotal
+                  ? "今日 3/3 闯关全部通关 ✓"
+                  : `今日闯关任务（${summary.dailyQuestsCompleted} / ${summary.dailyQuestsTotal}）`}
+              </strong>
+              <small>按自己顺序练，不锁死</small>
+            </div>
+            <ol className="daily-quest-list">
+              {summary.dailyQuests.map((quest) => (
+                <li key={quest.id} className={quest.done ? "is-done" : ""}>
+                  <button
+                    type="button"
+                    className="daily-quest-btn"
+                    onClick={() => onStart(quest.destination)}
+                  >
+                    <span className="daily-quest-step" aria-hidden="true">
+                      {quest.done ? "✓" : quest.step}
+                    </span>
+                    <span className="daily-quest-copy">
+                      <strong>{quest.title}</strong>
+                      <small>{quest.detail}</small>
+                    </span>
+                    <span className="daily-quest-status">
+                      {quest.done ? "已通关" : "去闯关 →"}
+                    </span>
+                  </button>
+                </li>
+              ))}
+            </ol>
+          </div>
+          <div className="stage-ladder-box" aria-label="初三保底三档关卡">
+            <div className="stage-ladder-head">
+              <strong>阶段闯关星级</strong>
+              <button
+                type="button"
+                className="text-button stage-ladder-go"
+                onClick={() => onStart("mini-mock")}
+              >
+                去测验冲星 →
+              </button>
+            </div>
+            <div className="stage-ladder-grid">
+              {summary.stageLadder.map((stage) => (
+                <button
+                  key={stage.id}
+                  type="button"
+                  className={`stage-pill${stage.cleared ? " is-cleared" : ""}`}
+                  onClick={() => onStart("mini-mock")}
+                >
+                  <span>{stage.label}</span>
+                  <strong aria-label={`${stage.stars} 颗星`}>
+                    {"★".repeat(stage.stars)}
+                    {"☆".repeat(3 - stage.stars)}
+                  </strong>
+                  <small>
+                    {stage.bestScore !== null ? `最高 ${stage.bestScore}/${stage.total}` : "待挑战"}
+                  </small>
+                </button>
+              ))}
+            </div>
+          </div>
           {summary.nextCard ? (
             <div className="checkin-next-card">
               <div className="checkin-next-copy">
@@ -141,6 +206,13 @@ export default function StudyCheckinStrip({
             </button>
           ))}
         </div>
+        <button
+          type="button"
+          className="text-button quick-more-skills"
+          onClick={() => onStart("skills")}
+        >
+          更多听读写综合（阅读 · 完形 · 简答 · 写作）→
+        </button>
       </section>
     </div>
   );

@@ -84,12 +84,12 @@ try {
   const { sentenceTasks, sentenceTaskVersion } = await import(pathToFileURL(path.join(temporary,"sentence-expression.mjs")).href);
   const { validSentenceVersion } = await import(pathToFileURL(path.join(temporary,"sentence-expression-evidence.mjs")).href);
   const errors = [];
-  if (sentenceTasks.length !== 8 || new Set(sentenceTasks.map(task => task.id)).size !== sentenceTasks.length || new Set(sentenceTasks.map(task => task.goalId)).size !== 4) errors.push("整句改写题目或目标数量需核对");
+  if (sentenceTasks.length !== 40 || new Set(sentenceTasks.map(task => task.id)).size !== sentenceTasks.length || new Set(sentenceTasks.map(task => task.goalId)).size !== 20) errors.push("整句改写题目或目标数量需核对");
   for (const task of sentenceTasks) {
     if (!validSentenceVersion(sentenceTaskVersion(task)) || !lessons.some(lesson => lesson.id === task.sourceLessonId)) errors.push(`整句改写来源或结构无效 ${task.id}`);
     if (task.stage === "context-check" && !sentenceTasks.some(other => other.id === task.relatedTaskId && other.goalId === task.goalId)) errors.push(`整句改写换语境关联无效 ${task.id}`);
   }
-  console.log("整句改写内容检查：8题4目标、句型快照、来源微课和换语境关联；仍待独立教学审核。");
+  console.log("整句改写内容检查：40题20目标、句型快照、来源微课和换语境关联；仍待独立教学审核。");
   for (const lesson of lessons) {
     if (lesson.sourceEntryIds?.some((id) => !calendarIds.has(id)))
       errors.push(`来源条目不存在 ${lesson.id}`);

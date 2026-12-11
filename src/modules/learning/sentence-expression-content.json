@@ -131,6 +131,515 @@
       ],
       "explanation": "Lisa是第三人称单数，用Does开头，原句的walks恢复原形walk。",
       "modelAnswer": "Does Lisa walk to school?"
+    },
+    {
+      "id": "sentence-negative-past-1",
+      "goalId": "negative-past",
+      "goalLabel": "一般过去时否定",
+      "stage": "foundation",
+      "sourceLessonId": "past-simple",
+      "original": "He visited his grandparents yesterday.",
+      "translation": "他昨天看望了祖父母。",
+      "instruction": "改成否定句，注意动词形态。",
+      "answers": [
+        "He did not visit his grandparents yesterday.",
+        "He didn't visit his grandparents yesterday."
+      ],
+      "explanation": "一般过去时实义动词变否定用 did not / didn't，后面的动词 visited 必须恢复原形 visit。",
+      "modelAnswer": "He did not visit his grandparents yesterday."
+    },
+    {
+      "id": "sentence-negative-past-2",
+      "goalId": "negative-past",
+      "goalLabel": "一般过去时否定",
+      "stage": "context-check",
+      "relatedTaskId": "sentence-negative-past-1",
+      "sourceLessonId": "past-simple",
+      "original": "Lucy bought a new schoolbag last week.",
+      "translation": "露西上周买了一个新书包。",
+      "instruction": "改成否定句，注意不规则动词恢复原形。",
+      "answers": [
+        "Lucy did not buy a new schoolbag last week.",
+        "Lucy didn't buy a new schoolbag last week."
+      ],
+      "explanation": "bought 的原形是 buy；加 did not / didn't 后动词恢复原形 buy。",
+      "modelAnswer": "Lucy did not buy a new schoolbag last week."
+    },
+    {
+      "id": "sentence-question-past-1",
+      "goalId": "question-past",
+      "goalLabel": "一般过去时疑问",
+      "stage": "foundation",
+      "sourceLessonId": "past-simple",
+      "original": "They watched a science film last night.",
+      "translation": "他们昨晚看了一部科普电影。",
+      "instruction": "改成一般疑问句。",
+      "answers": [
+        "Did they watch a science film last night?"
+      ],
+      "explanation": "一般过去时实义动词变一般疑问句，句首加 Did，后面动词 watched 恢复原形 watch。",
+      "modelAnswer": "Did they watch a science film last night?"
+    },
+    {
+      "id": "sentence-question-past-2",
+      "goalId": "question-past",
+      "goalLabel": "一般过去时疑问",
+      "stage": "context-check",
+      "relatedTaskId": "sentence-question-past-1",
+      "sourceLessonId": "past-simple",
+      "original": "Ben went to the park with his dog.",
+      "translation": "本带着他的狗去了公园。",
+      "instruction": "改成一般疑问句，注意不规则动词还原。",
+      "answers": [
+        "Did Ben go to the park with his dog?"
+      ],
+      "explanation": "句首加 Did 后，过去式 went 必须还原为原形 go。",
+      "modelAnswer": "Did Ben go to the park with his dog?"
+    },
+    {
+      "id": "sentence-negative-modal-1",
+      "goalId": "negative-modal",
+      "goalLabel": "情态动词否定",
+      "stage": "foundation",
+      "sourceLessonId": "modal-verbs",
+      "original": "You can take photos in this hall.",
+      "translation": "你可以在这个展厅里拍照。",
+      "instruction": "改成否定句。",
+      "answers": [
+        "You cannot take photos in this hall.",
+        "You can not take photos in this hall.",
+        "You can't take photos in this hall."
+      ],
+      "explanation": "情态动词 can 变否定直接加 not（can't / cannot），动词原形 take 不变。",
+      "modelAnswer": "You can't take photos in this hall."
+    },
+    {
+      "id": "sentence-negative-modal-2",
+      "goalId": "negative-modal",
+      "goalLabel": "情态动词否定",
+      "stage": "context-check",
+      "relatedTaskId": "sentence-negative-modal-1",
+      "sourceLessonId": "modal-verbs",
+      "original": "Students should bring phones into the exam room.",
+      "translation": "学生应该把手机带进考场。",
+      "instruction": "用否定形式表达“不应该”。",
+      "answers": [
+        "Students should not bring phones into the exam room.",
+        "Students shouldn't bring phones into the exam room."
+      ],
+      "explanation": "情态动词 should 后直接加 not（shouldn't），动词原形 bring 不变。",
+      "modelAnswer": "Students shouldn't bring phones into the exam room."
+    },
+    {
+      "id": "sentence-question-modal-1",
+      "goalId": "question-modal",
+      "goalLabel": "情态动词一般疑问",
+      "stage": "foundation",
+      "sourceLessonId": "modal-verbs",
+      "original": "Amy can play the piano well.",
+      "translation": "埃米钢琴弹得很好。",
+      "instruction": "改成一般疑问句。",
+      "answers": [
+        "Can Amy play the piano well?"
+      ],
+      "explanation": "含情态动词 can 的句子变一般疑问句，直接把 Can 提到主语前。",
+      "modelAnswer": "Can Amy play the piano well?"
+    },
+    {
+      "id": "sentence-question-modal-2",
+      "goalId": "question-modal",
+      "goalLabel": "情态动词一般疑问",
+      "stage": "context-check",
+      "relatedTaskId": "sentence-question-modal-1",
+      "sourceLessonId": "modal-verbs",
+      "original": "We must finish the poster before Friday.",
+      "translation": "我们必须在周五前完成海报。",
+      "instruction": "改成一般疑问句。",
+      "answers": [
+        "Must we finish the poster before Friday?"
+      ],
+      "explanation": "把情态动词 Must 直接提到主语 we 前，其余语序不变。",
+      "modelAnswer": "Must we finish the poster before Friday?"
+    },
+    {
+      "id": "sentence-negative-future-1",
+      "goalId": "negative-future",
+      "goalLabel": "一般将来时否定",
+      "stage": "foundation",
+      "sourceLessonId": "future-simple",
+      "original": "It will rain tomorrow afternoon.",
+      "translation": "明天下午会下雨。",
+      "instruction": "改成否定句。",
+      "answers": [
+        "It will not rain tomorrow afternoon.",
+        "It won't rain tomorrow afternoon."
+      ],
+      "explanation": "will 变否定是在后面加 not，缩写形式为 won't（上海中考高频拼写）。",
+      "modelAnswer": "It won't rain tomorrow afternoon."
+    },
+    {
+      "id": "sentence-negative-future-2",
+      "goalId": "negative-future",
+      "goalLabel": "一般将来时否定",
+      "stage": "context-check",
+      "relatedTaskId": "sentence-negative-future-1",
+      "sourceLessonId": "future-simple",
+      "original": "They will hold the meeting in Room 201.",
+      "translation": "他们将在201室开会。",
+      "instruction": "改成否定句。",
+      "answers": [
+        "They will not hold the meeting in Room 201.",
+        "They won't hold the meeting in Room 201."
+      ],
+      "explanation": "在 will 后加 not（或缩写为 won't），动词原形 hold 保持不变。",
+      "modelAnswer": "They won't hold the meeting in Room 201."
+    },
+    {
+      "id": "sentence-question-future-1",
+      "goalId": "question-future",
+      "goalLabel": "一般将来时一般疑问",
+      "stage": "foundation",
+      "sourceLessonId": "future-simple",
+      "original": "The train will arrive at six o'clock.",
+      "translation": "火车将在六点到达。",
+      "instruction": "改成一般疑问句。",
+      "answers": [
+        "Will the train arrive at six o'clock?"
+      ],
+      "explanation": "把助动词 Will 提到主语 the train 之前，句末用问号。",
+      "modelAnswer": "Will the train arrive at six o'clock?"
+    },
+    {
+      "id": "sentence-question-future-2",
+      "goalId": "question-future",
+      "goalLabel": "一般将来时一般疑问",
+      "stage": "context-check",
+      "relatedTaskId": "sentence-question-future-1",
+      "sourceLessonId": "future-simple",
+      "original": "Mike will join the school volunteer club.",
+      "translation": "迈克将加入学校志愿者社团。",
+      "instruction": "改成一般疑问句。",
+      "answers": [
+        "Will Mike join the school volunteer club?"
+      ],
+      "explanation": "一般将来时变一般疑问句，把 Will 移至句首，动词 join 保持原形。",
+      "modelAnswer": "Will Mike join the school volunteer club?"
+    },
+    {
+      "id": "sentence-negative-perfect-1",
+      "goalId": "negative-perfect",
+      "goalLabel": "现在完成时否定",
+      "stage": "foundation",
+      "sourceLessonId": "present-perfect",
+      "original": "She has already finished her homework.",
+      "translation": "她已经完成作业了。",
+      "instruction": "改成否定句（注意 already 在否定句中要改成 yet 并放到句末）。",
+      "answers": [
+        "She has not finished her homework yet.",
+        "She hasn't finished her homework yet."
+      ],
+      "explanation": "上海中考必考：has 后加 not（hasn't），并且肯定句中的 already 变否定句要改为 yet 放句末。",
+      "modelAnswer": "She hasn't finished her homework yet."
+    },
+    {
+      "id": "sentence-negative-perfect-2",
+      "goalId": "negative-perfect",
+      "goalLabel": "现在完成时否定",
+      "stage": "context-check",
+      "relatedTaskId": "sentence-negative-perfect-1",
+      "sourceLessonId": "present-perfect",
+      "original": "They have already cleaned the lab.",
+      "translation": "他们已经打扫完实验室了。",
+      "instruction": "改成否定句（注意 already 变为句末 yet）。",
+      "answers": [
+        "They have not cleaned the lab yet.",
+        "They haven't cleaned the lab yet."
+      ],
+      "explanation": "have 变否定为 haven't / have not，同时 already 改为句末 yet。",
+      "modelAnswer": "They haven't cleaned the lab yet."
+    },
+    {
+      "id": "sentence-question-perfect-1",
+      "goalId": "question-perfect",
+      "goalLabel": "现在完成时疑问",
+      "stage": "foundation",
+      "sourceLessonId": "present-perfect",
+      "original": "Tom has visited the museum twice.",
+      "translation": "汤姆去过那座博物馆两次。",
+      "instruction": "改成一般疑问句。",
+      "answers": [
+        "Has Tom visited the museum twice?"
+      ],
+      "explanation": "现在完成时变一般疑问句，把助动词 Has 提到主语 Tom 前，过去分词 visited 不变。",
+      "modelAnswer": "Has Tom visited the museum twice?"
+    },
+    {
+      "id": "sentence-question-perfect-2",
+      "goalId": "question-perfect",
+      "goalLabel": "现在完成时疑问",
+      "stage": "context-check",
+      "relatedTaskId": "sentence-question-perfect-1",
+      "sourceLessonId": "present-perfect",
+      "original": "The students have read this novel.",
+      "translation": "学生们读过这本小说。",
+      "instruction": "改成一般疑问句。",
+      "answers": [
+        "Have the students read this novel?"
+      ],
+      "explanation": "把助动词 Have 移至主语 the students 前，其余部分保持不变。",
+      "modelAnswer": "Have the students read this novel?"
+    },
+    {
+      "id": "sentence-wh-where-1",
+      "goalId": "wh-where-when",
+      "goalLabel": "对地点/时间划线提问",
+      "stage": "foundation",
+      "sourceLessonId": "questions",
+      "original": "The art show is in the school hall.",
+      "translation": "美术展在学校礼堂举行。",
+      "instruction": "对地点“in the school hall”提问。",
+      "answers": [
+        "Where is the art show?"
+      ],
+      "explanation": "对地点提问用 Where，后接一般疑问语序 is the art show。",
+      "modelAnswer": "Where is the art show?"
+    },
+    {
+      "id": "sentence-wh-when-2",
+      "goalId": "wh-where-when",
+      "goalLabel": "对地点/时间划线提问",
+      "stage": "context-check",
+      "relatedTaskId": "sentence-wh-where-1",
+      "sourceLessonId": "questions",
+      "original": "The library opens at eight every morning.",
+      "translation": "图书馆每天早上八点开门。",
+      "instruction": "对时间“at eight every morning”提问（用 When）。",
+      "answers": [
+        "When does the library open?"
+      ],
+      "explanation": "对时间提问用 When；the library 为三单，借助助动词 does，opens 恢复原形 open。",
+      "modelAnswer": "When does the library open?"
+    },
+    {
+      "id": "sentence-wh-howlong-1",
+      "goalId": "wh-how-long-often",
+      "goalLabel": "对时长/频率提问",
+      "stage": "foundation",
+      "sourceLessonId": "questions",
+      "original": "Jack has lived in Shanghai for five years.",
+      "translation": "杰克已经在上海住了五年。",
+      "instruction": "对时长“for five years”提问。",
+      "answers": [
+        "How long has Jack lived in Shanghai?"
+      ],
+      "explanation": "对“for + 一段时间”提问固定用 How long，后接一般疑问语序 has Jack lived。",
+      "modelAnswer": "How long has Jack lived in Shanghai?"
+    },
+    {
+      "id": "sentence-wh-howoften-2",
+      "goalId": "wh-how-long-often",
+      "goalLabel": "对时长/频率提问",
+      "stage": "context-check",
+      "relatedTaskId": "sentence-wh-howlong-1",
+      "sourceLessonId": "questions",
+      "original": "We have a class meeting once a week.",
+      "translation": "我们每周开一次班会。",
+      "instruction": "对频率“once a week”提问。",
+      "answers": [
+        "How often do you have a class meeting?",
+        "How often do we have a class meeting?"
+      ],
+      "explanation": "对频率“once a week”提问固定用 How often，后接一般疑问句 do you/we have...",
+      "modelAnswer": "How often do you have a class meeting?"
+    },
+    {
+      "id": "sentence-exclam-how-1",
+      "goalId": "exclamation-how",
+      "goalLabel": "How 引导的感叹句",
+      "stage": "foundation",
+      "sourceLessonId": "exclamations",
+      "original": "The park is very quiet today.",
+      "translation": "今天公园非常安静。",
+      "instruction": "用 How 改成感叹句（去掉 very）。",
+      "answers": [
+        "How quiet the park is today!"
+      ],
+      "explanation": "How 感叹句核心结构：How + 形容词/副词 + 主语 + 谓语！原句的 very 要去掉。",
+      "modelAnswer": "How quiet the park is today!"
+    },
+    {
+      "id": "sentence-exclam-how-2",
+      "goalId": "exclamation-how",
+      "goalLabel": "How 引导的感叹句",
+      "stage": "context-check",
+      "relatedTaskId": "sentence-exclam-how-1",
+      "sourceLessonId": "exclamations",
+      "original": "Emma runs very fast.",
+      "translation": "埃玛跑得非常快。",
+      "instruction": "用 How 改成感叹句（去掉 very）。",
+      "answers": [
+        "How fast Emma runs!"
+      ],
+      "explanation": "修饰副词 fast 用 How 引导：How fast + 主语 Emma + 谓语 runs!",
+      "modelAnswer": "How fast Emma runs!"
+    },
+    {
+      "id": "sentence-exclam-what-1",
+      "goalId": "exclamation-what",
+      "goalLabel": "What 引导的感叹句",
+      "stage": "foundation",
+      "sourceLessonId": "exclamations",
+      "original": "It is a very useful dictionary.",
+      "translation": "这是一本非常有用的词典。",
+      "instruction": "用 What 改成感叹句（去掉 very）。",
+      "answers": [
+        "What a useful dictionary it is!"
+      ],
+      "explanation": "中心词是单数可数名词 dictionary，用 What a + 形容词 + 单数名词 + 主语 + 谓语！（useful 发辅音音素 /j/ 用 a）。",
+      "modelAnswer": "What a useful dictionary it is!"
+    },
+    {
+      "id": "sentence-exclam-what-2",
+      "goalId": "exclamation-what",
+      "goalLabel": "What 引导的感叹句",
+      "stage": "context-check",
+      "relatedTaskId": "sentence-exclam-what-1",
+      "sourceLessonId": "exclamations",
+      "original": "They are very friendly students.",
+      "translation": "他们是非常友善的学生。",
+      "instruction": "用 What 改成感叹句（去掉 very）。",
+      "answers": [
+        "What friendly students they are!"
+      ],
+      "explanation": "中心词 students 是复数名词，不加 a/an：What + 形容词 + 复数名词 + 主语 + 谓语！",
+      "modelAnswer": "What friendly students they are!"
+    },
+    {
+      "id": "sentence-tag-1",
+      "goalId": "tag-question",
+      "goalLabel": "反意疑问句",
+      "stage": "foundation",
+      "sourceLessonId": "tag-questions",
+      "original": "Peter likes playing basketball.",
+      "translation": "彼得喜欢打篮球。",
+      "instruction": "改为反意疑问句（在句末加上简短反意疑问部分）。",
+      "answers": [
+        "Peter likes playing basketball, doesn't he?"
+      ],
+      "explanation": "前肯后否：likes 是三单实义动词，反意部分用 doesn't + 代词 he。",
+      "modelAnswer": "Peter likes playing basketball, doesn't he?"
+    },
+    {
+      "id": "sentence-tag-2",
+      "goalId": "tag-question",
+      "goalLabel": "反意疑问句",
+      "stage": "context-check",
+      "relatedTaskId": "sentence-tag-1",
+      "sourceLessonId": "tag-questions",
+      "original": "Mary has never been to Paris.",
+      "translation": "玛丽从未去过巴黎。",
+      "instruction": "改为反意疑问句（注意 never 表否定）。",
+      "answers": [
+        "Mary has never been to Paris, has she?"
+      ],
+      "explanation": "上海中考必考陷阱：never 表示否定（前否后肯），因此反意部分用肯定形式 has she。",
+      "modelAnswer": "Mary has never been to Paris, has she?"
+    },
+    {
+      "id": "sentence-passive-1",
+      "goalId": "passive-voice",
+      "goalLabel": "主动语态改被动语态",
+      "stage": "foundation",
+      "sourceLessonId": "passive-voice",
+      "original": "People clean the street every morning.",
+      "translation": "人们每天早上清扫街道。",
+      "instruction": "改成以 The street 开头的被动语态句子（可省去 by people）。",
+      "answers": [
+        "The street is cleaned every morning.",
+        "The street is cleaned by people every morning."
+      ],
+      "explanation": "一般现在时被动语态：主语(The street) + is/are + 过去分词(cleaned)。",
+      "modelAnswer": "The street is cleaned every morning."
+    },
+    {
+      "id": "sentence-passive-2",
+      "goalId": "passive-voice",
+      "goalLabel": "主动语态改被动语态",
+      "stage": "context-check",
+      "relatedTaskId": "sentence-passive-1",
+      "sourceLessonId": "passive-voice",
+      "original": "The workers built this bridge in 2020.",
+      "translation": "工人们在2020年建造了这座桥。",
+      "instruction": "改成以 This bridge 开头的被动语态句子（可保留或省去 by the workers）。",
+      "answers": [
+        "This bridge was built in 2020.",
+        "This bridge was built by the workers in 2020."
+      ],
+      "explanation": "一般过去时被动语态：主语(This bridge) + was/were + 过去分词(built)。",
+      "modelAnswer": "This bridge was built in 2020."
+    },
+    {
+      "id": "sentence-tooto-1",
+      "goalId": "too-to-so-that",
+      "goalLabel": "so...that 与 too...to 转换",
+      "stage": "foundation",
+      "sourceLessonId": "infinitives",
+      "original": "The box is so heavy that the boy can't carry it.",
+      "translation": "这个箱子太重了，男孩搬不动。",
+      "instruction": "用 too...to 改写成同义简单句（保留 for the boy）。",
+      "answers": [
+        "The box is too heavy for the boy to carry."
+      ],
+      "explanation": "上海中考高频转换：so + adj. + that + 否定句 → too + adj. + (for sb.) + to do（注意句末不再加 it）。",
+      "modelAnswer": "The box is too heavy for the boy to carry."
+    },
+    {
+      "id": "sentence-tooto-2",
+      "goalId": "too-to-so-that",
+      "goalLabel": "so...that 与 too...to 转换",
+      "stage": "context-check",
+      "relatedTaskId": "sentence-tooto-1",
+      "sourceLessonId": "infinitives",
+      "original": "Lisa is so young that she can't go to school alone.",
+      "translation": "莉萨太小了，不能独自去上学。",
+      "instruction": "用 too...to 改写成同义简单句。",
+      "answers": [
+        "Lisa is too young to go to school alone."
+      ],
+      "explanation": "主语与从句主语一致时，直接改为 too + 形容词(young) + to + 动词原形(go)。",
+      "modelAnswer": "Lisa is too young to go to school alone."
+    },
+    {
+      "id": "sentence-spend-1",
+      "goalId": "spend-it-takes",
+      "goalLabel": "spend 与 It takes 同义转换",
+      "stage": "foundation",
+      "sourceLessonId": "infinitives",
+      "original": "I spent two hours finishing the project.",
+      "translation": "我花了两小时完成这个项目。",
+      "instruction": "用 It took me... 改写成同义句。",
+      "answers": [
+        "It took me two hours to finish the project."
+      ],
+      "explanation": "上海中考高频同义转换：sb. spent + 时间 + doing → It took sb. + 时间 + to do（注意宾格 me 与不定式 to finish）。",
+      "modelAnswer": "It took me two hours to finish the project."
+    },
+    {
+      "id": "sentence-spend-2",
+      "goalId": "spend-it-takes",
+      "goalLabel": "spend 与 It takes 同义转换",
+      "stage": "context-check",
+      "relatedTaskId": "sentence-spend-1",
+      "sourceLessonId": "infinitives",
+      "original": "It takes Tom twenty minutes to walk to school.",
+      "translation": "汤姆步行去学校需要二十分钟。",
+      "instruction": "用 Tom spends... 改写成同义句。",
+      "answers": [
+        "Tom spends twenty minutes walking to school.",
+        "Tom spends twenty minutes in walking to school."
+      ],
+      "explanation": "人作主语用 spend：Tom spends + 时间 + (in) doing sth.（注意三单 spends 与动名词 walking）。",
+      "modelAnswer": "Tom spends twenty minutes walking to school."
     }
   ]
 }

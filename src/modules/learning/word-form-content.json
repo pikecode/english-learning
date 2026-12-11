@@ -622,6 +622,939 @@
       "answers": [
         "help"
       ]
+    },
+    {
+      "id": "word-form-tooth",
+      "category": "number",
+      "baseWord": "tooth",
+      "baseMeaning": "牙齿",
+      "template": "Remember to brush your ____ twice a day.",
+      "modelAnswer": "teeth",
+      "answers": [
+        "teeth"
+      ],
+      "translation": "记得每天刷两次牙。",
+      "explanation": "刷牙涉及多颗牙齿，tooth 的不规则复数是 teeth。",
+      "sourceEntryId": "ce2022-p132-c1-r17",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-context-tooth",
+      "category": "number",
+      "baseWord": "tooth",
+      "baseMeaning": "牙齿",
+      "template": "The baby has only one ____ right now.",
+      "modelAnswer": "tooth",
+      "answers": [
+        "tooth"
+      ],
+      "translation": "这个宝宝现在只长了一颗牙。",
+      "explanation": "one 表示单数，用原形 tooth。",
+      "sourceEntryId": "ce2022-p132-c1-r17",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-tooth"
+    },
+    {
+      "id": "word-form-foot",
+      "category": "number",
+      "baseWord": "foot",
+      "baseMeaning": "脚",
+      "template": "My ____ hurt after the long walk.",
+      "modelAnswer": "feet",
+      "answers": [
+        "feet"
+      ],
+      "translation": "走了这么远的路，我的双脚很疼。",
+      "explanation": "双脚用复数，foot 的不规则复数是 feet，且动词 hurt 为原形提示主语为复数。",
+      "sourceEntryId": "ce2022-p115-c2-r10",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-context-foot",
+      "category": "number",
+      "baseWord": "foot",
+      "baseMeaning": "脚",
+      "template": "We usually go to school on ____.",
+      "modelAnswer": "foot",
+      "answers": [
+        "foot"
+      ],
+      "translation": "我们通常步行上学。",
+      "explanation": "on foot 是固定搭配，表示“步行”，用单数 foot。",
+      "sourceEntryId": "ce2022-p115-c2-r10",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-foot"
+    },
+    {
+      "id": "word-form-knife",
+      "category": "number",
+      "baseWord": "knife",
+      "baseMeaning": "刀",
+      "template": "Put these sharp ____ away from the kids.",
+      "modelAnswer": "knives",
+      "answers": [
+        "knives"
+      ],
+      "translation": "把这些锋利的刀放到孩子们够不到的地方。",
+      "explanation": "these 后接复数；以 fe 结尾的 knife 变复数需改 fe 为 ves，即 knives。",
+      "sourceEntryId": "ce2022-p119-c2-r3",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-context-knife",
+      "category": "number",
+      "baseWord": "knife",
+      "baseMeaning": "刀",
+      "template": "Please pass me a ____ to cut the cake.",
+      "modelAnswer": "knife",
+      "answers": [
+        "knife"
+      ],
+      "translation": "请递给我一把刀来切蛋糕。",
+      "explanation": "a 后接可数名词单数，用原形 knife。",
+      "sourceEntryId": "ce2022-p119-c2-r3",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-knife"
+    },
+    {
+      "id": "word-form-city",
+      "category": "number",
+      "baseWord": "city",
+      "baseMeaning": "城市",
+      "template": "Shanghai and Beijing are two big ____ in China.",
+      "modelAnswer": "cities",
+      "answers": [
+        "cities"
+      ],
+      "translation": "上海和北京是中国的两座大城市。",
+      "explanation": "two 后接复数；辅音字母加 y 结尾的 city 变 y 为 i 加 es，即 cities。",
+      "sourceEntryId": "ce2022-p110-c2-r16",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-context-city",
+      "category": "number",
+      "baseWord": "city",
+      "baseMeaning": "城市",
+      "template": "This ____ has a very convenient subway system.",
+      "modelAnswer": "city",
+      "answers": [
+        "city"
+      ],
+      "translation": "这座城市有非常便捷的地铁系统。",
+      "explanation": "this 与动词 has 均为单数，用原形 city。",
+      "sourceEntryId": "ce2022-p110-c2-r16",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-city"
+    },
+    {
+      "id": "word-form-photo",
+      "category": "number",
+      "baseWord": "photo",
+      "baseMeaning": "照片",
+      "template": "We took many ____ during our school trip.",
+      "modelAnswer": "photos",
+      "answers": [
+        "photos"
+      ],
+      "translation": "我们在学校春游时拍了很多照片。",
+      "explanation": "many 后接复数；photo 是外来缩写词，复数直接加 s 为 photos（不加 es）。",
+      "sourceEntryId": "ce2022-p124-c1-r28",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-context-photo",
+      "category": "number",
+      "baseWord": "photo",
+      "baseMeaning": "照片",
+      "template": "Here is a ____ of our whole class.",
+      "modelAnswer": "photo",
+      "answers": [
+        "photo"
+      ],
+      "translation": "这是我们全班的一张合影。",
+      "explanation": "a 后接单数可数名词，用原形 photo。",
+      "sourceEntryId": "ce2022-p124-c1-r28",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-photo"
+    },
+    {
+      "id": "word-form-story",
+      "category": "number",
+      "baseWord": "story",
+      "baseMeaning": "故事",
+      "template": "Grandma often tells us interesting ____ at night.",
+      "modelAnswer": "stories",
+      "answers": [
+        "stories"
+      ],
+      "translation": "奶奶晚上经常给我们讲有趣的故事。",
+      "explanation": "空前无冠词且表示泛指多个故事，辅音字母加 y 结尾的 story 变复数为 stories。",
+      "sourceEntryId": "ce2022-p130-c1-r19",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-context-story",
+      "category": "number",
+      "baseWord": "story",
+      "baseMeaning": "故事",
+      "template": "Can you share a short ____ in English?",
+      "modelAnswer": "story",
+      "answers": [
+        "story"
+      ],
+      "translation": "你能用英语分享一个简短的故事吗？",
+      "explanation": "a short 后接单数名词 story。",
+      "sourceEntryId": "ce2022-p130-c1-r19",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-story"
+    },
+    {
+      "id": "word-form-he",
+      "category": "pronoun",
+      "baseWord": "he",
+      "baseMeaning": "他",
+      "template": "Jack fixed the broken bike all by ____.",
+      "modelAnswer": "himself",
+      "answers": [
+        "himself"
+      ],
+      "translation": "杰克独自把坏掉的自行车修好了。",
+      "explanation": "by oneself 表示“独自”，主语是男性 Jack，用反身代词 himself。",
+      "sourceEntryId": "ce2022-p117-c1-r17",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-context-he",
+      "category": "pronoun",
+      "baseWord": "he",
+      "baseMeaning": "他",
+      "template": "That blue notebook on the chair is ____.",
+      "modelAnswer": "his",
+      "answers": [
+        "his"
+      ],
+      "translation": "椅子上那本蓝色笔记本是他的。",
+      "explanation": "空后没有名词，表示“他的（笔记本）”，用名词性物主代词 his。",
+      "sourceEntryId": "ce2022-p117-c1-r17",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-he"
+    },
+    {
+      "id": "word-form-you",
+      "category": "pronoun",
+      "baseWord": "you",
+      "baseMeaning": "你；你们",
+      "template": "Help ____ to some fruit, Tom.",
+      "modelAnswer": "yourself",
+      "answers": [
+        "yourself"
+      ],
+      "translation": "汤姆，随便吃点水果吧。",
+      "explanation": "help oneself to 表示“请自便”，对象是单数 Tom，用反身代词 yourself。",
+      "sourceEntryId": "ce2022-p135-c1-r8",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-context-you",
+      "category": "pronoun",
+      "baseWord": "you",
+      "baseMeaning": "你；你们",
+      "template": "My umbrella is red, and ____ is yellow.",
+      "modelAnswer": "yours",
+      "answers": [
+        "yours"
+      ],
+      "translation": "我的雨伞是红色的，你的是黄色的。",
+      "explanation": "空后无名词，指代“你的雨伞”，用名词性物主代词 yours。",
+      "sourceEntryId": "ce2022-p135-c1-r8",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-you"
+    },
+    {
+      "id": "word-form-it",
+      "category": "pronoun",
+      "baseWord": "it",
+      "baseMeaning": "它",
+      "template": "The cat washed ____ face after eating.",
+      "modelAnswer": "its",
+      "answers": [
+        "its"
+      ],
+      "translation": "小猫吃完饭后洗了洗它的脸。",
+      "explanation": "修饰后面的名词 face，用形容词性物主代词 its（注意没有撇号）。",
+      "sourceEntryId": "ce2022-p118-c2-r26",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-context-it",
+      "category": "pronoun",
+      "baseWord": "it",
+      "baseMeaning": "它",
+      "template": "The machine can turn off by ____ after ten minutes.",
+      "modelAnswer": "itself",
+      "answers": [
+        "itself"
+      ],
+      "translation": "这台机器十分钟后会自动关闭。",
+      "explanation": "by itself 表示“自动地；独自地”，指代机器本身用反身代词 itself。",
+      "sourceEntryId": "ce2022-p118-c2-r26",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-it"
+    },
+    {
+      "id": "word-form-happy",
+      "category": "building",
+      "baseWord": "happy",
+      "baseMeaning": "开心的",
+      "template": "The children were singing ____ in the playground.",
+      "modelAnswer": "happily",
+      "answers": [
+        "happily"
+      ],
+      "translation": "孩子们正在操场上开心地唱歌。",
+      "explanation": "修饰动词 singing 需要副词；以辅音字母加 y 结尾的 happy 变 y 为 i 加 ly，即 happily。",
+      "sourceEntryId": "ce2022-p117-c1-r10",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-context-happy",
+      "category": "building",
+      "baseWord": "happy",
+      "baseMeaning": "开心的",
+      "template": "True ____ comes from helping others.",
+      "modelAnswer": "happiness",
+      "answers": [
+        "happiness"
+      ],
+      "translation": "真正的快乐来自帮助他人。",
+      "explanation": "形容词 True 后需要名词作主语，happy 的名词形式是 happiness。",
+      "sourceEntryId": "ce2022-p117-c1-r10",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-happy"
+    },
+    {
+      "id": "word-form-safe",
+      "category": "building",
+      "baseWord": "safe",
+      "baseMeaning": "安全的",
+      "template": "Road ____ is important for every student.",
+      "modelAnswer": "safety",
+      "answers": [
+        "safety"
+      ],
+      "translation": "道路安全对每个学生都很重要。",
+      "explanation": "Road 后需要名词作主语，safe 的名词形式是 safety。",
+      "sourceEntryId": "ce2022-p127-c2-r5",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-context-safe",
+      "category": "building",
+      "baseWord": "safe",
+      "baseMeaning": "安全的",
+      "template": "The plane landed ____ in the heavy rain.",
+      "modelAnswer": "safely",
+      "answers": [
+        "safely"
+      ],
+      "translation": "飞机在大雨中安全降落了。",
+      "explanation": "修饰动词 landed 需要副词，safe 直接加 ly 变为 safely。",
+      "sourceEntryId": "ce2022-p127-c2-r5",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-safe"
+    },
+    {
+      "id": "word-form-health",
+      "category": "building",
+      "baseWord": "health",
+      "baseMeaning": "健康",
+      "template": "Eating fresh vegetables helps you stay ____.",
+      "modelAnswer": "healthy",
+      "answers": [
+        "healthy"
+      ],
+      "translation": "吃新鲜蔬菜有助于你保持健康。",
+      "explanation": "系动词 stay 后接形容词作表语，health 变形容词为 healthy。",
+      "sourceEntryId": "ce2022-p117-c1-r19",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-context-health",
+      "category": "building",
+      "baseWord": "health",
+      "baseMeaning": "健康",
+      "template": "We should eat ____ and exercise every week.",
+      "modelAnswer": "healthily",
+      "answers": [
+        "healthily"
+      ],
+      "translation": "我们应该健康饮食并每周锻炼。",
+      "explanation": "修饰动词 eat 需要副词，由 healthy 变 y 为 i 加 ly 得 healthily。",
+      "sourceEntryId": "ce2022-p117-c1-r19",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-health"
+    },
+    {
+      "id": "word-form-luck",
+      "category": "building",
+      "baseWord": "luck",
+      "baseMeaning": "运气",
+      "template": "____, we caught the last bus home.",
+      "modelAnswer": "Luckily",
+      "answers": [
+        "Luckily",
+        "luckily"
+      ],
+      "translation": "幸运的是，我们赶上了回家的末班车。",
+      "explanation": "修饰整个句子用副词，luck 先变形容词 lucky 再变副词 Luckily（句首大写）。",
+      "sourceEntryId": "ce2022-p120-c2-r16",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-context-luck",
+      "category": "building",
+      "baseWord": "luck",
+      "baseMeaning": "运气",
+      "template": "You are so ____ to win a free ticket.",
+      "modelAnswer": "lucky",
+      "answers": [
+        "lucky"
+      ],
+      "translation": "你真幸运，赢得了一张免费门票。",
+      "explanation": "be so 后接形容词作表语，luck 变形容词为 lucky。",
+      "sourceEntryId": "ce2022-p120-c2-r16",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-luck"
+    },
+    {
+      "id": "word-form-noise",
+      "category": "building",
+      "baseWord": "noise",
+      "baseMeaning": "噪音",
+      "template": "It is too ____ here to hear the teacher clearly.",
+      "modelAnswer": "noisy",
+      "answers": [
+        "noisy"
+      ],
+      "translation": "这里太吵了，听不清老师说话。",
+      "explanation": "is too 后接形容词作表语，noise 去 e 加 y 变为 noisy。",
+      "sourceEntryId": "ce2022-p122-c2-r13",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-context-noise",
+      "category": "building",
+      "baseWord": "noise",
+      "baseMeaning": "噪音",
+      "template": "A group of boys walked ____ down the hallway.",
+      "modelAnswer": "noisily",
+      "answers": [
+        "noisily"
+      ],
+      "translation": "一群男孩吵吵闹闹地走过走廊。",
+      "explanation": "修饰动词 walked 需要副词，noisy 变 y 为 i 加 ly 得 noisily。",
+      "sourceEntryId": "ce2022-p122-c2-r13",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-noise"
+    },
+    {
+      "id": "word-form-science",
+      "category": "building",
+      "baseWord": "science",
+      "baseMeaning": "科学",
+      "template": "My cousin wants to become a ____ in the future.",
+      "modelAnswer": "scientist",
+      "answers": [
+        "scientist"
+      ],
+      "translation": "我表哥将来想成为一名科学家。",
+      "explanation": "a 后接表示职业的单数名词，science 变为“科学家”是 scientist。",
+      "sourceEntryId": "ce2022-p127-c2-r20",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-context-science",
+      "category": "building",
+      "baseWord": "science",
+      "baseMeaning": "科学",
+      "template": "The students did a ____ experiment in the lab.",
+      "modelAnswer": "scientific",
+      "answers": [
+        "scientific"
+      ],
+      "translation": "学生们在实验室里做了一项科学实验。",
+      "explanation": "修饰名词 experiment 需要形容词，science 的形容词形式是 scientific。",
+      "sourceEntryId": "ce2022-p127-c2-r20",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-science"
+    },
+    {
+      "id": "word-form-invent",
+      "category": "building",
+      "baseWord": "invent",
+      "baseMeaning": "发明",
+      "template": "The Internet is a great ____ of the twentieth century.",
+      "modelAnswer": "invention",
+      "answers": [
+        "invention"
+      ],
+      "translation": "互联网是二十世纪的一项伟大发明。",
+      "explanation": "a great 后接单数名词，invent 的名词“发明物”是 invention。",
+      "sourceEntryId": "ce2022-p118-c2-r23",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-context-invent",
+      "category": "building",
+      "baseWord": "invent",
+      "baseMeaning": "发明",
+      "template": "Thomas Edison was a famous ____ with over a thousand patents.",
+      "modelAnswer": "inventor",
+      "answers": [
+        "inventor"
+      ],
+      "translation": "托马斯·爱迪生是一位拥有一千多项专利的著名发明家。",
+      "explanation": "a famous 后指代人，invent 加 or 变为“发明家” inventor。",
+      "sourceEntryId": "ce2022-p118-c2-r23",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-invent"
+    },
+    {
+      "id": "word-form-possible",
+      "category": "building",
+      "baseWord": "possible",
+      "baseMeaning": "可能的",
+      "template": "It is ____ to finish a 10-kilometer run in two minutes.",
+      "modelAnswer": "impossible",
+      "answers": [
+        "impossible"
+      ],
+      "translation": "在两分钟内跑完十公里是不可能的。",
+      "explanation": "句意表示“不可能的”，possible 加否定前缀 im- 变为 impossible。",
+      "sourceEntryId": "ce2022-p125-c1-r17",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-context-possible",
+      "category": "building",
+      "baseWord": "possible",
+      "baseMeaning": "可能的",
+      "template": "This is ____ the best movie I have seen this year.",
+      "modelAnswer": "possibly",
+      "answers": [
+        "possibly"
+      ],
+      "translation": "这可能是我今年看过的最好的电影。",
+      "explanation": "此处作状语修饰全句，possible 去 e 加 y 变为副词 possibly。",
+      "sourceEntryId": "ce2022-p125-c1-r17",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-possible"
+    },
+    {
+      "id": "word-form-polite",
+      "category": "building",
+      "baseWord": "polite",
+      "baseMeaning": "有礼貌的",
+      "template": "Always speak ____ to your parents and teachers.",
+      "modelAnswer": "politely",
+      "answers": [
+        "politely"
+      ],
+      "translation": "对父母和老师说话要始终有礼貌。",
+      "explanation": "修饰动词 speak 需要副词，polite 直接加 ly 变为 politely。",
+      "sourceEntryId": "ce2022-p125-c1-r7",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-context-polite",
+      "category": "building",
+      "baseWord": "polite",
+      "baseMeaning": "有礼貌的",
+      "template": "It is ____ to interrupt others while they are speaking.",
+      "modelAnswer": "impolite",
+      "answers": [
+        "impolite"
+      ],
+      "translation": "在别人说话时打断是不礼貌的。",
+      "explanation": "句意表示“不礼貌的”，polite 加否定前缀 im- 变为 impolite。",
+      "sourceEntryId": "ce2022-p125-c1-r7",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-polite"
+    },
+    {
+      "id": "word-form-usual",
+      "category": "building",
+      "baseWord": "usual",
+      "baseMeaning": "通常的",
+      "template": "I ____ read English for fifteen minutes before bed.",
+      "modelAnswer": "usually",
+      "answers": [
+        "usually"
+      ],
+      "translation": "我通常睡前读十五分钟英语。",
+      "explanation": "修饰动词 read 作频度副词，usual 加 ly 变为 usually。",
+      "sourceEntryId": "ce2022-p133-c1-r10",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-context-usual",
+      "category": "building",
+      "baseWord": "usual",
+      "baseMeaning": "通常的",
+      "template": "It is ____ for it to snow in Shanghai in May.",
+      "modelAnswer": "unusual",
+      "answers": [
+        "unusual"
+      ],
+      "translation": "上海五月下雪是很罕见的。",
+      "explanation": "句意表示“不寻常的”，usual 加否定前缀 un- 变为 unusual。",
+      "sourceEntryId": "ce2022-p133-c1-r10",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-usual"
+    },
+    {
+      "id": "word-form-true",
+      "category": "building",
+      "baseWord": "true",
+      "baseMeaning": "真实的",
+      "template": "You should always tell the ____ to your friends.",
+      "modelAnswer": "truth",
+      "answers": [
+        "truth"
+      ],
+      "translation": "你应该始终对朋友说实话。",
+      "explanation": "tell the truth 是高频固定搭配，true 的名词形式是 truth。",
+      "sourceEntryId": "ce2022-p132-c2-r13",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-context-true",
+      "category": "building",
+      "baseWord": "true",
+      "baseMeaning": "真实的",
+      "template": "I am ____ sorry for being late this morning.",
+      "modelAnswer": "truly",
+      "answers": [
+        "truly"
+      ],
+      "translation": "今天早上迟到了，我真心感到抱歉。",
+      "explanation": "修饰形容词 sorry 用副词；true 去 e 加 ly 变为 truly（上海中考高频易错拼写）。",
+      "sourceEntryId": "ce2022-p132-c2-r13",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-true"
+    },
+    {
+      "id": "word-form-easy",
+      "category": "comparison",
+      "baseWord": "easy",
+      "baseMeaning": "容易的",
+      "template": "This math problem is much ____ than the last one.",
+      "modelAnswer": "easier",
+      "answers": [
+        "easier"
+      ],
+      "translation": "这道数学题比上一道容易得多。",
+      "explanation": "much ... than 提示比较级；辅音字母加 y 结尾的 easy 变 y 为 i 加 er，即 easier。",
+      "sourceEntryId": "ce2022-p113-c2-r8",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-context-easy",
+      "category": "comparison",
+      "baseWord": "easy",
+      "baseMeaning": "容易的",
+      "template": "Which is the ____ way to get to the museum?",
+      "modelAnswer": "easiest",
+      "answers": [
+        "easiest"
+      ],
+      "translation": "去博物馆最容易的路线是哪一条？",
+      "explanation": "定冠词 the 后表示三者及以上比较，用最高级 easiest。",
+      "sourceEntryId": "ce2022-p113-c2-r8",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-easy"
+    },
+    {
+      "id": "word-form-hot",
+      "category": "comparison",
+      "baseWord": "hot",
+      "baseMeaning": "热的",
+      "template": "Today is even ____ than yesterday.",
+      "modelAnswer": "hotter",
+      "answers": [
+        "hotter"
+      ],
+      "translation": "今天比昨天还要热。",
+      "explanation": "even ... than 提示比较级；重读闭音节 hot 双写 t 加 er，即 hotter。",
+      "sourceEntryId": "ce2022-p118-c1-r4",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-context-hot",
+      "category": "comparison",
+      "baseWord": "hot",
+      "baseMeaning": "热的",
+      "template": "July is usually the ____ month of the year here.",
+      "modelAnswer": "hottest",
+      "answers": [
+        "hottest"
+      ],
+      "translation": "七月通常是这里一年中最热的月份。",
+      "explanation": "of the year 提示最高级，hot 双写 t 加 est 为 hottest。",
+      "sourceEntryId": "ce2022-p118-c1-r4",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-hot"
+    },
+    {
+      "id": "word-form-far",
+      "category": "comparison",
+      "baseWord": "far",
+      "baseMeaning": "远的",
+      "template": "My home is ____ from school than Lily's.",
+      "modelAnswer": "farther",
+      "answers": [
+        "farther",
+        "further"
+      ],
+      "translation": "我家离学校比莉莉家更远。",
+      "explanation": "than 提示比较级，far 表示距离更远常用 farther（也接受 further）。",
+      "sourceEntryId": "ce2022-p114-c2-r21",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-context-far",
+      "category": "comparison",
+      "baseWord": "far",
+      "baseMeaning": "远的",
+      "template": "Who jumped the ____ in the school sports meeting?",
+      "modelAnswer": "farthest",
+      "answers": [
+        "farthest",
+        "furthest"
+      ],
+      "translation": "校运会上谁跳得最远？",
+      "explanation": "the 加上范围提示最高级，far 的最高级是 farthest（也接受 furthest）。",
+      "sourceEntryId": "ce2022-p114-c2-r21",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-far"
+    },
+    {
+      "id": "word-form-many",
+      "category": "comparison",
+      "baseWord": "many",
+      "baseMeaning": "许多",
+      "template": "We need ____ volunteers for the weekend event.",
+      "modelAnswer": "more",
+      "answers": [
+        "more"
+      ],
+      "translation": "周末活动我们需要更多的志愿者。",
+      "explanation": "表示“更多的”，many 的不规则比较级是 more。",
+      "sourceEntryId": "ce2022-p121-c1-r3",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-context-many",
+      "category": "comparison",
+      "baseWord": "many",
+      "baseMeaning": "许多",
+      "template": "Among all the students, Ben read the ____ books this term.",
+      "modelAnswer": "most",
+      "answers": [
+        "most"
+      ],
+      "translation": "在所有学生中，本这学期读的书最多。",
+      "explanation": "Among all 加上 the 提示最高级，many 的最高级是 most。",
+      "sourceEntryId": "ce2022-p121-c1-r3",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-many"
+    },
+    {
+      "id": "word-form-verb-go",
+      "category": "verb",
+      "baseWord": "go",
+      "baseMeaning": "去",
+      "template": "We ____ to the Science Museum last Sunday.",
+      "modelAnswer": "went",
+      "answers": [
+        "went"
+      ],
+      "translation": "上周日我们去了科技馆。",
+      "explanation": "last Sunday 表示一般过去时，go 的不规则过去式是 went。",
+      "sourceEntryId": "ce2022-p116-c1-r25",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-verb-go-context",
+      "category": "verb",
+      "baseWord": "go",
+      "baseMeaning": "去",
+      "template": "My father has ____ to Beijing on business.",
+      "modelAnswer": "gone",
+      "answers": [
+        "gone"
+      ],
+      "translation": "我爸爸去北京出差了（还没回来）。",
+      "explanation": "has 后接过去分词构成现在完成时，go 的过去分词是 gone。",
+      "sourceEntryId": "ce2022-p116-c1-r25",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-verb-go"
+    },
+    {
+      "id": "word-form-verb-write",
+      "category": "verb",
+      "baseWord": "write",
+      "baseMeaning": "写",
+      "template": "She ____ a thank-you note to her teacher yesterday.",
+      "modelAnswer": "wrote",
+      "answers": [
+        "wrote"
+      ],
+      "translation": "她昨天给老师写了一张感谢卡。",
+      "explanation": "yesterday 表示一般过去时，write 的不规则过去式是 wrote。",
+      "sourceEntryId": "ce2022-p134-c2-r24",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-verb-write-context",
+      "category": "verb",
+      "baseWord": "write",
+      "baseMeaning": "写",
+      "template": "This storybook was ____ by a famous writer.",
+      "modelAnswer": "written",
+      "answers": [
+        "written"
+      ],
+      "translation": "这本故事书是一位著名作家写的。",
+      "explanation": "was ... by 构成一般过去时的被动语态，write 的过去分词是 written（双写 t）。",
+      "sourceEntryId": "ce2022-p134-c2-r24",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-verb-write"
+    },
+    {
+      "id": "word-form-verb-build",
+      "category": "verb",
+      "baseWord": "build",
+      "baseMeaning": "建造",
+      "template": "The workers ____ a new bridge over the river last year.",
+      "modelAnswer": "built",
+      "answers": [
+        "built"
+      ],
+      "translation": "工人们去年在河上建了一座新桥。",
+      "explanation": "last year 表示一般过去时，build 的过去式是 built。",
+      "sourceEntryId": "ce2022-p109-c1-r22",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-verb-build-context",
+      "category": "verb",
+      "baseWord": "build",
+      "baseMeaning": "建造",
+      "template": "A new library is being ____ near our community.",
+      "modelAnswer": "built",
+      "answers": [
+        "built"
+      ],
+      "translation": "我们社区附近正在建一座新图书馆。",
+      "explanation": "is being + 过去分词表示现在进行时的被动语态，build 的过去分词是 built。",
+      "sourceEntryId": "ce2022-p109-c1-r22",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-verb-build"
+    },
+    {
+      "id": "word-form-verb-speak",
+      "category": "verb",
+      "baseWord": "speak",
+      "baseMeaning": "说（语言）",
+      "template": "English is widely ____ around the world.",
+      "modelAnswer": "spoken",
+      "answers": [
+        "spoken"
+      ],
+      "translation": "英语在世界各地被广泛使用。",
+      "explanation": "主语 English 与 speak 是被动关系，is + 过去分词构成被动语态，speak 的过去分词是 spoken。",
+      "sourceEntryId": "ce2022-p129-c2-r17",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-verb-speak-context",
+      "category": "verb",
+      "baseWord": "speak",
+      "baseMeaning": "说（语言）",
+      "template": "He ____ to the headmaster about the plan yesterday.",
+      "modelAnswer": "spoke",
+      "answers": [
+        "spoke"
+      ],
+      "translation": "他昨天就这个计划和校长谈了话。",
+      "explanation": "yesterday 表示一般过去时，speak 的过去式是 spoke。",
+      "sourceEntryId": "ce2022-p129-c2-r17",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-verb-speak"
+    },
+    {
+      "id": "word-form-verb-break",
+      "category": "verb",
+      "baseWord": "break",
+      "baseMeaning": "打破；弄坏",
+      "template": "Who ____ the classroom window just now?",
+      "modelAnswer": "broke",
+      "answers": [
+        "broke"
+      ],
+      "translation": "刚才谁打破了教室的窗户？",
+      "explanation": "just now 表示一般过去时，break 的过去式是 broke。",
+      "sourceEntryId": "ce2022-p109-c1-r12",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-verb-break-context",
+      "category": "verb",
+      "baseWord": "break",
+      "baseMeaning": "打破；弄坏",
+      "template": "Be careful! There is ____ glass on the floor.",
+      "modelAnswer": "broken",
+      "answers": [
+        "broken"
+      ],
+      "translation": "小心！地板上有碎玻璃。",
+      "explanation": "修饰名词 glass 表示“破碎的”，用过去分词作定语 broken。",
+      "sourceEntryId": "ce2022-p109-c1-r12",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-verb-break"
+    },
+    {
+      "id": "word-form-verb-teach",
+      "category": "verb",
+      "baseWord": "teach",
+      "baseMeaning": "教",
+      "template": "Mr. Wang ____ us English two years ago.",
+      "modelAnswer": "taught",
+      "answers": [
+        "taught"
+      ],
+      "translation": "两年前王老师教我们英语。",
+      "explanation": "two years ago 表示一般过去时，teach 的不规则过去式是 taught。",
+      "sourceEntryId": "ce2022-p131-c1-r13",
+      "stage": "foundation"
+    },
+    {
+      "id": "word-form-verb-teach-context",
+      "category": "verb",
+      "baseWord": "teach",
+      "baseMeaning": "教",
+      "template": "Ms. Li has ____ math in this school for ten years.",
+      "modelAnswer": "taught",
+      "answers": [
+        "taught"
+      ],
+      "translation": "李老师已经在这所学校教了十年数学。",
+      "explanation": "has ... for ten years 构成现在完成时，teach 的过去分词也是 taught。",
+      "sourceEntryId": "ce2022-p131-c1-r13",
+      "stage": "context-check",
+      "relatedTaskId": "word-form-verb-teach"
     }
   ]
 }

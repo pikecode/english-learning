@@ -27,6 +27,7 @@ try {
     "catalog-meta",
     "passage-state",
     "study-rhythm",
+    "mini-mock",
     "word-bank-meta",
     "word-bank",
     "word-bank-feedback",
@@ -273,18 +274,22 @@ try {
     assert.equal(wordFormContextProgress(foundation).attempted, 0, "基础题不能点亮换句子目标");
     assert.equal(wordFormTasks[nextWordFormTask(foundation, day).index].stage, "context-check", "旧基础记录续接新题而非重置进度");
     assert.equal(wordFormContextProgress(foundation).unassistedCorrect, 0);
-    assert.equal(wordFormContextProgress(all).attempted, 20);
-    assert.equal(wordFormContextProgress(all).unassistedCorrect, 20);
+    const contextCount = wordFormTasks.filter(task => task.stage === "context-check").length;
+    const verbCount = wordFormTasks.filter(task => task.category === "verb").length;
+    const numberCount = wordFormTasks.filter(task => task.category === "number").length;
+    assert.equal(wordFormTasks.length, 100);
+    assert.equal(wordFormContextProgress(all).attempted, contextCount);
+    assert.equal(wordFormContextProgress(all).unassistedCorrect, contextCount);
     const legacy = all.filter(record => !wordFormTasks.find(task => task.id === record.taskId).id.startsWith("word-form-verb-"));
-    assert.equal(legacy.length, 32);
+    assert.equal(legacy.length, wordFormTasks.length - verbCount);
     const continued = nextWordFormTask(legacy, day);
-    assert.equal(wordFormTasks[continued.index].id, "word-form-verb-play", "旧32题记录应续到新增动词题");
+    assert.equal(wordFormTasks[continued.index].id, "word-form-verb-play", "旧非动词记录应续到新增动词题");
     const verbGoal = wordFormCategoryProgress(legacy).find(category => category.id === "verb");
-    assert.deepEqual([verbGoal.total, verbGoal.unattempted, verbGoal.unassistedCorrect], [8, 8, 0]);
+    assert.deepEqual([verbGoal.total, verbGoal.unattempted, verbGoal.unassistedCorrect], [verbCount, verbCount, 0]);
     const first = record(0, 1000), newer = record(0, 2000, false), helped = record(1, 1000, true, true);
     assert.equal(nextSkillTaskIndex([first, newer], "word-form", wordFormTasks), 1);
     const rows = wordFormCategoryProgress([newer, first, helped, { ...first, id: "unknown", taskId: "future-task" }]);
-    assert.deepEqual([rows[0].unattempted, rows[0].toPractise, rows[0].unassistedCorrect], [6, 2, 0]);
+    assert.deepEqual([rows[0].unattempted, rows[0].toPractise, rows[0].unassistedCorrect], [numberCount - 2, 2, 0]);
     for (const row of rows) assert.equal(row.unattempted + row.toPractise + row.unassistedCorrect, row.total);
     const tie = [{ ...first, id: "a" }, { ...first, id: "b", assisted: true }];
     assert.deepEqual(wordFormCategoryProgress(tie), wordFormCategoryProgress([...tie].reverse()));
@@ -1286,6 +1291,18 @@ try {
   const beforeConflict = captureSnapshot();
   await assert.rejects(() => restoreSnapshot({}, undefined, null), /已更新/);
   assert.deepEqual(captureSnapshot(), beforeConflict);
+  const { buildMiniMockPaper, mockLevels } = await load("mini-mock");
+  for (const level of mockLevels) {
+    const paper = buildMiniMockPaper(level.id);
+    assert.equal(paper.length, 10, `Mini-mock ${level.id} must have 10 questions`);
+    for (const q of paper) {
+      if (q.kind === "text") {
+        assert.ok(q.checkText && q.checkText(q.modelAnswer), `Model answer failed check on ${q.id}`);
+      } else {
+        assert.ok(q.choices && q.choices[q.correctChoice] === q.modelAnswer, `Choice mismatch on ${q.id}`);
+      }
+    }
+  }
   const { computeStudyRhythm } = await load("study-rhythm");
   {
     const now = Date.parse("2026-12-11T04:00:00.000Z"); // 2026-12-11 12:00 Shanghai (Friday)
@@ -1320,12 +1337,22 @@ try {
         bankMeta.wordBankKey,
         JSON.stringify({ version: 1, entries, days: ["2026-12-09", "2026-12-10", "2026-12-11", "2026-12-15"] }),
       ],
+      [
+        "english-mini-mock-v1:guest",
+        JSON.stringify([{ id: "m1", levelId: "grade7", score: 8, total: 10 }, { id: "m2", levelId: "grade8", score: 6, total: 10 }]),
+      ],
     ]);
     const active = computeStudyRhythm({ getItem: (k) => populated.get(k) ?? null }, now);
     assert.equal(active.todayActive, true);
     assert.equal(active.currentStreak, 3);
     assert.equal(active.totalActiveDays, 3);
     assert.equal(active.weekActiveCount, 3);
+    assert.equal(active.dailyQuestsCompleted, 1);
+    assert.equal(active.dailyQuests.find((q) => q.id === "quest-words").done, true);
+    assert.equal(active.stageLadder.find((s) => s.id === "grade7").stars, 3);
+    assert.equal(active.stageLadder.find((s) => s.id === "grade7").cleared, true);
+    assert.equal(active.stageLadder.find((s) => s.id === "grade8").stars, 1);
+    assert.equal(active.stageLadder.find((s) => s.id === "grade9").stars, 0);
     assert.equal(active.cards.find((c) => c.id === "word-icebreaker").unlocked, true);
     assert.equal(active.cards.find((c) => c.id === "word-independent").unlocked, true);
     assert.equal(active.unlockedCount, 2);

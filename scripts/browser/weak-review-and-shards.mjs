@@ -34,9 +34,11 @@ try {
   await checkin.waitFor();
   const quickModules = page.getByRole("region", { name: "今天还能练", exact: true });
   await quickModules.getByRole("button", { name: /背 5 个词卡/ }).waitFor();
+  await quickModules.getByRole("button", { name: /词形转换/ }).waitFor();
+  await quickModules.getByRole("button", { name: /整句改写/ }).waitFor();
   await quickModules.getByRole("button", { name: /听读一篇短文/ }).waitFor();
   await quickModules.getByRole("button", { name: /练 1 节语法课/ }).waitFor();
-  await quickModules.getByRole("button", { name: /听读写综合/ }).waitFor();
+  await quickModules.getByRole("button", { name: /15 分钟小模考/ }).waitFor();
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
 
   // 1. Start sharded WordBankLearning via DailyPlan CTA & verify audio speed toggle
@@ -55,8 +57,10 @@ try {
   }
   await wordCard.getByRole("heading", { name: "这一轮完成了", exact: true }).waitFor();
   await wordCard.getByRole("button", { name: "今天先到这里", exact: true }).click();
-  // Verify check-in lit today & Achievement Album unlocked 词汇破冰
+  // Verify check-in lit today, daily quest 1 cleared, & Achievement Album unlocked 词汇破冰
   await checkin.getByRole("heading", { name: /今日已点亮/ }).waitFor();
+  await checkin.getByText("今日闯关任务（1 / 3）", { exact: true }).waitFor();
+  await checkin.getByRole("button", { name: /初一打底/ }).waitFor();
   await checkin.getByRole("button", { name: /图鉴 \d+\/10/ }).click();
   const album = page.getByRole("region", { name: "我的成就图鉴", exact: true });
   await album.waitFor();
@@ -139,6 +143,17 @@ try {
   await progressSection.getByText("看看每个词到了哪一步", { exact: true }).click();
   await progressSection.getByRole("status").filter({ hasText: /显示 \d+ \/ 1619 个词卡/ }).waitFor();
   assert.equal(shardRequests.includes("/data/word-bank/catalog.json"), true, "catalog.json should load on demand when expanding word list");
+  // 6. Verify weekly parent report & 15-minute mini-mock flow
+  const report = page.getByRole("region", { name: "本周学习简报", exact: true });
+  await report.waitFor();
+  await report.getByRole("button", { name: "做一次 15 分钟阶段小模考 →", exact: true }).click();
+  const mock = page.getByRole("region", { name: "初三基础闯关小模考", exact: true });
+  await mock.getByRole("heading", { name: "初一打底关", exact: true }).waitFor();
+  await mock.getByRole("button", { name: "开始本关测验", exact: true }).first().click();
+  await mock.locator(".mock-choices input[type=radio]").first().click();
+  await mock.getByRole("button", { name: /交卷看诊断/ }).click();
+  await mock.getByRole("heading", { name: /本次得分：\d+ \/ 10 题/ }).waitFor();
+  await mock.getByRole("button", { name: "回到今日学习", exact: true }).click();
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
 
   assert.deepEqual(errors, []);

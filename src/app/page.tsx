@@ -60,6 +60,14 @@ const AchievementAlbum = dynamic(
   () => import("../components/achievement-album"),
   { loading: () => <p role="status">正在打开成就图鉴…</p> },
 );
+const MiniMockExam = dynamic(
+  () => import("../components/mini-mock-exam"),
+  { loading: () => <p role="status">正在准备阶段闯关小模考…</p> },
+);
+const WeeklyParentReport = dynamic(
+  () => import("../components/weekly-parent-report"),
+  { loading: () => null },
+);
 
 export default function Home() {
   const [view, setView] = useState<
@@ -88,6 +96,7 @@ export default function Home() {
   const [inCourse, setInCourse] = useState(false);
   const [grammarLaunch, setGrammarLaunch] = useState<GrammarLaunch | null>(null);
   const [grammarFocused, setGrammarFocused] = useState(false);
+  const [miniMockOpen, setMiniMockOpen] = useState(false);
   const [notice, setNotice] = useState("");
 
   const bumpDataVersion = useCallback(() => {
@@ -137,6 +146,12 @@ export default function Home() {
         setPassageEntry((value) => value + 1);
       } else if (destination === "grammar") {
         startGrammar({ kind: "recommended", daily: true });
+      } else if (destination === "word-form") {
+        setDailySentence(false);
+        setSkillEntry({ kind: "word-form", id: Date.now() });
+        setView("skills");
+      } else if (destination === "mini-mock") {
+        setMiniMockOpen(true);
       } else if (destination === "sentences") {
         setDailySentence(true);
         setInTraining(true);
@@ -168,8 +183,8 @@ export default function Home() {
     }
   }
 
-  const busy = inWordBank || inCourse || inTraining || grammarLaunch !== null;
-  const focused = inWordBank || inCourse || inTraining || grammarFocused;
+  const busy = inWordBank || inCourse || inTraining || grammarLaunch !== null || miniMockOpen;
+  const focused = inWordBank || inCourse || inTraining || grammarFocused || miniMockOpen;
   const showExplore = view === "learn" && (inCourse || inWordBank || explore || wordEntry > 0 || passageEntry > 0);
   const showPassages = showExplore && !inWordBank;
   const showWordBank = showExplore && !inCourse;
@@ -307,6 +322,35 @@ export default function Home() {
               onClose={closeGrammar}
               onFocusChange={setGrammarFocused}
               onDataChanged={bumpDataVersion}
+            />
+          ) : miniMockOpen ? (
+            <MiniMockExam
+              onClose={() => {
+                setMiniMockOpen(false);
+                setDataVersion((value) => value + 1);
+                window.scrollTo({ top: 0 });
+              }}
+              onPracticeSection={(section, lessonId) => {
+                setMiniMockOpen(false);
+                setDataVersion((value) => value + 1);
+                if (section === "grammar") {
+                  if (lessonId) startGrammar({ kind: "lesson", lessonId, daily: true });
+                  else startGrammar({ kind: "recommended", daily: true });
+                } else if (section === "word-form") {
+                  setDailySentence(false);
+                  setSkillEntry({ kind: "word-form", id: Date.now() });
+                  setView("skills");
+                } else if (section === "sentences") {
+                  setDailySentence(true);
+                  setInTraining(true);
+                  setView("skills");
+                } else if (section === "reading") {
+                  setDailySentence(false);
+                  setSkillEntry({ kind: "reading", id: Date.now() });
+                  setView("skills");
+                }
+                window.scrollTo({ top: 0 });
+              }}
             />
           ) : (
             <>
@@ -446,6 +490,14 @@ export default function Home() {
                       setDailySentence(true);
                       setInTraining(true);
                       setView("skills");
+                      window.scrollTo({ top: 0 });
+                    }}
+                  />
+                  <WeeklyParentReport
+                    active
+                    revision={dataVersion}
+                    onStartMiniMock={() => {
+                      setMiniMockOpen(true);
                       window.scrollTo({ top: 0 });
                     }}
                   />

@@ -9,8 +9,8 @@ export async function checkSentenceExpression(load) {
  const time=Date.parse('2026-11-23T01:00:00Z'),empty=()=>e.emptySentenceState();
  const version=i=>m.sentenceTaskVersion(m.sentenceTasks[i]);
  const attempt=(i,id,at=time,text=version(i).modelAnswer,assisted=false)=>({id,at:new Date(at).toISOString(),versionId:e.sentenceVersionId(version(i)),text,assisted,check:e.sentenceCheck(version(i),text),elapsedMs:null});
- assert.equal(m.sentenceTasks.length,8);assert.equal(m.sentenceGoals.length,4);
- for(let i=0;i<8;i++){
+ assert.equal(m.sentenceTasks.length,40);assert.equal(m.sentenceGoals.length,20);
+ for(let i=0;i<m.sentenceTasks.length;i++){
   const v=version(i);assert.ok(e.validSentenceVersion(v));assert.ok(lessons.some(lesson=>lesson.id===v.sourceLessonId));
   assert.equal(e.sentenceCheck(v,v.modelAnswer.toUpperCase()),'matched');
   if(v.stage==='context-check')assert.ok(m.sentenceTasks.some(task=>task.id===v.relatedTaskId&&task.goalId===v.goalId));

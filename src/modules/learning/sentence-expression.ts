@@ -2,12 +2,11 @@ import content from "./sentence-expression-content.json";
 import { cloneSentenceVersion, sentenceVersionId, type SentenceVersion, type SentenceAttempt, type SentenceState } from "./sentence-expression-evidence";
 export type SentenceTask = Omit<SentenceVersion, "taskId"> & { id: string };
 export const sentenceTasks = content.tasks as SentenceTask[];
-export const sentenceGoals = [
-  { id: "negative-be", label: "be句的否定" },
-  { id: "negative-do", label: "do/does句的否定" },
-  { id: "question-be", label: "be句的一般疑问" },
-  { id: "question-do", label: "do/does句的一般疑问" },
-] as const;
+export const sentenceGoals: readonly { id: string; label: string }[] = [
+  ...new Map(
+    sentenceTasks.map((task) => [task.goalId, { id: task.goalId, label: task.goalLabel }]),
+  ).values(),
+];
 export function sentenceTaskVersion(task: SentenceTask): SentenceVersion {
   const { id, ...snapshot } = task;
   return cloneSentenceVersion({ taskId: id, ...snapshot });
