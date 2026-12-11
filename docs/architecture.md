@@ -1,5 +1,11 @@
 # 技术架构
 
+## 2026-12-11 持续打卡、首页全模块入口与 10 张成就图鉴卡（本地 ARM64 容器已验收，待上线 `20261211-rhythm-v1`）
+
+- **只读打卡与图鉴聚合引擎**：新增 `src/modules/learning/study-rhythm.ts`（零大 JSON 依赖，已纳入 `scripts/check-learning.mjs` 单元测试），按上海时区跨 5 类学习记录实时复算本周 7 天打卡灯、累计天数（漏一天不清零）、当前连学天数与 10 张过程/阶段收集卡，损坏记录严格抛错不伪造进度。
+- **首页打卡条与全模块直达**：新增 `src/components/study-checkin-strip.tsx`，置于「今天学」主任务卡下方，展示本周打卡灯、离下一张收集卡还差几步，并直接暴露「背 5 个词卡 / 听读一篇短文 / 练 1 节语法课 / 听读写综合」4 大直达入口（首屏传输仅增至 275 KB / 容器实测 277.9 KB，仍远低于 512 KiB 预算）。
+- **10 张成就图鉴与即时回执**：在「我的收藏」页按需懒加载 `src/components/achievement-album.tsx` 展示 10 张跨领域收集卡（区分独立达成与参与/协助记录，未解锁带进度与一键挑战）；`GrowthProgress` 完课回执实时显示今日打卡点亮状态与下一张最近收集卡。
+
 ## 2026-12-10 第四轮高频学习流与跨模块偏好体验升级（已随 `20261210-opt-v4` 上线）
 
 - **跨模块共享「点选即提交」与语法移动端优化**：抽出 `src/modules/client/preferences.ts`（`english-instant-choice-v1`）供词卡与语法双向同步；`src/components/grammar-workspace.tsx` 支持一触即提交、安全键盘快捷键（`1–4` / `Enter`）、第 2 题起自动折叠规则卡（`.grammar-rule-recall`）以释放手机答题视口，并在完课页提供「继续下一课 / 再练一次巩固」明确下一步；3 处断点与作答锁统一收敛至 `runWithOwnerLock`。

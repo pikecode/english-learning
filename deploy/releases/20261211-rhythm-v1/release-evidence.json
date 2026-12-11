@@ -1,0 +1,42 @@
+{
+  "release": "20261211-rhythm-v1",
+  "baseRelease": "20261210-opt-v4",
+  "status": "prepared-local-verified",
+  "deployed": false,
+  "sqlMigration": false,
+  "image": {
+    "tag": "english-learning:20261211-rhythm-v1",
+    "archiveConfigId": "sha256:6f397603dfe03a0213986f8c60c7fbc2911adcb736a8c4df40e041bb2b387f98",
+    "architecture": "arm64"
+  },
+  "archive": {
+    "file": "english-learning-image.tar.gz",
+    "sha256": "62609b3374916513f44291e626a684dc6ca0d217dac92e76569315e4aaff7b47",
+    "bytes": 341851061
+  },
+  "audioFiles": 5141,
+  "sourceHashesFile": "source-hashes.json",
+  "localChecks": [
+    "types",
+    "learning (including study-rhythm unit tests: Shanghai timezone week/streak/cards/corruption protection)",
+    "content",
+    "wordbank-shards-and-catalog",
+    "audio-integrity",
+    "build",
+    "unified check:e2e (5 suites Chrome/WebKit including weekly check-in strip, 4-module launcher, 10-card achievement album)",
+    "five browser modules Chrome/WebKit on localhost:3131",
+    "actual accounts backup isolation 409 fresh-restore Range206 shard200",
+    "5141 audio hashes inside ARM64 container",
+    "resource budget on ARM64 container"
+  ],
+  "fullBrowserSuite": false,
+  "performance": {
+    "transferBytes": 277891,
+    "decodedBytes": 921747,
+    "limited390ReadyMs": 1983,
+    "limited320ReadyMs": 1989,
+    "source": "current ARM64 image on http://localhost:3131",
+    "physicalDevice": false
+  },
+  "blockedReason": "NAS SSH (192.168.31.46:22) returned Connection refused; awaiting user to enable NAS SSH before upload and activation."
+}

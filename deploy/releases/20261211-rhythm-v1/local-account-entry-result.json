@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-11T00:32:50.935Z",
+  "base": "http://localhost:3131",
+  "results": [
+    {
+      "engine": "chromium",
+      "loginFirst": true,
+      "explicitExperience": true,
+      "refresh": true,
+      "realRegistrationAndAssociation": true,
+      "noAutomaticOwnership": true,
+      "authenticatedResume": true,
+      "independentLoginRestore": true,
+      "logoutReturnsEntrance": true,
+      "offlineOwnerPreserved": true,
+      "mobile320": true
+    },
+    {
+      "engine": "webkit",
+      "loginFirst": true,
+      "explicitExperience": true,
+      "refresh": true,
+      "realRegistrationAndAssociation": true,
+      "noAutomaticOwnership": true,
+      "authenticatedResume": true,
+      "independentLoginRestore": true,
+      "logoutReturnsEntrance": true,
+      "offlineOwnerPreserved": true,
+      "mobile320": true
+    }
+  ]
+}
