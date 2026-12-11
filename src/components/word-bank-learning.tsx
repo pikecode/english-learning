@@ -33,11 +33,16 @@ import { localOwner } from "../modules/storage/identity";
 import { runWithOwnerLock } from "../modules/client/locked-storage";
 import { readAudioSpeed } from "../modules/client/audio-player";
 import {
+  playCorrectChime,
+  playUnlockFanfare,
+} from "../modules/client/sound-fx";
+import {
   readInstantChoice,
   subscribeInstantChoice,
   writeInstantChoice,
 } from "../modules/client/preferences";
 import AudioSpeedToggle from "./audio-speed-toggle";
+import StudyIcon from "./study-icons";
 
 type Mode = "learn" | "meaning" | "spelling";
 const preferenceKey = "english-wordbank-auto-audio-v1";
@@ -75,6 +80,14 @@ export default function WordBankLearning({
   const [playing, setPlaying] = useState(false);
   const [complete, setComplete] = useState(false);
   const [savedSteps, setSavedSteps] = useState<SavedWordStep[]>([]);
+  const [flash, setFlash] = useState<{
+    items: WordBankEntry[];
+    idx: number;
+    picked: string | null;
+    correctCount: number;
+    combo: number;
+    done: boolean;
+  } | null>(null);
   const entriesById = useMemo(
     () => new Map(queue.map((item) => [item.id, item])),
     [queue],
@@ -245,6 +258,66 @@ export default function WordBankLearning({
     play(0);
   }
 
+  function playWordOnly(target: WordBankEntry) {
+    if (!target || !alive.current) return;
+    claimLearningAudio("wordbank");
+    stopAudio();
+    const run = audioRun.current;
+    const clip = audio.current ?? new Audio();
+    audio.current = clip;
+    const current = () => alive.current && run === audioRun.current;
+    const url = new URL(`/audio/word-bank/${target.id}/word.m4a`, window.location.href).href;
+    clip.src = url;
+    clip.playbackRate = readAudioSpeed();
+    clip.onended = () => {
+      if (current()) setPlaying(false);
+    };
+    clip.onerror = () => {
+      if (current()) setPlaying(false);
+    };
+    void clip
+      .play()
+      .then(() => {
+        if (current() && !clip.paused) setPlaying(true);
+      })
+      .catch(() => {
+        if (current()) setPlaying(false);
+      });
+  }
+
+  function startFlashRecap() {
+    if (!queue.length) return;
+    const items = [...queue];
+    setFlash({ items, idx: 0, picked: null, correctCount: 0, combo: 0, done: false });
+    playWordOnly(items[0]);
+  }
+
+  function pickFlashChoice(choiceText: string) {
+    if (!flash || flash.done || flash.picked !== null) return;
+    const currentWord = flash.items[flash.idx];
+    const ok = choiceText === currentWord.meaning;
+    if (ok) playCorrectChime();
+    setFlash({
+      ...flash,
+      picked: choiceText,
+      correctCount: flash.correctCount + Number(ok),
+      combo: ok ? flash.combo + 1 : 0,
+    });
+  }
+
+  function nextFlashItem() {
+    if (!flash) return;
+    stopAudio();
+    if (flash.idx + 1 >= flash.items.length) {
+      if (flash.correctCount === flash.items.length) playUnlockFanfare();
+      setFlash({ ...flash, done: true });
+      return;
+    }
+    const nextIdx = flash.idx + 1;
+    setFlash({ ...flash, idx: nextIdx, picked: null });
+    playWordOnly(flash.items[nextIdx]);
+  }
+
   async function start() {
     if (pending.current || loadingShard) return false;
     try {
@@ -274,6 +347,7 @@ export default function WordBankLearning({
       setHelp(false);
       setResult(null);
       setComplete(false);
+      setFlash(null);
       setSavedSteps([]);
       setNotice("");
       event.current = null;
@@ -294,6 +368,7 @@ export default function WordBankLearning({
     stopAudio();
     setQueue([]);
     setComplete(false);
+    setFlash(null);
     onActiveChange(false);
   }
 
@@ -383,6 +458,7 @@ export default function WordBankLearning({
         advance(outcome.next);
       } else {
         stopAudio();
+        if (outcome.correct) playCorrectChime();
         setResult(
           !outcome.correct
             ? `再记一次：${entry.term} · ${entry.meaning}。下次继续巩固。`
@@ -525,10 +601,135 @@ export default function WordBankLearning({
             </div>
           )}
           {complete ? (
+            flash ? (
+              <div className="word-flash-recap" aria-label="30秒听音快检">
+                {flash.done ? (
+                  <>
+                    <div className="flash-done-banner">
+                      <span className="flash-done-icon" aria-hidden="true">
+                        <StudyIcon name="trophy" size={24} />
+                      </span>
+                      <div>
+                        <h1>
+                          {flash.correctCount === flash.items.length
+                            ? "全对！刚背的词真的记住了"
+                            : `听音快检完成：对 ${flash.correctCount} / ${flash.items.length} 个`}
+                        </h1>
+                        <p>
+                          听完立刻反应出来，记忆牢度翻倍！明天再独立复测就真正稳了。
+                        </p>
+                      </div>
+                    </div>
+                    <div className="grammar-result-actions">
+                      <button
+                        type="button"
+                        className="secondary"
+                        onClick={startFlashRecap}
+                      >
+                        再快检一遍
+                      </button>
+                      <button
+                        type="button"
+                        className="course-primary"
+                        onClick={close}
+                      >
+                        今天先到这里
+                      </button>
+                    </div>
+                  </>
+                ) : (
+                  (() => {
+                    const currentWord = flash.items[flash.idx];
+                    const flashChoices = shardMeaningChoices(currentWord, pool);
+                    const isRight = flash.picked === currentWord.meaning;
+                    return (
+                      <>
+                        <div className="flash-head-row">
+                          <span className="quest-progress-pill">
+                            30 秒听音快检 · {flash.idx + 1} / {flash.items.length}
+                          </span>
+                          {flash.combo >= 2 && (
+                            <span className="combo-pill">连对 {flash.combo} 题</span>
+                          )}
+                        </div>
+                        <div className="flash-audio-stage">
+                          <button
+                            type="button"
+                            className={`course-listen-button word-listen-button${playing ? " is-playing" : ""}`}
+                            onClick={() => playWordOnly(currentWord)}
+                          >
+                            <StudyIcon name="course" size={22} />
+                            <span>{playing ? "正在播放发音…" : "听发音，选出对应中文"}</span>
+                          </button>
+                          <AudioSpeedToggle disabled={playing} />
+                        </div>
+                        <div className="flash-choices-grid">
+                          {flashChoices.map((meaning) => {
+                            const selected = flash.picked === meaning;
+                            const correct = meaning === currentWord.meaning;
+                            const stateClass =
+                              flash.picked === null
+                                ? ""
+                                : correct
+                                  ? " is-right"
+                                  : selected
+                                    ? " is-wrong"
+                                    : "";
+                            return (
+                              <button
+                                key={meaning}
+                                type="button"
+                                className={`flash-choice-btn${stateClass}`}
+                                disabled={flash.picked !== null}
+                                onClick={() => pickFlashChoice(meaning)}
+                              >
+                                {meaning}
+                              </button>
+                            );
+                          })}
+                        </div>
+                        {flash.picked !== null && (
+                          <div className="flash-feedback" role="status">
+                            <strong>
+                              {isRight ? "反应真快！答对了" : "记一下这个词："}
+                            </strong>
+                            <p>
+                              <span lang="en"><strong>{currentWord.term}</strong></span> — {currentWord.meaning}
+                            </p>
+                            <button
+                              type="button"
+                              className="course-primary"
+                              onClick={nextFlashItem}
+                            >
+                              {flash.idx + 1 >= flash.items.length ? "查看快检结果" : "下一个词 →"}
+                            </button>
+                          </div>
+                        )}
+                      </>
+                    );
+                  })()
+                )}
+              </div>
+            ) : (
             <div className="word-round-summary">
               <p className="eyebrow">词卡 · 本轮完成 {feedback.cards.length} 个</p>
               <h1>这一轮完成了</h1>
               <p className="word-recognition">{feedback.recognition}</p>
+              {round.learned > 0 && (
+                <div className="flash-recap-invite">
+                  <div>
+                    <strong>趁热打铁：30 秒听音快检</strong>
+                    <small>听刚背的 {queue.length} 个词发音选词义，立刻验证有没有记住！</small>
+                  </div>
+                  <button
+                    type="button"
+                    className="course-primary flash-start-btn"
+                    onClick={startFlashRecap}
+                  >
+                    30 秒听音快检 →
+                  </button>
+                </div>
+              )}
               <ul className="word-round-totals">
                 <li>
                   <span>认读新词 </span>
@@ -551,13 +752,15 @@ export default function WordBankLearning({
                 今天先到这里
               </button>
               <p className="growth-receipt" aria-label="本轮词卡成长记录">
-                本轮这些词的起步与首次检查已记{" "}
-                {wordGrowthPoints(
-                  state,
-                  feedback.cards.map((card) => card.wordId),
-                  Date.now(),
-                )}{" "}
-                成长点（含以往），重复不叠加。
+                本轮词卡累计已记{" "}
+                <strong>
+                  {wordGrowthPoints(
+                    state,
+                    feedback.cards.map((card) => card.wordId),
+                    Date.now(),
+                  )}
+                </strong>{" "}
+                成长点
               </p>
               <ul className="word-round-cards" aria-label="本轮具体成果">
                 {feedback.cards.map((card) => (
@@ -570,9 +773,6 @@ export default function WordBankLearning({
                   </li>
                 ))}
               </ul>
-              <p className="scope-note">
-                认读表示已经学过；隔天的独立复测，才能进一步确认掌握情况。
-              </p>
               <div className="word-next-preview">
                 <strong>
                   {upcoming.total > 0 ? "下一轮预告" : "接下来可以休息了"}
@@ -582,9 +782,6 @@ export default function WordBankLearning({
                     ? upcoming.description
                     : "到期后再复习，已完成的记录会保留。"}
                 </p>
-                <small>
-                  按当前记录预告，开始时更新安排；今天先结束，已有成果也会保留。
-                </small>
               </div>
               {bankQueueIds(state, Date.now()).length > 0 && (
                 <button
@@ -596,6 +793,7 @@ export default function WordBankLearning({
                 </button>
               )}
             </div>
+            )
           ) : (
             <>
               <p className="lesson-position">

@@ -56,6 +56,18 @@ try {
     await wordCard.getByRole("button", { name: "读一遍，继续", exact: true }).click();
   }
   await wordCard.getByRole("heading", { name: "这一轮完成了", exact: true }).waitFor();
+  // Verify instant Celebration Toast fires on unlocking 词汇破冰
+  await page.locator(".celebration-toast").getByText(/词汇破冰/).waitFor();
+  await page.locator(".celebration-ok-btn").click();
+  // Exercise 30-second audio flash recap for the 5 learned words
+  await wordCard.getByRole("button", { name: "30 秒听音快检 →", exact: true }).click();
+  const flashRecap = wordCard.locator(".word-flash-recap");
+  await flashRecap.waitFor();
+  for (let i = 0; i < 5; i++) {
+    await flashRecap.locator(".flash-choice-btn").first().click();
+    await flashRecap.getByRole("button", { name: /下一个词|查看快检结果/ }).click();
+  }
+  await flashRecap.getByRole("heading", { name: /全对|听音快检完成/ }).waitFor();
   await wordCard.getByRole("button", { name: "今天先到这里", exact: true }).click();
   // Verify check-in lit today, daily quest 1 cleared, & Achievement Album unlocked 词汇破冰 + Rank Showcase
   await checkin.getByText(/今日已点亮/).waitFor();
@@ -153,7 +165,10 @@ try {
   await mock.locator(".mock-choices input[type=radio]").first().click();
   await mock.getByRole("button", { name: /交卷看诊断/ }).click();
   await mock.getByRole("heading", { name: /本次得分：\d+ \/ 10 题/ }).waitFor();
-  await mock.getByRole("button", { name: "回到今日学习", exact: true }).click();
+  // Verify dynamic fresh paper generation on round 2
+  await mock.getByRole("button", { name: "换一套新卷再战", exact: true }).click();
+  await mock.getByText(/第 2 套新卷/).waitFor();
+  await mock.getByRole("button", { name: "返回今日学习", exact: true }).click();
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
 
   assert.deepEqual(errors, []);

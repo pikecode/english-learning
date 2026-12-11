@@ -13,6 +13,7 @@ import {
   subscribeInstantChoice,
   writeInstantChoice,
 } from "../modules/client/preferences";
+import { playCorrectChime } from "../modules/client/sound-fx";
 import QuestionUnderstanding from "./question-understanding";
 import GrowthProgress from "./growth-progress";
 import {
@@ -92,6 +93,7 @@ export default function GrammarWorkspace({
   const [hint, setHint] = useState(false);
   const [usedHint, setUsedHint] = useState(false);
   const [score, setScore] = useState(0);
+  const [combo, setCombo] = useState(0);
   const [finished, setFinished] = useState(false);
   const [answerDrafts, setAnswerDrafts] = useState<QuestionDraft[]>([]);
   const [currentHelp, setCurrentHelp] = useState<boolean | null>(false);
@@ -261,6 +263,7 @@ export default function GrammarWorkspace({
     setHint(false);
     setUsedHint(false);
     setScore(0);
+    setCombo(0);
     setFinished(false);
     setAnswerDrafts([]);
     setCurrentHelp(false);
@@ -655,6 +658,8 @@ export default function GrammarWorkspace({
       if (explicitHelp) setCurrentHelp(true);
       setAnswerDrafts(nextDrafts);
       setScore(nextScore);
+      setCombo((c) => (correct ? c + 1 : 0));
+      if (correct) playCorrectChime();
       setSubmitted(true);
       accepted = true;
     } catch {
@@ -955,6 +960,9 @@ export default function GrammarWorkspace({
             <div className="feedback" role="status">
               <h3>
                 {choice === question?.answer ? "答对了" : "再看一下这里"}
+                {choice === question?.answer && combo >= 2 && (
+                  <span className="combo-pill">连对 {combo} 题</span>
+                )}
               </h3>
               <p>{question?.explanation}</p>
               <div className="sticky-action-bar">

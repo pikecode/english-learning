@@ -229,10 +229,6 @@ export default function LearningGoals({
               })}
             </ul>
 
-            <small className="cap-honest-note">
-              练过和独立通过分开显示；长期掌握还需间隔复测，不把不同专项强行合成为单一“掌握率”。
-            </small>
-
             <button className="course-primary cap-continue-btn" onClick={onContinue}>
               继续今天的学习
             </button>
@@ -241,7 +237,7 @@ export default function LearningGoals({
 
             <details className="cap-details">
               <summary>查看完整范围与证据</summary>
-              <p>当前练习库不等于完整考试范围，不合成全科掌握率。</p>
+              <p>练过和独立通过分开记录；长期掌握还需间隔复测，当前练习库不合成全科掌握率。</p>
               <div className="learning-goals-grid">
                 {value.rows.map((goal) => (
                   <GoalCard key={goal.id} goal={goal} />

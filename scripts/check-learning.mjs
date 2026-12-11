@@ -1302,6 +1302,11 @@ try {
         assert.ok(q.choices && q.choices[q.correctChoice] === q.modelAnswer, `Choice mismatch on ${q.id}`);
       }
     }
+    // Verify dynamic paper rotation generates genuinely fresh questions on round 2
+    const round2 = buildMiniMockPaper(level.id, 1, new Set(paper.map((q) => q.id)));
+    assert.equal(round2.length, 10, `Mini-mock round 2 ${level.id} must have 10 questions`);
+    const overlap = round2.filter((q) => paper.some((p) => p.id === q.id)).length;
+    assert.ok(overlap <= 2, `Mini-mock round 2 ${level.id} should mostly draw fresh questions (got ${overlap} overlaps)`);
   }
   const { computeStudyRhythm, computeStudyRank } = await load("study-rhythm");
   {

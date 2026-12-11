@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   appendMiniMockRecord,
   buildMiniMockPaper,
@@ -14,6 +14,10 @@ import {
 import { newLearningId } from "../modules/learning/id";
 import { localOwner } from "../modules/storage/identity";
 import { learningChangeEvent } from "../modules/storage/learning-store";
+import {
+  playCorrectChime,
+  playUnlockFanfare,
+} from "../modules/client/sound-fx";
 
 const sectionNames: Record<MockSectionKind, string> = {
   grammar: "语法选择",
@@ -39,6 +43,8 @@ export default function MiniMockExam({
 }) {
   const [history, setHistory] = useState<MiniMockRecord[]>([]);
   const [levelId, setLevelId] = useState<MockLevelId | null>(null);
+  const [paperRound, setPaperRound] = useState(0);
+  const [paper, setPaper] = useState<MockQuestion[]>([]);
   const [answers, setAnswers] = useState<Record<string, string | number>>({});
   const [submitted, setSubmitted] = useState<MiniMockRecord | null>(null);
   const startedAt = useRef<number>(0);
@@ -52,13 +58,18 @@ export default function MiniMockExam({
     }
   }, []);
 
-  const paper = useMemo<MockQuestion[]>(
-    () => (levelId ? buildMiniMockPaper(levelId) : []),
-    [levelId],
-  );
-
-  function startLevel(id: MockLevelId) {
+  function startLevel(id: MockLevelId, explicitRound?: number) {
+    const levelHistory = history.filter((r) => r.levelId === id);
+    const nextRound = explicitRound ?? levelHistory.length;
+    const recentIds = new Set<string>(
+      levelHistory
+        .slice(-2)
+        .flatMap((r) => r.questionIds ?? []),
+    );
+    const nextPaper = buildMiniMockPaper(id, nextRound, recentIds);
     setLevelId(id);
+    setPaperRound(nextRound);
+    setPaper(nextPaper);
     setAnswers({});
     setSubmitted(null);
     startedAt.current = Date.now();
@@ -95,10 +106,14 @@ export default function MiniMockExam({
       total: paper.length,
       durationSec: Math.max(1, Math.round((Date.now() - startedAt.current) / 1000)),
       sections,
+      paperRound,
+      questionIds: paper.map((q) => q.id),
     };
     const next = appendMiniMockRecord(history, record);
     setHistory(next);
     setSubmitted(record);
+    if (score >= 8) playUnlockFanfare();
+    else if (score >= 5) playCorrectChime();
     try {
       localStorage.setItem(miniMockStorageKey(localOwner()), JSON.stringify(next));
       window.dispatchEvent(new Event(learningChangeEvent));
@@ -150,7 +165,7 @@ export default function MiniMockExam({
                     className="course-primary"
                     onClick={() => startLevel(level.id)}
                   >
-                    {latest ? "再测一次" : "开始本关测验"}
+                    {latest ? `再测一次（换第 ${history.filter((r) => r.levelId === level.id).length + 1} 套新卷）` : "开始本关测验"}
                   </button>
                 </article>
               );
@@ -231,6 +246,13 @@ export default function MiniMockExam({
             })}
           </div>
           <div className="grammar-result-actions">
+            <button
+              type="button"
+              className="secondary"
+              onClick={() => startLevel(levelId, paperRound + 1)}
+            >
+              换一套新卷再战
+            </button>
             <button type="button" className="secondary" onClick={() => setLevelId(null)}>
               换一关再测
             </button>
@@ -248,7 +270,7 @@ export default function MiniMockExam({
           }}
         >
           <p className="eyebrow">
-            {mockLevels.find((l) => l.id === levelId)?.title} · 已答 {answeredCount} / {paper.length} 题
+            {mockLevels.find((l) => l.id === levelId)?.title} · 第 {paperRound + 1} 套新卷 · 已答 {answeredCount} / {paper.length} 题
           </p>
           <h1>按自己节奏做完，不会的可以先空着交卷看解析</h1>
           <progress value={answeredCount} max={paper.length} />

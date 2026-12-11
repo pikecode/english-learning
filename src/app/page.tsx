@@ -1,11 +1,18 @@
 "use client";
-import { useCallback, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import dynamic from "next/dynamic";
 import { localOwner } from "../modules/storage/identity";
 import LearningSync from "../components/learning-sync";
 import LearningEntrance from "../components/learning-entrance";
 import StudentNavigation from "../components/student-navigation";
 import GrowthProgress from "../components/growth-progress";
+import CelebrationToast from "../components/celebration-toast";
+import {
+  isSoundFxEnabled,
+  playCorrectChime,
+  setSoundFxEnabled,
+  soundFxEvent,
+} from "../modules/client/sound-fx";
 import DailyPlan from "../components/daily-plan";
 import StudyCheckinStrip from "../components/study-checkin-strip";
 import type { StudyDestination } from "../modules/learning/study-rhythm";
@@ -97,7 +104,19 @@ export default function Home() {
   const [grammarLaunch, setGrammarLaunch] = useState<GrammarLaunch | null>(null);
   const [grammarFocused, setGrammarFocused] = useState(false);
   const [miniMockOpen, setMiniMockOpen] = useState(false);
+  const [soundOn, setSoundOn] = useState(true);
   const [notice, setNotice] = useState("");
+
+  useEffect(() => {
+    const sync = () => setSoundOn(isSoundFxEnabled());
+    sync();
+    window.addEventListener(soundFxEvent, sync);
+    window.addEventListener("storage", sync);
+    return () => {
+      window.removeEventListener(soundFxEvent, sync);
+      window.removeEventListener("storage", sync);
+    };
+  }, []);
 
   const bumpDataVersion = useCallback(() => {
     setDataVersion((value) => value + 1);
@@ -230,6 +249,14 @@ export default function Home() {
           }}
         />
         <main>
+          <CelebrationToast
+            onOpenCollection={() => {
+              setView("collection");
+              setMiniMockOpen(false);
+              setToolsOpen(false);
+              window.scrollTo({ top: 0 });
+            }}
+          />
           {view === "learn" && !busy && (
             <div className="home-growth">
               <GrowthProgress
@@ -305,6 +332,18 @@ export default function Home() {
               }}
             >
               自己选词卡或短文
+            </button>
+            <button
+              type="button"
+              className="text-button"
+              onClick={() => {
+                const next = !soundOn;
+                setSoundFxEnabled(next);
+                setSoundOn(next);
+                if (next) playCorrectChime();
+              }}
+            >
+              学习提示音效：{soundOn ? "已开启" : "已静音"}
             </button>
           </details>
           {notice && (

@@ -194,9 +194,12 @@ export default function GrowthProgress({
                 下一张收集卡【{rhythm.nextCard.title}】：{rhythm.nextCard.hint}
               </p>
             )}
-            <small>
-              本组已保存。本专项同日尝试2点，全部核对通过最多3点；累计点数不代表本次新增，重复不叠加，求助不扣点。
-            </small>
+            <details>
+              <summary>成长点说明</summary>
+              <small>
+                本组已保存。相同目标同日尝试 2 点、全部核对通过最多 3 点；累计点数不代表本次新增，重复不叠加，求助不扣点，也不代替长期掌握。
+              </small>
+            </details>
           </>
         )}
       </aside>
@@ -402,7 +405,7 @@ export default function GrowthProgress({
 
           <details className="hero-rule-note">
             <summary>
-              {compact ? "成长点怎么算（不代替掌握度）" : "点数怎么来的，接下来能做到什么"}
+              {compact ? "查看段位与成长点规则" : "点数怎么来的，接下来能做到什么"}
             </summary>
             <ul>
               <li>词卡起步与首次检查：{value.wordPoints} 点（每词起步 2 点，首次检查再 1 点）。</li>

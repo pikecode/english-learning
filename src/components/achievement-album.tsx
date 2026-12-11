@@ -82,8 +82,8 @@ export default function AchievementAlbum({
             </div>
             <p className="rank-xp-caption">
               {summary.rank.nextFloor !== null
-                ? `再攒 ${summary.rank.remainingToNext} 点成长点即可晋升 Lv.${summary.rank.level + 1}（不代替长期掌握与复测）`
-                : "已达到最高成长段位 Lv.8，继续按到期节奏巩固！"}
+                ? `再攒 ${summary.rank.remainingToNext} 点即可晋升 Lv.${summary.rank.level + 1}，加油！`
+                : "已达到最高成长段位 Lv.8 中考冲刺王，太棒了！"}
             </p>
           </div>
 
@@ -132,6 +132,12 @@ export default function AchievementAlbum({
               </article>
             ))}
           </div>
+          <details className="hero-rule-note">
+            <summary>段位与徽章说明</summary>
+            <small>
+              所有段位点数与徽章均按你的真实学习记录自动复算，求助不扣分；长期掌握仍以独立答对和间隔复测为准。
+            </small>
+          </details>
         </>
       )}
     </section>
