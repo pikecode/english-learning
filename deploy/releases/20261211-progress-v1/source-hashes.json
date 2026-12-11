@@ -1,0 +1,8 @@
+{
+  "src/app/page.tsx": "8d352521ba56e9526a68d12d66748826a6ac1d26e76e1d71f2142960de116e5e",
+  "src/app/globals.css": "df94db95d210e698e6b3daae4dbdcaeca0fded8c72a1a155f6ffbdf9edaf8b0f",
+  "src/components/growth-progress.tsx": "76a6960e966753e6234844393586a9e64c93b81a75ab49f4d5a50decf07cc268",
+  "src/components/learning-goals.tsx": "bd854c290e9cf1b039aa783b65b05e137902362961bf403777a22ad241e80865",
+  "src/components/weak-review-hub.tsx": "3836ce914b3dc9b44e74ccb2e122fda05607dd6c09fa146f32d3288b404db4e8",
+  "src/components/weekly-parent-report.tsx": "b95190cb63bd0bcba04db8dc139d42f6ae6e58a14f80e547e7254c88ac3f97d6"
+}
