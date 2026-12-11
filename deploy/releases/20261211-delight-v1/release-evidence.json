@@ -1,0 +1,65 @@
+{
+  "release": "20261211-delight-v1",
+  "baseRelease": "20261211-progress-v1",
+  "status": "deployed-public-verified",
+  "deployed": true,
+  "sqlMigration": false,
+  "image": {
+    "tag": "english-learning:20261211-delight-v1",
+    "archiveConfigId": "sha256:64e0a818b47a9a59b3703337591970faec70c7abb998b125fab95e35d15943e9",
+    "architecture": "arm64"
+  },
+  "archive": {
+    "file": "english-learning-image.tar.gz",
+    "sha256": "7ad00e11766f51e98662168d3a03a66bd27aeed32d0fc19cf6f59c48d06c419a",
+    "bytes": 342805562
+  },
+  "audioFiles": 5141,
+  "sourceHashesFile": "source-hashes.json",
+  "localChecks": [
+    "types",
+    "learning (including multi-round dynamic mini-mock non-duplicate pool check)",
+    "content",
+    "wordbank-shards-and-catalog",
+    "audio-integrity",
+    "build",
+    "impeccable detect --json --changed (0 findings)",
+    "390px visual audit of Celebration Toast & 30s Audio Flash Recap",
+    "unified check:e2e (5 suites Chrome/WebKit including instant celebration toast, 30s word flash recap, dynamic round-2 mini-mock)",
+    "student-journey & weak-review-and-shards on localhost:3131",
+    "actual accounts backup isolation 409 fresh-restore Range206 shard200",
+    "5141 audio hashes inside ARM64 container",
+    "resource budget on ARM64 container"
+  ],
+  "fullBrowserSuite": false,
+  "performance": {
+    "transferBytes": 291192,
+    "decodedBytes": 981776,
+    "limited390ReadyMs": 2042,
+    "limited320ReadyMs": 2037,
+    "source": "current ARM64 image on http://localhost:3131",
+    "physicalDevice": false
+  },
+  "nasActivation": {
+    "previousRelease": "20261211-progress-v1",
+    "backupDump": "before-20261211-delight-v1-20261211-145301.dump",
+    "backupBytes": 38822,
+    "previousCompose": "compose-before-20261211-delight-v1-20261211-145301.yaml",
+    "audioFilesVerified": 5141,
+    "health": true,
+    "at": "2026-12-11T14:53:16+08:00"
+  },
+  "publicVerification": {
+    "base": "https://english.ompeak.com",
+    "health": true,
+    "studentJourneyChromeWebKit320_390_1440": true,
+    "weakReviewAndShards320": true,
+    "accountBackupRevision": 1,
+    "accountIsolation": true,
+    "crossScopeStatus": 409,
+    "freshContextRestore": true,
+    "audioRange206": true,
+    "wordBankShard200": true,
+    "at": "2026-12-11T06:54:56.974Z"
+  }
+}

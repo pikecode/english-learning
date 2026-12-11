@@ -1,0 +1,13 @@
+{
+  "src/app/page.tsx": "2f447d5f1a16ae36f280e323499329865e14f826e986fe41577c8e3f6bbc9a9d",
+  "src/app/globals.css": "f0677c4e0a9599718225ba1f1cf476e63f4b0f1e5b576d4ff4537de39071bf98",
+  "src/modules/client/sound-fx.ts": "dacf9356e9ff744f33f63cf84e46df261d08df3674a0b26cc0a8d356dcbe5ede",
+  "src/components/celebration-toast.tsx": "866841971dbd0ad5dc2de071fc6d8d9a39c857c6cc45fd1e805366df8c4433b5",
+  "src/components/word-bank-learning.tsx": "1235adfa25ce9850fe8426b84c131d4ead9057cea2d0310c9a47300355f67db2",
+  "src/components/grammar-workspace.tsx": "1d693e3c605c487d6a72075de978ad0351d1f391e7a1d23b2f7dc42f356891cf",
+  "src/components/mini-mock-exam.tsx": "71662bd4be60581cf287ca29e9b8d79e0333067f5cc22648d8deed1d0a6b998a",
+  "src/modules/learning/mini-mock.ts": "1f657bf6453c142e1e8aa802939b680c3a8883d7b0740879ce69a84631f1222f",
+  "src/components/achievement-album.tsx": "1e277f465135e70fb307325939f2985751f013ee8272e30be4d2f7646ffd334b",
+  "src/components/growth-progress.tsx": "24106657bd0868acf89b373f9424534ff18d8e8b9a2cdc81a163645fe95faf28",
+  "src/components/learning-goals.tsx": "58a5870311438bdf64d581574537c31f67e28321c103eda4fa78bdbcf2cf06a9"
+}

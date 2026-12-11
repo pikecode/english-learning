@@ -1,5 +1,11 @@
 # 技术架构
 
+## 2026-12-11 即时成就弹层、轻音效、词卡 30 秒听音快检与小模考动态抽卷（已随 `20261211-delight-v1` 上线）
+
+- **即时庆祝与轻音效引擎**：新增零外部资产的 Web Audio 合成器 `src/modules/client/sound-fx.ts`（`english-sound-fx-v1` 全局静音开关接入「学习设置」）与 `src/components/celebration-toast.tsx`（按身份静默记录基线 `english-celebration-seen-v1:<owner>`，在段位晋升、新徽章解锁或今日 3/3 通关瞬间弹出暖金庆祝横幅并播放和弦）；语法与词卡复测接入答对提示音与「连对 X 题」连击标识。
+- **奖励时刻减噪**：将 `achievement-album.tsx`、`growth-progress.tsx`、`learning-goals.tsx` 与 `word-bank-learning.tsx` 中紧贴胜利标题的解释性免责文案收纳至折叠说明抽屉，兼顾正向情绪体验与诚实证据规则。
+- **词卡 30 秒听音快检与动态组卷小模考**：`src/components/word-bank-learning.tsx` 在新词认读完成页新增可选「30 秒听音快检」即时听音选义互动（不伪造 24 小时独立复测记录）；`src/modules/learning/mini-mock.ts` 升级为三档全池动态轮换抽卷（优先避开近期已做题号），`src/components/mini-mock-exam.tsx` 支持「换一套新卷再战」与冲星音效反馈。
+
 ## 2026-12-11 「我的进步」成就战报与双色能力成长条升级（已随 `20261211-progress-v1` 上线）
 
 - **顶部成长战报主角化**：`src/components/growth-progress.tsx` 紧凑态升级并置顶至「我的进步」首屏，聚合琥珀金段位勋章、大号成长点数（保持 `.growth-total > strong` 兼容）、连学火焰标、段位升级进度条、4 项带迷你进度条的核心 KPI、三档闯关星级条与下一枚可解锁徽章直达条。
