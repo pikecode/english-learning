@@ -1,0 +1,65 @@
+{
+  "release": "20261211-quest-v1",
+  "baseRelease": "20261211-rescue-v1",
+  "status": "deployed-public-verified",
+  "deployed": true,
+  "sqlMigration": false,
+  "image": {
+    "tag": "english-learning:20261211-quest-v1",
+    "archiveConfigId": "sha256:d84763a451eac7f5298d2de461b1adfbe9dad5ca82eba94157c81a2ca0db7e12",
+    "architecture": "arm64"
+  },
+  "archive": {
+    "file": "english-learning-image.tar.gz",
+    "sha256": "edfac77be228deefc3fae1eb0ee7df6ab2ec2cdf02d8f3379f0bc9783dbe6a28",
+    "bytes": 342510432
+  },
+  "audioFiles": 5141,
+  "sourceHashesFile": "source-hashes.json",
+  "localChecks": [
+    "types",
+    "learning (including 8-tier computeStudyRank & activeStageIndex)",
+    "content",
+    "wordbank-shards-and-catalog",
+    "audio-integrity",
+    "build",
+    "impeccable detect --json --changed (0 findings)",
+    "unified check:e2e (5 suites Chrome/WebKit at 320/390/1440px)",
+    "three browser suites Chrome/WebKit on localhost:3131",
+    "actual accounts backup isolation 409 fresh-restore Range206 shard200",
+    "5141 audio hashes inside ARM64 container",
+    "resource budget on ARM64 container"
+  ],
+  "fullBrowserSuite": false,
+  "performance": {
+    "transferBytes": 287010,
+    "decodedBytes": 959986,
+    "limited390ReadyMs": 2010,
+    "limited320ReadyMs": 2006,
+    "source": "current ARM64 image on http://localhost:3131",
+    "physicalDevice": false
+  },
+  "nasActivation": {
+    "previousRelease": "20261211-rescue-v1",
+    "backupDump": "before-20261211-quest-v1-20261211-135432.dump",
+    "backupBytes": 37155,
+    "previousCompose": "compose-before-20261211-quest-v1-20261211-135432.yaml",
+    "audioFilesVerified": 5141,
+    "health": true,
+    "at": "2026-12-11T13:54:47+08:00"
+  },
+  "publicVerification": {
+    "base": "https://english.ompeak.com",
+    "health": true,
+    "studentJourneyChromeWebKit320_390_1440": true,
+    "noticeTimeCourseChromeWebKit320": true,
+    "weakReviewAndShards320": true,
+    "accountBackupRevision": 1,
+    "accountIsolation": true,
+    "crossScopeStatus": 409,
+    "freshContextRestore": true,
+    "audioRange206": true,
+    "wordBankShard200": true,
+    "at": "2026-12-11T05:57:14.391Z"
+  }
+}

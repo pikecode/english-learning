@@ -1,5 +1,11 @@
 # 技术架构
 
+## 2026-12-11 统一初三闯关首屏、8 级线上段位奖励与温暖双色视觉升级（已随 `20261211-quest-v1` 上线）
+
+- **首屏单一主舞台重构**：在 `src/components/daily-plan.tsx` 中将默认首屏统一为「第 X 关 · 初一打底/初二提分/初三保底」主舞台（目标一句话、三档星级进度条、今日 3 步闯关清单含第 3 步「听通知，找时间」、今日 3/3 通关庆祝横幅、单一深青主按钮与内嵌本周 7 天打卡条），并精简 `src/components/study-checkin-strip.tsx` 为低噪「自选换题」两列入口，消除首屏多卡割裂与信息重复。
+- **线上 8 级段位与徽章奖励系统**：在 `src/modules/learning/study-rhythm.ts` 新增 `computeStudyRank`（`Lv.1 启航新手` → `Lv.8 中考冲刺王`，按既有真实成长点复算，不代替掌握度）与 `activeStageIndex` 自动推进；`src/components/growth-progress.tsx` 升级为顶栏琥珀金段位胶囊并支持一键直达收藏段位页；`src/components/achievement-album.tsx` 升级为段位展板 + 10 枚统一几何 SVG 徽章图鉴；`src/components/campus-collection.tsx` 精简为辅助纪念卡条。
+- **温暖双色轻游戏视觉系统**：新增 `src/components/study-icons.tsx`（14 枚统一线性 SVG 图标），在 `src/app/globals.css` 建立暖米画布（`#faf7f0`）+ 深青主行动（`#146356`）+ 琥珀金奖励（`#d97706`）体系，通过 `impeccable detect --json --changed` 零告警检查及 320px/390px/1440px 截图走查与公网全链路验证。
+
 ## 2026-12-11 初三基础提分题库、每日 3 步闯关、15 分钟小模考与家长周报（已随 `20261211-rescue-v1` 上线）
 
 - **上海高频保底题库扩充**：词形转换扩充至 **100 题**（50 组基础 + 换语境，全量通过 `check-word-form`）；整句改写扩充至 **40 题 / 20 类上海中考必考句型**（`sentenceGoals` 改为由内容动态推导，全量通过 `check-content` 与 `check-learning`）。
