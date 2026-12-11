@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "at": "2026-12-11T05:01:22.481Z",
+  "results": [
+    {
+      "engine": "chromium",
+      "existingPreferenceRespected": true,
+      "grammarEntry": true,
+      "keyboardNavigation": true,
+      "corruptNotZero": true,
+      "settingsReachable": true,
+      "dueReviewAccurate": true
+    },
+    {
+      "engine": "webkit",
+      "existingPreferenceRespected": true,
+      "grammarEntry": true,
+      "keyboardNavigation": true,
+      "corruptNotZero": true,
+      "settingsReachable": true,
+      "dueReviewAccurate": true
+    }
+  ]
+}

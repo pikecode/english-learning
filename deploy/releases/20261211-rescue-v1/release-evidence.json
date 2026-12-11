@@ -1,0 +1,59 @@
+{
+  "release": "20261211-rescue-v1",
+  "baseRelease": "20261210-opt-v4",
+  "status": "deployed-public-verified",
+  "deployed": true,
+  "sqlMigration": false,
+  "image": {
+    "tag": "english-learning:20261211-rescue-v1",
+    "archiveConfigId": "sha256:479a3b32b0473b7a821827c23336ce682e2c5615d2bac36788f2a36e3e711c84",
+    "architecture": "arm64"
+  },
+  "archive": {
+    "file": "english-learning-image.tar.gz",
+    "sha256": "2ae43988079a333b5b7e16c1aa4f25f9832e4593dc0bc1f7fa95bf1eb1676de5",
+    "bytes": 342434241
+  },
+  "audioFiles": 5141,
+  "sourceHashesFile": "source-hashes.json",
+  "localChecks": [
+    "types",
+    "learning (100 word-forms, 40 sentences/20 goals, 3-level mini-mock, study-rhythm quests & stage stars)",
+    "content",
+    "wordbank-shards-and-catalog",
+    "audio-integrity",
+    "build",
+    "unified check:e2e (5 suites Chrome/WebKit including daily 3-step quests, stage stars, 15-min mini-mock, weekly parent report, 10-card album)",
+    "five browser modules Chrome/WebKit on localhost:3131",
+    "actual accounts backup isolation 409 fresh-restore Range206 shard200",
+    "5141 audio hashes inside ARM64 container",
+    "resource budget on ARM64 container"
+  ],
+  "fullBrowserSuite": false,
+  "performance": {
+    "transferBytes": 285283,
+    "decodedBytes": 953723,
+    "limited390ReadyMs": 1983,
+    "limited320ReadyMs": 1991,
+    "source": "current ARM64 image on http://localhost:3131",
+    "physicalDevice": false
+  },
+  "activation": {
+    "release": "20261211-rescue-v1",
+    "status": "activated",
+    "previousRelease": "20261210-opt-v4",
+    "imageConfigId": "sha256:479a3b32b0473b7a821827c23336ce682e2c5615d2bac36788f2a36e3e711c84",
+    "backupDump": "before-20261211-rescue-v1-20261211-130326.dump",
+    "backupBytes": 36301,
+    "previousCompose": "compose-before-20261211-rescue-v1-20261211-130326.yaml",
+    "audioFilesVerified": 5141,
+    "health": true,
+    "at": "2026-12-11T13:03:40+08:00"
+  },
+  "publicChecks": [
+    "student journey Chrome/WebKit 320/390/1440",
+    "notice course real audio save failure identity restore Chrome/WebKit 320",
+    "daily 3-step quests, 3-tier stage stars, weekly check-in, 6-module homepage launcher, 10-card album, 15-min mini-mock, weekly parent report, single shard, lazy catalog, 0.8x speed, 320px zero overflow",
+    "actual accounts backup A/B isolation scope409 fresh-storage restore audio Range206 word-bank shard 200"
+  ]
+}

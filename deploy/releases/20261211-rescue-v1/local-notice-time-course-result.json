@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-11T05:02:07.774Z",
+  "base": "http://localhost:3131",
+  "results": [
+    {
+      "engine": "chromium",
+      "guidedAlwaysAssisted": true,
+      "actualAudioCompletion": true,
+      "transferSameGoalDifferentNotice": true,
+      "stableFailedRetry": true,
+      "oneRecordPerAnswer": true,
+      "noFabricatedOtherAnswers": true,
+      "checkUnassisted": true,
+      "helpPersists": true,
+      "noLocksFallback": true,
+      "restoreProtected": true,
+      "refresh": true,
+      "mobile320": true
+    },
+    {
+      "engine": "webkit",
+      "guidedAlwaysAssisted": true,
+      "actualAudioCompletion": true,
+      "transferSameGoalDifferentNotice": true,
+      "stableFailedRetry": true,
+      "oneRecordPerAnswer": true,
+      "noFabricatedOtherAnswers": true,
+      "checkUnassisted": true,
+      "helpPersists": true,
+      "noLocksFallback": true,
+      "restoreProtected": true,
+      "refresh": true,
+      "mobile320": true
+    }
+  ]
+}

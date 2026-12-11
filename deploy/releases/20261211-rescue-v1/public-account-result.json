@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "base": "https://english.ompeak.com",
+  "at": "2026-12-11T05:05:56.546Z",
+  "accountBackupRevision": 1,
+  "accountIsolation": true,
+  "crossScopeStatus": 409,
+  "freshContextRestore": true,
+  "audioRange206": true,
+  "audioChecked": "/audio/listening-notices/art-club-change.m4a",
+  "wordBankShard200": true,
+  "wordBankShardChecked": "/data/word-bank/chunk-00.json",
+  "wordBankShardEntries": 100
+}
