@@ -1825,6 +1825,62 @@ button:hover:not(:disabled) { background: #14594f; box-shadow: 0 5px 14px #17695
 .today-quick-continue small { font-size:12px; color:#5e7467; }
 .today-quick-continue > div { display:flex; flex-wrap:wrap; gap:8px; }
 .today-quick-continue button { flex:1 1 120px; min-height:42px; font-size:14px; }
+/* Weekly check-in strip, all-module launcher, and 10-card achievement album. */
+.today-hub-extras { max-width:520px; margin:18px auto 0; display:grid; gap:14px; }
+.today-hub-extras .goal-panel { margin:0; }
+.checkin-strip { background:#fffdf8; border:1px solid #e4decb; border-radius:18px; padding:18px; }
+.checkin-header { display:flex; align-items:flex-start; justify-content:space-between; gap:10px; }
+.checkin-header h2 { font-size:17px; margin:4px 0 0; color:#1f3b31; line-height:1.35; }
+.checkin-album-link { flex-shrink:0; font-size:13px; font-weight:600; color:#17695f; padding:4px 2px; min-height:32px; }
+.checkin-week { list-style:none; padding:0; margin:14px 0 10px; display:grid; grid-template-columns:repeat(7, minmax(0, 1fr)); gap:6px; }
+.checkin-week li { display:grid; justify-items:center; gap:4px; }
+.checkin-dot { width:34px; height:34px; border-radius:50%; display:grid; place-items:center; font-size:13px; font-weight:700; border:1.5px solid #d5e0d9; background:#fff; color:#7c9184; }
+.checkin-week li.is-today .checkin-dot { border-color:#17695f; color:#17695f; box-shadow:0 0 0 3px #e5f3ee; }
+.checkin-week li.is-active .checkin-dot { background:#17695f; border-color:#17695f; color:#fff; }
+.checkin-week li.is-future .checkin-dot { border-style:dashed; background:#f8faf9; color:#b2c0b7; }
+.checkin-week small { font-size:12px; color:#5b7164; }
+.checkin-week li.is-today small { color:#17695f; font-weight:700; }
+.checkin-stats { font-size:13px; color:#536b5e; margin:0; }
+.checkin-stats strong { color:#1a4f42; }
+.checkin-next-card { margin-top:12px; padding-top:12px; border-top:1px dashed #e2dcc9; display:flex; align-items:center; justify-content:space-between; gap:10px; }
+.checkin-next-copy { display:grid; gap:2px; min-width:0; }
+.checkin-next-tag { font-size:11px; font-weight:700; color:#9a671a; letter-spacing:.03em; }
+.checkin-next-copy strong { font-size:14px; color:#1f3b31; }
+.checkin-next-copy small { font-size:12px; color:#5e7467; }
+.checkin-next-go { flex-shrink:0; min-height:38px; padding:6px 14px; font-size:13px; border-radius:999px; }
+.checkin-all-done { margin:12px 0 0; font-size:13px; font-weight:600; color:#17695f; }
+.quick-modules { background:#fff; border:1px solid #dfe8e2; border-radius:18px; padding:18px; }
+.quick-modules-head { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:6px; margin-bottom:12px; }
+.quick-modules-head h2 { font-size:16px; margin:0; color:#1f3b31; }
+.quick-modules-head small { font-size:12px; color:#667c6f; }
+.quick-modules-grid { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:10px; }
+.quick-module-btn { display:grid; gap:3px; text-align:left; padding:12px 13px; min-height:76px; border:1px solid #d8e4dc; border-radius:14px; background:#f8fbf9; color:#1d3b30; box-shadow:none; align-content:start; }
+.quick-module-btn:hover:not(:disabled) { background:#ebf5ef; border-color:#17695f; color:#14493b; box-shadow:none; }
+.quick-module-tag { display:inline-block; width:fit-content; font-size:11px; font-weight:700; padding:2px 7px; border-radius:999px; background:#e2f0e8; color:#17695f; }
+.quick-module-btn strong { font-size:15px; line-height:1.3; margin-top:2px; }
+.quick-module-btn small { font-size:12px; color:#5e7467; line-height:1.35; }
+.achievement-album { max-width:680px; margin:16px auto 0; }
+.album-header { display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:8px; margin-bottom:10px; }
+.album-header h2 { margin:4px 0 0; font-size:20px; }
+.album-count { font-size:14px; color:#17695f; }
+.album-grid { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:12px; margin-top:14px; }
+.album-card { display:grid; gap:6px; padding:14px; border-radius:14px; border:1px solid #dce6df; background:#fff; align-content:start; }
+.album-card.is-unlocked { background:#f5fbf7; border-color:#9bc9b5; }
+.album-card.is-independent { background:linear-gradient(155deg, #f3faf6, #fffaf0); border-color:#17695f; }
+.album-card.is-locked { background:#fafbfa; border-style:dashed; border-color:#d4ddd7; color:#5c7065; }
+.album-card-top { display:flex; align-items:center; justify-content:space-between; gap:6px; font-size:11px; color:#697e70; }
+.album-card-code { font-weight:700; letter-spacing:.05em; }
+.album-card-category { padding:2px 7px; border-radius:999px; background:#edf3ef; color:#425f51; }
+.album-card h3 { margin:2px 0 0; font-size:16px; color:#1d3b30; }
+.album-card.is-locked h3 { color:#4a6054; }
+.album-card p { margin:0; font-size:13px; line-height:1.45; color:#4f665a; }
+.album-card-foot { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-top:4px; }
+.album-card-stamp { font-size:12px; font-weight:700; padding:3px 8px; border-radius:999px; background:#eaf4ee; color:#17695f; }
+.album-card.is-locked .album-card-stamp { background:#eef1ef; color:#6a7e72; font-weight:600; }
+.album-card-go { font-size:13px; font-weight:600; min-height:32px; padding:2px 4px; }
+.reward-next-hint { font-size:13px; color:#17695f; font-weight:600; margin:6px 0 4px; }
+@media(max-width:520px) { .album-grid { grid-template-columns:1fr; } .checkin-dot { width:30px; height:30px; font-size:12px; } }
+@media(max-width:340px) { .quick-modules-grid { grid-template-columns:1fr; } }
 .focus-session .sticky-action-bar { position:sticky; bottom:10px; z-index:20; padding:8px 0 4px; background:linear-gradient(to bottom, transparent, #fffefa 28%); }
 @supports(padding-bottom:env(safe-area-inset-bottom)) { .focus-session .sticky-action-bar { bottom:max(10px, env(safe-area-inset-bottom)); } }
 @media(max-width:600px) { .student-app .passage-workspace { padding:18px; } }

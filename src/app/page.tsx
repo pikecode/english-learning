@@ -7,6 +7,8 @@ import LearningEntrance from "../components/learning-entrance";
 import StudentNavigation from "../components/student-navigation";
 import GrowthProgress from "../components/growth-progress";
 import DailyPlan from "../components/daily-plan";
+import StudyCheckinStrip from "../components/study-checkin-strip";
+import type { StudyDestination } from "../modules/learning/study-rhythm";
 import { learningRouteKey, type LearningFocus } from "../modules/learning/learning-route";
 import type { SkillKind } from "../modules/learning/skills";
 import type { GrammarLaunch, GrammarLaunchInput } from "../components/grammar-workspace";
@@ -53,6 +55,10 @@ const ProgressDetailsDrawer = dynamic(
 const WeakReviewHub = dynamic(
   () => import("../components/weak-review-hub"),
   { loading: () => null },
+);
+const AchievementAlbum = dynamic(
+  () => import("../components/achievement-album"),
+  { loading: () => <p role="status">正在打开成就图鉴…</p> },
 );
 
 export default function Home() {
@@ -113,6 +119,37 @@ export default function Home() {
       window.scrollTo({ top: 0 });
     }
   }, []);
+
+  const launchStudyDestination = useCallback(
+    (destination: StudyDestination) => {
+      setToolsOpen(false);
+      setPlanSettingsOpen(false);
+      if (destination === "course") {
+        setView("learn");
+        setAbilityCourse({ direct: false, review: false });
+      } else if (destination === "words") {
+        setView("learn");
+        setExplore(true);
+        setWordEntry((value) => value + 1);
+      } else if (destination === "passages") {
+        setView("learn");
+        setExplore(true);
+        setPassageEntry((value) => value + 1);
+      } else if (destination === "grammar") {
+        startGrammar({ kind: "recommended", daily: true });
+      } else if (destination === "sentences") {
+        setDailySentence(true);
+        setInTraining(true);
+        setView("skills");
+      } else if (destination === "skills") {
+        setDailySentence(false);
+        setSkillEntry(null);
+        setView("skills");
+      }
+      window.scrollTo({ top: 0 });
+    },
+    [startGrammar],
+  );
 
   function openPlannedPractice(focus: LearningFocus) {
     try {
@@ -356,6 +393,23 @@ export default function Home() {
                   });
                 }}
               />
+              <StudyCheckinStrip
+                active={
+                  view === "learn" &&
+                  !inCourse &&
+                  !inWordBank &&
+                  !abilityCourse &&
+                  !grammarLaunch &&
+                  !planSettingsOpen
+                }
+                revision={dataVersion}
+                onOpenCollection={() => {
+                  setView("collection");
+                  setToolsOpen(false);
+                  window.scrollTo({ top: 0 });
+                }}
+                onStart={launchStudyDestination}
+              />
               {view === "roadmap" && (
                 <OverallLearningRoute
                   onStart={openPlannedPractice}
@@ -424,6 +478,11 @@ export default function Home() {
                     <p>每次参与，都会留下自己的记录。</p>
                   </section>
                   <CampusCollection key={`collection-${accountId}-${dataVersion}`} />
+                  <AchievementAlbum
+                    key={`album-${accountId}-${dataVersion}`}
+                    revision={dataVersion}
+                    onStart={launchStudyDestination}
+                  />
                 </>
               )}
               {showExplore && (

@@ -3,17 +3,22 @@ import { useEffect, useRef, useState } from "react";
 import { readCommittedGrowth } from "../modules/storage/growth-reader";
 import { localOwner } from "../modules/storage/identity";
 import type { learningGrowth } from "../modules/learning/growth";
+import {
+  computeStudyRhythm,
+  type StudyRhythmSummary,
+} from "../modules/learning/study-rhythm";
 export default function GrowthProgress({ compact=false, receipt=false, chip=false }: { compact?:boolean; receipt?:boolean; chip?:boolean }) {
   const [value,setValue]=useState<ReturnType<typeof learningGrowth>|null>(null),[failed,setFailed]=useState(false);
+  const [rhythm,setRhythm]=useState<StudyRhythmSummary|null>(null);
   const request=useRef(0);
   useEffect(()=>{
     let alive=true,controller:AbortController|null=null;
     const refresh=()=>{
       const id=++request.current;controller?.abort();controller=new AbortController();const current=controller;
-      let owner:string;try{owner=localOwner();}catch{setValue(null);setFailed(true);return;}
+      let owner:string;try{owner=localOwner();}catch{setValue(null);setRhythm(null);setFailed(true);return;}
       setValue(null);setFailed(false);const timer=setTimeout(()=>current.abort(),5000);
       const active=()=>alive&&request.current===id&&localOwner()===owner;
-      void readCommittedGrowth(owner,Date.now(),active,current.signal).then(value=>{if(active()){setValue(value);setFailed(false);}}).catch(()=>{if(alive&&request.current===id){setValue(null);setFailed(true);}}).finally(()=>clearTimeout(timer));
+      void readCommittedGrowth(owner,Date.now(),active,current.signal).then(value=>{if(active()){setValue(value);try{setRhythm(computeStudyRhythm(localStorage,Date.now()));}catch{setRhythm(null);}setFailed(false);}}).catch(()=>{if(alive&&request.current===id){setValue(null);setRhythm(null);setFailed(true);}}).finally(()=>clearTimeout(timer));
     };
     refresh();const timer=setInterval(refresh,60000);window.addEventListener("storage",refresh);window.addEventListener("english-learning-change",refresh);window.addEventListener("focus",refresh);
     return()=>{alive=false;request.current++;controller?.abort();clearInterval(timer);window.removeEventListener("storage",refresh);window.removeEventListener("english-learning-change",refresh);window.removeEventListener("focus",refresh);};
@@ -22,10 +27,10 @@ export default function GrowthProgress({ compact=false, receipt=false, chip=fals
     {failed ? <span role="alert" className="chip-state">暂不可核对</span> : !value ? <span role="status" className="chip-state">正在核对已保存的成长记录…</span> : <p className="growth-total"><span aria-hidden="true" className="growth-star">✦</span><strong>{value.total}</strong><small>成长点</small></p>}
   </section>;
   if (receipt && compact) return <aside className="growth-receipt growth-receipt-brief" aria-label="本组成长记录">
-    {failed ? <p>回答已保存，成长点暂不可核对。</p> : !value ? <p role="status">正在核对成长点…</p> : <><p>✦ 累计 <strong>{value.total}</strong> 成长点</p><details><summary>奖励说明</summary><small>这是累计点数，不是本次新增。相同目标同日尝试2点、核对通过最多3点；重复不叠加，求助不扣点。成长点不代表掌握。</small></details></>}
+    {failed ? <p>回答已保存，成长点暂不可核对。</p> : !value ? <p role="status">正在核对成长点…</p> : <><p>✦ 累计 <strong>{value.total}</strong> 成长点{rhythm ? ` · 本周打卡 ${rhythm.weekActiveCount}/${rhythm.weekTarget} 天 · 图鉴 ${rhythm.unlockedCount}/${rhythm.totalCards}` : ""}</p>{rhythm?.nextCard && <small>下一张图鉴卡【{rhythm.nextCard.title}】：{rhythm.nextCard.hint}</small>}<details><summary>奖励说明</summary><small>这是累计点数，不是本次新增。相同目标同日尝试2点、核对通过最多3点；重复不叠加，求助不扣点。成长点不代表掌握。</small></details></>}
   </aside>;
   if (receipt) return <aside className="growth-receipt" aria-label="本组成长记录">
-    {failed ? <p>本组练习已保存，成长点暂时无法核对；原记录保留。</p> : !value ? <p role="status">本组已保存，正在核对成长点…</p> : <><span className="reward-seal" aria-hidden="true">✓</span><p className="reward-title">这一小步，留下来了</p><p className="reward-points">累计 <strong>{value.total}</strong> 成长点</p><small>本组已保存。本专项同日尝试2点，全部核对通过最多3点；累计点数不代表本次新增，重复不叠加，求助不扣点。</small></>}
+    {failed ? <p>本组练习已保存，成长点暂时无法核对；原记录保留。</p> : !value ? <p role="status">本组已保存，正在核对成长点…</p> : <><span className="reward-seal" aria-hidden="true">✓</span><p className="reward-title">{rhythm?.todayActive ? `今日打卡已点亮（本周 ${rhythm.weekActiveCount}/${rhythm.weekTarget} 天）` : "这一小步，留下来了"}</p><p className="reward-points">累计 <strong>{value.total}</strong> 成长点{rhythm ? ` · 图鉴卡 ${rhythm.unlockedCount}/${rhythm.totalCards} 张` : ""}</p>{rhythm?.nextCard && <p className="reward-next-hint">下一张收集卡【{rhythm.nextCard.title}】：{rhythm.nextCard.hint}</p>}<small>本组已保存。本专项同日尝试2点，全部核对通过最多3点；累计点数不代表本次新增，重复不叠加，求助不扣点。</small></>}
   </aside>;
   return <section className={`goal-panel growth-progress ${compact?"growth-compact":""}`} aria-label="我的成长记录">
     <h2>努力也有迹可循</h2>

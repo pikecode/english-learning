@@ -29,6 +29,15 @@ try {
   const home = page.getByRole("region", { name: "每日安排", exact: true });
   await home.getByRole("heading", { name: "认读与复习单词", exact: true }).waitFor();
   assert.equal(shardRequests.length, 0, "Homepage must not fetch word-bank shards before starting");
+  // Verify weekly check-in strip and all-module launcher are directly visible on homepage
+  const checkin = page.getByRole("region", { name: "本周学习打卡", exact: true });
+  await checkin.waitFor();
+  const quickModules = page.getByRole("region", { name: "今天还能练", exact: true });
+  await quickModules.getByRole("button", { name: /背 5 个词卡/ }).waitFor();
+  await quickModules.getByRole("button", { name: /听读一篇短文/ }).waitFor();
+  await quickModules.getByRole("button", { name: /练 1 节语法课/ }).waitFor();
+  await quickModules.getByRole("button", { name: /听读写综合/ }).waitFor();
+  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
 
   // 1. Start sharded WordBankLearning via DailyPlan CTA & verify audio speed toggle
   await home.getByRole("button", { name: "开始学习", exact: true }).click();
@@ -46,6 +55,14 @@ try {
   }
   await wordCard.getByRole("heading", { name: "这一轮完成了", exact: true }).waitFor();
   await wordCard.getByRole("button", { name: "今天先到这里", exact: true }).click();
+  // Verify check-in lit today & Achievement Album unlocked 词汇破冰
+  await checkin.getByRole("heading", { name: /今日已点亮/ }).waitFor();
+  await checkin.getByRole("button", { name: /图鉴 \d+\/10/ }).click();
+  const album = page.getByRole("region", { name: "我的成就图鉴", exact: true });
+  await album.waitFor();
+  await album.getByRole("heading", { name: "词汇破冰", exact: true }).waitFor();
+  assert.equal(await album.locator(".album-card.is-unlocked, .album-card.is-independent").count() >= 1, true);
+  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
 
   // 2. Seed a weak grammar record and verify WeakReviewHub in 我的进步
   await page.evaluate(() => {

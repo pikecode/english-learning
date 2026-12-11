@@ -26,6 +26,7 @@ try {
     "sentence-expression-evidence",
     "catalog-meta",
     "passage-state",
+    "study-rhythm",
     "word-bank-meta",
     "word-bank",
     "word-bank-feedback",
@@ -1285,6 +1286,55 @@ try {
   const beforeConflict = captureSnapshot();
   await assert.rejects(() => restoreSnapshot({}, undefined, null), /已更新/);
   assert.deepEqual(captureSnapshot(), beforeConflict);
+  const { computeStudyRhythm } = await load("study-rhythm");
+  {
+    const now = Date.parse("2026-12-11T04:00:00.000Z"); // 2026-12-11 12:00 Shanghai (Friday)
+    const emptyMem = new Map();
+    const memStorage = { getItem: (k) => emptyMem.get(k) ?? null };
+    const fresh = computeStudyRhythm(memStorage, now);
+    assert.equal(fresh.todayDate, "2026-12-11");
+    assert.equal(fresh.todayActive, false);
+    assert.equal(fresh.weekDays.length, 7);
+    assert.equal(fresh.weekDays[0].date, "2026-12-07"); // Monday
+    assert.equal(fresh.weekDays[4].isToday, true); // Friday
+    assert.equal(fresh.weekDays[6].future, true); // Sunday
+    assert.equal(fresh.unlockedCount, 0);
+    assert.equal(fresh.totalCards, 10);
+    assert.ok(fresh.nextCard);
+
+    // Seed 5 words learned across 3 consecutive days (Wed, Thu, Fri) + 1 future timestamp ignored
+    const bankMeta = await load("word-bank-meta");
+    const ids = bankMeta.wordBankIndex.slice(0, 5).map((item) => item[0]);
+    const wed = Date.parse("2026-12-09T02:00:00.000Z");
+    const thu = Date.parse("2026-12-10T02:00:00.000Z");
+    const fri = Date.parse("2026-12-11T02:00:00.000Z");
+    const entries = {
+      [ids[0]]: [wed, wed + 86400000, 0, 0, []],
+      [ids[1]]: [thu, thu + 86400000, 0, 0, []],
+      [ids[2]]: [fri, fri + 86400000, 0, 0, []],
+      [ids[3]]: [fri, fri + 86400000, 0, 0, []],
+      [ids[4]]: [fri, fri + 86400000, 1, 1, [["rev-1", fri, 0, 1, 0]]],
+    };
+    const populated = new Map([
+      [
+        bankMeta.wordBankKey,
+        JSON.stringify({ version: 1, entries, days: ["2026-12-09", "2026-12-10", "2026-12-11", "2026-12-15"] }),
+      ],
+    ]);
+    const active = computeStudyRhythm({ getItem: (k) => populated.get(k) ?? null }, now);
+    assert.equal(active.todayActive, true);
+    assert.equal(active.currentStreak, 3);
+    assert.equal(active.totalActiveDays, 3);
+    assert.equal(active.weekActiveCount, 3);
+    assert.equal(active.cards.find((c) => c.id === "word-icebreaker").unlocked, true);
+    assert.equal(active.cards.find((c) => c.id === "word-independent").unlocked, true);
+    assert.equal(active.unlockedCount, 2);
+
+    // Corrupted storage must throw and never fabricate cards
+    assert.throws(() =>
+      computeStudyRhythm({ getItem: (k) => (k === "english-skills-v1" ? "bad-json" : null) }, now),
+    );
+  }
   delete globalThis.localStorage;
   console.log("学习规则检查通过，覆盖旧数据、幂等、延迟复测、失败回退与断点。");
 } finally {
