@@ -1,0 +1,65 @@
+{
+  "release": "20261211-games-v1",
+  "baseRelease": "20261211-delight-v1",
+  "status": "deployed-public-verified",
+  "deployed": true,
+  "sqlMigration": false,
+  "image": {
+    "tag": "english-learning:20261211-games-v1",
+    "archiveConfigId": "sha256:1088b93253eeb44c5cdbf020554f9894eeee672c7b566d00fe54d1ea0fef0569",
+    "architecture": "arm64"
+  },
+  "archive": {
+    "file": "english-learning-image.tar.gz",
+    "sha256": "11d71ac9fe2eccb97bcae154f5795c2313dc00ca6b8ae787ad436d3a252b1067",
+    "bytes": 343200359
+  },
+  "audioFiles": 5141,
+  "sourceHashesFile": "source-hashes.json",
+  "localChecks": [
+    "types",
+    "learning (including Word Forge 3-shift 4-option uniqueness/rotation & Notice Inspector 4-case audio/defect mix)",
+    "content",
+    "wordbank-shards-and-catalog",
+    "audio-integrity",
+    "build",
+    "impeccable detect --json --changed (0 findings)",
+    "390px visual audit of Word Forge & Notice Inspector (zero overflow)",
+    "unified check:e2e (5 suites Chrome/WebKit including Word Forge & Notice Inspector end-to-end)",
+    "student-journey & weak-review-and-shards on localhost:3131",
+    "actual accounts backup isolation 409 fresh-restore Range206 shard200",
+    "5141 audio hashes inside ARM64 container",
+    "resource budget on ARM64 container"
+  ],
+  "fullBrowserSuite": false,
+  "performance": {
+    "transferBytes": 292576,
+    "decodedBytes": 991928,
+    "limited390ReadyMs": 2065,
+    "limited320ReadyMs": 2075,
+    "source": "current ARM64 image on http://localhost:3131",
+    "physicalDevice": false
+  },
+  "nasActivation": {
+    "previousRelease": "20261211-delight-v1",
+    "backupDump": "before-20261211-games-v1-20261211-151513.dump",
+    "backupBytes": 39654,
+    "previousCompose": "compose-before-20261211-games-v1-20261211-151513.yaml",
+    "audioFilesVerified": 5141,
+    "health": true,
+    "at": "2026-12-11T15:15:27+08:00"
+  },
+  "publicVerification": {
+    "base": "https://english.ompeak.com",
+    "health": true,
+    "studentJourneyChromeWebKit320_390_1440": true,
+    "weakReviewAndShards320": true,
+    "accountBackupRevision": 1,
+    "accountIsolation": true,
+    "crossScopeStatus": 409,
+    "freshContextRestore": true,
+    "audioRange206": true,
+    "wordBankShard200": true,
+    "at": "2026-12-11T07:17:26.293Z"
+  }
+}

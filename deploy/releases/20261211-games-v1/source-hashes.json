@@ -1,0 +1,9 @@
+{
+  "src/app/page.tsx": "96ac2ce7576412517688ab59edb0b28c98c3a3442bde29d263c5ab60bc3c4b39",
+  "src/app/globals.css": "2dd5e0373f3bab72b146702a18ff7bfd4a137760a30644ff777451de116368af",
+  "src/components/study-checkin-strip.tsx": "44788f3aa91b7ffc9c63f8105634599b508395912ceea8baa1ce53a72625ebc9",
+  "src/components/word-forge-game.tsx": "fc94ac3e6110e45a1bac517ee295a7b4100741e78c065c7343526facabb9aeac",
+  "src/components/notice-inspector-game.tsx": "e620d0dcc3bcda01da40c4ab2234df1d1d578ab0717d417a8e99758014500738",
+  "src/modules/learning/word-forge.ts": "e2ba54640557bd138325873117edbc3cd9c17c8cb6d5f9a4fcc90c1661141724",
+  "src/modules/learning/notice-inspector.ts": "206bd0ab0f89d934e9bb7667806024edb98da1dcb4dfc9aa8ccedc2204f6d0e5"
+}

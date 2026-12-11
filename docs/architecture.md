@@ -1,5 +1,11 @@
 # 技术架构
 
+## 2026-12-11 「活动优先」双情景微玩法：词形拼装工坊与校园情报核对官（已随 `20261211-games-v1` 上线）
+
+- **《词形拼装工坊》（Word Forge）**：`src/modules/learning/word-forge.ts` 与懒加载组件 `src/components/word-forge-game.tsx` 复用全量 100 道上海中考词形转换题库，按基础/词缀/随机三班次轮换派单；每道题生成 1 个正确答案与 3 个真实学习误区干扰项（原形未变、同词根易混形、硬加 `-s/-ed/-ly` 等），答错触发“拼装翻车现场”因果说明（Failure as content），并以 `assisted: true` 诚实写入 `english-skills-v1`（不冒充手写独立掌握）。
+- **《校园情报核对官》（Notice Inspector）**：`src/modules/learning/notice-inspector.ts` 与懒加载组件 `src/components/notice-inspector-game.tsx` 复用全部 4 段 Heart 女声通知音频，将海报时间/地点/物品设为真假混合栏位，玩家收听广播（支持 `0.8×` 慢速与文字稿）逐栏裁定「盖章放行 ✓」或「拍桌纠错」，专治上海中考听力否定与转折陷阱。
+- **按需懒加载与首屏零膨胀**：双微玩法均通过 `next/dynamic` 按需加载，首页首屏传输保持 293 KB（512 KB 预算内），「自选换题」顶部以琥珀金双卡直接呈现。
+
 ## 2026-12-11 即时成就弹层、轻音效、词卡 30 秒听音快检与小模考动态抽卷（已随 `20261211-delight-v1` 上线）
 
 - **即时庆祝与轻音效引擎**：新增零外部资产的 Web Audio 合成器 `src/modules/client/sound-fx.ts`（`english-sound-fx-v1` 全局静音开关接入「学习设置」）与 `src/components/celebration-toast.tsx`（按身份静默记录基线 `english-celebration-seen-v1:<owner>`，在段位晋升、新徽章解锁或今日 3/3 通关瞬间弹出暖金庆祝横幅并播放和弦）；语法与词卡复测接入答对提示音与「连对 X 题」连击标识。
