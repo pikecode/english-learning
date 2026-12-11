@@ -169,6 +169,22 @@ try {
   await mock.getByRole("button", { name: "换一套新卷再战", exact: true }).click();
   await mock.getByText(/第 2 套新卷/).waitFor();
   await mock.getByRole("button", { name: "返回今日学习", exact: true }).click();
+  // 7. Verify both Activity-First micro-games: Word Forge & Notice Inspector
+  await quickModules.getByRole("button", { name: /词形拼装工坊/ }).click();
+  const forge = page.getByRole("region", { name: "词形拼装工坊", exact: true });
+  await forge.getByRole("heading", { name: "词形拼装工坊", exact: true }).waitFor();
+  await forge.getByRole("button", { name: "接 5 张单开工", exact: true }).first().click();
+  await forge.locator(".forge-part-btn").first().click();
+  await forge.locator(".forge-consequence").waitFor();
+  await forge.getByRole("button", { name: "返回今日学习", exact: true }).click();
+  await quickModules.getByRole("button", { name: /校园情报核对官/ }).click();
+  const inspector = page.getByRole("region", { name: "校园情报核对官", exact: true });
+  await inspector.getByRole("heading", { name: "校园情报核对官", exact: true }).waitFor();
+  await inspector.getByRole("button", { name: "接手本案 →", exact: true }).first().click();
+  await inspector.getByRole("button", { name: "有破绽！拍桌纠错", exact: true }).click();
+  await inspector.locator(".flash-choice-btn").first().click();
+  await inspector.locator(".forge-consequence").waitFor();
+  await inspector.getByRole("button", { name: "返回今日学习", exact: true }).click();
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
 
   assert.deepEqual(errors, []);

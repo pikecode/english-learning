@@ -255,7 +255,16 @@ export default function DailyPlan({
       onStartDestination(destination);
       return;
     }
-    onNavigate(destination === "word-form" || destination === "mini-mock" ? "skills" : destination, destination, true);
+    onNavigate(
+      destination === "word-form" ||
+        destination === "mini-mock" ||
+        destination === "word-forge" ||
+        destination === "notice-inspector"
+        ? "skills"
+        : destination,
+      destination,
+      true,
+    );
   }
 
   if (!active) return null;

@@ -9,6 +9,16 @@ import { learningRouteKey, readLearningRoute } from "../modules/learning/learnin
 import { localOwner } from "../modules/storage/identity";
 import StudyIcon, { type StudyIconName } from "./study-icons";
 
+const microGames: {
+  destination: StudyDestination;
+  title: string;
+  count: string;
+  icon: StudyIconName;
+}[] = [
+  { destination: "word-forge", title: "词形拼装工坊", count: "100词 · 趣味闯关", icon: "word-form" },
+  { destination: "notice-inspector", title: "校园情报核对官", count: "4案 · 听力抓漏", icon: "course" },
+];
+
 const quickModules: {
   destination: StudyDestination;
   title: string;
@@ -96,6 +106,24 @@ export default function StudyCheckinStrip({
           >
             阅读/完形/写作 →
           </button>
+        </div>
+        <div className="microgame-shelf-grid" aria-label="趣味情景微玩法">
+          {microGames.map((item) => (
+            <button
+              key={item.destination}
+              type="button"
+              className="quick-tile is-game"
+              onClick={() => onStart(item.destination)}
+            >
+              <span className="quick-tile-icon is-game">
+                <StudyIcon name={item.icon} size={17} />
+              </span>
+              <span className="quick-tile-copy">
+                <strong>{item.title}</strong>
+                <small>{item.count}</small>
+              </span>
+            </button>
+          ))}
         </div>
         <div className="quick-shelf-grid">
           {quickModules.map((item) => (

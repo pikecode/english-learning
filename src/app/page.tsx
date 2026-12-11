@@ -63,6 +63,14 @@ const WeakReviewHub = dynamic(
   () => import("../components/weak-review-hub"),
   { loading: () => null },
 );
+const WordForgeGame = dynamic(
+  () => import("../components/word-forge-game"),
+  { loading: () => <p role="status">正在打开词形拼装工坊…</p> },
+);
+const NoticeInspectorGame = dynamic(
+  () => import("../components/notice-inspector-game"),
+  { loading: () => <p role="status">正在打开校园情报核对官…</p> },
+);
 const AchievementAlbum = dynamic(
   () => import("../components/achievement-album"),
   { loading: () => <p role="status">正在打开成就图鉴…</p> },
@@ -104,6 +112,8 @@ export default function Home() {
   const [grammarLaunch, setGrammarLaunch] = useState<GrammarLaunch | null>(null);
   const [grammarFocused, setGrammarFocused] = useState(false);
   const [miniMockOpen, setMiniMockOpen] = useState(false);
+  const [wordForgeOpen, setWordForgeOpen] = useState(false);
+  const [inspectorOpen, setInspectorOpen] = useState(false);
   const [soundOn, setSoundOn] = useState(true);
   const [notice, setNotice] = useState("");
 
@@ -171,6 +181,10 @@ export default function Home() {
         setView("skills");
       } else if (destination === "mini-mock") {
         setMiniMockOpen(true);
+      } else if (destination === "word-forge") {
+        setWordForgeOpen(true);
+      } else if (destination === "notice-inspector") {
+        setInspectorOpen(true);
       } else if (destination === "sentences") {
         setDailySentence(true);
         setInTraining(true);
@@ -202,8 +216,22 @@ export default function Home() {
     }
   }
 
-  const busy = inWordBank || inCourse || inTraining || grammarLaunch !== null || miniMockOpen;
-  const focused = inWordBank || inCourse || inTraining || grammarFocused || miniMockOpen;
+  const busy =
+    inWordBank ||
+    inCourse ||
+    inTraining ||
+    grammarLaunch !== null ||
+    miniMockOpen ||
+    wordForgeOpen ||
+    inspectorOpen;
+  const focused =
+    inWordBank ||
+    inCourse ||
+    inTraining ||
+    grammarFocused ||
+    miniMockOpen ||
+    wordForgeOpen ||
+    inspectorOpen;
   const showExplore = view === "learn" && (inCourse || inWordBank || explore || wordEntry > 0 || passageEntry > 0);
   const showPassages = showExplore && !inWordBank;
   const showWordBank = showExplore && !inCourse;
@@ -253,6 +281,8 @@ export default function Home() {
             onOpenCollection={() => {
               setView("collection");
               setMiniMockOpen(false);
+              setWordForgeOpen(false);
+              setInspectorOpen(false);
               setToolsOpen(false);
               window.scrollTo({ top: 0 });
             }}
@@ -370,10 +400,37 @@ export default function Home() {
               onFocusChange={setGrammarFocused}
               onDataChanged={bumpDataVersion}
             />
+          ) : wordForgeOpen ? (
+            <WordForgeGame
+              onClose={() => {
+                setWordForgeOpen(false);
+                setView("learn");
+                setDataVersion((value) => value + 1);
+                window.scrollTo({ top: 0 });
+              }}
+              onOpenWordFormDrill={() => {
+                setWordForgeOpen(false);
+                setDailySentence(false);
+                setSkillEntry({ kind: "word-form", id: Date.now() });
+                setView("skills");
+                setDataVersion((value) => value + 1);
+                window.scrollTo({ top: 0 });
+              }}
+            />
+          ) : inspectorOpen ? (
+            <NoticeInspectorGame
+              onClose={() => {
+                setInspectorOpen(false);
+                setView("learn");
+                setDataVersion((value) => value + 1);
+                window.scrollTo({ top: 0 });
+              }}
+            />
           ) : miniMockOpen ? (
             <MiniMockExam
               onClose={() => {
                 setMiniMockOpen(false);
+                setView("learn");
                 setDataVersion((value) => value + 1);
                 window.scrollTo({ top: 0 });
               }}

@@ -2154,10 +2154,99 @@ button.flash-choice-btn:hover:not(:disabled) { border-color:var(--teal-main); ba
 .flash-done-banner h1 { margin:0; font-size:20px; color:#5e3004; line-height:1.3; }
 .flash-done-banner p { margin:6px 0 0; font-size:13px; color:var(--amber-ink); line-height:1.5; }
 
+/* === Activity-First Micro-Games: Word Forge & Notice Inspector === */
+.microgame-shelf-grid { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:8px; }
+.quick-tile.is-game { background:var(--amber-tint); border-color:var(--amber-line); }
+button.quick-tile.is-game:hover:not(:disabled) { border-color:var(--amber-main); background:#fdecc9; color:var(--ink-strong); box-shadow:none; }
+.quick-tile-icon.is-game { background:var(--amber-main); color:#fff; }
+
+.forge-workspace, .inspector-workspace { max-width:620px; margin:0 auto; }
+.game-hero-badge { display:inline-flex; align-items:center; gap:6px; padding:4px 11px; border-radius:999px; background:var(--amber-tint); border:1px solid var(--amber-line); color:var(--amber-ink); font-size:12px; font-weight:700; margin:6px 0 8px; }
+.forge-lobby h1, .inspector-lobby h1 { margin:0 0 8px; font-size:26px; color:var(--ink-strong); }
+.forge-shift-list, .inspector-case-list { display:grid; gap:12px; margin-top:16px; }
+.forge-shift-card, .inspector-case-card { background:var(--surface-warm); border:1px solid var(--line-warm); border-radius:16px; padding:18px; display:grid; gap:10px; }
+.inspector-case-card.is-cleared { background:var(--amber-tint); border-color:var(--amber-line); }
+.forge-shift-card h2, .inspector-case-card h2 { margin:0; font-size:18px; color:var(--ink-strong); }
+.forge-shift-card p, .inspector-case-card p { margin:4px 0 0; font-size:13px; color:var(--ink-muted); line-height:1.5; }
+
+.forge-stage, .inspector-stage { display:grid; gap:14px; margin-top:8px; }
+.forge-order-ticket { background:var(--surface-warm); border:1.5px solid var(--amber-line); border-radius:16px; padding:18px 16px; display:grid; gap:10px; }
+.forge-customer-row { display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; }
+.forge-customer-tag { font-size:12px; font-weight:700; padding:3px 9px; border-radius:999px; background:#f4f0e4; color:var(--ink-muted); }
+.forge-raw-chip { font-size:12px; padding:3px 10px; border-radius:999px; background:var(--amber-tint); border:1px solid var(--amber-line); color:var(--amber-ink); }
+.forge-raw-chip strong { color:#5e3004; }
+.forge-sentence { margin:0; font-size:19px; line-height:1.65; color:var(--ink-strong); font-weight:600; overflow-wrap:anywhere; }
+.forge-slot { display:inline-block; padding:1px 10px; margin:0 3px; border-radius:8px; background:var(--teal-tint); border:1.5px dashed var(--teal-main); color:var(--teal-main); font-weight:800; }
+.forge-slot.is-right { background:#e4f5ec; border-style:solid; border-color:var(--teal-main); color:#0f4f42; }
+.forge-slot.is-wrong { background:#fff1e6; border-style:solid; border-color:var(--amber-main); color:var(--amber-ink); }
+.forge-zh { margin:0; font-size:13px; color:var(--ink-muted); }
+
+.forge-rack { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:10px; }
+.forge-part-btn { display:grid; justify-items:center; align-content:center; gap:3px; min-height:64px; padding:10px 12px; border-radius:14px; border:1.5px solid var(--line-warm); background:var(--surface-warm); color:var(--ink-strong); box-shadow:none; transition:border-color .15s ease, background-color .15s ease; }
+button.forge-part-btn:hover:not(:disabled) { border-color:var(--teal-main); background:var(--teal-tint); color:var(--ink-strong); box-shadow:none; }
+.forge-part-btn strong { font-size:18px; }
+.forge-part-btn small { font-size:11px; color:var(--ink-muted); font-weight:600; }
+.forge-part-btn.is-right, button.forge-part-btn.is-right:disabled { background:#e6f5ed; border-color:var(--teal-main); color:#114a3e; opacity:1; }
+.forge-part-btn.is-wrong, button.forge-part-btn.is-wrong:disabled { background:#fff2e5; border-color:var(--amber-main); color:var(--amber-ink); opacity:1; }
+
+.forge-consequence { padding:15px 16px; border-radius:14px; border:1px solid var(--line-warm); display:grid; gap:6px; }
+.forge-consequence.is-right { background:#f0f9f4; border-color:#8ec5ae; }
+.forge-consequence.is-wrong { background:var(--amber-tint); border-color:var(--amber-line); }
+.forge-consequence strong { font-size:15px; color:var(--ink-strong); }
+.forge-consequence p { margin:0; font-size:14px; line-height:1.55; color:var(--ink-strong); }
+.forge-consequence small { font-size:12px; color:var(--ink-muted); line-height:1.45; }
+.forge-consequence .course-primary { margin-top:6px; }
+
+.forge-result-list { list-style:none; padding:0; margin:14px 0; display:grid; gap:8px; }
+.forge-result-list li { padding:12px 14px; border-radius:12px; border:1px solid var(--line-warm); background:var(--surface-warm); display:grid; gap:4px; }
+.forge-result-list li.is-correct { background:#f2faf6; border-color:#98cbb4; }
+.forge-result-list li.is-wrong { background:#fff8f1; border-color:#e9c3a5; }
+.forge-res-top { display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; }
+.forge-res-top span { font-size:12px; font-weight:700; color:var(--ink-muted); }
+.forge-result-list small { font-size:12px; color:var(--ink-muted); line-height:1.45; }
+
+.inspector-case-head { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+.inspector-case-code { font-size:11px; font-weight:800; letter-spacing:.06em; padding:3px 8px; border-radius:999px; background:#f3efe3; color:var(--ink-muted); }
+.inspector-audio-box { display:grid; gap:10px; padding:14px; border-radius:16px; background:var(--surface-warm); border:1px solid var(--line-warm); }
+.inspector-audio-tools { display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; }
+.inspector-script-card { padding:12px 14px; border-radius:12px; background:#f7f3e9; border:1px solid var(--line-warm); display:grid; gap:6px; }
+.inspector-script-card p { margin:0; font-size:14px; line-height:1.6; color:var(--ink-strong); }
+.inspector-script-card small { font-size:12px; line-height:1.5; color:var(--ink-muted); }
+
+.inspector-poster { background:#fffdf7; border:1.5px solid var(--amber-line); border-radius:16px; padding:16px; display:grid; gap:10px; }
+.inspector-poster-head { display:flex; align-items:baseline; justify-content:space-between; gap:8px; flex-wrap:wrap; border-bottom:1px dashed var(--amber-line); padding-bottom:8px; }
+.inspector-poster-head strong { font-size:15px; color:#5e3004; }
+.inspector-poster-head small { font-size:11px; color:var(--amber-ink); }
+.inspector-field-list { display:grid; gap:8px; }
+.inspector-field-row { display:flex; align-items:center; justify-content:space-between; gap:10px; width:100%; padding:12px 14px; border-radius:12px; border:1.5px solid var(--line-warm); background:#fff; color:var(--ink-strong); text-align:left; box-shadow:none; }
+button.inspector-field-row:hover:not(:disabled) { border-color:var(--teal-main); background:var(--teal-tint); color:var(--ink-strong); box-shadow:none; }
+.inspector-field-row.is-selected { border-color:var(--teal-main); background:var(--teal-tint); }
+.inspector-field-row.is-passed, .inspector-field-row.is-fixed { background:#f0f9f4; border-color:#8ec5ae; }
+.inspector-field-row.is-missed { background:#fff5eb; border-color:var(--amber-main); }
+.inspector-field-row > div { display:grid; gap:2px; min-width:0; }
+.inspector-field-row small { font-size:11px; color:var(--ink-muted); font-weight:600; }
+.inspector-field-row strong { font-size:16px; color:var(--ink-strong); }
+.inspector-field-zh { font-size:12px; color:var(--ink-muted); }
+.inspector-strike { font-size:12px; color:#9a6b43; text-decoration:line-through; }
+.inspector-stamp { flex-shrink:0; font-size:11px; font-weight:800; padding:4px 9px; border-radius:999px; background:#f2ede1; color:var(--ink-muted); }
+.inspector-field-row.is-passed .inspector-stamp, .inspector-field-row.is-fixed .inspector-stamp { background:var(--teal-main); color:#fff; }
+.inspector-field-row.is-missed .inspector-stamp { background:var(--amber-main); color:#fff; }
+
+.inspector-verdict-panel { padding:16px; border-radius:16px; background:var(--surface-warm); border:1px solid var(--line-warm); display:grid; gap:12px; }
+.inspector-verdict-title { margin:0; font-size:14px; color:var(--ink-strong); }
+.inspector-verdict-buttons { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:10px; }
+.inspector-pass-btn { min-height:48px; padding:10px 12px; border-radius:12px; border:1.5px solid var(--teal-main); background:var(--teal-tint); color:var(--teal-main); font-size:14px; font-weight:700; box-shadow:none; }
+button.inspector-pass-btn:hover:not(:disabled) { background:#d6ece3; border-color:var(--teal-hover); color:var(--teal-hover); box-shadow:none; }
+.inspector-object-btn { min-height:48px; padding:10px 12px; border-radius:12px; border:1.5px solid var(--amber-main); background:var(--amber-main); color:#fff; font-size:14px; font-weight:800; box-shadow:none; }
+button.inspector-object-btn:hover:not(:disabled) { background:#b96205; border-color:#b96205; color:#fff; box-shadow:none; }
+.inspector-fix-box { display:grid; gap:10px; }
+.inspector-fix-box p { margin:0; font-size:14px; font-weight:700; color:var(--amber-ink); }
+.inspector-summary { display:grid; gap:12px; }
+
 .focus-session .sticky-action-bar { position:sticky; bottom:10px; z-index:20; padding:8px 0 4px; background:linear-gradient(to bottom, transparent, var(--canvas-warm) 28%); }
 @supports(padding-bottom:env(safe-area-inset-bottom)) { .focus-session .sticky-action-bar { bottom:max(10px, env(safe-area-inset-bottom)); } }
 @media(max-width:520px) { .album-grid { grid-template-columns:1fr; } .checkin-dot { width:29px; height:29px; font-size:11px; } .quest-hero, .progress-hero-card { padding:18px 16px; } }
-@media(max-width:380px) { .hero-quest-icon { display:none; } .hero-quest-row { gap:8px; } .hero-quest-go { padding:5px 10px; font-size:12px; } .rank-pill-btn { padding:4px 9px 4px 5px; gap:6px; } .progress-kpi-grid { gap:8px; } }
-@media(max-width:340px) { .quick-shelf-grid, .progress-kpi-grid { grid-template-columns:1fr; } }
+@media(max-width:380px) { .hero-quest-icon { display:none; } .hero-quest-row { gap:8px; } .hero-quest-go { padding:5px 10px; font-size:12px; } .rank-pill-btn { padding:4px 9px 4px 5px; gap:6px; } .progress-kpi-grid { gap:8px; } .inspector-verdict-buttons { grid-template-columns:1fr; } }
+@media(max-width:340px) { .quick-shelf-grid, .microgame-shelf-grid, .progress-kpi-grid, .forge-rack { grid-template-columns:1fr; } }
 @media(max-width:600px) { .student-app .passage-workspace { padding:18px; } }
 @media(prefers-reduced-motion:reduce) { .today-step-dots span, .word-choice-list label, .rank-xp-fill, .mini-bar-fill, .cap-dual-attempted, .cap-dual-independent, .quest-celebration, .celebration-toast { transition:none; animation:none; } }

@@ -28,6 +28,8 @@ try {
     "passage-state",
     "study-rhythm",
     "mini-mock",
+    "word-forge",
+    "notice-inspector",
     "word-bank-meta",
     "word-bank",
     "word-bank-feedback",
@@ -1385,6 +1387,31 @@ try {
     assert.throws(() =>
       computeStudyRhythm({ getItem: (k) => (k === "english-skills-v1" ? "bad-json" : null) }, now),
     );
+  }
+  {
+    const { buildWordForgeOrders, forgeShifts } = await load("word-forge");
+    for (const shift of forgeShifts) {
+      const r1 = buildWordForgeOrders(shift.id, 0);
+      const r2 = buildWordForgeOrders(shift.id, 1);
+      assert.equal(r1.length, 5, `Word forge shift ${shift.id} must yield 5 orders`);
+      assert.equal(r2.length, 5, `Word forge shift ${shift.id} round 2 must yield 5 orders`);
+      for (const order of r1) {
+        assert.equal(order.options.length, 4, `Order ${order.taskId} must have 4 options`);
+        assert.equal(order.options.filter((o) => o.isCorrect).length, 1, `Order ${order.taskId} must have exactly 1 correct option`);
+        assert.equal(new Set(order.options.map((o) => o.text.toLowerCase())).size, 4, `Order ${order.taskId} options must be unique`);
+      }
+      assert.notDeepEqual(r1.map((o) => o.taskId), r2.map((o) => o.taskId), `Round 2 must rotate orders`);
+    }
+    const { inspectorCases } = await load("notice-inspector");
+    assert.equal(inspectorCases.length, 4);
+    assert.ok(inspectorCases.some((c) => c.fields.some((f) => f.hasDefect === false)), "Inspector must include non-defect fields to prevent blind clicking");
+    for (const c of inspectorCases) {
+      assert.equal(c.fields.length, 3);
+      assert.ok(fs.existsSync(`public${c.audio}`), `Inspector audio must exist: ${c.audio}`);
+      for (const f of c.fields) {
+        assert.ok(f.correctChoices.includes(f.correctValue), `Correct value missing from choices on ${f.id}`);
+      }
+    }
   }
   delete globalThis.localStorage;
   console.log("学习规则检查通过，覆盖旧数据、幂等、延迟复测、失败回退与断点。");

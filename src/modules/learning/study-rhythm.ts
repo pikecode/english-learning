@@ -31,7 +31,9 @@ export type StudyDestination =
   | "word-form"
   | "sentences"
   | "mini-mock"
-  | "course";
+  | "course"
+  | "word-forge"
+  | "notice-inspector";
 
 export interface StudyWeekDay {
   date: string;
