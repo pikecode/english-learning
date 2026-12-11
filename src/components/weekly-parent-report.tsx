@@ -134,31 +134,15 @@ export default function WeeklyParentReport({
     <section className="goal-panel parent-report" aria-label="本周学习简报">
       <div className="parent-report-head">
         <div>
-          <p className="eyebrow">家长 / 自查 · 1 分钟速览</p>
-          <h2>本周学习简报</h2>
+          <h2>本周重点与家长周报</h2>
+          <p className="parent-report-ribbon">
+            本周 {data.rhythm.weekActiveCount}/{data.rhythm.weekTarget} 天 · 基础词 {data.foundationStarted}/{data.foundationTotal} · 小模考：{latestMockLabel}
+          </p>
         </div>
         <button type="button" className="secondary parent-copy-btn" onClick={copySummary}>
           {copied ? "已复制周报 ✓" : "复制文字周报"}
         </button>
       </div>
-      <dl className="parent-report-grid">
-        <div>
-          <dt>本周打卡</dt>
-          <dd>{data.rhythm.weekActiveCount} / {data.rhythm.weekTarget} 天</dd>
-        </div>
-        <div>
-          <dt>524 基础词</dt>
-          <dd>{data.foundationStarted} / {data.foundationTotal}</dd>
-        </div>
-        <div>
-          <dt>成就图鉴</dt>
-          <dd>{data.rhythm.unlockedCount} / {data.rhythm.totalCards} 张</dd>
-        </div>
-        <div>
-          <dt>阶段小模考</dt>
-          <dd>{latestMockLabel}</dd>
-        </div>
-      </dl>
       <div className="parent-report-priorities">
         <strong>下周最优先补的 2 项：</strong>
         <ol>

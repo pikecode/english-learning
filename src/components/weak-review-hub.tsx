@@ -5,6 +5,7 @@ import {
   type WeakReviewSummary,
 } from "../modules/learning/weak-review";
 import type { SkillKind } from "../modules/learning/skills";
+import StudyIcon from "./study-icons";
 
 export default function WeakReviewHub({
   active,
@@ -45,11 +46,18 @@ export default function WeakReviewHub({
 
   return (
     <section className="goal-panel weak-review-hub" aria-label="薄弱项一键巩固">
-      <p className="eyebrow">薄弱项直达</p>
-      <h2>把还不稳的地方，逐个巩固</h2>
-      <p className="scope-note">
-        仅按已保存的错答、帮助与到期记录汇总；点一项就能直接重练。
-      </p>
+      <div className="weak-hub-head">
+        <span className="weak-hub-icon" aria-hidden="true">
+          <StudyIcon name="shield" size={18} />
+        </span>
+        <div>
+          <h2>攻克薄弱项 · 逐个击破</h2>
+          <p className="scope-note">
+            仅按真实错答、帮助与到期记录汇总；点一项直接重练，练稳即清零。
+          </p>
+        </div>
+        <span className="weak-hub-count">{summary.totalItems} 项</span>
+      </div>
       <div className="weak-review-actions">
         {summary.weakWords > 0 && (
           <button className="weak-review-item" onClick={onStartWords}>

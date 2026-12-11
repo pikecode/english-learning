@@ -476,8 +476,22 @@ export default function Home() {
                 <>
                   <section className="home-intro">
                     <h1>我的进步</h1>
-                    <p>练过什么，哪些还需要帮助。</p>
+                    <p>每一步练习，都在累积段位、星级与真实能力。</p>
                   </section>
+                  <GrowthProgress
+                    key={`growth-progress-${dataVersion}`}
+                    compact
+                    onOpenCollection={() => {
+                      setView("collection");
+                      setToolsOpen(false);
+                      window.scrollTo({ top: 0 });
+                    }}
+                    onStartMiniMock={() => {
+                      setMiniMockOpen(true);
+                      window.scrollTo({ top: 0 });
+                    }}
+                    onStartDestination={launchStudyDestination}
+                  />
                   <WeakReviewHub
                     active
                     revision={dataVersion}
@@ -502,6 +516,17 @@ export default function Home() {
                       window.scrollTo({ top: 0 });
                     }}
                   />
+                  <LearningGoals
+                    key={`goals-${dataVersion}`}
+                    simple
+                    active
+                    onStartDestination={launchStudyDestination}
+                    onContinue={() => {
+                      setView("learn");
+                      setToolsOpen(false);
+                      window.scrollTo({ top: 0 });
+                    }}
+                  />
                   <WeeklyParentReport
                     active
                     revision={dataVersion}
@@ -510,17 +535,6 @@ export default function Home() {
                       window.scrollTo({ top: 0 });
                     }}
                   />
-                  <LearningGoals
-                    key={`goals-${dataVersion}`}
-                    simple
-                    active
-                    onContinue={() => {
-                      setView("learn");
-                      setToolsOpen(false);
-                      window.scrollTo({ top: 0 });
-                    }}
-                  />
-                  <GrowthProgress key={`growth-progress-${dataVersion}`} compact />
                   <button
                     className="text-button"
                     onClick={() => {
