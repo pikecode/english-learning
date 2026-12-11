@@ -57,13 +57,13 @@ try {
   }
   await wordCard.getByRole("heading", { name: "这一轮完成了", exact: true }).waitFor();
   await wordCard.getByRole("button", { name: "今天先到这里", exact: true }).click();
-  // Verify check-in lit today, daily quest 1 cleared, & Achievement Album unlocked 词汇破冰
-  await checkin.getByRole("heading", { name: /今日已点亮/ }).waitFor();
-  await checkin.getByText("今日闯关任务（1 / 3）", { exact: true }).waitFor();
-  await checkin.getByRole("button", { name: /初一打底/ }).waitFor();
+  // Verify check-in lit today, daily quest 1 cleared, & Achievement Album unlocked 词汇破冰 + Rank Showcase
+  await checkin.getByText(/今日已点亮/).waitFor();
+  await checkin.getByText(/闯关 1\/3/).waitFor();
   await checkin.getByRole("button", { name: /图鉴 \d+\/10/ }).click();
   const album = page.getByRole("region", { name: "我的成就图鉴", exact: true });
   await album.waitFor();
+  await album.getByText(/Lv\.\d+/).first().waitFor();
   await album.getByRole("heading", { name: "词汇破冰", exact: true }).waitFor();
   assert.equal(await album.locator(".album-card.is-unlocked, .album-card.is-independent").count() >= 1, true);
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);

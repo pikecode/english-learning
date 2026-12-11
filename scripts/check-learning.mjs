@@ -1303,7 +1303,23 @@ try {
       }
     }
   }
-  const { computeStudyRhythm } = await load("study-rhythm");
+  const { computeStudyRhythm, computeStudyRank } = await load("study-rhythm");
+  {
+    const lv1 = computeStudyRank(0);
+    assert.equal(lv1.level, 1);
+    assert.equal(lv1.title, "启航新手");
+    assert.equal(lv1.nextFloor, 15);
+    assert.equal(lv1.remainingToNext, 15);
+    assert.equal(lv1.progressPercent, 0);
+    const lv2 = computeStudyRank(15);
+    assert.equal(lv2.level, 2);
+    assert.equal(lv2.title, "词汇破冰");
+    const lv8 = computeStudyRank(600);
+    assert.equal(lv8.level, 8);
+    assert.equal(lv8.title, "中考冲刺王");
+    assert.equal(lv8.nextFloor, null);
+    assert.equal(lv8.progressPercent, 100);
+  }
   {
     const now = Date.parse("2026-12-11T04:00:00.000Z"); // 2026-12-11 12:00 Shanghai (Friday)
     const emptyMem = new Map();
@@ -1311,6 +1327,8 @@ try {
     const fresh = computeStudyRhythm(memStorage, now);
     assert.equal(fresh.todayDate, "2026-12-11");
     assert.equal(fresh.todayActive, false);
+    assert.equal(fresh.activeStageIndex, 0);
+    assert.equal(fresh.noticeCourseDoneToday, false);
     assert.equal(fresh.weekDays.length, 7);
     assert.equal(fresh.weekDays[0].date, "2026-12-07"); // Monday
     assert.equal(fresh.weekDays[4].isToday, true); // Friday
@@ -1347,6 +1365,7 @@ try {
     assert.equal(active.currentStreak, 3);
     assert.equal(active.totalActiveDays, 3);
     assert.equal(active.weekActiveCount, 3);
+    assert.equal(active.activeStageIndex, 1);
     assert.equal(active.dailyQuestsCompleted, 1);
     assert.equal(active.dailyQuests.find((q) => q.id === "quest-words").done, true);
     assert.equal(active.stageLadder.find((s) => s.id === "grade7").stars, 3);

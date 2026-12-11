@@ -232,7 +232,15 @@ export default function Home() {
         <main>
           {view === "learn" && !busy && (
             <div className="home-growth">
-              <GrowthProgress key={`home-growth-${dataVersion}`} chip />
+              <GrowthProgress
+                key={`home-growth-${dataVersion}`}
+                chip
+                onOpenRank={() => {
+                  setView("collection");
+                  setToolsOpen(false);
+                  window.scrollTo({ top: 0 });
+                }}
+              />
             </div>
           )}
           {!busy && (
@@ -367,6 +375,7 @@ export default function Home() {
                 onDiagnostic={() => {
                   startGrammar({ kind: "diagnostic", daily: true });
                 }}
+                onStartDestination={launchStudyDestination}
                 revision={dataVersion}
                 active={view === "learn" && !inWordBank && !inCourse && !inTraining}
                 onNavigate={(destination, taskId, direct) => {
@@ -526,15 +535,15 @@ export default function Home() {
               {view === "collection" && (
                 <>
                   <section className="home-intro">
-                    <h1>我的收藏</h1>
-                    <p>每次参与，都会留下自己的记录。</p>
+                    <h1>我的收藏与段位</h1>
+                    <p>每一次认真坚持，都会点亮你的等级与专属徽章。</p>
                   </section>
-                  <CampusCollection key={`collection-${accountId}-${dataVersion}`} />
                   <AchievementAlbum
                     key={`album-${accountId}-${dataVersion}`}
                     revision={dataVersion}
                     onStart={launchStudyDestination}
                   />
+                  <CampusCollection key={`collection-${accountId}-${dataVersion}`} />
                 </>
               )}
               {showExplore && (

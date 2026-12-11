@@ -5,6 +5,20 @@ import {
   type StudyDestination,
   type StudyRhythmSummary,
 } from "../modules/learning/study-rhythm";
+import StudyIcon, { type StudyIconName } from "./study-icons";
+
+const cardIcons: Record<string, StudyIconName> = {
+  "notice-detective": "course",
+  "word-icebreaker": "words",
+  "word-thirty": "compass",
+  "word-independent": "shield",
+  "passage-reader": "passages",
+  "passage-transfer": "sentences",
+  "grammar-clear": "grammar",
+  "skills-explorer": "skills",
+  "sentence-builder": "word-form",
+  "weekly-keeper": "flame",
+};
 
 export default function AchievementAlbum({
   revision,
@@ -38,33 +52,47 @@ export default function AchievementAlbum({
   }, [revision]);
 
   return (
-    <section className="goal-panel achievement-album" aria-label="我的成就图鉴">
-      <div className="album-header">
-        <div>
-          <p className="eyebrow">学习足迹收集</p>
-          <h2>我的成就图鉴</h2>
-        </div>
-        {summary && (
-          <strong className="album-count">
-            已收集 {summary.unlockedCount} / {summary.totalCards} 张
-          </strong>
-        )}
-      </div>
-
+    <section className="achievement-album-wrap" aria-label="我的成就图鉴">
       {failed ? (
-        <p role="alert">成就图鉴暂时无法读取，原记录保留。</p>
+        <p role="alert" className="feedback">成就图鉴暂时无法读取，原记录保留。</p>
       ) : !summary ? (
-        <p role="status">正在整理你的成就图鉴…</p>
+        <p role="status">正在整理你的成长段位与图鉴…</p>
       ) : (
         <>
-          <progress
-            aria-label="成就图鉴收集进度"
-            value={summary.unlockedCount}
-            max={summary.totalCards}
-          />
-          <p className="scope-note">
-            图鉴卡按真实保存的学习记录自动点亮，记录你的坚持与阶段尝试，不代替长期掌握与到期复测。
-          </p>
+          <div className="rank-showcase" aria-label="我的成长段位">
+            <div className="rank-showcase-top">
+              <div className="rank-emblem">
+                <StudyIcon name="trophy" size={24} />
+                <span>Lv.{summary.rank.level}</span>
+              </div>
+              <div className="rank-showcase-meta">
+                <h2>{summary.rank.title}</h2>
+                <p>
+                  累计 <strong>{summary.rank.points}</strong> 成长点 · 坚持{" "}
+                  <strong>{summary.totalActiveDays}</strong> 天 · 已点亮{" "}
+                  <strong>{summary.unlockedCount}/{summary.totalCards}</strong> 枚徽章
+                </p>
+              </div>
+            </div>
+            <div className="rank-xp-track" aria-label="段位升级进度">
+              <div
+                className="rank-xp-fill"
+                style={{ width: `${summary.rank.progressPercent}%` }}
+              />
+            </div>
+            <p className="rank-xp-caption">
+              {summary.rank.nextFloor !== null
+                ? `再攒 ${summary.rank.remainingToNext} 点成长点即可晋升 Lv.${summary.rank.level + 1}（不代替长期掌握与复测）`
+                : "已达到最高成长段位 Lv.8，继续按到期节奏巩固！"}
+            </p>
+          </div>
+
+          <div className="album-section-head">
+            <h2>成就徽章图鉴</h2>
+            <strong className="album-count">
+              {summary.unlockedCount} / {summary.totalCards} 已点亮
+            </strong>
+          </div>
           <div className="album-grid">
             {summary.cards.map((card) => (
               <article
@@ -72,7 +100,12 @@ export default function AchievementAlbum({
                 className={`album-card ${card.unlocked ? (card.independent ? "is-independent" : "is-unlocked") : "is-locked"}`}
               >
                 <div className="album-card-top">
-                  <span className="album-card-code">CARD / {card.code}</span>
+                  <span className="album-badge-icon">
+                    <StudyIcon
+                      name={cardIcons[card.id] ?? "star"}
+                      size={18}
+                    />
+                  </span>
                   <span className="album-card-category">{card.category}</span>
                 </div>
                 <h3>{card.title}</h3>
@@ -85,7 +118,7 @@ export default function AchievementAlbum({
                       className="text-button album-card-go"
                       onClick={() => onStart(card.destination)}
                     >
-                      去挑战 →
+                      去解锁 →
                     </button>
                   )}
                 </div>

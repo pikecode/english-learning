@@ -17,6 +17,7 @@ import {
   readWordBank,
   wordBankKey,
 } from "./word-bank-meta";
+import { learningGrowth } from "./growth";
 
 const shanghaiOffsetMs = 8 * 3600000;
 const dayMs = 86400000;
@@ -52,10 +53,57 @@ export interface DailyQuestItem {
 export interface StageLadderItem {
   id: "grade7" | "grade8" | "grade9";
   label: string;
+  goalSummary: string;
   bestScore: number | null;
   total: number;
   stars: 0 | 1 | 2 | 3;
   cleared: boolean;
+}
+
+export interface StudyRankInfo {
+  level: number;
+  title: string;
+  points: number;
+  currentFloor: number;
+  nextFloor: number | null;
+  remainingToNext: number;
+  progressPercent: number;
+}
+
+const rankLadder: readonly { level: number; minPoints: number; title: string }[] = [
+  { level: 1, minPoints: 0, title: "启航新手" },
+  { level: 2, minPoints: 15, title: "词汇破冰" },
+  { level: 3, minPoints: 40, title: "稳步起步" },
+  { level: 4, minPoints: 80, title: "基础夯实" },
+  { level: 5, minPoints: 140, title: "句型达人" },
+  { level: 6, minPoints: 220, title: "听读能手" },
+  { level: 7, minPoints: 340, title: "保底通关" },
+  { level: 8, minPoints: 500, title: "中考冲刺王" },
+];
+
+export function computeStudyRank(points: number): StudyRankInfo {
+  const safe = Math.max(0, Math.floor(Number.isFinite(points) ? points : 0));
+  let current = rankLadder[0];
+  let next: (typeof rankLadder)[number] | null = rankLadder[1];
+  for (let i = 0; i < rankLadder.length; i++) {
+    if (safe >= rankLadder[i].minPoints) {
+      current = rankLadder[i];
+      next = rankLadder[i + 1] ?? null;
+    }
+  }
+  const span = next ? next.minPoints - current.minPoints : 1;
+  const progressPercent = next
+    ? Math.min(100, Math.round(((safe - current.minPoints) / span) * 100))
+    : 100;
+  return {
+    level: current.level,
+    title: current.title,
+    points: safe,
+    currentFloor: current.minPoints,
+    nextFloor: next ? next.minPoints : null,
+    remainingToNext: next ? Math.max(0, next.minPoints - safe) : 0,
+    progressPercent,
+  };
 }
 
 export interface StudyCard {
@@ -81,10 +129,13 @@ export interface StudyRhythmSummary {
   weekTarget: number;
   totalActiveDays: number;
   currentStreak: number;
+  rank: StudyRankInfo;
   dailyQuests: DailyQuestItem[];
   dailyQuestsCompleted: number;
   dailyQuestsTotal: number;
   stageLadder: StageLadderItem[];
+  activeStageIndex: number;
+  noticeCourseDoneToday: boolean;
   cards: StudyCard[];
   unlockedCount: number;
   totalCards: number;
@@ -207,7 +258,11 @@ export function computeStudyRhythm(
     }
     skillKinds.add(record.kind);
   }
-  const noticeCheck = noticeTimeProgress(skills, now).check;
+  const noticeState = noticeTimeProgress(skills, now);
+  const noticeCheck = noticeState.check;
+  const noticeCourseDoneToday = Boolean(
+    noticeCheck && shanghaiDay(Date.parse(noticeCheck.at)) === today,
+  );
 
   // 5. Sentence expression stats
   const knownSentenceIds = new Set(sentenceTaskMeta.map((t) => t.id));
@@ -256,17 +311,44 @@ export function computeStudyRhythm(
   const starsFor = (score: number | null): 0 | 1 | 2 | 3 =>
     score === null || score < 5 ? 0 : score >= 8 ? 3 : score >= 7 ? 2 : 1;
   const stageLadder: StageLadderItem[] = [
-    { id: "grade7", label: "初一打底", bestScore: bestByLevel.grade7, total: 10, stars: starsFor(bestByLevel.grade7), cleared: (bestByLevel.grade7 ?? 0) >= 8 },
-    { id: "grade8", label: "初二提分", bestScore: bestByLevel.grade8, total: 10, stars: starsFor(bestByLevel.grade8), cleared: (bestByLevel.grade8 ?? 0) >= 8 },
-    { id: "grade9", label: "初三保底", bestScore: bestByLevel.grade9, total: 10, stars: starsFor(bestByLevel.grade9), cleared: (bestByLevel.grade9 ?? 0) >= 8 },
+    {
+      id: "grade7",
+      label: "初一打底",
+      goalSummary: "先拿下 524 基础词、名词代词词形与基础否疑句型，小模考达 8/10 即三星通关",
+      bestScore: bestByLevel.grade7,
+      total: 10,
+      stars: starsFor(bestByLevel.grade7),
+      cleared: (bestByLevel.grade7 ?? 0) >= 8,
+    },
+    {
+      id: "grade8",
+      label: "初二提分",
+      goalSummary: "攻克核心时态、比较级、词性派生与感叹句转换，稳步拉升保底正确率",
+      bestScore: bestByLevel.grade8,
+      total: 10,
+      stars: starsFor(bestByLevel.grade8),
+      cleared: (bestByLevel.grade8 ?? 0) >= 8,
+    },
+    {
+      id: "grade9",
+      label: "初三保底",
+      goalSummary: "通关完成时、被动语态、反意疑问与同义句转换，冲刺上海中考稳拿分线",
+      bestScore: bestByLevel.grade9,
+      total: 10,
+      stars: starsFor(bestByLevel.grade9),
+      cleared: (bestByLevel.grade9 ?? 0) >= 8,
+    },
   ];
+  const activeStageIndex = !stageLadder[0].cleared ? 0 : !stageLadder[1].cleared ? 1 : 2;
+  const growth = learningGrowth(storage, now);
+  const rank = computeStudyRank(growth.total);
 
   const dailyQuests: DailyQuestItem[] = [
     {
       id: "quest-words",
       step: 1,
       title: "词汇热身",
-      detail: "认读或复习 1 轮词卡（5 词）",
+      detail: "认读或复习 1 轮基础词卡（5 词 · 约 3 分钟）",
       done: todayWordsDone,
       destination: "words",
     },
@@ -274,17 +356,19 @@ export function computeStudyRhythm(
       id: "quest-core",
       step: 2,
       title: "必拿分套路",
-      detail: "练 1 题词形转换、整句改写或语法",
+      detail: "练 1 题词形转换、整句改写或语法（约 5 分钟）",
       done: todayCoreDone,
       destination: "word-form",
     },
     {
       id: "quest-sense",
       step: 3,
-      title: "听读语感",
-      detail: "完成 1 步短文听读或听力/阅读",
+      title: noticeCourseDoneToday ? "短文听读" : "听通知，找时间",
+      detail: noticeCourseDoneToday
+        ? "再听读 1 句场景短文，巩固语感（约 4 分钟）"
+        : "听真实英文通知抓时间，或读 1 篇短文（约 5 分钟）",
       done: todaySenseDone,
-      destination: "passages",
+      destination: noticeCourseDoneToday ? "passages" : "course",
     },
   ];
   const dailyQuestsCompleted = dailyQuests.filter((q) => q.done).length;
@@ -525,10 +609,13 @@ export function computeStudyRhythm(
     weekTarget: 5,
     totalActiveDays,
     currentStreak,
+    rank,
     dailyQuests,
     dailyQuestsCompleted,
     dailyQuestsTotal: dailyQuests.length,
     stageLadder,
+    activeStageIndex,
+    noticeCourseDoneToday,
     cards,
     unlockedCount,
     totalCards: cards.length,

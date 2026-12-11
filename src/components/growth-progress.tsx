@@ -4,10 +4,12 @@ import { readCommittedGrowth } from "../modules/storage/growth-reader";
 import { localOwner } from "../modules/storage/identity";
 import type { learningGrowth } from "../modules/learning/growth";
 import {
+  computeStudyRank,
   computeStudyRhythm,
   type StudyRhythmSummary,
 } from "../modules/learning/study-rhythm";
-export default function GrowthProgress({ compact=false, receipt=false, chip=false }: { compact?:boolean; receipt?:boolean; chip?:boolean }) {
+import StudyIcon from "./study-icons";
+export default function GrowthProgress({ compact=false, receipt=false, chip=false, onOpenRank }: { compact?:boolean; receipt?:boolean; chip?:boolean; onOpenRank?:()=>void }) {
   const [value,setValue]=useState<ReturnType<typeof learningGrowth>|null>(null),[failed,setFailed]=useState(false);
   const [rhythm,setRhythm]=useState<StudyRhythmSummary|null>(null);
   const request=useRef(0);
@@ -23,9 +25,26 @@ export default function GrowthProgress({ compact=false, receipt=false, chip=fals
     refresh();const timer=setInterval(refresh,60000);window.addEventListener("storage",refresh);window.addEventListener("english-learning-change",refresh);window.addEventListener("focus",refresh);
     return()=>{alive=false;request.current++;controller?.abort();clearInterval(timer);window.removeEventListener("storage",refresh);window.removeEventListener("english-learning-change",refresh);window.removeEventListener("focus",refresh);};
   },[]);
-  if (chip) return <section className="growth-chip" aria-label="我的成长记录" title="成长点记录努力，不代表掌握程度">
-    {failed ? <span role="alert" className="chip-state">暂不可核对</span> : !value ? <span role="status" className="chip-state">正在核对已保存的成长记录…</span> : <p className="growth-total"><span aria-hidden="true" className="growth-star">✦</span><strong>{value.total}</strong><small>成长点</small></p>}
-  </section>;
+  if (chip) {
+    const rank = value ? computeStudyRank(value.total) : null;
+    return <section className="growth-chip rank-chip" aria-label="我的成长记录" title="成长段位与点数记录努力，不代表掌握程度">
+      {failed ? <span role="alert" className="chip-state">暂不可核对</span> : !value || !rank ? <span role="status" className="chip-state">核对成长记录…</span> : (
+        <button type="button" className="rank-pill-btn" onClick={onOpenRank}>
+          <span className="rank-badge-num">Lv.{rank.level}</span>
+          <span className="rank-pill-copy">
+            <strong>{rank.title}</strong>
+            <small>{value.total} 点{rank.nextFloor ? ` · 距升级差 ${rank.remainingToNext}` : " · 满级"}</small>
+          </span>
+          {rhythm && rhythm.currentStreak > 0 && (
+            <span className="rank-streak-tag">
+              <StudyIcon name="flame" size={14} />
+              {rhythm.currentStreak}天
+            </span>
+          )}
+        </button>
+      )}
+    </section>;
+  }
   if (receipt && compact) return <aside className="growth-receipt growth-receipt-brief" aria-label="本组成长记录">
     {failed ? <p>回答已保存，成长点暂不可核对。</p> : !value ? <p role="status">正在核对成长点…</p> : <><p>✦ 累计 <strong>{value.total}</strong> 成长点{rhythm ? ` · 本周打卡 ${rhythm.weekActiveCount}/${rhythm.weekTarget} 天 · 图鉴 ${rhythm.unlockedCount}/${rhythm.totalCards}` : ""}</p>{rhythm?.nextCard && <small>下一张图鉴卡【{rhythm.nextCard.title}】：{rhythm.nextCard.hint}</small>}<details><summary>奖励说明</summary><small>这是累计点数，不是本次新增。相同目标同日尝试2点、核对通过最多3点；重复不叠加，求助不扣点。成长点不代表掌握。</small></details></>}
   </aside>;
